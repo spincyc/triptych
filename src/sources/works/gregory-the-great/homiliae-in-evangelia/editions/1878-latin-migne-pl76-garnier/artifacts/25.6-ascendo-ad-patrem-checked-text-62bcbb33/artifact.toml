@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.25.6-ascendo-ad-patrem-checked-text-62bcbb33"
+edition_id = "edition.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of one homily of Gregory, a sixth-century Latin text in the public domain, as printed in the 1878 Garnier printing of Patrologia Latina 76, which is in the public domain in the United States by date of publication. It adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images of leaf n596 (cols. 1193-1194), registered in this edition; derived_from names the first of them. The web text of the homily was used only to find the place; the page governs."
+retrieved = "2026-12-30"
+sha256 = "62bcbb339dd9602dd214c0e6a21754396864139d4a0aa7010c004ab3fb215949"
+byte_size = 764
+path = "src/sources/works/gregory-the-great/homiliae-in-evangelia/editions/1878-latin-migne-pl76-garnier/artifacts/25.6-ascendo-ad-patrem-checked-text-62bcbb33/25.6-ascendo-ad-patrem.txt"
+derived_from = "artifact.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.ia-leaf-n596-ccbe7422"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced work-sermon-and-section locator; preserve the printed wording, spelling (including j and the ae and oe ligatures as printed), capitalization and punctuation; close the printer's spaces before punctuation, and join line-end hyphenation; omit section numbers, italics, the inline scriptural references in parentheses, the bold marginal page numbers of the earlier edition, column letters and note marks."
+indexable = true
+encoding = "utf-8"

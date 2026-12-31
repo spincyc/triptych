@@ -1031,6 +1031,14 @@ basis = "Segment segment.augustine.de-spiritu-et-littera.ccel-web-2026-09-17.boo
 
 [[containers.constituents]]
 author = "Augustine of Hippo"
+title = "De nuptiis et concupiscentia"
+work_id = "work.augustine.de-nuptiis-et-concupiscentia"
+whole = true
+locator = "CCEL text, physical lines 27830-32349"
+basis = "Segment segment.augustine.de-nuptiis-et-concupiscentia.1886-npnf1-5-ccel.complete-work: both books, from the extract of the Retractations to the last note."
+
+[[containers.constituents]]
+author = "Augustine of Hippo"
 title = "De peccatorum meritis et remissione"
 work_id = "work.augustine.de-peccatorum-meritis-et-remissione"
 whole = true
@@ -1494,7 +1502,7 @@ id = "work.nicene-and-post-nicene-fathers.series-2-volume-7"
 manifest_sha256 = "a056b02fdafced3b74d1dc6c6d177c53162cf7ecbda0252929ff93527bcd26ed"
 status = "partial"
 basis = "Description: 'Edwin Hamilton Gifford's translation of the Catechetical Lectures of Cyril of Jerusalem and the orations and letters of Gregory Nazianzen'."
-unresolved = "Gregory Nazianzen's orations and letters are not enumerated beyond Orations 29 and 38, which passages filed under the volume edition name."
+unresolved = "Gregory Nazianzen's orations and letters are not enumerated beyond Orations 29, 30, 38 and 43, of which the library holds passages."
 
 [[containers.constituents]]
 author = "Cyril of Jerusalem and the Jerusalem catechetical tradition"
@@ -1512,10 +1520,26 @@ basis = "Passages passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-y
 
 [[containers.constituents]]
 author = "Gregory of Nazianzus"
+title = "Oratio 30"
+work_id = "work.gregory-of-nazianzus.oration-30"
+whole = true
+locator = "CCEL text, physical lines 33816-34659, before The Fifth Theological Oration at 34662"
+basis = "Segment segment.gregory-of-nazianzus.oration-30.1894-npnf2-7-ccel.complete-oration."
+
+[[containers.constituents]]
+author = "Gregory of Nazianzus"
 title = "Oratio XXXVIII: In Theophania"
 work_id = "work.gregory-of-nazianzus.oration-38"
 whole = true
 basis = "Passages passage.nicene-and-post-nicene-fathers.series-2-volume-7.new-york-1894.gregory-oration-38.1, -38.13-word-took-flesh, -38.13-new-commingling and -38.17, read on printed pages 345-351 (PDF 419-425), where the oration is printed as Oration XXXVIII, On the Theophany, or Birthday of Christ. The CCEL text of the volume carries it at physical lines 37099-37832, segment.gregory-of-nazianzus.oration-38.1894-npnf2-7-ccel.complete-oration."
+
+[[containers.constituents]]
+author = "Gregory of Nazianzus"
+title = "Oratio XLIII: In laudem Basilii Magni"
+work_id = "work.gregory-of-nazianzus.oration-43"
+whole = true
+locator = "CCEL text, physical lines 42308-44843, before Oration XLV at 44846"
+basis = "Segment segment.gregory-of-nazianzus.oration-43.1894-npnf2-7-ccel.complete-oration."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-8"
@@ -1553,6 +1577,14 @@ whole = true
 locator = "Letter CCLX, To Optimus the bishop: CCEL NPNF II/8, physical lines 37409-37711, with Jackson's notes 3143-3166, before Letter CCLXI."
 basis = "Segment segment.basil-of-caesarea.epistula-ad-optimum-260.1895-edinburgh-npnf-ccel.complete-letter; its heading and the heading of the next letter were read in the volume's text."
 
+[[containers.constituents]]
+author = "Basil of Caesarea"
+title = "Epistula 236 ad Amphilochium"
+work_id = "work.basil-of-caesarea.epistula-ad-amphilochium-236"
+whole = true
+locator = "Letter CCXXXVI, To the same Amphilochius: CCEL NPNF II/8, physical lines 35351-35662, with Jackson's notes, before Letter CCXXXVII."
+basis = "Segment segment.basil-of-caesarea.epistula-ad-amphilochium-236.1895-edinburgh-npnf-ccel.complete-letter; its heading and the heading of the next letter were read in the volume's text."
+
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-9"
 manifest_sha256 = "897292d9b218a49d9e925ddc2cd62f980fd7b51c940a9f3e13b4a83ac8e4403f"
@@ -1574,6 +1606,14 @@ title = "An Exact Exposition of the Orthodox Faith"
 work_id = "work.john-of-damascus.de-fide-orthodoxa"
 whole = true
 basis = "Description: 'An Exact Exposition of the Orthodox Faith'."
+
+[[containers.constituents]]
+author = "Hilary of Poitiers"
+title = "De Trinitate"
+work_id = "work.hilary-of-poitiers.de-trinitate"
+whole = true
+locator = "CCEL text, physical lines 10311-26741, before the introduction to the Homilies on the Psalms at 26747"
+basis = "Segment segment.hilary-of-poitiers.de-trinitate.1898-npnf2-9-ccel.complete-work."
 
 [[containers]]
 id = "work.nicene-and-post-nicene-fathers.series-2-volume-11"
@@ -1601,6 +1641,22 @@ title = "Sermones"
 work_id = "work.leo-the-great.sermones"
 locator = "Selected sermons, including XIX.1 (p. 127), XXI.1–3 (pp. 128–129) and LIV.4 (p. 166)"
 basis = "Feltoe’s translation identifies the numbered sermons and sections on the printed pages. The retained CCEL text goes from Sermon III to IX at lines 12349–12510 and from XVII to XIX at lines 13233–13361."
+
+[[containers.constituents]]
+author = "Leo the Great"
+title = "Epistula XVI"
+work_id = "work.leo-the-great.epistula-16"
+whole = true
+locator = "CCEL text, from physical line 3390 to the line before Letter XVIII"
+basis = "Segment segment.leo-the-great.epistula-16.feltoe-npnf2-12-1895-ccel.letter."
+
+[[containers.constituents]]
+author = "Leo the Great"
+title = "Epistula CXX"
+work_id = "work.leo-the-great.epistula-120"
+whole = true
+locator = "CCEL text, from physical line 9449 to the line before Letter CXXIII"
+basis = "Segment segment.leo-the-great.epistula-120.feltoe-npnf2-12-1895-ccel.letter."
 
 [[containers.constituents]]
 author = "Leo the Great"
@@ -1633,8 +1689,10 @@ unresolved = "Individual selections within Gregory's Epistles IX-XIV, Ephrem's T
 [[containers.constituents]]
 author = "Gregory the Great"
 title = "Selected Epistles (Books IX-XIV)"
+work_id = "work.gregory-the-great.registrum-epistularum"
+whole = false
 locator = "physical lines 46-10790 of artifact.nicene-and-post-nicene-fathers.series-2-volume-13.ccel-web-2026-11-25.ccel-text-02dd51a2"
-basis = "Container description and title page inside the tracked CCEL text."
+basis = "Container description and title page inside the tracked CCEL text. Barmby gives a selection of the letters in these books. Segment segment.gregory-the-great.registrum-epistularum.1898-npnf2-13-ccel.epistle-10-39 is Book X, Epistle XXXIX."
 
 [[containers.constituents]]
 author = "Ephrem the Syrian"
@@ -1668,7 +1726,7 @@ id = "work.nicene-and-post-nicene-fathers.series-2-volume-14"
 manifest_sha256 = "9a62f98ef0484a0236f1615991050ca9fe86d678ed15e6dce436fb8f79a7387e"
 status = "partial"
 basis = "Description: 'Henry R. Percival's English edition of the canons, definitions, letters, and selected acts of the seven ecumenical councils, with notes.' Its edition's passages address Nicaea canon 3 and the Trullan canons 6, 12, 13, 30 and 48."
-unresolved = "The canons, definitions, letters and acts are not enumerated beyond the councils the edition's own passages address."
+unresolved = "The canons, definitions, letters and acts are not enumerated beyond the councils the edition's own passages address. Percival's notes print extracts of other writers; only the five of Cyril listed here were read."
 
 [[containers.constituents]]
 author = "First Council of Nicaea"
@@ -1681,6 +1739,46 @@ author = "Council in Trullo"
 title = "Canons"
 locator = "canons 6, 12, 13, 30 and 48, with Percival's introductory note"
 basis = "Passages trullo-canon-6, -12, -13, -30, -48 and trullo-introductory-note on the container's own edition."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Quod unus sit Christus"
+work_id = "work.cyril-of-alexandria.quod-unus-sit-christus"
+locator = "notes to the fourth anathema of Cyril"
+extent_unresolved = "One extract in Percival's notes, not the work: physical lines 17002-17016."
+basis = "Segment segment.cyril-of-alexandria.quod-unus-sit-christus.bruce-npnf2-14-ccel.extract; the lines were read in the volume's text."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Adversus Nestorii blasphemias contradictionum libri quinque"
+work_id = "work.cyril-of-alexandria.adversus-nestorium"
+locator = "notes to the fourth anathema of Cyril"
+extent_unresolved = "One extract in Percival's notes, not the work: physical lines 17030-17036."
+basis = "Segment segment.cyril-of-alexandria.adversus-nestorium.bruce-npnf2-14-ccel.extract; the lines were read in the volume's text."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "De recta fide ad augustas"
+work_id = "work.cyril-of-alexandria.de-recta-fide-ad-augustas"
+locator = "notes to the fourth anathema of Cyril"
+extent_unresolved = "One extract in Percival's notes, not the work: physical lines 17038-17052."
+basis = "Segment segment.cyril-of-alexandria.de-recta-fide-ad-augustas.bruce-npnf2-14-ccel.extract; the lines were read in the volume's text."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Apologeticus pro duodecim capitibus adversus Orientales episcopos"
+work_id = "work.cyril-of-alexandria.apologeticus-contra-orientales"
+locator = "notes to the fourth anathema of Cyril"
+extent_unresolved = "One extract in Percival's notes, not the work: physical lines 16992-17000."
+basis = "Segment segment.cyril-of-alexandria.apologeticus-contra-orientales.bruce-npnf2-14-ccel.extract; the lines were read in the volume's text."
+
+[[containers.constituents]]
+author = "Cyril of Alexandria"
+title = "Apologeticus contra Theodoretum pro duodecim capitibus"
+work_id = "work.cyril-of-alexandria.apologeticus-contra-theodoretum"
+locator = "notes to the fourth anathema of Cyril"
+extent_unresolved = "One extract in Percival's notes, not the work: physical lines 17054-17062."
+basis = "Segment segment.cyril-of-alexandria.apologeticus-contra-theodoretum.bruce-npnf2-14-ccel.extract; the lines were read in the volume's text."
 
 # ---------------------------------------------------------------------------
 # Containers: Ante-Nicene Fathers
@@ -24890,7 +24988,7 @@ id = "artifact.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium
 manifest_sha256 = "88c9f2cbb39278eb8925311fe0ad0960462dbf407aaa99a81e76635ee73e3c15"
 status = "partial"
 basis = "Artifact notes: 'Complete uncorrected OCR of Migne, Patrologia Latina vol. 142 (Berno of Reichenau and others), whole volume.'"
-unresolved = "The 'others' are not named."
+unresolved = "The title page names Bruno of Würzburg, Odilo of Cluny, Berno, Gregory VI, Clement II, Rodulfus Glaber and Wipo, and others. The table of contents names further authors and works. Only the works below are listed; the rest are not, until their bounds are checked."
 
 [[containers.constituents]]
 author = "Berno of Reichenau"
@@ -24898,6 +24996,27 @@ title = "Libellus de quibusdam rebus ad Missae officium pertinentibus"
 work_id = "work.berno-of-reichenau.libellus-de-quibusdam-rebus-ad-missae-officium-pertinentibus"
 whole = true
 basis = "The owning edition."
+
+[[containers.constituents]]
+author = "Bruno of Würzburg"
+title = "Expositio Psalmorum"
+locator = "from col. 50"
+extent_unresolved = "Named in the volume's table of contents (Elenchus), read in this optical text; the bounds were not checked."
+basis = "The optical text's table of contents, read on 2026-12-30."
+
+[[containers.constituents]]
+author = "Bruno of Würzburg"
+title = "Commentarius in Cantica"
+locator = "from col. 530"
+extent_unresolved = "Named in the volume's table of contents (Elenchus), read in this optical text; the bounds were not checked."
+basis = "The optical text's table of contents, read on 2026-12-30."
+
+[[containers.constituents]]
+author = "Bruno of Würzburg"
+title = "Commentarius in Orationem Dominicam, Symbolum apostolorum et fidem Athanasii"
+locator = "from col. 562"
+extent_unresolved = "Only the words Ex anima rationali of the Athanasian Creed, with their context, were read; the bounds were not checked."
+basis = "The heading and the place were read in this optical text on 2026-12-30."
 
 [[containers]]
 id = "artifact.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.ia-djvu-ocr-f7de4b32"
@@ -24919,7 +25038,7 @@ id = "artifact.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.i
 manifest_sha256 = "510c6330cb348be48feb80e6cd354243557f1629cd3d9c208cdb4b72e0d58479"
 status = "partial"
 basis = "Artifact notes: 'Complete uncorrected OCR of Migne, Patrologia Latina vol. 202 (John Beleth), whole volume'; edition: 'tomus 202, the volume of John Beleth'."
-unresolved = "The record calls it the volume of John Beleth and names only his Summa; whether it prints other works is not stated."
+unresolved = "The record calls it the volume of John Beleth and names only his Summa, but the title page names also Peter of Celle, Urban III, Gregory VIII, Gilbert Foliot, Robert of Torigni and Hugo Eterianus. The table of contents names further works of theirs. Only the works below are listed; the rest are not, until their bounds are checked."
 
 [[containers.constituents]]
 author = "John Beleth"
@@ -24928,6 +25047,24 @@ work_id = "work.john-beleth.summa-de-ecclesiasticis-officiis"
 whole = true
 locator = "printed as Rationale divinorum officiorum"
 basis = "The owning edition."
+
+[[containers.constituents]]
+author = "Hugo Eterianus"
+title = "De haeresibus Graecorum"
+extent_unresolved = "Only the place in book III on the growth in wisdom was read; the bounds were not checked."
+basis = "The heading and the place were read in this optical text on 2026-12-30."
+
+[[containers.constituents]]
+author = "Peter of Celle"
+title = "Sermones"
+extent_unresolved = "Only sermon LXVI, on the Transfiguration, was read; the bounds were not checked."
+basis = "The heading and the place were read in this optical text on 2026-12-30."
+
+[[containers.constituents]]
+author = "Gilbert Foliot"
+title = "Expositio in Cantica canticorum"
+extent_unresolved = "Named in the volume's table of contents (Elenchus), read in this optical text; the bounds were not checked."
+basis = "The optical text's table of contents, read on 2026-12-30."
 
 [[containers]]
 id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-djvu-ocr-2e2ca850"
@@ -25585,6 +25722,46 @@ work_id = "work.bernard-of-clairvaux.sermones-in-vigilia-nativitatis-domini"
 locator = "sermones I-VI under the head IN VIGILIA NATIVITATIS DOMINI, from col. 87 (PDF p. 50) to about col. 114; sermo III from col. 94 (PDF p. 53)"
 extent_unresolved = "The opening of sermo I (col. 87) and of sermo III (col. 94) were read on the images; the end of the series, before In Nativitate Domini sermo I, is placed only by the optical text's running heads."
 basis = "Work description of work.bernard-of-clairvaux.sermones-in-vigilia-nativitatis-domini; passage bernard-in-vigilia-nativitatis-3.1 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the images of PDF pages 53-54 on 2026-12-16; passages 2.8, 3.2-3.7 and 3.10, read on PDF pages 53-56 on 2026-12-23; passage 6.3, read on PDF page 61, col. 110, on 2026-12-23."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["Luke 2:42-2:52"]
+locator = "In Circumcisione Domini, sermo III, section 7 (leaf n75)"
+basis = "Passage bernard-in-circumcisione-3.7 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page image on 2026-12-30. The other sections of the sermon were not transcribed."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["John 2:4"]
+locator = "Dominica prima post octavam Epiphaniae, sermo II, section 5 (leaf n85)"
+basis = "Passage bernard-dominica-1-post-octavam-epiphaniae-2.5 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page image on 2026-12-30. The other sections of the sermon were not transcribed."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["Matthew 26:39", "Luke 2:46-2:51", "Luke 22:42", "James 3:17"]
+locator = "In tempore Resurrectionis, sermo III, sections 4-5 (leaves n150-n151)"
+basis = "Passage bernard-in-tempore-resurrectionis-3.4-5 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page images on 2026-12-30. The other sections of the sermon were not transcribed."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones super Cantica canticorum"
+work_id = "work.bernard-of-clairvaux.sermones-super-cantica-canticorum"
+scripture = ["Luke 2:43-2:51", "Song of Songs 1:2"]
+locator = "sermo XIX, section 7 (leaves n438-n439)"
+basis = "Passage bernard-in-cantica-19.7 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page images on 2026-12-30."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones in Dedicatione ecclesiae"
+work_id = "work.bernard-of-clairvaux.sermones-in-dedicatione-ecclesiae"
+locator = "sermo I, sections 6-7, sermo II, section 4, and sermo IV, section 4 (leaves n266, n267 and n269), among the Sermones de sanctis"
+extent_unresolved = "Only the three places named were read; the first and last columns of the series were not established."
+basis = "Passages bernard-in-dedicatione-1.6-7, -2.4 and -4.4 in edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris, read on the page images on 2026-12-30."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-107"
@@ -66349,7 +66526,7 @@ id = "work.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1"
 manifest_sha256 = "3919a077c8f03dd713bb9f313a2b2143285c112bbaa059fc4c2743086cff9e6e"
 status = "partial"
 basis = "Work description, which transcribes the volume's contents (artifact PDF pages 19-22, read in the text layer and checked on the images for the Advent and Virgin Mother entries); Advent and Missus est passages verified on the page images on 2026-11-18."
-unresolved = "The five Christmas Day sermons, Holy Innocents, the rest of the Circumcision sermons, the Octave sermon and the Hymn to the Name of Jesus still lack links to the works they contain. Volumes two and three remain unregistered."
+unresolved = "The five Christmas Day sermons, Holy Innocents, the rest of the Circumcision sermons, the Octave sermon and the Hymn to the Name of Jesus still lack links to the works they contain. Volume two has its own entry; volume three remains unregistered."
 
 [[containers.constituents]]
 author = "Bernard of Clairvaux"
@@ -66398,6 +66575,60 @@ work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
 scripture = ["Exodus 16:6-16:7"]
 locator = "Third Sermon for Christmas Eve, pp. 328-332 (PDF 350-354) and one paragraph's opening on pp. 336-337 (PDF 358-359)"
 basis = "The heading on p. 328 gives Exodus 16:6-7. Passages bernard-in-vigilia-nativitatis-3.1-3 and -3.7-opening in edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan, collated with PL 183 cols. 94-98 on 2026-12-23."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["Luke 2:42-2:52"]
+locator = "Third Sermon for the Feast of the Circumcision, one passage on pp. 442-443 (PDF 464-465)"
+basis = "Passage bernard-in-circumcisione-3.7 in edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-1.1921-dublin-browne-and-nolan, compared with PL 183 on 2026-12-30."
+
+[[containers]]
+id = "work.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2"
+manifest_sha256 = "69795d6c2ede2e6c2fed6f2fccd4f3cb71a97fb37539a8aaeb2b5a9da307e8de"
+status = "partial"
+basis = "Work description, which gives the contents as read in the uncorrected optical text; dedication passages transcribed from the page images on 2026-12-30."
+unresolved = "Only the dedication sermons and two places in the sermons for the seasons are joined to a library work record. The other sermons for the seasons and the appendix on St. Malachy have no links."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones in Dedicatione ecclesiae"
+work_id = "work.bernard-of-clairvaux.sermones-in-dedicatione-ecclesiae"
+locator = "six Sermons for the Dedication of a Church, printed pp. 385-433; the first, sections 6-7, on pp. 390-394, the second, section 4, on pp. 398-399, and the fourth, section 4, on pp. 410-412"
+extent_unresolved = "The volume and Patrologia Latina 183 both list six sermons. The English of the second, section 4, leaves out one sentence of the Latin. Only the three places named were read on the images; that each sermon is translated whole has not been established."
+basis = "Passages bernard-in-dedicatione-1.6-7, -2.4 and -4.4 in edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan, compared with PL 183 on 2026-12-30."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["John 2:4"]
+locator = "Second Sermon for the First Sunday after the Octave of the Epiphany, printed pp. 47-49 (section 5 of the Latin)"
+basis = "Passage bernard-dominica-1-post-octavam-epiphaniae-2.5 in edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan, compared with PL 183 on 2026-12-30."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones de tempore"
+work_id = "work.bernard-of-clairvaux.sermones-de-tempore"
+scripture = ["Matthew 26:39", "Luke 2:46-2:51", "Luke 22:42", "James 3:17"]
+locator = "Third Sermon for Easter Sunday, printed pp. 203-206 (sections 4-5 of the Latin)"
+basis = "Passage bernard-in-tempore-resurrectionis-3.4-5 in edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan, compared with PL 183 on 2026-12-30."
+
+[[containers]]
+id = "work.bernard-of-clairvaux.st-bernards-sermons-on-the-canticle-of-canticles-volume-1"
+manifest_sha256 = "7235326ae84dbbcc08971595d5badf5fbfb43da75150d3042951a3f61138cf37"
+status = "partial"
+basis = "Work description, which gives the contents as read in the uncorrected optical text; sermon XIX.7 transcribed from the page images on 2026-12-30."
+unresolved = "That each sermon is translated whole has not been established. The second volume, with the later sermons, is not registered."
+
+[[containers.constituents]]
+author = "Bernard of Clairvaux"
+title = "Sermones super Cantica canticorum"
+work_id = "work.bernard-of-clairvaux.sermones-super-cantica-canticorum"
+locator = "sermons I-XLIII; sermon XIX from printed p. 184, its section 7 on pp. 191-193"
+extent_unresolved = "Only sermon XIX.7 was read on the images."
+basis = "Passage bernard-in-cantica-19.7 in edition.bernard-of-clairvaux.st-bernards-sermons-on-the-canticle-of-canticles-volume-1.1920-dublin-browne-and-nolan, compared with PL 183 on 2026-12-30."
 
 [[containers]]
 id = "work.bernard-of-clairvaux.sermons-of-st-bernard-on-advent-and-christmas"
@@ -67013,6 +67244,21 @@ work_id = "work.john-chrysostom.sermones-in-genesim-octo"
 whole = true
 locator = "PG 54, Greek cols. 581–620, beginning at PDF page 208 and ending on page 247 above the separate notice for sermon IX. Aegean PDF pp. 1–32."
 basis = "Pinakes maps CPG 4410.1–8 to Brottier’s eight texts in SC 433. Migne explains the separate ninth’s much later delivery; its heading is below the end of VIII on the same scan leaf. https://pinakes.irht.cnrs.fr/notices/oeuvre/7894/"
+
+[[containers]]
+id = "work.jacques-paul-migne.patrologia-graeca-volume-59"
+manifest_sha256 = "996658c5f37055c376295bd81e227ba3176245fcf5b282ef4bb67f95464a1117"
+status = "partial"
+basis = "The title leaves (n10 and n12) and the leaf registered in the 1862 edition were read on page images."
+unresolved = "The bounds of the homilies on John, and what else the volume holds, were not checked."
+
+[[containers.constituents]]
+author = "John Chrysostom"
+title = "Homiliae in Ioannem"
+work_id = "work.john-chrysostom.homilies-on-john"
+extent_unresolved = "Only cols. 129-132, in Homily 21, were read."
+locator = "Homily 21 on cols. 129-132, among others"
+basis = "Passage chrysostom-in-ioannem-21-john-2-4-rule in edition.jacques-paul-migne.patrologia-graeca-volume-59.1862-paris, read on the page image of leaf n129 on 2026-12-30."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-graeca-volume-54"
@@ -68291,6 +68537,28 @@ locator = "1845 issue, cols. 123–274A, PDF pp. 62–137. 1882 issue, cols. 133
 basis = "1845 issue, cols. 123–274A, PDF pp. 62–137. 1882 issue, cols. 133–288D, PDF pp. 67–144. The closing doxology and Amen delimit both. https://archive.org/download/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1845_14.pdf#page=137 https://archive.org/download/patrologiaecur14mign/patrologiaecur14mign.pdf#page=144"
 
 [[containers]]
+id = "work.jacques-paul-migne.patrologia-latina-volume-16"
+manifest_sha256 = "e92ec574e8380b77250a8a4f2f6d2c5b243cbfc51f85c3397237a332297acb86"
+status = "partial"
+basis = "The title page and the leaves registered in the 1845 edition were read on page images. They show the two works below."
+unresolved = "The volume holds other works of Ambrose, his letters among them. They are not listed until their bounds are checked."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De incarnationis dominicae sacramento"
+work_id = "work.ambrose.de-incarnationis-dominicae-sacramento"
+whole = true
+locator = "Paris, 1845, cols. 817-846, after the editors' Admonitio, which opens at col. 815."
+basis = "The head of the work is on leaf n410 (col. 817) and its last section, 116, with a closing rule, on leaf n424 (col. 846). Both were read on the page image on 2026-12-30."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De fide"
+work_id = "work.ambrose.de-fide"
+extent_unresolved = "Only cols. 577-580 (II.9-11) and 693-696 (V.17-19) were read. The bounds of the five books were not checked."
+basis = "Leaf n291 carries the text of II.10.87-88 and leaves n348 and n349 that of V.17-19. The edition latin-migne-corpus-corporum-web-2026-12-30 follows this volume."
+
+[[containers]]
 id = "work.gaudentius-of-brescia.tractatus"
 manifest_sha256 = "f7cb041e8951b415cd0624d7c5e716e6fc9b2f2a5c08bc3423d5e33c0d47c24c"
 status = "resolved"
@@ -68510,6 +68778,44 @@ work_id = "work.ambrose.hexameron"
 whole = true
 locator = "The Six Days of Creation, printed pp. 3–283, one-based PDF pp. 19–299. All six days and 334 source sections are present."
 basis = "The Six Days of Creation, printed pp. 3–283, one-based PDF pp. 19–299. All six days and 334 source sections are present. https://archive.org/download/fathersofthechur027571mbp/fathersofthechur027571mbp.pdf#page=19"
+
+[[containers]]
+id = "work.roy-j-deferrari.fathers-of-the-church-44"
+manifest_sha256 = "7957eb33824be5900808ce088a1148cf988a5f3d0c284ca10cfc4ef4c57f3ecb"
+status = "partial"
+basis = "The table of contents of the 1963 volume, read in its optical text, names the four works below. The volume has its own introductions, notes and index."
+unresolved = "All four works are listed. Their bounds were not checked."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De mysteriis"
+work_id = "work.ambrose.de-mysteriis"
+locator = "The Mysteries, from p. 5."
+extent_unresolved = "The first page is from the volume's table of contents; the last was not checked."
+basis = "The volume's table of contents."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De Spiritu Sancto"
+work_id = "work.ambrose.de-spiritu-sancto"
+locator = "The Holy Spirit, books I-III, from pp. 35, 97 and 153."
+extent_unresolved = "The first page is from the volume's table of contents; the last was not checked."
+basis = "The volume's table of contents."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De incarnationis dominicae sacramento"
+work_id = "work.ambrose.de-incarnationis-dominicae-sacramento"
+locator = "The Sacrament of the Incarnation of Our Lord, from p. 219; chapter 7, sections 71-76, at pp. 246-248."
+extent_unresolved = "The first page is from the volume's table of contents; the last was not checked."
+basis = "The volume's table of contents."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "De sacramentis"
+locator = "The Sacraments, books I-VI, from p. 269."
+extent_unresolved = "The first page is from the volume's table of contents; the last was not checked."
+basis = "The volume's table of contents."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-21"

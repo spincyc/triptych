@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ambrose.de-incarnationis-dominicae-sacramento.2026-sophia-scriptura-claude.running-text-0823b5ab"
+edition_id = "edition.ambrose.de-incarnationis-dominicae-sacramento.2026-sophia-scriptura-claude"
+artifact_type = "english-text-extract"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+rights_basis = "The reading pages name Claude (claude-opus-5-5) as translator and dedicate the English to the public domain under CC0 1.0; the site footer says the same of its translations. https://sophiascriptura.com/fathers/ambrose-incarnatione/6/ https://sophiascriptura.com/about/"
+rights_jurisdiction = "International"
+license = "CC0-1.0"
+source_url = "https://sophiascriptura.com/fathers/ambrose-incarnatione/"
+provenance = "Extracted by script on 2026-12-30 from the hashed index named in derived_from. The chapters begin at lines 1, 3, 6, 11, 15, 20, 25, 31, 35, 40."
+retrieved = "2026-12-30"
+sha256 = "0823b5abd984a81c61dba0cd6a54dad5d8abb26e9f6e27f35224de85baffd915"
+byte_size = 70749
+path = "src/sources/works/ambrose/de-incarnationis-dominicae-sacramento/editions/2026-sophia-scriptura-claude/artifacts/running-text-0823b5ab/de-incarnationis-dominicae-sacramento-english.txt"
+derived_from = "artifact.ambrose.de-incarnationis-dominicae-sacramento.2026-sophia-scriptura-claude.bilingual-index-5cc6bb0e"
+transformation = "Take the English field of each of the ten entries in chapter order, one published paragraph to an LF-terminated UTF-8 line. No word is changed and no chapter number is added. The Latin and the citation fields are left out."
+encoding = "utf-8"
+indexable = true

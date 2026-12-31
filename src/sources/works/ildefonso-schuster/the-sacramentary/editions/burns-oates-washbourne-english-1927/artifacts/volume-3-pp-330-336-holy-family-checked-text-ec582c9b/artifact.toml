@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-330-336-holy-family-checked-text-ec582c9b"
+edition_id = "edition.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces seven pages of the English translation of The Sacramentary, volume III, printed at London in 1927. The printing is in the United States public domain by date of publication (published before 1931), as the parent scan's record states."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from PDF pages 346-352 (printed pp. 330-336) of the registered scan. The scan's bytes were fetched again by the research stage of a Claude proper study of the Mass of the Holy Family and hash to the registered SHA-256. The tracked optical text ia-volume-3-ocr-4d8c8988 supplied the starting characters; every line was then read against the page image and corrected. The Greek was read at 220 dpi and typed from the image."
+retrieved = "2026-12-30"
+sha256 = "ec582c9bdbb8fe3e8f90c6fefb65179ad294083377cca17ee5c254990d2f9dde"
+byte_size = 18675
+path = "src/sources/works/ildefonso-schuster/the-sacramentary/editions/burns-oates-washbourne-english-1927/artifacts/volume-3-pp-330-336-holy-family-checked-text-ec582c9b/schuster-3-pp-330-336.txt"
+derived_from = "artifact.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.ia-scan-volume-3-410f6d11"
+transformation = "One printed paragraph per LF-terminated UTF-8 line, each prefixed by a braced locator giving the volume, page and element. Line-end hyphenation is joined, the printer's spaces before punctuation and inside quotation marks are closed, italics are omitted, note marks are given as [1] and [2], and the footnotes stand at the end. In the two couplets a slash marks the line break. Running heads are omitted. Nothing else is changed: the printed Greek keeps its errors (Εὐναξις for Σύναξις, αὐτὴς, ἡμὼν, μνημὸνευε)."
+indexable = true
+encoding = "utf-8"

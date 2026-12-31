@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.enarrationes-in-psalmos.1848-oxford-ii.psalm-41-9-checked-text-d2dfb4bc"
+edition_id = "edition.augustine.enarrationes-in-psalmos.1848-oxford-ii"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Published at Oxford in 1848. A work first published abroad before 1931 is in the public domain in the United States; guidance/missals.md section 5 records that line from Cornell's public-domain chart as current on 1 January 2026. No life-based term is relied on. The transcription reproduces part of that printing and contains no Internet Archive markup."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images of printed pages 187-189 (leaves n200-n202), registered in this edition; derived_from names the first of them. The tracked optical text was compared with it word by word afterwards: it differs only by recognition errors, running heads and marginal notes."
+retrieved = "2026-12-30"
+sha256 = "d2dfb4bcad81ba56d1afb4acf2bd6705f3da220bc463d9d19a9d1d8dadc3ab07"
+byte_size = 4832
+path = "src/sources/works/augustine/enarrationes-in-psalmos/editions/1848-oxford-ii/artifacts/psalm-41-9-checked-text-d2dfb4bc/psalm-41-9.txt"
+derived_from = "artifact.augustine.enarrationes-in-psalmos.1848-oxford-ii.ia-leaf-n200-6f695748"
+transformation = "Read the named printed pages on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one group of sentences per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printed wording, spelling, capitalization, punctuation and quotation marks (apostrophes as '); join line-end hyphenation and close the printer's spaces before punctuation; omit section numbers, italics, running heads, page numbers, signatures, note marks and the marginal references and notes."
+indexable = true
+encoding = "utf-8"

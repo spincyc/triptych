@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.110-checked-text-c2b19999"
+edition_id = "edition.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The printing reproduced here was published at Paris in 1895, before 1931, and is in the public domain in the United States (guidance/missals.md section 5). This focused transcription reproduces Honorius's medieval Latin and contains no Internet Archive markup and no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image ia-leaf-n365, registered in this edition. The tracked optical text ia-djvu-ocr-2ebfcb5f was compared with it word by word afterwards: it differs only by recognition errors."
+retrieved = "2026-12-30"
+sha256 = "c2b19999e351bbfad43b5e7e0df6da04685cbdd24caf5af37f9daa5a0fab6dcd"
+byte_size = 799
+path = "src/sources/works/honorius-augustodunensis/gemma-animae/editions/1895-garnier-migne-pl-172/artifacts/iv.110-checked-text-c2b19999/honorius-gemma-animae-iv-110.txt"
+derived_from = "artifact.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.ia-leaf-n365-70c6994a"
+transformation = "Read the named column on the page image, in local crops of the unmodified fetched bytes, and transcribe the extent with one sentence per LF-terminated UTF-8 line, each prefixed by a braced book-and-chapter locator; preserve the printed wording, spelling, ligatures, capitalization and punctuation, with the inline Scripture references as printed; close the printer's spaces before punctuation and join line-end hyphenation; omit the chapter heading, italics, column letters and running heads."
+indexable = true
+encoding = "utf-8"

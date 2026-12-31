@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-dedicatione-2.4-checked-text-8abc92f1"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of one sermon of Bernard of Clairvaux's twelfth-century Latin as printed in the 1854 Paris volume of the Patrologia Latina, which is in the United States public domain by date of publication. It contains no Internet Archive markup and no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page image ia-leaf-n267 (col. 523), registered in this edition. The tracked optical text ia-djvu-text-44995734 was compared with it word by word afterwards, except the first line and the closing clause, which the optical order separates from the rest; where it differs, the page governs."
+retrieved = "2026-12-30"
+sha256 = "8abc92f1e2f9cf727d3ba9f875a3b4785932d94c182c8eae0b9f3e3cf785d411"
+byte_size = 1303
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-dedicatione-2.4-checked-text-8abc92f1/bernard-in-dedicatione-2.4.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n267-8865be08"
+transformation = "Read the named column on the page image, in local crops of the unmodified fetched bytes, and transcribe the extent with one or more sentences per LF-terminated UTF-8 line, each prefixed by a braced work-sermon-and-section locator; preserve the printed wording, spelling (including j and the ae and oe ligatures as printed), capitalization and punctuation; close the printer's spaces before punctuation, and join line-end hyphenation; omit the section number, the bold marginal page number of the earlier edition (1074) and column letters."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-tempore-resurrectionis-3.4-5-checked-text-ed9ce21d"
+edition_id = "edition.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Public domain in the United States by publication date. The volume was published at Dublin by Browne and Nolan. Its title page prints no year, but its approbations, read on the page image, are dated 22 April, 18 May and 12 June 1923, and no later year of printing occurs in the volume's text layer. A work first published abroad before 1931 is out of United States copyright: that is the line guidance/missals.md section 5 records from Cornell's public-domain chart as current on 1 January 2026, and because it moves every January it is written here as derived for calendar year 2026. Restoration under 17 U.S.C. 104A cannot keep it protected: a restored term runs no longer than ninety-five years from publication, and ninety-five years from 1923 ended with 2018. No life-based term is relied on; the translator is anonymous. The transcription reproduces part of that printing and contains no Internet Archive markup."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images of printed pages 203-206 (leaves n218-n221), registered in this edition; derived_from names the first of them. The tracked optical text was the working copy. Every line was corrected against the page: it differed only by recognition errors, running heads and a footnote."
+retrieved = "2026-12-30"
+sha256 = "ed9ce21df7ed6197729275ce384a8b4d375f57e44062faaceb5b341a4259d309"
+byte_size = 6755
+path = "src/sources/works/bernard-of-clairvaux/st-bernards-sermons-for-the-seasons-volume-2/editions/1923-dublin-browne-and-nolan/artifacts/bernard-in-tempore-resurrectionis-3.4-5-checked-text-ed9ce21d/bernard-in-tempore-resurrectionis-3.4-5.txt"
+derived_from = "artifact.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.ia-leaf-n218-780133e1"
+transformation = "Read the named printed pages on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one group of sentences per LF-terminated UTF-8 line, each prefixed by a braced sermon-and-section locator; preserve the printed wording, capitalization, spelling, punctuation and typographic quotation marks, with the inline Scripture references as printed; join line-end hyphenation and close the printer's spaces before punctuation; omit running heads, page numbers, note marks and footnotes. The English carries no section numbers: the section in each locator is assigned by collation with the Latin of Patrologia Latina 183 read on its page image."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-graeca-volume-59.1862-paris.chrysostom-in-ioannem-21-john-2-4-rule-checked-text-da6c48da"
+edition_id = "edition.jacques-paul-migne.patrologia-graeca-volume-59.1862-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces a few sentences of Chrysostom, a fourth-century Greek text in the public domain, as printed in the 1862 Paris volume of the Patrologia Graeca, which is in the public domain in the United States by date of publication. It adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images of leaf n129 (col. 130), registered in this edition; derived_from names the first of them. The machine-read text of the homily was used only to find the place; the page governs."
+retrieved = "2026-12-30"
+sha256 = "da6c48dafbbb47b365a2969e9b06e9a8d90f9fe6bdd8a32f076e50d038e946ac"
+byte_size = 1407
+path = "src/sources/works/jacques-paul-migne/patrologia-graeca-volume-59/editions/1862-paris/artifacts/chrysostom-in-ioannem-21-john-2-4-rule-checked-text-da6c48da/chrysostom-in-ioannem-21-john-2-4-rule.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-graeca-volume-59.1862-paris.ia-leaf-n129-2dd7a9c1"
+transformation = "Read col. 130 on the page image, in local crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, prefixed by a braced locator; preserve the printed wording, accents and punctuation; join line-end hyphenation; omit italics and note marks."
+indexable = true
+encoding = "utf-8"

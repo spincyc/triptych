@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.acta-papal-archives.aas.010.1918-acta-aas-010.holy-office-1918-06-05-knowledge-of-christ-checked-text-4c868072"
+edition_id = "edition.acta-papal-archives.aas.010.1918-acta-aas-010"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Transcription of one decree printed at Rome in 1918, in the public domain in the United States by its date. It contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image ia-leaf-n9 of this edition. The tracked optical text of the volume was compared afterwards."
+retrieved = "2026-12-31"
+sha256 = "4c868072bb34e620c29cdefdca9fa0e8881936d1bdb86680cf742e1ce21033a6"
+byte_size = 1389
+path = "src/sources/works/holy-see/acta-apostolicae-sedis/editions/1918-acta-aas-010/artifacts/holy-office-1918-06-05-knowledge-of-christ-checked-text-4c868072/aas-10-282-de-scientia-animae-christi.txt"
+derived_from = "artifact.acta-papal-archives.aas.010.1918-acta-aas-010.ia-leaf-n9-efdcfcdd"
+transformation = "One heading, sentence or proposition per LF-terminated UTF-8 line, each prefixed by a braced locator giving volume and page. Line-end hyphenation is joined and the space the printer sets before a colon is closed; abbreviations keep their tilde; italics are not marked. The running head and the general title Acta SS. Congregationum are left out."
+indexable = true
+encoding = "utf-8"
+notes = "The whole decree. The optical text differs in spacing, in marks and in one word: it has certo for certa in proposition II."

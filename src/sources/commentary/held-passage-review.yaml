@@ -32,7 +32,11 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   A 2026-12-30 review adds the preface of Bede''s Retractatio on Acts, which expounds no verse,
   and three passages of Schuster on Christmas Day, two of which await a correction of their work record.
   A 2026-12-30 review for a Spanish study of the Vigil of the Nativity adds section 19 of Jerome against
-  Helvidius and one reply of Summa Theologiae III q. 29 a. 2, which expound no verse.'
+  Helvidius and one reply of Summa Theologiae III q. 29 a. 2, which expound no verse.
+  A 2026-12-30 review adds Bernard, In Dedicatione ecclesiae II.4, in Latin and English,
+  twelve passages of Schuster on the Holy Family, five divisions of the Summa Theologiae III (q. 7, 9, 12 and 15),
+  the sed contra of its q. 36 a. 1, a sentence of Leo the Great, Letter 120, and three meditations of
+  Alphonsus Liguori on Luke 2:41-52, and two extracts of Cyril of Alexandria on the fourth anathema.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47770,3 +47774,111 @@ reviews:
   basis: Summa theologiae III, q. 29, a. 2, ad 1. One sentence on the sense in which Jerome, against Helvidius,
     uses the word husband. It expounds Jerome and no verse. The corpus of the article, on Matthew 1:20, has its own
     Catena link.
+- passage_id: passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-dedicatione-2.4
+  passage_sha256: 0c9000da713e4eeeaee614e8f52532a24fcbcbb7ccb00ea94372d3caa1a1c5c7
+  disposition: incidental-citation
+  basis: 'PL 183 col. 523. Bernard compares the house in heaven with the community on earth, which holds together like
+    a tent of men at war. He uses the words of Colossians 3:14, Proverbs 20:9, Isaiah 26:1 and Ephesians 6:16 for his
+    own argument and expounds none of them. He does not cite Psalm 26:4 here.'
+- passage_id: passage.bernard-of-clairvaux.st-bernards-sermons-for-the-seasons-volume-2.1923-dublin-browne-and-nolan.bernard-in-dedicatione-2.4
+  passage_sha256: ccba0a8d0db49c9a64c7f4dbe970ad3b58a91f5040949a613a428138199ccae9
+  disposition: incidental-citation
+  basis: 'Printed pp. 398-399. Bernard compares the house in heaven with the community on earth, which holds together like
+    a tent of men at war. He uses the words of Colossians 3:14, Proverbs 20:9, Isaiah 26:1 and Ephesians 6:16 for his
+    own argument and expounds none of them. He does not cite Psalm 26:4 here.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-332-holy-family-lesson
+  passage_sha256: 7e95bd6b0ff08443ec63813404e492f1e6ddef1bec6a9132c091e1589c5f4abb
+  disposition: needs-admission
+  basis: 'P. 332. Schuster reads the Epistle, Colossians 3:12-17, of Christians called to be one body and one family, and makes mutual patience the condition of social and domestic peace. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-333-holy-family-alleluia
+  passage_sha256: cde56b7d8f0c87ab2d34e3c0906f0942d89edaa15b307e38afaab22b42383758
+  disposition: needs-admission
+  basis: 'P. 333. Schuster reads the hidden God of the Alleluia, Isaiah 45:15, of the Saviour hidden at Nazareth. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-333-holy-family-tract-and-votive-chants
+  passage_sha256: d89ac6709e795696472483fac2ed2c1c2c0b74df60751a27dc9836ab05256b31
+  disposition: needs-admission
+  basis: 'P. 333. Schuster comments on the Tract of this Mass, Psalm 39:7-9, and on Colossians 3:3 in the paschal Alleluia. The verse of Proverbs 8 is only quoted. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-335-holy-family-communion
+  passage_sha256: 51c94103c8dac5a57e159c3339c835662f54734d2e936676344b8bdcd06a3c56
+  disposition: needs-admission
+  basis: 'P. 335. Schuster comments on the Communion, Luke 2:51, the subjection of Jesus to Mary and Joseph. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-335-holy-family-offertory
+  passage_sha256: eb0d251d71666a0b3b50f3a6ad7ced5851300fcd7cb41218367bc9eb1c7908af
+  disposition: needs-admission
+  basis: 'P. 335. Schuster comments on the Offertory, Luke 2:22, the presentation of Jesus in the temple. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-331-332-holy-family-introit
+  passage_sha256: 60e483237b6b8f7d56be54070ac792e4f5523bf45482f4391670d40b20538d8c
+  disposition: needs-admission
+  basis: 'Pp. 331-332. Schuster refers the joy of the Introit, Proverbs 23:24-25, to the dignity to which Mary and Joseph were raised. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-332-333-holy-family-gradual
+  passage_sha256: 3f574d6fc3a478ab12a6195f8b2719fa5d0a718e37d926d4de9c4115612712c6
+  disposition: needs-admission
+  basis: 'Pp. 332-333. Schuster quotes the Gradual, Psalm 26:4 with Psalm 83:5, judges the choice of the two verses, and applies them to religious Orders, whose mother house is the home at Nazareth. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-333-335-holy-family-gospel
+  passage_sha256: c5c7b8d279450a0fb13274784a99c786797888dc3b2725d0130e3d0d1c816cd6
+  disposition: needs-admission
+  basis: 'Pp. 333-335. Schuster comments on the Gospel, Luke 2:42-52. What he says reaches verse 50. The passage expounds appointed words and would take an edge. The Catena refuses it because the work record gives both Italian and English as languages of the work, while this edition names a translator. Schuster wrote in Italian: once the work record says so and names Italian alone, the edge can be made.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-332-holy-family-collect
+  passage_sha256: 0122f1d6457c586813e9e360d2c3538429b069e65b4a79ac94fdb907e4bd37a6
+  disposition: no-scripture-commentary
+  basis: 'P. 332. Schuster says what the Collect expresses and judges its style. He names and expounds no verse.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-p-335-holy-family-secret
+  passage_sha256: 5579b77ab79badc7af8f6b6bf8c75dce6891a73fe52d2b5e5c3d59e08d97518a
+  disposition: no-scripture-commentary
+  basis: 'P. 335. Schuster comments on the Secret, a prayer. His words on peace recall Ephesians 2:14 and Colossians 1:20, but he names and expounds no verse.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-330-331-holy-family-feast
+  passage_sha256: 45eb46d21664d669ef48711e76efec18c79e2ea01d8d13e1ea436ad1577295b5
+  disposition: incidental-citation
+  basis: 'Pp. 330-331. Schuster tells how the feast came to be kept. Ephesians 5:32 is used in the account of the Christian family and is not expounded.'
+- passage_id: passage.ildefonso-schuster.the-sacramentary.burns-oates-washbourne-english-1927.volume-3-pp-335-336-holy-family-postcommunion-and-close
+  passage_sha256: fb7017341c74d0281c419f5e37b9d32b1f18b4e584cb24d46b0cd9ab827e9481
+  disposition: incidental-citation
+  basis: 'Pp. 335-336. Schuster comments on the Postcommunion, a prayer, and closes the account of the feast. The words of Isaiah 51:1 are used for his own exhortation and are not expounded.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-7-12-objection-3
+  passage_sha256: a5c0293c21a8df5b76633c66a83b53fad3a4ed87dca429be224fd9a8fc099694
+  disposition: incidental-citation
+  basis: 'Summa theologiae III, q. 7, a. 12, third objection. This is an objection, not the exposition of Aquinas. It quotes Luke 2:52 to argue that the grace of Christ could increase. Aquinas answers it in the reply to the third objection, which has its own Catena link to the verse.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-12-2-objection-3
+  passage_sha256: 414f6a69ac1ab19b8d39c4d61a3129e3b3fbe31cd8bcacc315ed3355f431acfe
+  disposition: no-scripture-commentary
+  basis: 'Summa theologiae III, q. 12, a. 2, third objection. This is an objection, not the exposition of Aquinas. It reports John of Damascus against those who say that Christ received an addition of wisdom, and it names no verse. Aquinas answers it in the reply to the third objection, which has its own Catena link to Luke 2:52.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-9-1-sed-contra
+  passage_sha256: 4c46f4192b8b59f215b74705d4c35f0267f733bebfd5383851939dd56a3a9cde
+  disposition: no-scripture-commentary
+  basis: 'Summa theologiae III, q. 9, a. 1, sed contra. Aquinas quotes Ambrose, De incarnationis dominicae sacramento 71, to show that Christ had a created knowledge. He cites no verse.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-9-4-corpus
+  passage_sha256: 7fd5ee8dd577bf86f099f949661e420b689bf07598efa427d35799eb2ee2f6ca
+  disposition: no-scripture-commentary
+  basis: 'Summa theologiae III, q. 9, a. 4, the answer. Aquinas argues from the active intellect that Christ had acquired knowledge. He cites Aristotle and no verse.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-15-latin-corpusthomisticum-tertia-2-15-40-45.iii-15-3-corpus
+  passage_sha256: b1917531085de39b3f1021f805be568c818849fd6f3b094203bbc103e3326f15
+  disposition: no-scripture-commentary
+  basis: 'Summa theologiae III, q. 15, a. 3, the answer. Aquinas argues from the fullness of knowledge that there was no ignorance in Christ. He cites no verse.'
+- passage_id: passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-1-sed-contra
+  passage_sha256: 302899e53b5b88e9c2c364da23c7dd9d983c7d3d5a2312260e66407940bee52b
+  disposition: incidental-citation
+  basis: 'Summa theologiae III, q. 36, a. 1, sed contra. Aquinas quotes Isaiah 45:15 and 53:3 as authorities that the birth of Christ was hidden. He does not explain either verse.'
+- passage_id: passage.leo-the-great.epistula-120.feltoe-npnf2-12-1895-ccel.120.3-wisdom-does-not-progress
+  passage_sha256: be393b5fa1ac968165f5cf46e67b1e3492c4c08fbdc798e0bb49f47d3642fe57
+  disposition: no-scripture-commentary
+  basis: 'Letter 120, chapter III, its first sentence. Leo argues that what belongs to the nature of man in Christ cannot be given to the Godhead. The words on progress in wisdom recall Luke 2:52, but no verse is cited or explained.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-6
+  passage_sha256: d83aea7e540a370ac65004677c73d0d9b6132507b39c2f00e1ac5160c96474bd
+  disposition: needs-admission
+  basis: 'Octave of the Epiphany, Meditation VI, pp. 279-280. Alphonsus dwells on ''and He was subject to them'', Luke 2:51: the Son of God lived at Nazareth as a servant, to teach the love of a hidden life. The passage expounds the verse and would take an edge. The Catena refuses it because the edition is an English translation and names no translator. The title page names Eugene Grimm as editor and no translator. Once a translator is recorded, the edge can be made.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-7
+  passage_sha256: 8fc47d2848de7cc5d30b03d201d0b9a16db1fa970160427f7670e46d916c9e93
+  disposition: needs-admission
+  basis: 'Octave of the Epiphany, Meditation VII, pp. 281-282. Alphonsus explains each part of Luke 2:52: wisdom shown more every day, grace with God and grace with men. The passage expounds the verse and would take an edge. The Catena refuses it because the edition is an English translation and names no translator. The title page names Eugene Grimm as editor and no translator. Once a translator is recorded, the edge can be made.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.octave-of-the-epiphany-meditation-8
+  passage_sha256: e814b3309bb838d388d458ebd997fc9b9524b514ba6dd40636d52b7cfdf23adf
+  disposition: needs-admission
+  basis: 'Octave of the Epiphany, Meditation VIII, pp. 283-284. Alphonsus goes through the loss and the finding, Luke 2:41-49, explains the sorrow of Mary and Joseph and draws two lessons. The passage expounds the verse and would take an edge. The Catena refuses it because the edition is an English translation and names no translator. The title page names Eugene Grimm as editor and no translator. Once a translator is recorded, the edge can be made.'
+- passage_id: passage.cyril-of-alexandria.apologeticus-contra-orientales.bruce-npnf2-14-ccel.extract-anathema-4
+  passage_sha256: 7e9326b1c34905d64bc510088368456f608b65aaced28b92fd165ee3bca945d8
+  disposition: no-scripture-commentary
+  basis: 'Extract from Cyril of Alexandria, Apologeticus contra Orientales, on the fourth anathema. He denies that the nature of the Godhead needs increase and growth and says that he made his own what belongs to the flesh. Bruce, whose English it is, says that he speaks of the text on the growth in wisdom, Luke 2:52. The extract itself neither cites nor explains a verse.'
+- passage_id: passage.cyril-of-alexandria.apologeticus-contra-theodoretum.bruce-npnf2-14-ccel.extract-anathema-4
+  passage_sha256: 933c9e313de761d8f00761727e8fd87bc5162639ad714c3c5928773fac5d2668
+  disposition: no-scripture-commentary
+  basis: 'Extract from Cyril of Alexandria, Apologeticus contra Theodoretum, on the fourth anathema. He says that to the one Christ belong both to know and to seem not to know. Bruce, whose English it is, says that he speaks of the profession of ignorance of the day and hour. The extract itself neither cites nor explains a verse.'

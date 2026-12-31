@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-dominica-1-post-octavam-epiphaniae-2.5-checked-text-e3d32e88"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of one sermon of Bernard of Clairvaux's twelfth-century Latin as printed in the 1854 Paris volume of the Patrologia Latina, which is in the United States public domain by date of publication. It contains no Internet Archive markup and no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-30 from the page images of leaf n85 (col. 160), registered in this edition; derived_from names the first of them. The tracked optical text ia-djvu-text-44995734 was used only to find the place; the page governs."
+retrieved = "2026-12-30"
+sha256 = "e3d32e886485d2e15ddd47311a7fd253093d3d23ad6b1e62be2d461567842251"
+byte_size = 2583
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-dominica-1-post-octavam-epiphaniae-2.5-checked-text-e3d32e88/bernard-dominica-1-post-octavam-epiphaniae-2.5.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n85-2af46429"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced work-sermon-and-section locator; preserve the printed wording, spelling (including j and the ae and oe ligatures as printed), capitalization and punctuation; close the printer's spaces before punctuation, and join line-end hyphenation; omit section numbers, italics, the inline scriptural references in parentheses, the bold marginal page numbers of the earlier edition, column letters and note marks."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,20 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.monumenta-ps83-apparatus-latin-text"
+edition_id = "edition.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This file carries the printed Latin alone. Cassiodorus's sixth-century text is public domain everywhere, and the nineteenth-century printing it descends from, Migne's Patrologia Latina 70, is out of United States copyright whichever state of Migne's series it is, that series having been printed between 1844 and 1866; which printing is not established here, because the page carries no PL 70 column marker and names no edition. Every element of monumenta.ch's own delivery (its HTML, per-sectio anchor links, Google-Translate links, navigation and tooltip scripts) has been removed by the stated transformation, so nothing authored by the host survives in these bytes. A faithful transcription of a public-domain text originates no separate copyright, originality being required by Feist Publications, Inc. v. Rural Telephone Service Co., 499 U.S. 340, 345 (1991). Not relied on: that the page is reachable, that the fetch succeeded, or that the host marks anything public domain; it marks nothing."
+rights_jurisdiction = "United States"
+provenance = "Derived by script on 2026-12-30 from the exact parent delivery named in derived_from, whose SHA-256 and byte size were recomputed first. Nothing reached the network during the derivation and no source text passed through a language model."
+retrieved = "2026-12-30"
+sha256 = "37f09db91f70e4cfb68a06b932fc0d275c8fc43e800bfbd5d4dab24d92e24888"
+byte_size = 16075
+path = "src/sources/works/cassiodorus/expositio-psalmorum/editions/latin-corpus-corporum-monumenta-web-2026-12-30/artifacts/monumenta-ps83-apparatus-latin-text/cassiodorus-ps83-latin.txt"
+derived_from = "artifact.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-30.monumenta-ps83-2487cec7"
+transformation = "Deterministic and offline. Over the exact parent bytes: split the page into <tr> rows; keep only a row whose first cell carries the host's own sectio anchor, <a name=\"N\" class=\"satznummer\">; take that row's second <td>, replace every remaining tag with a single space, decode HTML entities, normalise to NFC, collapse runs of whitespace, and emit one LF-terminated UTF-8 line per sectio beginning with the host's own sectio number and a tab. This is the transformation recorded on the 2026-12-07 edition's derivative. It was verified before use: run over the 2026-12-07 Psalm 88 delivery, fetched again on 2026-12-30 with its registered hash (396b63c5...), it reproduced that edition's registered derivative byte for byte (76875ea9...). This is a normalisation and not a facsimile: columns, line breaks and typography are not recoverable from it, and the sectio numbering is the host's own division."
+encoding = "utf-8"
+indexable = true
+notes = "Cassiodorus's whole exposition of Vulgate Psalm 83, 22 LF-terminated lines, one per sectio, each beginning with the host's own sectio number. A transcription of a transcription, not a critical text: a claim about what a printed edition reads cannot be settled on it."

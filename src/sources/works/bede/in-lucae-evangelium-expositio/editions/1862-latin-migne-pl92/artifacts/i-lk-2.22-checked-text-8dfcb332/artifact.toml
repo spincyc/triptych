@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.22-checked-text-8dfcb332"
+edition_id = "edition.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Bede's eighth-century Latin as printed in Migne's Patrologia Latina 92 (Paris, 1862), which is in the United States public domain by date of publication (the parent leaf's rights_basis gives the reasoning). It is transcribed from page images and contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "Triptych manual transcription made on 2026-12-30 from the page image ia-leaf-n174 (PL 92 col. 341), registered in this edition. The tracked optical text ia-djvu-text-2681d6ae is too poor to serve as a check on the wording, so the transcription was read against the image twice."
+retrieved = "2026-12-30"
+sha256 = "8dfcb3321edc6271c86ca40ab999d08b838ac9c41115deced9586bce3daf6043"
+byte_size = 2224
+path = "src/sources/works/bede/in-lucae-evangelium-expositio/editions/1862-latin-migne-pl92/artifacts/i-lk-2.22-checked-text-8dfcb332/i-lk-2.22.txt"
+derived_from = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-leaf-n174-691ed03f"
+transformation = "Read the named columns on the page images, in local crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the printed wording, Migne's orthography (j, the ae and oe ligatures, capitals) and punctuation; close the printer's spaces before punctuation and join line-end hyphenation; omit italics, scriptural references printed in parentheses, column letters and running heads. The column divisions A to D in the locators are read from the letters in the margin and are approximate to the line."
+indexable = true
+encoding = "utf-8"
