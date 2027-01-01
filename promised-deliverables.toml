@@ -4,19 +4,19 @@ schema_version = 1
 id = "recent-changes-2027-01-01"
 owner = "PROJECT-WORK.md"
 promise = "Give readers a terse list of recent changes and keep it tied to the work it describes."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "navigation"
   criterion = "Both home pages link to a readable dated list in their own language with working destinations and a language switch."
-  status = "open"
+  status = "pass"
   check = "path_exists"
-  evidence = ["README.md", "es/README.md", "CHANGES.md", "es/CHANGES.md", "tools/public-alpha", "release/site-languages.toml"]
+  evidence = ["README.md", "es/README.md", "CHANGES.md", "es/CHANGES.md", "tools/public-alpha", "release/site-languages.toml", "release/public-alpha/assets/site.css", "tools/tests/test_recent_changes.py"]
 
   [[deliverables.requirements]]
   id = "updates"
   criterion = "Document the editorial rule and test brevity, paired entries, ordering and evidence against actual changes in Git."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["guidance/repository.md", "Makefile", "scripts/_recent_changes.py", "scripts/_site_parity.py", "tools/tests/test_recent_changes.py"]
 

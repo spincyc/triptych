@@ -11,45 +11,55 @@ Last reconciled: 2027-01-01.
 
 <!-- promised-deliverable: recent-changes-2027-01-01 -->
 
-The maintainer requested a brief list of actual changes and a repeatable
-way to update it. Link a separate page from both home pages. At 390 CSS
-pixels the first Missal link already falls below the first screen. Keep the
-seven portals in place. The implementation is local. Resume here.
+Complete locally. Both home pages link to [Recent changes](CHANGES.md)
+or [Novedades](es/CHANGES.md) alongside the document index. The lists
+give five reader-facing changes backed by eight commits. The
+[update procedure](guidance/repository.md#recent-changes) covers selection,
+paired entries, evidence and checks. A separate page preserves the seven
+portals in order. At 390 × 844 the first Missal link already starts below
+the screen in both languages. No branch was integrated, pushed or published.
 
-[Recent changes](CHANGES.md) and [Novedades](es/CHANGES.md) list five
-changes backed by eight commits. [The update procedure](guidance/repository.md#recent-changes)
-covers selection, paired entries, evidence and checks. The original review
-covered all 45 non-main remote branches and both languages on Home, all
-seven portals and the two Roman rite catalogs. Its findings follow.
+After transfer, `make recent-changes` found no newer candidates. The Pages
+mirror check and 92 focused tests passed, including the Spanish print
+fixture isolated from generated data in `2dc43e2fb3`. Static pages render
+without loading unrelated print editions. Chromium opened both home pages
+and both lists at six widths from 320 to 1440 CSS pixels with JavaScript
+on and off. At 320 pixels with doubled text the language switch cleared
+the site name and worked by keyboard. All ten links reached their six
+distinct destinations locally, including the catalog sections, the Missal
+timeline and the Spanish reading plan.
 
-Before transfer, the 70 site language tests, eight recent changes tests and
-the Pages mirror check passed. Chromium opened both home pages and both
-lists at six widths from 320 to 1440 pixels with and without JavaScript.
-Keyboard language switching and all six published destinations worked.
-Enlarged text no longer covers the site name on small screens. The static
-page renderer no longer needs unrelated print editions to render Home.
+**Branch review, in order of integration risk.** Of 45 remote branches
+besides `main` at `0234c1a75a`, 13 tips were ancestors of `main`. Only
+three branches changed `src/gpt` since their common base with `main`.
+Neither a branch name nor a provider directory establishes authorship.
 
-After transfer, reconcile with current origin/main if needed. Verify
-`make recent-changes`, the mirror check, focused tests and rendered pages
-in the new checkout. Close this entry in the register and the matching
-promise after verification. Report the two ranked reviews and local
-results. Leave other branches and publication alone.
+1. `feature/altar-server` (`ce30825c18`) adds five sanctuary objects and
+   movement illustrations. Reconcile artwork numbers 032–037 and their
+   references before reuse. For example, 032 names the sanctuary backdrop
+   there and the Low Mass entrance on `main`.
+2. `feature/claude/pictographic/low-mass` (`194de912be`) holds the 1962
+   Low Mass scene descriptions and rendering instructions. Its README
+   records structural approval only. No final plate is approved.
+3. The Codex selector review claim and acceptance (`d521d2d4a8`,
+   `6948fe37a8`) remain on `feature/droid/browser/catena-omnia-b0-b1`.
+   Those two commits contain review records only.
+4. No second integration is needed for Advent IV or the Missal reader.
+   The Advent staging tree matches `0b471262c1`. The liturgy browser and
+   all 18 changed GPT paths at `3b89c2a05b` match `c726f83a15`, followed
+   on `main` by `286ac3402a`.
 
-The branch review against `0234c1a75a` found the Codex Advent staging tree
-already present at `0b471262c1`. The Missal reader work is represented at
-`c726f83a15` and `286ac3402a`. Two Codex review records on the selector
-branch (`d521d2d4a8`, `6948fe37a8`) remain off main. Two larger bodies of
-work under `src/gpt` merit separate review before any integration.
-`ce30825c18` adds five sanctuary objects and movement illustrations but
-reuses artwork numbers 032–037 for different scenes. `194de912be` contains
-the 1962 Low Mass pictographic project, explicitly upstream of publication.
-Neither branch name nor provider directory establishes authorship.
+**Landing review, in order of impact.** Both languages were checked on
+Home, all seven portals and the two Roman rite catalogs. The following
+recommendations remain outside the recent changes work.
 
-The landing review found split words on narrow screens, especially in
-the second Home table, and English destinations on the Spanish page
-whose visible planned label does not say which language is available.
-The Liturgy portal puts a long history paragraph before the choice of
-rite. A wider redesign and branch integration were outside this request.
+1. Give narrow table labels room to wrap between words. At 320 pixels,
+   English Home splits “Formation” and nine words in the browser table.
+   At 390 pixels, Spanish History strands the last letter of “Biografías”.
+2. Say “en inglés” visibly beside English-only destinations such as
+   “Todos los documentos”. “Previsto” alone leaves the destination unclear.
+3. On Liturgy, put the choice of rite before the long history paragraph.
+   Neither rite link fits on the first screen at 390 × 844.
 
 ## Christmas and Epiphany formularies, 1 January 2027
 
