@@ -50,105 +50,55 @@ run_id = "a299a6db7a62c312"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 8
+advisory_count = 3
+observation_count = 2
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "a299a6db7a62c312"
 workflow = "proper-study"
 workflow_version = 27
-standing = 4
+standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 8
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-pack.toml:1164-1174 (bonaventure-lc-1-35); also research/renderings.toml:869-876 and research/interpretations.md:201-202"
-problem = "The cut changes what Bonaventure says. The pack joins «desursum veniet… descendens a Patre luminum» to «in rore et vellere Gedeonis», and `says` reports that Gideon's dew and fleece prefigured the Spirit's coming from above. In the source (Quaracchi text, Lc 1, 35, the paragraph «Et nota, trium praecedentium triplicem praecessisse figuram») he gives three figures for three things: Aaron's rod for «sine virili semine», the burning bush for «sine libidine», and «quia partus sine dolore designatur in rore et vellere Gedeonis». For him the dew and the fleece are a figure of the birth without pain. The words left out are the ones that say so. Interpretation 3 lists him among its witnesses, and as the pack stands he would be made to read the dew as the Spirit from above."
-required_result = "Choose one. (a) End `original` and `english` at «descendens a Patre luminum» / «desciende del Padre de las luces», take Gideon out of `says`, and keep him in interpretation 3 only for «comes upon, that is, comes from above». (b) Restore the deciding words: «quia partus sine dolore designatur in rore et vellere Gedeonis» / «porque el parto sin dolor se significa en el rocío y el vellón de Gedeón», with `says`: \"The Spirit 'comes upon', that is, comes from above. Separately, Gideon's dew and fleece are a figure of the birth without pain\", and a limit that he does not read the dew as the Spirit's descent. Bring the note in renderings.toml and the use in interpretation 3 into line."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/scope.md:44-46; also research/source-pack.toml:60 (limits of ta-sal-88-2-5) and research/renderings.toml:54"
-problem = "«The response speaks to God («tus misericordias»)» and «the response of the Mass addresses God» are said of the response without a qualification. What was read is the Latin of the Ordo, no. 11: «Misericordias tuas, Domine, in aeternum cantabo». The Spanish response that the assembly sings is in the Leccionario, which was not read, and the bishops' page refused. Nobody here knows whether it speaks to God or about him. context.md (Open) and propers/verified.md finding 8 say that no record describes the proclaimed Spanish from the Latin; these three places do. An author following them would tell the people that they answer God with «tus misericordias», and could be wrong on the day."
-required_result = "Limit the statement to the Latin in all three places, and forbid the inference. For scope.md: \"The response in the Ordo's Latin speaks to God (Misericordias tuas), as the Septuagint and Augustine's Latin do. The Spanish response was not read: do not say how it is worded or whether it addresses God. Torres Amat's v. 2 speaks of God in the third person and is not the response.\" A sentence an author may use: «En el latín del Ordo, la respuesta se dirige a Dios: Misericordias tuas. No hemos podido leer la respuesta en español». renderings.toml:54 can end «it must not be given as the response, whose Spanish is unread»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/source-pack.toml:74-82 (ta-sal-88-39-52); also research/source-pack.toml:229-239 (aug-ps88-2-7-deferred), research/renderings.toml (no entry for these verses) and research/scope.md:36-38"
-problem = "The difficulty of interpretation 1 rests on Sal 88, 39 and 50, and the Spanish of those verses is not ready to print. (1) In v. 39 «Señor» is the translator's italic (scan-collation-4c95808d, row Ps.88.39; I saw it on leaf AI158 0052). Neither the pack nor renderings.toml says so, although scope.md says that his italics are listed there. (2) V. 50 is in no collation table: the rows stop at v. 40. (3) Augustine's argument is on one word of the Latin, «distulisti Christum tuum». Torres Amat's v. 39 has «te has irritado contra él», which does not render it. A reader given this verse and then Augustine on «diferiste» will look for the word and not find it, and no limit warns the author."
-required_result = "Add a renderings.toml entry for Sal 88 (89), 39 and 50 that gives the italic «Señor» in v. 39 and states how v. 50 was compared with the print. My reading of leaf 0052, for the author to confirm: v. 50 agrees with the transcription and has no italics. Add to the limits of both passages that Torres Amat does not carry «distulisti»: quote the Latin for Augustine's point and explain it, for example «El salmo en latín dice distulisti Christum tuum, “diferiste a tu Cristo”; Torres Amat traduce “te has irritado contra él”»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/interpretations.md:173-175; also research/source-pack.toml:1014 and research/renderings.toml:808 (bernard-me-1-1)"
-problem = "«Bernard opens his homilies on Missus est with the antiphon's words» and «these words open his homilies» are not true. Homily I, 1 opens with a preface on his illness and his devotion («Scribere me aliquid et devotio jubet»), then gives the Gospel verse, then asks why Luke names so many persons and places. The words of Is 45, 8 come after that, woven with Joel, Ps 84 and others, to say what happened «in illa die»."
-required_result = "Say where the words stand. For interpretations.md: \"Bernard, early in the first of his homilies on Missus est, tells the day of the Annunciation in the antiphon's words: the heavens dropped dew…\". For the two notes: \"these words stand in the first homily, after the preface and his question about Luke's proper names\". In Spanish: «En la primera de sus homilías sobre el Missus est, san Bernardo cuenta el día de la Anunciación con las palabras de la antífona»."
-repair_target = "research"
+advisory_count = 3
+observation_count = 2
 
 [[advisories]]
 stage = "research-review"
-id = "RES-005"
+id = "RES-006"
 severity = "advisory"
-location = "research/interpretations.md:134-139 and 65-67; research/source-pack.toml (bede-hom-1-1-how, bernard-me-4-8, lapide-2s7)"
-problem = "Three direct answers to the recorded difficulties stand in sources already bound and are not in the pack. Against the reading that the angel leads Mary to faith by Elizabeth's example: Bede, Homily I.1, «Non quasi incredulam exemplis hortatur ad fidem, sed ut bene jam credenti quæ audierat…»; and Bernard, Missus est IV, 6, «Nunquid forte dubiam adhuc et incredulam… Absit!», with «gaudium gaudio cumuletur». Against Augustine's argument that Solomon reigned while David lived: Lapide on v. 12, «non tamen plene regnavit Davide vivo, sed unctus est ad hoc ut post eum regnaret»."
-required_result = "When the record is opened for the blocking findings, add the Bede or Bernard sentence, and Lapide's on v. 12, so that each difficulty is met by an author on the same words. The interpretations stand without them."
+location = "research/source-pack.toml:60 (ta-sal-88-2-5); also research/scope.md:46-47"
+problem = "«V. 2 speaks of God in the third person» is true only of its first half. The second half speaks to him: «haré notoria por mi boca tu fidelidad», as the Latin «veritatem tuam». My own wording in RES-002 had the same slip; propers/verified.md, finding 3, rightly says v. 2a. An author who repeats it will be contradicted by the verse printed beside it."
+required_result = "Say «v. 2a» in both places. In Spanish: «En Torres Amat, la primera mitad del versículo 2 habla de Dios en tercera persona («las misericordias del Señor») y la segunda le habla a él («tu fidelidad»)»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-007"
+severity = "advisory"
+location = "research/interpretations.md:92-93, 237 and 59; also research/source-pack.toml:663 and 175, and research/renderings.toml:223"
+problem = "Small inaccuracies that an author could carry into the prose. (1) Line 92: Ambrose does not say that the mystery was «not easy to know, even for the higher powers», but that they could not know it («nec superiores Potestates scire potuerunt»); the pack has it right. (2) Line 237: the Communion antiphon is sung while Communion is received, so «the sacrament just received» fits the prayer after Communion. (3) Line 59: the broken throne is v. 45, which ta-sal-88-39-52 does not hold; it has vv. 39 and 50. (4) Pack line 663: «[es señal]» is bracketed as supplied, but the Greek has σημεῖόν ἐστι. (5) Pack line 175: the published Spanish prints «la misma misma», which will look like our slip. (6) Renderings line 223 says that «Ὑπακοῆς» comes from the sense and the verse; the pack rightly credits the University of the Aegean's Greek text."
+required_result = "Follow the pack for (1) and (6). For (1): «un misterio que ni las potestades superiores pudieron conocer». For (2): «dicho del sacramento que se está recibiendo». For (3), cite v. 45 or leave the throne out. For (4): «es señal de grandísima amistad hacernos partícipes de los misterios, y a nadie antes que a nosotros». For (5), cut the quotation around those words, with its mark."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-008"
+severity = "advisory"
+location = "research/source-bindings.toml:178 (Septuagint psalm), 527 (Lapide, 2 S 7, 14) and 450 (Bede, Homily I, 1)"
+problem = "Three notes for source registration, which was skipped in this round. The Septuagint's context says that Ps 88, 2 speaks to God «as the response does», which is known only of the Ordo's Latin. lapide-2s7 now quotes his comment on v. 12, a registered passage (chapter-7-verse-12) that is not bound; the bound v. 14 belongs to the same text file, so the words can be traced. The contexts of the Bede and Lapide bindings do not name the new words. No document depends on any of these."
+required_result = "When registration next runs: write «as the Ordo's Latin response does»; bind chapter-7-verse-12; and name bede-hom-1-1-believing in Bede's context."
 
 [[observations]]
 stage = "research-review"
-location = "research/interpretations.md:92-93"
-note = "Ambrose says more than «not easy to know, even for the higher powers»: «nec superiores Potestates scire potuerunt», they could not know it. The pack's Spanish is right; follow it."
+location = "research/renderings.toml:826 and research/source-pack.toml:1027 (bernard-me-1-1)"
+note = "«The Father who joins the Entrance antiphon to this Gospel outright: they stand in the first homily»: «they» has lost its noun. Read «these words stand»."
 
 [[observations]]
 stage = "research-review"
-location = "research/interpretations.md:131"
-note = "«made known by their writings»: «their» reads as the Fathers just named. Paul means the prophets' writings."
-
-[[observations]]
-stage = "research-review"
-location = "research/interpretations.md:236-237"
-note = "«the sacrament just received»: the Communion antiphon is sung while Communion is being received. «Just received» fits the prayer after Communion."
-
-[[observations]]
-stage = "research-review"
-location = "research/source-pack.toml:650 (chrysostom-rom-27-1-mystery); research/renderings.toml:215"
-note = "«[es señal]» is in brackets as if supplied, but the Greek has σημεῖόν ἐστι. And the note on «Ὑπακοῆς» says it comes from the sense and the verse, where the pack rightly credits the University of the Aegean's text."
-
-[[observations]]
-stage = "research-review"
-location = "research/source-pack.toml:175 (aug-civ-17-12-build)"
-note = "The published Spanish prints «la misma misma», and the pack copies it exactly. End the quotation before it or cut it, so that it does not look like our slip."
-
-[[observations]]
-stage = "research-review"
-location = "research/source-pack.toml:875-876 (jerome-is-7-14)"
-note = "The first clause is given in the study's own words, but the published Sabbatismus has it: «Él mismo descenderá al útero virginal». Either is honest as labelled."
-
-[[observations]]
-stage = "research-review"
-location = "research/scope.md:79-82"
-note = "In Wilson, p. 25, the prayer of 25 March stands under «Ad complendum»: it is that Mass's closing prayer, not its collect. Say so if it is used. Wilson and the Missal's October Collect both read as the record says."
-
-[[observations]]
-stage = "research-review"
-location = "research/source-pack.toml:1011 (bernard-me-1-1) and other Sabbatismus passages"
-note = "Sabbatismus prints Hebrew psalm numbers in brackets («Sal 85,13»), while the study says Ps 84, 13. An author who keeps the bracket should give both numbers."
+location = "research/source-pack.toml:1027 (bernard-me-1-1)"
+note = "Jl 3, 18 is the Vulgate's number. Bibles that follow the Hebrew chapters number it 4, 18; an author who cites it should say which."
