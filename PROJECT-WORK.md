@@ -30,13 +30,24 @@ order of readings. The U.S. Spanish altar book index confirms the title
 and page. The full Spanish proper and the Mexican Lectionary remain
 unverified.
 
-Initial research is recorded for the six English editions of 14–17 and
-64–65 and the two Spanish editions of 66–67. The winter and resumed
-formularies have separate collations. The remaining Spanish research
-will use the corresponding English records as leads once the section
-order is settled. Source registration and independent review are still
-open. The temporary link in row 16 of each catalog is to give way to
-the winter guide when it is ready. Row 66 retains the resumed guide.
+The first independent research reviews have passed after correction
+for the seven English editions and the two Spanish editions of 66–67.
+The winter and resumed formularies have separate collations. The
+remaining Spanish research will use the corresponding English records
+as leads once the section order is settled. Review of a full study can
+reopen a source question, as it has for Bellarmine on Psalm 129 in
+the resumed Fourth Sunday. The temporary link in row 16 of each
+catalog is to give way to the winter guide when it is ready. Row 66
+retains the resumed guide.
+
+**Shared chronology follow-up.** The English Fifth Sunday review
+identified an unexplained “A.U.C. 780” in the generated Gospel evidence
+for Matthew 13. The Scripture chronology generator should spell out
+the count from the founding of Rome on first use, in the language of
+the reader, and preserve the quotation and the accompanying A.D. date.
+This affects other studies that import the same material. Keep the
+shared generator stable during the runs and check all affected guides
+together when making that change.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
