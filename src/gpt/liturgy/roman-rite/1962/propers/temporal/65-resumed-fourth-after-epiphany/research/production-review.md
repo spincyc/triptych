@@ -30,3 +30,21 @@ the fourteen entries with text available to the source-pack library
 against those held texts. Guéranger was checked visually at pp. 581–582.
 No new downloads were needed. The source-binding check belongs after
 registration. No print or release review at this stage.
+
+## Source registration, iteration 0
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Bound 33 witnesses and recorded their uses.
+The fifteen passages now point to twelve witnesses, including the two
+NPNF collections under Chrysostom’s name and the Latin passage in
+Bede’s third book on Mark. Seven passages already have shared commentary
+records. Five other selections await separate checks of their bounds,
+wording or relation to Scripture.
+
+Compared fourteen extracts with the registered texts and Guéranger with
+the images of pp. 581–582. Rechecked the three missal hashes. The
+appointment and collation evidence follows the research record above.
+Read the chronology articles at the cited lines. For Haydock, a Lapide
+and the Biblical Commission the dates rest on the shared library’s
+verified passage records. The remote scans were not reopened here.
+No new library record or download was necessary.

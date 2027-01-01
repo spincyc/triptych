@@ -1,0 +1,384 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-romanum"
+binding_index = 1
+binding_sha256 = "fdf897a1faa72d25ea7d8676e2ea48b469602edaac1dfd3696032b681b0869e9"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rubricae generales 12, 14, 16–18, Rubricae generales Missalis Romani 298 and nos. 1739–1748, 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Missal governs the calendar and appoints the Latin texts."
+
+[[sources]]
+id = "pustet-1862"
+binding_index = 2
+binding_sha256 = "b0d3b5707487e0869d33153fb19e2c5c6fe6be2d257c771bbdc84e366f768d2f"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Fourth after Epiphany, pp. 41–42, Trinity Preface, pp. 239–240, Twenty-third after Pentecost, pp. 357–358, resumed Fourth, p. 361"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "These pages attest the preexisting words independently of the 1962 scan."
+
+[[sources]]
+id = "cummiskey-1861"
+binding_index = 3
+binding_sha256 = "4b0a99467dd272c90bcad2f83660f9c0a2619346bfd1c09cb0c9c49663d9a691"
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
+source_fingerprint = "sha256:acbf74df2947911ea8c0a461b80cd025f440b94dad8a5be1829a6a50971c1655"
+locus = "IV Sunday after Epiphany, pp. 100–101, and Prefaces, pp. xxvii–xxix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical study English and an early parallel Latin text."
+
+[[sources]]
+id = "douay-rheims"
+binding_index = 4
+binding_sha256 = "fab55d622bc9c5624e4fb74869376ac9db069118426c2e0ed1bca845816fc1fa"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+locus = "Jer 29, Ps 84, Rom 12–13 and 15, Ex 20, Lev 19, Ps 43 and 129, Mt 8, Is 6, Ps 117 and Mk 11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Bible supplies study texts, cross-references and the sequence of events in the letter to the exiles."
+
+[[sources]]
+id = "benziger-ocr"
+binding_index = 5
+binding_sha256 = "8132c7cbb6d73d8ce5a9a0c438623521b56a2a318b04972273bf7d049c767094"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr-7ae97416"
+source_fingerprint = "sha256:af35a71dcd3090754e6846d2921bb409ce2e99831452fe09d9a9a6be867f10ea"
+locus = "Fourth resumed Sunday, OCR lines 54856–54982"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR serves only as a finding aid."
+
+[[sources]]
+id = "augustine-release"
+binding_index = 6
+binding_sha256 = "4090830c922e3edd56ce50a675227ff4d44edc1ea382d7aebee1e5ba5ce183ea"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-5"
+source_fingerprint = "sha256:145df1c3279187e27fa4120fd07644ac286b0bbb97c27c8c2d1dbcaac0078246"
+locus = "Psalm LXXXV §3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The existing passage connects the release of Jacob with forgiveness in the following verse."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-84-5"]
+
+[[sources]]
+id = "augustine-certainty"
+binding_index = 7
+binding_sha256 = "6ae9e3677a4b5475272a8614660ff0ec72597d6682301011b5ad1fb7bab732a7"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.8"
+source_fingerprint = "sha256:895b319d85dd8eb05d6f14c23a971c519beeb4fb5ab4e39271b211eeb1357645"
+locus = "Psalm XLIV §6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Oxford–Coxe text already has a passage for the certainty expressed by the past tense."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.8"]
+
+[[sources]]
+id = "augustine-kingdom"
+binding_index = 8
+binding_sha256 = "50369d8467034b9016282637790112c882c07108f6d585bfdd9caad6f1528db9"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.9"
+source_fingerprint = "sha256:30ea28801d99b73c40c835cfb67d2cc71bfb83d2efeb17731a10c63decb915dc"
+locus = "Psalm XLIV §7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered passage covers perpetual praise in the kingdom."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-43.9"]
+
+[[sources]]
+id = "bellarmine-depths"
+binding_index = 9
+binding_sha256 = "42a744b79d1c546eb512735dc6a1db8eb4737cf5b493b77ab5b3929629582bf7"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-1"
+source_fingerprint = "sha256:696cd39f4a24ac754ead8c3cf0c2b1dd1d13c25cbf869f5d2a22738b9672ed82"
+locus = "Psalm 129, explicatio 1, II, p. 371"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin of the two depths is already linked to the psalm."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-1"]
+
+[[sources]]
+id = "bellarmine-hearing"
+binding_index = 10
+binding_sha256 = "9486fcc41a21834242c46a19ca1789ac773b34f5ffbbe531fca546cb2f4cc09c"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-2"
+source_fingerprint = "sha256:4b581a430a15cbd8be8d3d69a0c2c82c6bad4415b292c43e45c858440a90c352"
+locus = "Psalm 129, explicatio 2, II, pp. 371b–372a"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin passage covers the request for attention beyond the words of the chants."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-2"]
+
+[[sources]]
+id = "augustine-sacrifice"
+binding_index = 11
+binding_sha256 = "0e5d4a886c0e48705fa67ac79aae2638d782aa60da4f073f9c8c68ee2efd29fa"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129.1-3"
+source_fingerprint = "sha256:ebc2d6a41cc53de20ee90dda5e82da8b2b8a7da7125e9f08eb2d61958c677b18"
+locus = "Psalm CXXX §§1–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered exposition continues from the cry to propitiation in verse 4."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-129.1-3"]
+
+[[sources]]
+id = "bede-forgive"
+binding_index = 12
+binding_sha256 = "4f7b88a53fee46520ae320363755758f2efa999d87da71804eadb8aaea528046"
+source_id = "passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-20-26"
+source_fingerprint = "sha256:67788e8dc14bfc4ffab90d6421a562f2d00a6a3ba4a29dbb1205b0ad357801ee"
+locus = "In Marci evangelium expositio III, on Mk 11:25, line 339"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The existing Latin passage includes the forgiveness lemma and distinguishes it from the promise at Mk 11:24."
+passage_ids = ["passage.bede.in-marci-evangelium-expositio.2026-10-13-latin-wikisource-migne.mark-11-20-26"]
+
+[[sources]]
+id = "chrysostom-training"
+binding_index = 13
+binding_sha256 = "39d4c8daa55567aa0ee8f8b5d89af65966b5220eba4a6049fbcb5f877a7bd0f5"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "Homilies on Matthew XXVIII.1, Mt 8:23–27"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The Prevost–Riddle text belongs to a registered collection. The Greek and other English witnesses do not identify this translation."
+missing_criteria = ["Verify an independent passage in the Prevost–Riddle text and map its lemmata to Matthew."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+
+[[sources]]
+id = "chrysostom-debt"
+binding_index = 14
+binding_sha256 = "1da0588e47683f6c17f958c2debb10fae6f398fe995bebabd419fdcabc04810a"
+source_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:946397ac23b4e49f16695157c22db50cfc802f7f641d83f8b8405552513cdc02"
+locus = "Homilies on Romans XXIII, on Rom 13:7–10 and note 1565"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The registered English homilies need a bounded passage distinguishing the comment on love from the editorial variant note."
+missing_criteria = ["Separate the lemma, exposition and note 1565 in a verified selection."]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 7, last_chapter = 13, last_verse = 10 }]
+
+[[sources]]
+id = "augustine-ship"
+binding_index = 15
+binding_sha256 = "bce46f8c8c4baeaf001ae7e3f438a5a64db8ee9cdc0e88fc43421f26c47e5dda"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon 63, §§1–3 (XIII in MacMullen), on Mt 8:23–27"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The sermon is accessible in the volume. A shared passage must distinguish the Gospel lemma from its application to revenge."
+missing_criteria = ["Establish the bounds and verse coverage of Sermon XIII in MacMullen."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+
+[[sources]]
+id = "augustine-trinity"
+binding_index = 16
+binding_sha256 = "9d4976901508321cf3c4130520a7e09407bb893bebeb73996ba03c8cf454d97e"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-3.ccel-web-2026-12-03.ccel-text-cc8d3ff7"
+source_fingerprint = "sha256:67bf0b1398ebca27b986caf15bf78baef58a2efac660eff81738b597570aa6d9"
+locus = "On the Trinity I.4.7"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "The doctrinal statement illuminates the Preface. Its application to Matthew is editorial."
+missing_criteria = ["scripture-extent", "Identify the biblical lemmata Augustine himself treats in this paragraph."]
+scripture_extents = []
+
+[[sources]]
+id = "gueranger-victory"
+binding_index = 17
+binding_sha256 = "7805ff74d584831be0bc529f8823b60ae5c8ae685c16dfd40d8faa76557683a0"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Fourth Sunday after the Epiphany, Gospel, pp. 581–582"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The printed reflection crosses a page boundary. Its connection to the Gospel belongs to the winter formulary."
+missing_criteria = ["Check a continuous transcription of the reflection against both pages and establish its composition date or document uncertainty."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+
+[[sources]]
+id = "encyclopedia-08334a"
+binding_index = 18
+binding_sha256 = "afbb361876d0f1b5093e956bb0e4faa1a437e65097354a979c8fcf79c54f011a"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08334a-dd4ae528-article-text"
+source_fingerprint = "sha256:69f374bd4cba29594ff367333d729ed1d4031dbdfe43df91f4f2e540b51b7334"
+locus = "Jeremias, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-12533a"
+binding_index = 19
+binding_sha256 = "c924f951fd9d2c5287bf8e02fec0d047c44a8232261ac5d801b09e48457fd340"
+source_id = "artifact.catholic-encyclopedia.volume-12.new-york-1911.newadvent-12533a-cb9d9a25-article-text"
+source_fingerprint = "sha256:fb390d86dc25dc07c596f9fc077086505507490f09a054b5a5c25ff17ab4c7f7"
+locus = "Psalms, line 176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-11567b"
+binding_index = 20
+binding_sha256 = "c63a972fc7903f930c3a09d1d707faf6a231f5901da0d048a1adae6a1c2c1815"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-05485a"
+binding_index = 21
+binding_sha256 = "a6c00bf75578a837b566267119b50594e4b006666f2abe9f3985d9e12f316f3c"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Epistle to the Ephesians, line 69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-10057a"
+binding_index = 22
+binding_sha256 = "2fc699062b3a51643d7fc1882aff57669caf51f003012fbf3fa696e07d75643c"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Gospel of St. Matthew, line 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-09674b"
+binding_index = 23
+binding_sha256 = "15d059a884c1cac5e914a244c0611ad9e3efb75df843090508e1450f9ec0fb9d"
+source_id = "artifact.catholic-encyclopedia.volume-9.new-york-1910.newadvent-09674b-f5a5a8a9-article-text"
+source_fingerprint = "sha256:5946f7fd5d40591fa1d547bcb4dcb0573b720fb85502fb974a2f628c7129aabb"
+locus = "Gospel of Saint Mark, lines 63–65"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "encyclopedia-14530a"
+binding_index = 24
+binding_sha256 = "5114ba49b50255755959507e8846f7222070de111b8e88213aa9909842a6ac04"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, lines 29–31"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical evidence for the chronology table."
+
+[[sources]]
+id = "psalm-129-possible-davidic-composition"
+binding_index = 25
+binding_sha256 = "f2904937bbd45698510e0aa84628a5dcd7948ededdff52ecf07f9544f9c53cc8"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.psalm-129-possible-davidic-composition"
+source_fingerprint = "sha256:0f040502892b6c1cb0d0440dc31d784bb44729111485680f752da37b98f43d63"
+locus = "Haydock, Psalm 129:1, p. 790"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "romans-composition-chronology"
+binding_index = 26
+binding_sha256 = "76e981c8a7c03c051647b8159996613bc13a32baef41a3c39f7a47390bffb9b9"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology"
+source_fingerprint = "sha256:2661841428e5ffd3efed355fc1d89e1a72b124c9b921945a44ab87e5cef0735f"
+locus = "Haydock, introduction to Romans, p. 1478"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "romans-chronological-index"
+binding_index = 27
+binding_sha256 = "a93832f144571e2441c60893884e058ce568536b48aa503536a66faa59031899"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index"
+source_fingerprint = "sha256:3cff3bb0322fa7a6dfd862a7906d37e4a18cdddc3ac3e4c70bba18a5db7fcb71"
+locus = "Haydock, New Testament chronological index, p. 1660"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "romans-catalogue"
+binding_index = 28
+binding_sha256 = "948d1b7f7459cc886ec246695977214ca563b39d739d83975bddeb3e8c24e273"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue"
+source_fingerprint = "sha256:8c59a55019ff0c8db2af5142b2c6a3193f4a5a282e74de5eb1c68b3c9886a095"
+locus = "Haydock, catalogue of sacred books, no. 51"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "argumentum-in-epistolas-nota-septimo"
+binding_index = 29
+binding_sha256 = "23f6492c4a01b49472be2f3cc2d2f6cb23b745d91a8e056c353c511da32245fa"
+source_id = "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"
+source_fingerprint = "sha256:78e98e5ac1348be7130661017ccb0c32522c7d90864dc0fad933c0e7f8b4eeba"
+locus = "A Lapide, Argumentum in Epistolas S. Pauli, Nota septimò, p. 15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "epistola-ad-romanos-argumentum"
+binding_index = 30
+binding_sha256 = "d3c632771b18e316fee8192c32ad34e437bc53381f0467a475c8029b6e6bb7ee"
+source_id = "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum"
+source_fingerprint = "sha256:6173c850f48e9e44cc2ab0c9c0fd86a2197c2791e4649ec7ce0059ca6e29a7de"
+locus = "A Lapide, In Epistolam ad Romanos, Argumentum, pp. 27–28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "responsa-i-ix"
+binding_index = 31
+binding_sha256 = "1fb121f42ae20612fc6ef97ea7a729af6ef90b9c2aba926b88df92bd23934461"
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "Pontifical Biblical Commission, Responsa I–IX, AAS 4 (1912), pp. 463–465"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "maas-ninth-journey-fig-tree"
+binding_index = 32
+binding_sha256 = "c9912a55518b8669752343f927fc016182a5a9d66e9ba694aab4c1fcb34346f0"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-ninth-journey-fig-tree"
+source_fingerprint = "sha256:3f1ad0e9b79a4802caa9dc0af3858f91c559c3994ee758253614004a055c8a03"
+locus = "Maas, Jesus Christ, Ninth journey, lines 129–134"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
+
+[[sources]]
+id = "maas-era-calibration-auc-782"
+binding_index = 33
+binding_sha256 = "e929dd65f2132b72796af3094ddcd27a3b6aee5576790139b88ac2275d8ef3f3"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-era-calibration-auc-782"
+source_fingerprint = "sha256:eeb5d31669ea23a33bdd2bec50123294238fb058e77cf5dbfca33f19c9e746a4"
+locus = "Maas, Jesus Christ, The Year of the Death of Christ, p. 378, article line 25"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table uses this witness for dating alone."
