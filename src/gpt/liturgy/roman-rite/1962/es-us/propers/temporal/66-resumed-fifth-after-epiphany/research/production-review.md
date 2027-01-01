@@ -31,3 +31,9 @@ Se comprobó la coincidencia de los once textos latinos y de las ocho citas de T
 GPT-6 en Codex, esfuerzo alto según el encargo, sin otros parámetros expuestos. Se distinguió la promesa de Jer 29, 13 en la carta de su omisión en el Introito (Misal, p. 420, n.º 1749). Se precisaron la respuesta del dueño en Mt 13, 28 y el mandato de perdonar en Col 3, 13. Se completaron los créditos de las traducciones y revisiones de Crisóstomo según los preliminares de los tomos X y XIII de la primera serie de *Nicene and Post-Nicene Fathers*.
 
 Cada interpretación termina con un subtítulo propio para los cuatro sentidos. En la página convertida se comprobó que ambos subtítulos cierran la subsección anterior antes de «Literal». El recuento dio 7217 palabras de exposición. Se cotejaron las 58 entradas de la hoja con los 20 pasajes y los propios. Las 49 notas llevan marca. Pasaron los controles de estructura, contenido, procedencia, fuentes y conversión. No se preparó una edición impresa.
+
+## derive-synthesis · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto, sin más parámetros expuestos. Se escribieron las cinco secciones de la síntesis y se declaró la edición en el manifiesto. El comentario utiliza las once piezas ya declaradas. El recuento dio 3631 palabras, 116 de panorama, 899 de temas y 2616 de comparación. La coincidencia verbal con el estudio fue del 0,5 %.
+
+Se cotejaron las 37 entradas de la hoja con los 20 pasajes y los propios. Las 33 notas llevan marca. Se precisaron el trigo en que podría convertirse el culpable, el deber de perdonar un agravio grave y la fe perfecta de que habla Beda. Los comentarios de los santos se exponen en estilo indirecto, pues las únicas citas españolas registradas son las de Torres Amat. Pasaron los controles de estructura, contenido, atribución, fuentes y conversión para la web. No se preparó una edición impresa.
