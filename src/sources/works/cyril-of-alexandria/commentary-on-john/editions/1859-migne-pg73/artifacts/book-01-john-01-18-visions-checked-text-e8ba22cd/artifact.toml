@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions-checked-text-e8ba22cd"
+edition_id = "edition.cyril-of-alexandria.commentary-on-john.1859-migne-pg73"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Cyril’s Greek as printed in a volume of Migne’s Patrologia published at Paris in 1859, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 by Claude Opus 5.6 from artifact.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.ia-pdf-74c72a2f (sha256 74c72a2fe18016e028e71e76fb8c40c91678de99f68a16df70d7455b12c0d4a0), PDF pages 98, 99 and 100, read on the images themselves: the Greek columns 176, 177 and the first line of 180. The electronic Greek of the 2026-sophia-scriptura-pg73-74-greek edition was not copied."
+retrieved = "2026-12-31"
+sha256 = "e8ba22cd2cad3fd275e093ac17cc7e3e2c24f66815fd18ff458cdfdbc9025e87"
+byte_size = 7175
+path = "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/1859-migne-pg73/artifacts/book-01-john-01-18-visions-checked-text-e8ba22cd/book-01-john-01-18-visions.txt"
+derived_from = "artifact.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.ia-pdf-74c72a2f"
+transformation = "Read the named columns on the page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line; preserve the printing’s wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; print the ligature letterforms of the Greek type as ordinary letters, with its accents and breathings; the facing Latin translation is not transcribed; omit the superscript numbers of the notes and the marginal column letters; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"

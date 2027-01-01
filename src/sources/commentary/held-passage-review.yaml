@@ -43,7 +43,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   The four Gibb passage records specify the limits of their collation individually.
   A 2026-12-31 review for a Spanish study of the Octave of the Nativity adds ten passages: a place of Durandus,
   one reply of Summa Theologiae III q. 70 a. 4, six acts from the Enchiridion of 1911, a decretal of Innocent III
-  and Guéranger on 1 January. The same day it adds the note of Jerome’s Commentarioli on Psalm 97, which expounds no verse.'
+  and Guéranger on 1 January. The same day it adds the note of Jerome’s Commentarioli on Psalm 97, which expounds no verse.
+  A 2026-12-31 review for a Spanish study of the Mass during the Day of the Nativity adds two sections of Leo the Great
+  in Spanish, Sermon 22.5, which expounds no verse, and Sermon 25.1, which cites three in passing.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -48052,3 +48054,15 @@ reviews:
   disposition: no-scripture-commentary
   basis: Commentarioli in Psalmos, Psalm 97, Morin, p. 72. Jerome says in one sentence that this psalm and the one before
     it have no title. He expounds no verse. Reviewed on 31 December 2026.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.5
+  passage_sha256: f32f3e521e53cfc38637b2edbbdebfb43a0e21c2a1bbbd44d75478635a70b3a1
+  disposition: no-scripture-commentary
+  basis: Leo, Sermon 22.5, in Spanish. An exhortation to weigh what the incarnation of the Word has given, from servant to
+    free and from stranger to son. The words on the spirit of adoption and on calling God Father recall Romans 8:15, but
+    no verse is quoted or explained.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.1
+  passage_sha256: b04efda2afed4a7dab527afaa3674fd98946f52d67ac018cc55c04e714911502
+  disposition: incidental-citation
+  basis: Leo, Sermon 25.1, in Spanish. He explains why he must speak of a birth that is past telling. Matthew 7:14, First
+    Corinthians 2:12 and Psalm 93:12 are quoted for the narrow way of sound doctrine and for the need of God’s teaching.
+    None of the three is explained.
