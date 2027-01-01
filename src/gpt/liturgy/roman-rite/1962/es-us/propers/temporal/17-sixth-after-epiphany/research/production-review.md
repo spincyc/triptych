@@ -35,3 +35,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revi
 Comprobé en las imágenes de las pp. 416–417 de Schuster dónde termina el comentario de la Epístola y dónde aparece la comparación de la Iglesia con el árbol. Corregí la cita y distinguí los dos lugares de la p. 417. Volví a Mt 13, 24-36 en Torres Amat y conté lo ocurrido en el campo antes de explicar la pregunta que Crisóstomo esperaba de sus oyentes. Actualicé las referencias y corregí la concordancia en la explicación de Belarmino.
 
 Aclaré las indicaciones del Misal sin alterar el latín. Separé los cuatro sentidos de cada interpretación con un subtítulo y comprobé su nivel en la página convertida. Revisé las 88 entradas de la hoja de citas, con 26 pasajes y 30 notas. Pasaron los controles de contenido, fuentes y conversión. El estudio tiene 7039 palabras de exposición. No se preparó una edición impresa.
+
+## derive-synthesis · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revisión del servidor y demás parámetros no expuestos.
+
+Redacté la síntesis a partir del estudio en español. La hospitalidad de Jasón permite comparar la propagación de la fe con el trabajo de la caridad en quien recibe a otro. El comentario trata los diez textos ya declarados para él. El Prefacio se explica en la exposición inicial. El registro de versiones solo contiene pasajes de Torres Amat, por lo que expuse en estilo indirecto los argumentos de los comentaristas.
+
+Revisé las 51 entradas de la hoja de citas, que remiten a 24 pasajes, y las correcciones finales. Las 19 notas tienen indicación de fuente. Pasaron los controles de contenido y fuentes. Leí la conversión web. El recuento final dio 3634 palabras, 61 en los cuatro sentidos, 858 en la exposición inicial y 2715 en la comparación. La coincidencia con el estudio es del 0,7 %. No se preparó una edición impresa.
