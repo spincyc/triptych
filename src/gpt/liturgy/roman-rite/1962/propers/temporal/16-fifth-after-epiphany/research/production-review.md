@@ -35,3 +35,11 @@ I assembled the appointed texts from the reviewed collation, wrote the expansive
 The text comparison used the recorded collation and biblical chapters. I did not repeat the facsimile inspection or make a new collation of the Fathers. This stage concerns the source and web edition. It includes no print review.
 
 The source checks, content preflight and web conversion passed. I inspected the converted opening, headings, anchors and notes, revised the opening against Matthew 13 and Psalm 96 (97) and checked the revised source, count and web output.
+
+## Author-study, iteration 1, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
+
+I checked the homily and sermon in the registered English volumes (NPNF I.10, lines 27150–27172 and I.6, lines 32071–32097). Chrysostom sees both rashness and care in the servants' haste. Augustine recalls the preceding day's parable before he comes to Christ's explanation. I restored Chrysostom's qualification and removed the claim about how Augustine opens his sermon. I also extended the Offertory note to §§10–11 and supplied the registered access dates for the Institute and eBible, with the link to the Latin Bible.
+
+Preflight counted 6,771 words of exposition. I read the 39 worksheet entries against the 17 passages and checked the changed paragraphs, note and references in the converted web text. The source checks, content preflight and conversion passed. The appointed texts are unchanged. I did not repeat the facsimile collation or review a print edition.
