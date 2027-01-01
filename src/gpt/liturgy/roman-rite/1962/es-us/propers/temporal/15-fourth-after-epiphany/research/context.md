@@ -1,0 +1,13 @@
+# Cuarto Domingo después de Epifanía
+
+El catálogo español de la Misa tradicional, n.º 15, da este título a la *Dominica quarta post Epiphaniam*, II classis, del *Missale Romanum* de 1962, edición típica vaticana, [*Proprium de tempore*, pp. 46–47](https://media.churchmusicassociation.org/pdf/missale62.pdf#page=127). Estudio del formulario del calendario romano general para adultos hispanos de los Estados Unidos. No se ha fijado año civil, iglesia particular ni calendario religioso. La clave del índice es `epiphany-4`.
+
+La Sagrada Familia ocupa el primer domingo después de Epifanía. El cuarto lleva esta Misa si llega antes de Septuagésima y tiene precedencia. El primer tramo del tiempo *per annum* va del 14 de enero hasta Nona del sábado anterior a Septuagésima. Le corresponde el verde. En la tabla de precedencia estos domingos ocupan el puesto 15. Una fiesta del Señor de primera o segunda clase que caiga en este domingo lo sustituye sin conmemorarlo. Para determinar la celebración y las demás conmemoraciones de un día concreto harían falta su fecha y calendario. Véanse las Rúbricas generales 12, 14, 16–18 (PDF 10), 73 y 77 (XVI, PDF 14), 91 (XVI–XVII, PDF 14–15) y 127a (XX, PDF 18).
+
+Si Septuagésima impide este domingo, la rúbrica 18c–d lo sitúa en el puesto 24 cuando hay 27 domingos después de Pentecostés, y en el 25 cuando hay 28. La rúbrica de la Misa 298 (XXII, PDF 20) conserva entonces las tres oraciones, la Epístola y el Evangelio y remite para los cinco cantos al domingo XXIII después de Pentecostés. Esa Misa reanudada corresponde al n.º 65 del catálogo. Aquí rigen los cinco cantos de las pp. 46–47.
+
+## Orden de la celebración
+
+El título sigue al n.º 315 en la columna derecha de la p. 46. Después de los nn. 316–318, la columna izquierda de la p. 47 contiene los nn. 319–324. El encabezado de página ya anuncia el quinto domingo, pero la Poscomunión n.º 325 de la derecha todavía pertenece al cuarto. El quinto empieza a continuación, en el n.º 326.
+
+Hay Gloria y se dice el Aleluya con su versículo después del Gradual (p. 44, PDF 125). Sigue el Credo al Evangelio n.º 321. Tras la Secreta n.º 323 se prescribe el Prefacio de la Santísima Trinidad, n.º 1082, p. 293 (PDF 374), propio del tiempo para los domingos de segunda clase fuera de los tiempos de Navidad y Pascua. Si en una feria se usa la Misa dominical, se conserva el Aleluya, se omiten el Gloria y el Credo y se dice el Prefacio común (pp. 2 y 44). La guía sigue el uso dominical. La conclusión audible de la Secreta figura una sola vez, al principio del diálogo. No se señala fórmula especial del Canon, rito añadido ni alternativa para ninguna lectura, canto u oración. Véanse las rúbricas de la Misa 480–483, 485b, 494b y 500–501 (XXXIV, PDF 32).

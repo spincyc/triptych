@@ -1,0 +1,11 @@
+# Registro de producción
+
+## Research, iteration 0 — 2027-01-01
+
+GPT-6 en Codex, esfuerzo alto asignado. Los demás ajustes no son visibles. Preparé el contexto sin fecha civil (470 palabras), el alcance (1722) y las dos interpretaciones (1758). Conté palabras separadas por espacios. Reservé la entrada del estudio y preparé el extracto de localización, el cotejo, los quince pasajes, los nueve registros de versiones y las dependencias. Generé el registro cronológico, las anotaciones y la tabla con la presentación orientation-v4. Se conservan tal como salen de la herramienta, incluidos los rótulos en inglés.
+
+Verifiqué los archivos de los dos misales y del OCR por sus sumas. Leí las páginas vaticanas a 200 y 400 ppp y comparé el texto con las imágenes de Pustet. Cotejé los dieciséis versículos españoles con las transcripciones, los registros de corrección y las seis páginas impresas. No encontré lagunas. El cotejo del Misal distingue las formas abreviadas de las conclusiones desarrolladas.
+
+Revisé las diecisiete filas contra sus versículos. Los dos usos del Sal 96 distinguen la atribución tradicional discutida del referente profético cristiano de Belén. El límite general de composición del Salterio no fecha los sucesos. Quedan abiertas las ocasiones de los salmos. La fecha de la tempestad sigue indeterminada. Las propuestas sobre un Evangelio semítico se refieren a su composición. La escena de Nazaret sigue a la tentación. La fecha y el lugar de redacción de Lucas se discuten por separado. La fila de Romanos se refiere a la composición de la carta para los fieles de Roma, probablemente en Corinto o Cencreas. No hizo falta cambiar el corpus.
+
+La comprobación de pasajes previa al registro aceptó quince entradas sin compararlas aún con textos vinculados. Por separado cotejé nueve entradas con sus textos electrónicos y seis con las imágenes de Migne, Vivès y Duffy. Leí en contexto las objeciones y respuestas de Crisóstomo. La lectura impresa de *cedens* en el sermón 63 obliga a distinguir entre ceder al mal y complacerse en la desgracia ajena. El segundo ejemplo queda como aplicación del estudio. El registro debe incorporar el sermón 63 y la exposición del Sal 117 en latín. Las fuentes en español con restricciones no sirven para citas. Los argumentos de Guéranger solo se exponen indirectamente.
