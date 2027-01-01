@@ -31,9 +31,9 @@ case "$out" in
 	;;
 esac
 
-# The Supreme-Pontiff formulary still has restricted Latin sides. Anthony's
-# separately reviewed Collect is now held, so it cannot be a withholding oracle.
-restricted_latin="$(run_tool --calendar roman-1962 --mass s-pii-v-papae-confessoris)"
+# The 1962 calendar withholds no Latin. The pre-1955 Common of Supreme Pontiffs
+# still has restricted Latin sides, so it is the withholding oracle.
+restricted_latin="$(run_tool --calendar roman-pre-1955 --mass commune-summorum-pontificum)"
 case "$restricted_latin" in
 *"Latin text unavailable"*) ;;
 *) echo "reading view is missing Latin text unavailable" >&2; exit 1 ;;
@@ -65,13 +65,15 @@ python3 - pre1955-provenance.json <<'PY'
 import json, sys
 
 document = json.load(open(sys.argv[1], encoding="utf-8"))
-assert document["advisory"].startswith("Partial pre-1955 projection")
+assert document["advisory"].startswith("Partial projection of the 1920 typical edition")
 assert document["stands_before"] == [
     "de-rubricis-simpliciorem-1955", "maxima-redemptionis-1955"
 ]
 assert document["recension_coverage"]["status"] == "partial"
 assert document["recension_coverage"]["inheritance"] == {
     "source_calendar": "roman-1962",
+    "source_edition": "Roman Missal, 1962 typical edition",
+    "source_edition_short": "1962 typical edition",
     "status": "partial",
     "basis": document["recension_coverage"]["inheritance"]["basis"],
 }
@@ -91,37 +93,34 @@ case "$out" in
 *) echo "scripture proper did not print its reference" >&2; exit 1 ;;
 esac
 
-# Advent I now has exact Lasance oration bindings. A genuinely unsourced
-# composed unit, St Anthony's own Postcommunion, keeps the no-exemplar control over
-# published Latin. A Bible selection must not manufacture its English body.
+# Every 1962 and pre-1955 Proper now has English, so the absences come from the
+# postconciliar Missal. An antiphon with no English says why, and a Bible
+# selection must not manufacture its body.
 english="$(run_tool --calendar roman-1962 --mass advent-1 --lang en)"
-unsourced="$(run_tool --calendar roman-1962 --mass s-antonii-padua-confessoris-ecclesiae-doctoris \
+unsourced="$(run_tool --calendar postconciliar --mass mary-holy-mother-god \
 	--lang en --bible douay-rheims)"
 case "$unsourced" in
 *"(en translation unavailable: not yet sourced)"*) ;;
-*) echo "Anthony English did not state its typed reason" >&2; exit 1 ;;
+*) echo "an unsourced English antiphon did not state its typed reason" >&2; exit 1 ;;
 esac
 case "$unsourced" in
-*"rights restricted"*|*"deliberately"*)
-	echo "Anthony English misstated a no-exemplar absence" >&2
+*"deliberately"*)
+	echo "an unsourced English antiphon was called deliberate" >&2
 	exit 1
 	;;
 esac
-# Anthony's new Latin grant does not supply its missing English. A separate
-# affirmative restriction retains its own words: St Pius V still inherits the
-# restricted Supreme-Pontiff bodies. Neither state may relabel the other.
-anthony_english="$(run_tool --calendar roman-1962 \
-	--mass s-antonii-padua-confessoris-ecclesiae-doctoris --lang en)"
-case "$anthony_english" in
-*"en translation unavailable: not yet sourced"*) ;;
-*) echo "Anthony English did not retain its independent typed gap" >&2; exit 1 ;;
-esac
-pius_english="$(run_tool --calendar roman-1962 --mass s-pii-v-papae-confessoris --lang en)"
-case "$pius_english" in
-*"en translation unavailable: rights restricted; Latin text unavailable"*) ;;
-*) echo "withheld English over withheld Latin did not report both" >&2; exit 1 ;;
-esac
-# The reading view's words are the browser's, which own them.
+# A restriction keeps its own words, and an absence over withheld Latin reports
+# both facts whichever reason the English has.
+restricted_english="$(run_tool --calendar postconciliar --mass exaltation-holy-cross --lang en)"
+for want in "en translation unavailable: rights restricted; Latin text unavailable" \
+	"en translation unavailable: not yet sourced; Latin text unavailable"; do
+	case "$restricted_english" in
+	*"$want"*) ;;
+	*) echo "missing English over withheld Latin did not report both: $want" >&2; exit 1 ;;
+	esac
+done
+# The browser states an absence in a sentence and the terminal in a phrase, but
+# both know the same reasons.
 python3 - "$repo" <<'PY'
 import re, sys
 from importlib.machinery import SourceFileLoader
@@ -133,10 +132,10 @@ loader = SourceFileLoader("mass_propers", str(repo / "tools" / "mass-propers"))
 module = module_from_spec(spec_from_loader("mass_propers", loader))
 loader.exec_module(module)
 source = (repo / "src/web/browser/shared/browser-core.js").read_text(encoding="utf-8")
-block = re.search(r"const ABSENCE_REASONS = Object\.freeze\(\{(.*?)\}\);", source, re.S)
-assert block, "browser ABSENCE_REASONS not found"
-browser = dict(re.findall(r"'([a-z-]+)': '([^']+)'", block.group(1)))
-assert module.ABSENCE_REASONS == browser, (module.ABSENCE_REASONS, browser)
+block = re.search(r"const ABSENCES = Object\.freeze\(\[(.*?)\]\);", source, re.S)
+assert block, "browser ABSENCES not found"
+browser = re.findall(r"'([a-z-]+)'", block.group(1))
+assert sorted(module.ABSENCE_REASONS) == sorted(browser), (module.ABSENCE_REASONS, browser)
 PY
 case "$english" in
 *"Exert, we beseech thee, O Lord, thy power, and come"*)
@@ -154,9 +153,10 @@ collect = next(
     if row["proper"]["name"] == "Collect"
 )
 assert collect["source"] == "composed", collect
-assert len(collect["translations"]) == 1, collect
-english = collect["translations"][0]
-assert english["lang"] == "en" and english["rights"] == "public-domain", english
+translations = [row for row in collect["translations"] if row["lang"] == "en"]
+assert len(translations) == 1, collect
+english = translations[0]
+assert english["rights"] == "public-domain", english
 assert english["source_id"] == "edition.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945", english
 assert english["text"] == (
     "BESTIR, O Lord, Thy might, we pray Thee and come; That, defended by Thee, "
@@ -174,28 +174,27 @@ for caution in (
 assert not collect.get("untranslated"), collect
 assert not collect.get("unavailable_translations"), collect
 PY
-run_tool --calendar roman-1962 --mass s-antonii-padua-confessoris-ecclesiae-doctoris \
-	--lang en --bible douay-rheims --format json >roman-english-unsourced.json
-python3 - roman-english-unsourced.json <<'PY'
+run_tool --calendar postconciliar --mass mary-holy-mother-god \
+	--lang en --bible douay-rheims --format json >english-unsourced.json
+python3 - english-unsourced.json <<'PY'
 import json, sys
 
 document = json.load(open(sys.argv[1], encoding="utf-8"))
-secret = next(
+antiphon = next(
     row["proper"] for row in document["appointed"]
-    if row["proper"]["name"] == "Postcommunion"
+    if row["proper"]["name"] == "Communion Antiphon"
 )
-assert secret["source"] == "composed", secret
-assert secret["latin"]["withheld"] is False, secret
-assert not secret.get("translations"), secret
-assert not secret.get("unavailable_translations"), secret
-assert secret["untranslated"] == [{
+assert antiphon["latin"]["withheld"] is False, antiphon
+assert not [row for row in antiphon.get("translations") or [] if row["lang"] == "en"], antiphon
+assert not antiphon.get("unavailable_translations"), antiphon
+assert [row for row in antiphon["untranslated"] if row["lang"] == "en"] == [{
     "lang": "en",
     "state": "unavailable",
     "target": {
-        "mass": "s-antonii-padua-confessoris-ecclesiae-doctoris", "form_id": "main", "proper": "Postcommunion",
+        "mass": "mary-mother-of-god", "form_id": "main", "proper": "Communion Antiphon",
         "cycle": "all", "occurrence": 1, "extent": "body",
     },
-}], secret
+}], antiphon
 PY
 
 # Latin is the tracked text, so a language nothing records falls back and says so.
@@ -208,8 +207,7 @@ esac
 # A proper ledgered without English remains a typed, text-free ledger state in
 # machine output; the reading view states only its class (2026-10-19, C2 G3),
 # and the reason's witness, locator and note stay source-side.
-run_tool --calendar roman-1962 \
-	--mass s-antonii-padua-confessoris-ecclesiae-doctoris \
+run_tool --calendar postconciliar --mass mary-holy-mother-god \
 	--lang en --format json >deliberate-untranslated.json
 python3 - deliberate-untranslated.json <<'PY'
 import json, sys
@@ -334,6 +332,17 @@ sections:
           ranges:
           - begin: {chapter: 147}
           ref: Psalm 147
+    - key: beyond
+      name: Verse Beyond the Psalm
+      propers:
+      - name: Introit
+        source: scripture
+        verses:
+        - book: Psalms
+          ranges:
+          - begin: {chapter: 25, verse: 98}
+            end: {chapter: 25, verse: 99}
+          ref: Psalm 25:98-99
     - key: common
       name: Borrowed Common
       propers:
@@ -439,8 +448,25 @@ structure="$(mktemp -d)"
 trap 'rm -rf "$sandbox" "$structure"' EXIT INT TERM
 run_tool structure --out "$structure" >/dev/null
 
+# No citation in the two Missals is refused today, so the synthetic calendar
+# holds the rule: a verse that cannot be converted gives its reason and no loci.
+# A whole psalm that the other numbering divides is all of its parts.
+run_tool structure --root calendars --calendar demo-hebrew --out demo-out >/dev/null
+python3 - demo-out/structure/propers/demo-hebrew.json.gz <<'PY'
+import gzip, json, sys
+
+masses = {mass["key"]: mass for mass in json.load(gzip.open(sys.argv[1]))["masses"]}
+citation = masses["beyond"]["propers"][0]["citations"][0]
+assert citation["unresolved"] and citation["loci"] == {}, citation
+citation = masses["split"]["propers"][0]["citations"][0]
+assert citation["unresolved"] is None, citation
+assert citation["loci"]["vulgate"] == [
+    {"chapter": chapter, "first": None, "last": None} for chapter in (146, 147)
+], citation
+PY
+
 for calendar in roman-1962 postconciliar; do
-	if [ ! -f "$structure/structure/propers/$calendar.json" ]; then
+	if [ ! -f "$structure/structure/propers/$calendar.json.gz" ]; then
 		echo "structure wrote no file for $calendar" >&2
 		exit 1
 	fi
@@ -449,10 +475,10 @@ done
 # Ad te levavi is Vulgate Psalm 24 and Hebrew Psalm 25. Both must be present
 # and correct: the browser picks by its translation's numbering, so a missing
 # or wrong system silently renders a different psalm.
-python3 - "$structure/structure/propers/roman-1962.json" <<'PY'
-import json, sys
+python3 - "$structure/structure/propers/roman-1962.json.gz" <<'PY'
+import gzip, json, sys
 
-document = json.load(open(sys.argv[1], encoding="utf-8"))
+document = json.load(gzip.open(sys.argv[1]))
 masses = {mass["key"]: mass for mass in document["masses"]}
 introit = next(
     proper for proper in masses["advent-1"]["propers"] if proper["name"] == "Introit"
@@ -473,7 +499,7 @@ for mass in document["masses"]:
 
 # A citation that cannot be converted carries the reason and NO loci: a page
 # that explains itself beats one that renders the wrong psalm confidently.
-postconciliar = json.load(open(sys.argv[1].replace("roman-1962", "postconciliar"), encoding="utf-8"))
+postconciliar = json.load(gzip.open(sys.argv[1].replace("roman-1962", "postconciliar")))
 refused = [
     citation
     for mass in postconciliar["masses"]
@@ -483,7 +509,6 @@ refused = [
     for citation in rows
     if citation["unresolved"]
 ]
-assert refused, "the known mis-numbered antiphons should refuse"
 for citation in refused:
     assert citation["loci"] == {}, citation
     assert citation["unresolved"], citation
@@ -508,36 +533,46 @@ assert [p for form in ascension["forms"] for p in form["propers"]] == ascension[
 assert all(proper["form_id"] in {"vigil", "day"} for proper in ascension["propers"])
 
 # Typed absences retain exact ownership by containment but expose only the
-# frozen public target/lang/state projection.  The cycle-B body is not held.
-ot11 = masses["ot-11"]
-acclamation = next(p for p in ot11["propers"] if p["name"] == "Gospel Acclamation")
-cycle_b = acclamation["cycles"]["B"]
-assert cycle_b["text"] is None, cycle_b
-assert cycle_b["text_status"] == {
-    "state": "unavailable", "scope": "proper-body",
-}, cycle_b
-assert cycle_b["latin"] == {
-    "target": "Gospel Acclamation",
-    "state": "unavailable",
-    "held": False,
-    "available": False,
-    "withheld": True,
-}, cycle_b
-la = next(row for row in cycle_b["languages"] if row["lang"] == "la")
-assert la["status"] == "unavailable", la
-assert la["held"] is False and la["available"] is False, la
-assert la["reason"] == "text-withheld", la
-absence = acclamation["cycles"]["B"]["untranslated"][0]
-assert set(absence) == {"target", "lang", "state"}, absence
-assert absence["target"] == {
-    "mass": "ot-11", "form_id": "main", "proper": "Gospel Acclamation",
-    "cycle": "B", "occurrence": 1, "extent": "body",
-}, absence
-assert absence["state"] == "unavailable"
-en = next(row for row in acclamation["cycles"]["B"]["languages"] if row["lang"] == "en")
-assert en["held"] is False and en["available"] is False, en
+# frozen public target/lang/state projection. Every cycle body that is not held
+# is read; since the end of 2026 there may be none.
+for mass in postconciliar["masses"]:
+    for proper in mass["propers"]:
+        for name, cycle in proper["cycles"].items():
+            if (cycle.get("text_status") or {}).get("state") != "unavailable":
+                continue
+            where = (mass["key"], proper["name"], name)
+            assert cycle["text"] is None, where
+            assert cycle["text_status"] == {"state": "unavailable", "scope": "proper-body"}, where
+            assert cycle["latin"] == {
+                "target": proper["name"], "state": "unavailable",
+                "held": False, "available": False, "withheld": True,
+            }, (where, cycle["latin"])
+            la = next(row for row in cycle["languages"] if row["lang"] == "la")
+            assert (la["status"], la["held"], la["available"], la["reason"]) == (
+                "unavailable", False, False, "text-withheld"), (where, la)
+            for absence in cycle.get("untranslated") or []:
+                assert set(absence) == {"target", "lang", "state"}, (where, absence)
+                target = absence["target"]
+                assert (target["proper"], target["cycle"], target["extent"]) == (
+                    proper["name"], name, "body"), (where, absence)
+                assert absence["state"] in {"unavailable", "rights-restricted"}, (where, absence)
+# The 2002 Missal is in copyright. Its record is named where a public text
+# credits the comparison or links to the book, and nowhere else: never in an
+# absence, whose private reason stays source-side.
+CREDITS = {"verification_source_id", "verification_locator", "source_id",
+           "latin_source_id", "rule_source_id", "source_hooks"}
+def named_in(value, field=""):
+    if isinstance(value, dict):
+        for key, child in value.items():
+            yield from named_in(child, key)
+    elif isinstance(value, list):
+        for child in value:
+            yield from named_in(child, field)
+    elif isinstance(value, str) and "vatican-typica-tertia-2002" in value:
+        yield field
+strayed = set(named_in(postconciliar)) - CREDITS
+assert not strayed, f"private rights context leaked in {sorted(strayed)}"
 encoded = json.dumps(postconciliar, ensure_ascii=False)
-assert "vatican-typica-tertia-2002" not in encoded, "private rights context leaked"
 assert '"reasons"' not in encoded, "source-side absence reasons leaked"
 
 # Protected Common evidence stays authoritative-source-side.
@@ -668,10 +703,10 @@ sections:
 YAML
 run_tool structure --root witness --calendar two --out witness-out >/dev/null
 
-python3 - witness-out/structure/propers/two.json "$cummiskey" "$transcription" "$restricted" <<'PY'
-import json, sys
+python3 - witness-out/structure/propers/two.json.gz "$cummiskey" "$transcription" "$restricted" <<'PY'
+import gzip, json, sys
 
-document = json.load(open(sys.argv[1], encoding="utf-8"))
+document = json.load(gzip.open(sys.argv[1]))
 wide, narrow, restricted = sys.argv[2], sys.argv[3], sys.argv[4]
 mass = document["masses"][0]
 assert mass["common_from"] == {
@@ -765,17 +800,16 @@ case "$missing" in
 esac
 
 # A historical hand-missal variant is not an exact translation of the 1962
-# slot. Its English witness gap remains visible without serving that wording
-# or falling back. Independently, accepted Latin22 permits the named Collect
+# slot. The reader is given this project's study English, named as such, and
+# never that wording. Independently, accepted Latin22 permits the named Collect
 # from Schott1929; the Secret/Postcommunion are still the Common's own bodies.
 vianney="$(run_tool --calendar roman-1962 \
 	--mass s-ioannis-mariae-vianney-confessoris --lang en)"
 case "$vianney" in
-*"en translation unavailable: not resolved"*) ;;
-*) echo "Vianney witness gap did not report unavailability" >&2; exit 1 ;;
+*"[Triptych study English]"*) ;;
+*) echo "Vianney's study English is not named as such" >&2; exit 1 ;;
 esac
-for forbidden in "The New Roman Missal in Latin and English" \
-	"beatum Joannem Mariam" "sanctum Ioannem Mariam" \
+for forbidden in "beatum Joannem Mariam" "sanctum Ioannem Mariam" \
 	"sanctum Joannem Mariam" "not resolved; Latin text unavailable"; do
 	case "$vianney" in
 	*"$forbidden"*) echo "Vianney witness-gap payload escaped quarantine: $forbidden" >&2; exit 1 ;;
@@ -817,15 +851,13 @@ for row in orations:
             "editorial-projection-2026-10-22."
             "phase5-latin22-s-ioannis-mariae-vianney-confessoris-collect"
         ), proper
-        assert not proper.get("translations"), proper
         assert not proper.get("unavailable_translations"), proper
-        assert proper["untranslated"] == [{
-            "lang": "en", "state": "unavailable",
-            "target": {
-                "mass": "s-ioannis-mariae-vianney-confessoris", "form_id": "main",
-                "proper": "Collect", "cycle": "all", "occurrence": 1, "extent": "body",
-            },
-        }], proper
+        assert not proper.get("untranslated"), proper
+        study = [one for one in proper["translations"] if one["lang"] == "en"]
+        assert len(study) == 1, proper
+        assert study[0]["rights"] == "project-created", study
+        assert study[0]["public_label"] == "Triptych study translation", study
+        assert "not approved for liturgical use" in study[0]["caution"], study
         body = " ".join(proper["text"].split())
         assert body in " ".join(pathlib.Path(sys.argv[2]).read_text(encoding="utf-8").split())
         assert body not in " ".join(pathlib.Path(sys.argv[3]).read_text(encoding="utf-8").split())
@@ -1046,10 +1078,10 @@ for want in "I: Exodus 32:15-24" "II: Jeremiah 13:1-11" "Matthew 13:31-35"; do
 done
 
 run_tool structure --root weekdays --calendar two-year --out weekday-out >/dev/null
-python3 - weekday-out/structure/propers/two-year.json <<'PY'
-import json, sys
+python3 - weekday-out/structure/propers/two-year.json.gz <<'PY'
+import gzip, json, sys
 
-document = json.load(open(sys.argv[1], encoding="utf-8"))
+document = json.load(gzip.open(sys.argv[1]))
 propers = {proper["name"]: proper for proper in document["masses"][0]["propers"]}
 
 # Each year's citations are kept apart, exactly as the Sunday course's are: a
