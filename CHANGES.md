@@ -2,6 +2,7 @@
 
 ## January 1, 2027
 
+- On the [Liturgy page](library/liturgy.md), choose the 1962 or postconciliar Roman rite just below Today’s Missal. <!-- change: 913d177f46b50ef2510b5add7a12e9744c1bd7a9 -->
 - The 1962 calendar explains which readings and chants to use when [Sundays after Epiphany resume after Pentecost](library/traditional-latin-mass.md#resumed-sundays-after-the-epiphany). <!-- change: 38702ecc2ffb30d5792e35d156c748a0158de825 -->
 - A study, summary and homily for the [Second Sunday after the Nativity](library/novus-ordo-liturgy.md#sunday-propers-calendar) are now available in English and Spanish. <!-- change: 08b4a03d5436e89a42f0364ec315386bd973b7a1 0ff2b00a1a47d7093053289d11e640cc09f4322a -->
 

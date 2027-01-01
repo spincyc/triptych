@@ -26,10 +26,15 @@ hoy still describe its menus. The mirror check and 106 focused tests passed.
 
 Just above the mobile breakpoint, the earlier stylesheet let wide tables
 run off the page and left the site name no space at doubled text. Smaller
-cell margins and a separate navigation row when needed fixed this locally.
+cell padding and a separate navigation row when needed fixed this locally.
 Chromium checked all 34 landing pages at twelve widths from 320 to 1440
 pixels without horizontal scrolling and the header at 761 pixels with
-doubled text. Review the paired recent changes after committing the work.
+doubled text.
+
+The local lists now include a sixth entry pointing to the rite choices
+in `913d177f46`. The mirror check passed. From the two lists, Chromium
+followed all twelve links to eight distinct destinations and opened both
+rites from each Liturgy page without JavaScript.
 
 ## Recent changes for readers, 1 January 2027
 
