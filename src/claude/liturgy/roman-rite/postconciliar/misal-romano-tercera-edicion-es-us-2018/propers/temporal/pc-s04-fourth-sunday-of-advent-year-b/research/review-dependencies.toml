@@ -1,57 +1,18 @@
-# Controlling evidence this leaf's research reads outside the leaf and outside
-# the ancestry of its registered source bindings. Written on 2026-12-16 by the
-# research stage (iteration 0) of proper-study run 2d6de448b1aa07b4; checked on
-# 2026-12-23 by the research stage (iteration 0) of run 86728406da1ee331
-# (Claude Opus 5.5): every path exists, and only the calendar note below was
-# corrected. Research (iteration 2, 2026-12-23) brought the calendar note up
-# to date after running the precedence finding aid; no path changed. The engine
-# separately seals the leaf's own research/, propers/ and instance/ records,
-# every bound source record with its ancestry and available payloads, and, for
-# the chronology, every file the computation opens and every source its answer
-# cites.
+# Evidence this leaf's research reads outside the leaf and outside the ancestry of its
+# registered source bindings. Checked on 1 January 2027 by the research stage of
+# proper-study run a299a6db7a62c312: every path exists, and the list is unchanged.
+# The engine seals the leaf's own records and every bound record separately.
 #
-# - The es-US Fourth Sunday of Advent directory is this edition-locale's
-#   canonical shared Missal owner. Nothing is imported from the English
-#   edition-locale's owner.
-# - The es-US edition registry directory holds the index, the formula
-#   dispositions and the 2026 occurrence record (row PC-S04-B) that
-#   research/context.md resolves.
-# - The two postconciliar calendar files are the calendar data behind the
-#   day's resolution. The precedence finding aid built from them could not be
-#   run until research iteration 2 (2026-12-23), when its browser data was in
-#   place; its answer (advent-4, row 2, settled) agrees with the Universal
-#   Norms, on which precedence rests as research/context.md records.
-# - Rights and terms: the Spanish liturgical rights record (no Spanish of the
-#   Misal or Leccionario reproduced; the title under celebration_titles); the
-#   Latin rights record (Latin typical text and Nova Vulgata in short phrases
-#   only); the es-US terms record (Spanish names of the Mass parts).
-# - The author-standing registry decides which authors carry a reading and
-#   records the censures of Origen, Theodoret and Amalarius; the
-#   formulary-loci file and the passage-commentary index are the finding aids
-#   behind discover and formulary.
-# - The six Scripture-chronology files are the corpus whose answer is
-#   research/chronology.toml, chronology-annotations.tex and
-#   chronology-table.tex. This stage added nothing to them.
-# - The Clementine book index and chapter files: canon and concordance data
-#   for the psalm's two numberings.
-# Added on 2026-12-31 by research (iteration 1) of run 0543817b2a6c3b8f
-# (Claude Opus 5.6):
-# - The papal-documents rights record: the ground on which the Latin of
-#   Ineffabilis Deus (Rome, 1854; binding 354) is public domain and quoted.
-# - The passage index by book, for the five books of this Mass: the sweeps of
-#   research/scope.md sections 1 and 5 compared it with every appointed verse,
-#   and 3.16 took from it the passages on Isaiah 7-8 and 45.
-# - The held-passage review: the stated reason why some units are deferred
-#   (research/source-dispositions.toml).
-# - Four earlier Torres Amat tables, of which research/context.md says that they
-#   have no row for this Mass's verses.
-# - The Catena links of the passages on Daniel (source registration, iteration 2, of the same run):
-#   the first link of Irenaeus III.21.7 stands there. So too for Matthew, Ezra and Ephesians, where
-#   the links of Ambrose III.36-46, Bede on Ezra 6:16-17 and Jerome on Ephesians 3:5-7 stand.
-# - The Catena links of the passages on Proverbs and John (source registration, iteration 3, of the
-#   same run): those of Augustine, De civitate Dei XVII.20, and of his Tractate 99 stand there.
-#   So too for Jeremiah, where the two links of Irenaeus III.21.9 stand.
-# Every bound record is sealed by the engine and is not listed here.
+# - The shared Missal owner for this Sunday (formulary, Years A, B and C) and the
+#   edition registry (row PC-S04-B).
+# - The postconciliar calendar data.
+# - Rights and terms: Spanish and Latin liturgical texts, papal documents, es-US terms.
+# - Author standing: who carries an interpretation, and who is censured.
+# - The finding aids for commentary, with the fragment-loci files where the bound
+#   passages have their Catena links, and the held-passage review.
+# - The Scripture chronology behind chronology.toml and its table.
+# - The Clementine book index and chapters, for the psalm's two numberings.
+# - Four Torres Amat tables that were checked and have no row for these verses.
 paths = [
   "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent",
   "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry",

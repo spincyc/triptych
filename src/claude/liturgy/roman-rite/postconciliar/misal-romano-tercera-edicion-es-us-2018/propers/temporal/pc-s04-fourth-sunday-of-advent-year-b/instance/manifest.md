@@ -3,14 +3,13 @@
 **Full publication slug:** `pc-s04-fourth-sunday-of-advent-year-b`
 **Provider:** Anthropic Claude
 **Language:** es-US
-**As of:** 2026-12-31 (context resolution of the `proper-study` v26 production, run `0543817b2a6c3b8f`; before it, 2026-12-23, run `86728406da1ee331`; first written on 2026-12-14 by the research stage of the superseded v22 run `2d6de448b1aa07b4`)
+**As of:** 2027-01-01 (research stage of the `proper-study` v27 run `a299a6db7a62c312`; before it, 2026-12-31, context resolution of the `proper-study` v26 production, run `0543817b2a6c3b8f`; before it, 2026-12-23, run `86728406da1ee331`; first written on 2026-12-14 by the research stage of the superseded v22 run `2d6de448b1aa07b4`)
 
 This is the identity and resolution record of the leaf. The witnesses behind
-each resolution, with their hashes and page locators, are in
+each resolution are in
 [`research/context.md`](../research/context.md); the research stage's
 collation of the Lectionary loci is in
-[`propers/verified.md`](../propers/verified.md) and
-[`research/scope.md`](../research/scope.md) section 2. The Missal
+[`propers/verified.md`](../propers/verified.md). The Missal
 formulary's evidence is in the canonical owner and is not restated here.
 
 ## Registry identity
@@ -41,7 +40,7 @@ formulary's evidence is in the canonical owner and is not restated here.
 | --- | --- |
 | Title | «IV Domingo de Adviento» (USCCB 2027 calendar, *Títulos litúrgicos*, printed p. 54; `[celebration_titles]`) |
 | Celebration and rank | Fourth Sunday of Advent; place 2 of the table of liturgical days; violet. Gloria omitted, Creed said |
-| Sunday cycle | Year B, from 29 November 2026 through 21 November 2027 |
+| Sunday cycle | Year B, from 29 November 2026; its last Sunday is 21 November 2027 |
 | Occurrence | Sunday 20 December 2026, Psalter Week IV. The Advent weekday Mass of 20 December gives way to the Sunday by the Missal's own rubric; no other celebration stands on the date. An anticipated Saturday-evening Mass on 19 December uses this formulary |
 | Form | The single Sunday form; no Vigil form and no reading branch |
 | Homily audience | «asamblea parroquial hispana de adultos en los Estados Unidos», addressed as *ustedes* |
@@ -78,5 +77,4 @@ resolution on 2026-12-14, and its archive captures were refused by the
 session's permission controls; neither was requested on 2026-12-23; on
 2026-12-31 one more direct request for the page was refused in the same way and
 no archive was tried), and with it the Mexican psalter's text and division of
-Ps 88 and the page's printed citations (`research/scope.md` sections 6, 7 and
-10).
+Ps 88 and the page's printed citations (`research/scope.md` section 9).

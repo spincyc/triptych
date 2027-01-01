@@ -22,7 +22,10 @@ scan leaves of the Torres Amat. Findings 6 to 8 held. Finding 1 now names both
 possible beginnings of v. 8b; finding 2 adds v. 1; finding 3 adds how the *Nova
 Vulgata* page numbers the psalm; finding 4 adds the end of the doxology in the
 *Nova Vulgata*; and finding 5 adds the readings at vv. 28 and 29 that it had
-not listed.
+not listed. Kept unchanged on 1 January 2027 by the research stage of the
+`proper-study` v27 run `a299a6db7a62c312` (model: Claude Opus 5.6), which read
+the *Ordo*'s no. 11 and nos. 67 and 93 again and corrected only the references to
+the other research records.
 
 This record owns what is specific to Year B: the Lectionary appointments and
 their Latin collation. The Missal formulary (antiphons, orations, Preface,
@@ -34,7 +37,7 @@ title «IV Domingo de Adviento» are those of
 [`instance/manifest.md`](../instance/manifest.md). No Spanish of the *Misal
 Romano* or of the Mexican *Leccionario* is reproduced here, and none was read:
 the USCCB Spanish readings page for the date is unread
-([`research/scope.md`](../research/scope.md) sections 6 and 7).
+([`research/context.md`](../research/context.md), *Open*).
 
 ## Witnesses collated
 
@@ -43,7 +46,7 @@ the USCCB Spanish readings page for the date is unread
 | *Ordo lectionum Missae*, editio typica altera (1981), no. 11 | `artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e`; read at context resolution (artifact p. 62); *Praenotanda* nos. 67 and 123 read by research on 14 December 2026 in a fresh hash-matched copy (artifact pp. 33 and 49); no. 67, no. 119 and note 123 read again on 23 December 2026 (artifact pp. 33 and 48); no. 11 and nos. 67, 119 with note 123, 123 and 124 (artifact p. 49) read on 31 December 2026 in another hash-matched copy. For each reading the *Ordo* prints only the *indicatio textus*, the titulus and the incipit |
 | *Nova Vulgata*, the Latin comparison text whose chapter and verse numbering the *Ordo* follows (*Praenotanda* 119: every indication of text is given after the *Nova Vulgata*, except the Psalms, which note 123 numbers after the 1969 *Liber Psalmorum*). No. 119 governs the citation, not which Latin the *Ordo* reads, and the *Ordo* prints no reading's text | The five registered vatican.va book pages for 2 Samuel, Psalms, Isaiah, Luke and Romans, fetched whole on 14, 24 and 31 December 2026; each matched its registered SHA-256 before reading |
 | *Vulgata Clementina* | The five tracked verse files of `edition.catholic-church.vulgata-clementina.ebible-latvuc` |
-| Torres Amat (Barcelona, 1883–1884), the Spanish study text | The five tracked verse files, collated on 14 December 2026 against the print on seven scan leaves and read again on the same leaves, fetched again and hash-matched, on 24 December 2026. The print differs from the transcription in four accents (Sal 88, 2 «A hijos»; Lc 1, 27 «Vírgen» twice; 1, 29 «Vírgen»; 1, 34 «conocere»), and quotations follow the print (`research/scope.md` section 2; `research/renderings.toml`). Read once more on the leaves on 31 December 2026, in agreement; the images had been encoded anew, and that copy of leaf AI158 0174 (Is 7, 14) was too soft to judge an accent (`research/context.md`, *Torres Amat verse texts available*) |
+| Torres Amat (Barcelona, 1883–1884), the Spanish study text | The five tracked verse files, collated on 14 December 2026 against the print on seven scan leaves and read again on the same leaves, fetched again and hash-matched, on 24 December 2026. The print differs from the transcription in four accents (Sal 88, 2 «A hijos»; Lc 1, 27 «Vírgen» twice; 1, 29 «Vírgen»; 1, 34 «conocere»), and quotations follow the print (`research/renderings.toml`). Read once more on the leaves on 31 December 2026, in agreement; the images had been encoded anew, and that copy of leaf AI158 0174 (Is 7, 14) was too soft to judge an accent |
 
 ## Lectionary appointments (no. 11)
 
@@ -80,8 +83,7 @@ the USCCB Spanish readings page for the date is unread
    tuo*; v. 16 *et stabilis erit domus tua … ante faciem meam*, where the
    Clementine has *fidelis … ante faciem tuam*. The *Ordo*'s titulus *ante
    faciem Domini* recasts v. 16 in the third person. Torres Amat follows the
-   Clementine and notes at v. 16 that the Septuagint reads "before me"
-   (`research/scope.md` section 2).
+   Clementine and notes at v. 16 that the Septuagint reads "before me".
 3. **Psalm: the *Nova Vulgata* differs from the Clementine at every strophe.**
    v. 3 *in caelis firmabitur veritas tua* (Clementine *in caelis;
    praeparabitur veritas tua in eis*); v. 4 *electo meo* (Clementine *electis
@@ -134,8 +136,7 @@ the USCCB Spanish readings page for the date is unread
    Vulgata* reads *vocabit nomen eius*. Both antiphons therefore carry the
    personal reading (the Just One, the Saviour; his name *shall be called*),
    and an interpretation that rests on the person in Is 45, 8 rests on the
-   antiphon's Latin, not on the *Nova Vulgata*'s (`research/scope.md` section
-   2).
+   antiphon's Latin, not on the *Nova Vulgata*'s.
 8. **Spanish proclaimed text unread.** The Mexican *Leccionario*'s wording, its
    psalm text and division, and the USCCB page's printed Spanish citations for
    the date are unverified; no record of this leaf describes proclaimed Spanish

@@ -95,3 +95,58 @@ two restricted BAC pages of Augustine on Ps 88 (augustinus.it) as `translation-c
 The last edit replaced the one phrase taken from them with the study's own rendering of
 *loquor, sed tua loquor* and took them out of the *Referencias*. The role still has to be
 changed in the research record, and the check will fail until it is.
+
+## Research, iteration 0 (`proper-study` v27)
+
+Done on 1 January 2027 in run `a299a6db7a62c312`, seeded at commit `38e5b34b0a`, by
+`claude-opus-5-6` in a fresh Claude Code harness subagent (dispatched reasoning effort
+high). The run opened from the records of run `0543817b2a6c3b8f`, which had accepted
+none of them.
+
+### Written or changed
+
+- `source-pack.toml` is new: 106 passages, with the original words, a Spanish
+  translation where the rights allow, what each says and its limits. The words were
+  copied by script from the library's held texts, and the check compares 90 of them.
+- `context.md`, `scope.md` and `interpretations.md` were written again in short form.
+  The three interpretations and their keys are kept.
+- `renderings.toml` has 92 keys in place of 108. The keys that the study's drafts use
+  are kept. The BAC keys and those that no interpretation needs are gone.
+- In `propers/verified.md` and `instance/manifest.md` only the references, the dates of
+  revision and the wording of the Sunday cycle changed. The chronology record was made
+  again, and its rows read.
+
+### Corrected
+
+- Preface II: *praevenire* is to go out to meet, and *sustinuit* is more likely
+  «awaited» than «bore».
+- Irenaeus III.21.6 reads Isaiah's depth and height of Christ's descent and ascent. The
+  sign from below and from above is Aquinas's.
+- Chrysostom's dissent on Mary's question (Genesis 49, 2) is in the pack.
+
+### Limits
+
+The Spanish *Misal* and *Leccionario* were not read, and the bishops' page of readings
+was not asked again. Catechism, councils, *Redemptoris Mater*, Aquinas on Romans, the
+Latin Missal and the *Ordo* were fetched again, each with its registered hash. Most
+other passages were read in the library's texts and not on a page image in this stage.
+Chrysostom's Greek is machine-read. Bede, *Homiliae* I.6, a lead of the handoff, was not
+read. No modern exegesis was read.
+
+### Owed to source registration
+
+- The two BAC pages of Augustine on Ps 88 are bound as `translation-control`. Nothing
+  uses them now, and `restricted-not-reproduced` exits 1 until the role changes.
+- The Catechism page with nos. 597-598 (`p122a4p2-sp-html-b8fd3cb3`), which `scope.md`
+  cites, has no binding.
+- The bindings and dispositions were made for the long records: 417 bindings stand
+  behind 106 passages.
+- The machine text of Chrysostom on Romans in Greek (the Aegean PDF) is registered as
+  tracked, and the file is not in the checkout.
+
+### Checks
+
+Exit 0: the source pack (`passages`, `bindings`), `_proper_study.py check --phase
+research --mode source`, `source-dispositions`, `bindings-valid`, `quotation-sources`,
+both chronology checks, `check-generation-metadata` and `git diff --check`. Exit 1:
+`restricted-not-reproduced`, for the cause above.
