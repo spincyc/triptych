@@ -1,0 +1,27 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = "Cuarto Domingo después de Epifanía en el Misal Romano de 1962. Estudio"
+pdfsubject = "La tempestad calmada a la luz de la adoración de los ángeles y del mandato de amar al prójimo."
+title = "Cuarto Domingo después de Epifanía"
+subtitle = "Dominica quarta post Epiphaniam"
+source-line = "Missale Romanum de 1962 · Domingo de segunda clase"
+occasion-line = "El sueño de Jesús y la obediencia del mar"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "sleeper" },
+  { component = "obedience" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

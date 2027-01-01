@@ -17,3 +17,11 @@ GPT-6 en Codex, esfuerzo alto asignado. Los demás ajustes no son visibles. Vinc
 Comprobé las sumas de los archivos de investigación. De las seis imágenes de Torres Amat, dos ya tenían registros con la misma suma. Las otras cuatro tienen ahora registros propios. Las imágenes quedan en sus servidores. El latín de Agustín sobre el Sal 117 se conserva sin las plantillas de Wikisource. Las líneas 267 y 270 de la descarga corresponden a las líneas 248 y 251 de la transcripción. Cotejé los siete extractos del sermón 63 con las columnas 424 y 425 de PL 38. En la segunda sección se lee *cedens*.
 
 El cotejo automático comparó doce de los quince pasajes con los textos conservados. Para los otros tres leí las imágenes de Vivès, II, p. 182, y Duffy, III, pp. 580–582. El uso del inglés de Guéranger se limita a exponer su argumento.
+
+## Author-study, iteration 0 — 2027-01-01
+
+GPT-6 en Codex, esfuerzo alto asignado. Los demás ajustes no son visibles. Redacté el estudio extenso con 6565 palabras de exposición según el recuento de preflight. Preparé los manifiestos y la declaración de la edición web. El estudio contiene los once textos, la explicación de cada uno, las dos interpretaciones con sus cuatro sentidos, su comparación y las referencias.
+
+Leí la hoja de cotejo y revisé las afirmaciones frente a los pasajes. El resultado final tiene 33 marcas sobre los quince pasajes y 30 notas. La objeción que propone Crisóstomo y su respuesta figuran en una traducción del griego. Traduje del latín el pasaje de Agustín sobre el alcance de la palabra de Dios. Seguí la forma *cedens* de Migne en el sermón 63, 2. La historia del recibo y la complacencia en el fracaso del ofensor son aplicaciones del estudio. La interpretación de Beda procede de Lapide y las dos observaciones de Guéranger se dan en estilo indirecto.
+
+Pasaron la comprobación de estructura, las pruebas de contenido, el cotejo de marcas, la validación de los metadatos y la conversión web. Inspeccioné en la página las once secciones de textos, las dos traducciones y las referencias. La síntesis y la homilía solo tienen declarados sus componentes. No preparé una edición impresa.
