@@ -6,7 +6,7 @@ GPT-6, Codex, high effort per packet. Other settings unexposed.
 
 Established the undated 1962 Sixth Sunday after the Epiphany and distinguished its resumed form. Reserved the study entrypoint. Supplied the focused OCR, page-image collation of eleven units, Latin antecedents, historical English counterparts, rights and review dependencies. Word counts are 300 for context, 1,768 for scope and 1,140 for interpretations.
 
-Prepared two arguments about the leaven, one on the spread of faith among opponents and one on charity reaching the whole person. Checked the 18 passage keys against the plan. The library text comparison covered 17 passages. Schuster was checked on pp. 416–417 of the rehashed 1924 volume. His comparison of the lessons is a historical witness. The further links with the chants and prayers belong to the study.
+Prepared two arguments about the leaven, one on the spread of faith among opponents and one on charity reaching the whole person. Checked the 18 passage keys against the plan. The library text comparison covered 17 passages. Schuster was checked on pp. 416–417 of the rehashed 1924 volume. He comments on the Epistle and the Gospel separately. The study connects the lessons with each other and with the chants and prayers.
 
 Generated the chronology and both TeX files. Compared all 17 rows for the seven scriptural units with the passages and corpus evidence. The dates for the letter concern its composition. Psalm occasions remain open, and the dates proposed for the Gospel scenes are distinct from the dates of writing. No shared chronology change was needed.
 
@@ -19,3 +19,11 @@ GPT-6, Codex, high effort per packet. Other settings unexposed.
 Bound 46 existing witnesses. The three Missal scans and the 440-page English volume of Schuster matched their registered hashes. Compared 17 excerpts with registered texts and Schuster’s paired remarks with the images of pp. 416–417. The three excerpts on Matthew now name Chrysostom’s constituent work within NPNF I.10. The wording and line references stand.
 
 The 47 dispositions identify 14 passages already in the shared commentary, including the Greek control for 1 Thess 1:3. The two Matthew homilies in English and Schuster’s treatment of both lessons await separate passage and date checks for that corpus. Chronology uses the registered evidence, including the retained article texts derived from the dated web deliveries. The restricted Psalms extract and the print witnesses cited through the chronology records were not independently reopened here.
+
+## Research, iteration 1 · 2027-01-01
+
+GPT-6, Codex, high effort per packet. Other settings unexposed.
+
+Checked Chrysostom’s Homily II on 1 Thess 1:8–9 against NPNF I.13, lines 29547–29561. Those who heard the report speak before the eyewitnesses can tell the story. Corrected the passage summary accordingly. Checked Schuster’s comments on the Epistle and the Gospel on the page images of *The Sacramentary* I, pp. 416–417. The plan and production record now credit the comparison to the study. Registration should update the two binding contexts.
+
+Both chronology commands found the records current. The 17 rows still cover the seven scriptural units. The revised plan has 1,148 words.

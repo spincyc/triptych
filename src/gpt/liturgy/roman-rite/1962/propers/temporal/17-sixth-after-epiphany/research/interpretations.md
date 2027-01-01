@@ -2,7 +2,7 @@
 
 In Mt 13:33 the woman hides the leaven. The Gospel ends with a speaker promising to utter hidden things. Keep the actions distinct. Bellarmine (`bell-hidden`) first considers whether the beginning in Ps 77:2 is the liberation from Egypt, since v. 5 speaks of law in Israel. Matthew expressly goes back to the world's foundation. Bellarmine concludes that Christ's mysteries could be present in figures long before their open disclosure. Chrysostom (`chrys-inquiry`) limits the exclusive use of parables to this occasion. His evidence of the need for inquiry is how much in them should puzzle or alarm. The crowds still fail to ask.
 
-The following four senses and connections across the formulary are proposals for this study. The authors' own arguments are distinguished below. Schuster expressly reads the two lessons together.
+The study proposes the following four senses and the connections across the formulary, including the comparison of the Epistle and Gospel.
 
 ## Who will be left to hear?
 
@@ -10,7 +10,9 @@ The following four senses and connections across the formulary are proposals for
 
 **Chrysostom on Matthew** (`chrys-seed`, `chrys-leaven`). Count first the losses on three soils, then the damage even in the surviving crop in the story of the weeds. He imagines the fear of having scarcely any faithful left. The smallest seed answers by growing large enough to lodge birds. The weakest disciples will see the Gospel spread. But how can twelve face so many? Three stands for a multitude. “Hid” requires intimate mixing. Leaven buried in the meal survives and communicates its quality little by little. Christ gives it power, placing believers even among enemies. Those already leavened become leaven for the rest.
 
-**Chrysostom on Paul** (`chrys-report`). Good deeds benefit neighbors as ointment gives out its fragrance. The sound going out from Thessalonica suggests a trumpet. The proof of its reach is that people who never saw these deeds tell the eyewitnesses about them first. **Schuster** (`schuster-instruments`) sees the hundredfold crop in faith spreading under persecution, then sees God choosing apparently unsuitable instruments in both parables to exclude human boasting. The hundredfold belongs to the sower. It is our inference that the people telling the missionaries their own news show how the leaven multiplies.
+**Chrysostom on Paul** (`chrys-report`). Good deeds benefit neighbors as ointment gives out its fragrance. The sound going out from Thessalonica suggests a trumpet. The proof of its reach is that people who never saw these deeds tell the eyewitnesses about them first.
+
+**Schuster** (`schuster-instruments`). In the Epistle he sees a hundredfold crop as faith spreads from Thessalonica through Macedonia and Achaia despite persecution. The hundredfold belongs to the sower. In the Gospel parables he sees God choosing apparently unsuitable instruments so that no one can claim the credit. We connect the two observations. The people telling the missionaries their own news show how the leaven multiplies.
 
 **Four senses and difficulty**
 
