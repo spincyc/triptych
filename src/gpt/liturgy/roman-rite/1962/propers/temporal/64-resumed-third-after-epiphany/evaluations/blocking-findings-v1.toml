@@ -50,39 +50,35 @@ run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 2
+standing = 1
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 1
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[findings]]
 stage = "research-review"
-id = "RES-001"
+id = "RES-003"
 severity = "blocking"
-location = "research/interpretations.md:32 and research/source-pack.toml:69–73 (aug-coals)"
-problem = "The plan calls the psalm a plea for vengeance and the limits call it an appeal. Augustine explicitly distinguishes the psalmist’s apparent petition from a wish. In NPNF I.8, Psalm LXXIX §14, he opens with “a prophecy, not a wish” (39313), introduces the widow and the martyrs before asking about love of enemies (39314–39322), and returns to the appearance of asking and the saints’ desire for their enemies’ good (39341–39347). The excerpt cuts both explanations. The distinction matters in an argument about what a person may want when praying."
-required_result = "Give the plan and pack Augustine’s distinction between the apparent prayer and the prophecy, retaining his test of delight in another’s punishment. Include the relevant words from the same registered §14 if the plan keeps the psalm’s role in the argument, or confine the claim to the test supported by the existing excerpt."
-repair_target = "research"
+location = "research/source-dispositions.toml:253–262 (aug-coals) and research/source-bindings.toml:182–187 (binding 23)"
+problem = "The disposition’s locus and the binding’s context still locate the direct evidence for aug-coals at lines 39321–39340. That span supports the test of malice but excludes the very words on which the revised reading of the psalm depends. The distinction between prophecy and wish occurs at 39313 and 39341–39342, and the saints’ desire for their enemies’ good at 39343–39345. The registered §14 itself and research/source-pack.toml:69–74 have the correct extent."
+required_result = "Give the full NPNF I.8, Psalm LXXIX §14 range 39313–39349 in the local binding context and disposition locus. Include the distinction between prophecy and wish in the account of its use and refresh the affected binding digest. Keep the existing passage identifier."
+repair_target = "registration"
 
-[[findings]]
+[[observations]]
 stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/source-pack.toml:59–63 (chrys-feed) and research/interpretations.md:30–38"
-problem = "The cut just before ψωμίζων removes the first half of Chrysostom’s paired inference in Homily 22 on Romans, normalized line 116. He says even a beastlike enemy who receives food does not remain an enemy (οὐ μένει ψωμιζόμενος ἐχθρός), then says even a very small-minded giver will stop desiring punishment. The plan reduces his expectation to what might happen and leaves the warning against promising reconciliation indistinct from his own reasoning. Augustine’s warning that the act can conceal malice makes the difference consequential."
-required_result = "Preserve the paired inference in the excerpt and English, and state Chrysostom’s confidence in what giving does to both people. Retain the practical caution about safety and reconciliation as the study’s judgment. Distinguish his expectation from Augustine’s test of the giver’s remaining motive and show where they agree on the end Paul commands."
-repair_target = "research"
+location = "research/source-bindings.toml:177"
+note = "Binding 22 still describes only the giver’s change. Its place remains correct. When refreshing the local summaries, include the recipient’s change from the same line of Homily 22 and refresh the digest for any revised binding."
