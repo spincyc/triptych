@@ -112,10 +112,16 @@ to make an exception for one offender.
 
 **What changes in the Mass.** The Epistle names a real danger in
 the boat. By the Offertory a person can cry from the depths about
-what he himself hoped to do to another. Follow `augustine-sacrifice`
-from Jonah's cry through the sinner's hope to the innocent blood
-offered for the guilty. The Secret now asks that the gift offered
-purify and guard this very frailty. The Postcommunion's detachment
+what he himself hoped to do to another. In `augustine-sacrifice` Jonah’s
+cry leads to the sinner’s hope. What does “propitiation” in verse 4
+mean? Augustine hears the sacrifice offered for the guilty, the price
+paid in innocent blood. In `bellarmine-propitiation` Bellarmine weighs
+that reading. He too affirms the Redeemer’s sacrifice. Here he finds
+it simpler to take the word as God’s readiness to pardon those who
+repent, since the psalm speaks of the price of redemption at its close.
+Both find hope for the sinner. Follow Augustine’s reading of this word
+to the altar, where the Secret asks that the gift offered purify and
+guard this very frailty. The Postcommunion's detachment
 has an unsuspected application in the pleasure of getting even. The
 positive request for heavenly nourishment makes sense for the long
 work of doing the neighbor good. These applications are the study's.

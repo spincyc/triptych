@@ -88,3 +88,22 @@ anchors. The historical collation and rights evidence rest on the
 research and registration above. No print or independent review here.
 The concise and homily authors should narrow their declared coverage
 to the texts their respective arguments use.
+
+## Research, iteration 2
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Added Bellarmine’s Latin and a translation
+at Psalm 129 (130), explanation 4, Vivès II, pp. 372b–373a. Compared the
+extract with line 6 of the registered text and read it alongside his
+explanations 3, 7 and 8, Augustine’s §3 and the Challoner psalm. The
+Offertory record and second interpretation distinguish the meaning
+each author gives “propitiation” here from their agreement on the
+Redeemer’s sacrifice.
+
+The passage check accepted sixteen entries and compared fourteen with
+held texts. The separate binding check identified the new passage alone
+for source registration. Guéranger’s earlier visual check stands. Both
+chronology commands found the records current. Reviewed the fifteen rows
+against the verses and rechecked the composition estimates in the held
+Catholic Encyclopedia articles and Maas’s account of the fig tree.
+No appointment or date changed.

@@ -115,8 +115,11 @@ use of the depths twice or of its Communion promise.
    established.
 7. **Offertory, 1745.** Pustet p. 358, DR Ps 129 (130):1–2. The
    same psalm search applies. The return to the opening cry in place
-   of Alleluia matters. Augustine's exposition of verse 4 leads to
-   sacrifice. The move from there to this offering is editorial.
+   of Alleluia matters. Beyond the chant, Augustine hears sacrifice
+   in “propitiation” (v. 4). Bellarmine weighs that reading and prefers
+   God’s readiness to pardon penitents here, since the price of
+   redemption comes at the end of the psalm. The study follows
+   Augustine in making its own connection to the Secret.
 8. **Secret, 1746.** Pustet p. 42 and standard longer cue p. 358,
    Cummiskey Secret. The object requiring cleansing and protection is
    our frailty. The gift offered in sacrifice acts upon us in the
@@ -165,6 +168,9 @@ use of the depths twice or of its Communion promise.
 - Bellarmine, O'Sullivan's abridgment at Ps 129:1–2, registered
   eCatholic2000 historical text line 4685. The two Latin explanations
   resolve the boundary between the chant and the rest of verse 2.
+- Bellarmine, *Explanatio in Psalmos*, Ps 129, explanations 3, 7 and 8,
+  registered Vivès II Latin. Read for the context of his discussion
+  of propitiation in explanation 4.
 - Guéranger, *Christmas* II, pp. 579–580 and 583, same Duffy scan as
   the Gospel extract. Winter directions, the separate reflection on
   the Epistle and Vespers were checked for context only.
