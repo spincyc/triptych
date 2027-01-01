@@ -1,0 +1,21 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:57",
+      "problem": "Al citar \u00abrespetar\u00e1n\u00bb se pierde la cursiva con que Torres Amat distingue el verbo que a\u00f1adi\u00f3 en Sal 101 (102), 16. Precisamente esa distinci\u00f3n explica la frase. En el impreso (AI158, hoja 0056, col. 73) y en sections/10-appointed-text.tex:80 el verbo est\u00e1 en cursiva, pero en la cita del comentario y en la p\u00e1gina convertida est\u00e1 en redonda. La edici\u00f3n espa\u00f1ola exige conservar la cursiva de los suplementos al citarlos.",
+      "repair_target": "study",
+      "required_result": "Conservar el texto del Gradual y poner tambi\u00e9n en cursiva el verbo citado en el comentario. \u00abLa versi\u00f3n de Torres Amat a\u00f1ade en cursiva \u201c\\textit{respetar\u00e1n}\u201d al llegar a los reyes\u00bb. En el texto sin comillas exteriores, usar \u00ab\\textit{respetar\u00e1n}\u00bb.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/7d4ea71f1770cae4/seals/study-review-0000.json",
+    "sha256": "efd858e4a9e7f7ca0f31e0a083b27b35ac9aec13fcbf302a143b5bf40eb8b53a"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed de principio a fin la p\u00e1gina convertida, incluidas las notas y los ap\u00e9ndices. Confront\u00e9 las 91 entradas de la hoja de trabajo con los 27 pasajes, las explicaciones de los once textos con el Misal de 1962 (pp. 48\u201349 y 293) y los ocho bloques espa\u00f1oles con los registros, las tablas y las siete hojas impresas de Torres Amat. Comprob\u00e9 las r\u00fabricas, el contexto b\u00edblico y los comentarios en los lugares citados. En la interpretaci\u00f3n del testimonio, \u00bfc\u00f3mo van a llegar a tantos unos pocos disc\u00edpulos expuestos a la hostilidad de sus oyentes? Cristo hace que quienes reciben su palabra puedan a su vez comunicarla en el trato con otros, incluso con sus adversarios. En las Homil\u00edas sobre Mateo XLVI, 2, Cris\u00f3stomo deduce de que la levadura se esconda que tiene que mezclarse con la harina, y a\u00f1ade que la masa ya fermentada se vuelve levadura para el resto. El estudio explica ambos pasos y muestra con Schuster, The Sacramentary I, pp. 416\u2013417, por qu\u00e9 el fruto que rebasa las fuerzas de los enviados merece la acci\u00f3n de gracias a Dios. El griego y el lat\u00edn de la homil\u00eda II, 1 sobre 1 Tes 1, 9, PG 62, col. 400, confirman qui\u00e9n se adelanta a hablar sin nombrar a los oyentes. En la interpretaci\u00f3n de la caridad, \u00bfqu\u00e9 queda por transformar en quien ya reconoce a Cristo y se admira de sus palabras? El amor tiene que alcanzar el coraz\u00f3n, el alma y la mente de cada uno hasta gobernar su respuesta en palabras y obras. El estudio conserva las tres alternativas de Agust\u00edn, Quaestiones evangeliorum I, 12, y desarrolla la primera sin imponerla como \u00fanica. En Beda, In Lucae evangelium expositio II, sobre Lc 4, 22, PL 92, col. 375 A\u2013C, comprob\u00e9 la dificultad que desarrolla el estudio, pues los mismos vecinos que reconocen al Ungido y su necesidad de sus dones lo desprecian por conocer a su familia. La comparaci\u00f3n en casa de Jas\u00f3n distingue bien las dos preguntas. Le\u00ed las notas de las etapas anteriores. No reh\u00edce la investigaci\u00f3n de la cronolog\u00eda generada ni el cotejo de todos los antecedentes de 1861 y 1862. La \u00fanica correcci\u00f3n necesaria afecta a una cita breve del Gradual."
+}

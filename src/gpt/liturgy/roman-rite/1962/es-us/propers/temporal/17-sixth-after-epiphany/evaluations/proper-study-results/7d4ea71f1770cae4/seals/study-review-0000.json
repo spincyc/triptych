@@ -1,0 +1,337 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "opening",
+        "kind": "front-matter",
+        "path": "sections/00-opening.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "appointed-texts",
+        "kind": "appointed-text",
+        "path": "sections/10-appointed-text.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "propers/verified.md",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "commentary",
+        "kind": "proper-treatment",
+        "path": "sections/20-commentary.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "commentary"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface"
+        ],
+        "key": "witnesses",
+        "kind": "interpretive-lane",
+        "path": "sections/30-witnesses.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "commentary"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "love",
+        "kind": "interpretive-lane",
+        "path": "sections/40-love.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "witnesses",
+          "love"
+        ],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "comparison",
+        "kind": "front-matter",
+        "path": "sections/50-comparison.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "historical-appendix",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "study-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/90-apparatus.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Ildefonso Schuster",
+          "Augustine of Hippo",
+          "Robert Bellarmine"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Ildefonso Schuster"
+        ],
+        "component_keys": [
+          "witnesses"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface"
+        ],
+        "key": "witnesses",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "Bede",
+          "Robert Bellarmine",
+          "John Chrysostom"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "Bede"
+        ],
+        "component_keys": [
+          "love"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "love",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/generated/scriptural-date-location.tex": "36316c966832b210de54dffca73c15afaed97e34c25203a3ec630e1a891ca1f9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/main.tex": "bc7203a7dd2f4f8ab21fd25c0a404a62228b59d411d851ed9f3ccd77219faf45",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/propers/verified.md": "7cdb8be2a7a4d3ed59fcfe19db45c52b8cb9e085a1e31d8f5844bdb18d61e3c2",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/chronology-annotations.tex": "9a86fdddef1ef4c6a7931e382d56c4a87097a1e579eeaf30390dadccdc529d20",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/chronology-table.tex": "6478e4abe236cc0f72e342353b63612309e12f8b979132392747962d3f9da216",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/chronology.toml": "7c85aa976ae3265caa1f03401cae53352cc70fbf7b1f21e141441dc4fb342295",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/interpretations.md": "055a46074d19726b065ef2e3063b0d98b58aa3e3b5340236f6bcb7c01d7f0868",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/renderings.toml": "253e0d2eecf7d0a26c6ee1c917c4dc27b5dd8c19aa99fb35e7ba6da2f219f53d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/scope.md": "43cdce3eb86fe6524f789df28738b7c078687c18144722f5fc88caade6b42afc",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/source-bindings.toml": "0a2d3d7ec04207e4cca63f036a91e5448c5c141b5a314db6057ae63f221f45da",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/source-pack.toml": "63f5afdb4c287732c3689aac135e8d4c690c26816b407af451cdd8e4ceb81de3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/00-opening.tex": "8eb0e35368aebb4b1f9272ab513157350b48c61bff90ae47a10ec9235766621b",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/10-appointed-text.tex": "5137c233cf7c03788ce291df2c1f3545f3c16df327a9b5a649ec2186152aaed9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/20-commentary.tex": "50a19e884319cad4d1ed3dd0045f932350bcc593b14f6878325075ca4f4e7fd4",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/30-witnesses.tex": "a74ae8435f654a6ca18da4567e2660579e59b7c404e26441102ebe0439a961f1",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/40-love.tex": "9e28b0a9ebaaa336429dfab7541b7ac5fa3a887da8768629e119295545083e7f",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/50-comparison.tex": "23835bb5649b7e8b27b212b9fdd5d3a7a8ada52586ca141147cec4665a1676d6",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/90-apparatus.tex": "afdb133cdca95f013796c33c045c560f5528fd18701bcc0a048044add9eb8b00"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "7d4ea71f1770cae4",
+          "645f90098d8e2fae3bd6eab12b1b3ba0feb42d10",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/7d4ea71f1770cae4/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany.md": "b9f21bc561b895bf6549835618bd8209f6717cea9a476afd52a542c0957c7c99"
+  },
+  "provider": "gpt",
+  "review": "study",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

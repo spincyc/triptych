@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex:71-74,96-100",
+      "problem": "Al abreviar se atribuye a los autores lo que a\u00f1ade la s\u00edntesis. En el comentario del Evangelio de la p. 417, Schuster habla de medios e instrumentos en apariencia inadecuados y pasa a la Iglesia. La s\u00edntesis le atribuye ya en esa explicaci\u00f3n la elecci\u00f3n de \u00abhombres que parecen tan poco a prop\u00f3sito para lo que les encomienda\u00bb. Aplicar ese principio a los narradores de Tesal\u00f3nica corresponde a la gu\u00eda. En 1 Tes 1, 3, \u00abLe extra\u00f1a que amar cueste trabajo\u00bb convierte la pregunta ret\u00f3rica de Cris\u00f3stomo en una reacci\u00f3n personal. En griego pregunta qu\u00e9 trabajo cuesta amar sin m\u00e1s (\u03c6\u03b9\u03bb\u03b5\u1fd6\u03bd \u1f01\u03c0\u03bb\u1ff6\u03c2), responde que ninguno y afirma de inmediato que amar de veras (\u03b3\u03bd\u03b7\u03c3\u03af\u03c9\u03c2 \u03c6\u03b9\u03bb\u03b5\u1fd6\u03bd) cuesta mucho. El estudio extenso conserva ambas distinciones.",
+      "repair_target": "synthesis",
+      "required_result": "Mantener en boca de Schuster el principio general y pasar en voz propia a las personas. Por ejemplo, \u00abSeg\u00fan Schuster, Dios elige medios que parecen poco aptos para obrar sus maravillas, de modo que nadie pueda atribuirse el m\u00e9rito. Pensemos en quienes se adelantaron a contar lo sucedido en Tesal\u00f3nica sin haberlo presenciado\u00bb. Para la homil\u00eda I, \u00abCris\u00f3stomo se pregunta qu\u00e9 trabajo cuesta querer a alguien sin m\u00e1s. Ninguno, responde. Amar de veras cuesta mucho\u00bb. Seguir con las dificultades que podr\u00edan apartarnos del ser amado y el peligro que corri\u00f3 Jas\u00f3n.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/04-themes.tex:21",
+      "problem": "En \u00ablo que hizo otro bien puede costarle\u00bb, al leer de corrido se puede unir \u00abbien\u00bb a \u00abhizo otro\u00bb y perder por un momento el sentido de la frase.",
+      "required_result": "Separar la acci\u00f3n narrada de la dificultad de ser justo. \u00abCuando contamos lo que hizo otra persona, puede costarnos tanto ser justos con ella al hablar como al obrar\u00bb o \u00abA veces cuesta tanto hablar con justicia del pr\u00f3jimo como obrar con justicia para con \u00e9l\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 19,
+    "path": "build/tpt-runs/7d4ea71f1770cae4/seals/synthesis-review-0000.json",
+    "sha256": "ef18a5ef7b2040690b02916527202ea6431afc632aa97b533a2cf42eb1229921"
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis permite distinguir por s\u00ed sola dos respuestas a la pregunta de hasta d\u00f3nde llega la levadura. Para Cris\u00f3stomo, las tres medidas representan a los muchos entre quienes Cristo mezcla a sus disc\u00edpulos. Lo ya fermentado se vuelve levadura para los dem\u00e1s, como se ve en quienes difunden la noticia de Tesal\u00f3nica sin haber estado all\u00ed. En la primera de las tres explicaciones de Agust\u00edn, las medidas caben en una sola persona. La caridad ha de alcanzar el coraz\u00f3n, el alma y la mente. En Beda, los vecinos de Jes\u00fas lo reconocen y todav\u00eda lo desprecian por su familia. Una cosa es que otro abra su casa por haber o\u00eddo lo de Jas\u00f3n y otra cu\u00e1nto le cost\u00f3 al propio Jas\u00f3n permanecer unido a Pablo. Las dos respuestas se entienden sin suponer un desacuerdo. En la tabla, Mt 13, 31-35 remite a la ense\u00f1anza de Jes\u00fas en par\u00e1bolas junto al mar de Galilea, el a\u00f1o 27 d. C., fecha derivada de la cronolog\u00eda de Maas. Le\u00ed la p\u00e1gina convertida antes del estudio extenso. Cotej\u00e9 las 57 entradas de la hoja, las oraciones y los cantos con el lat\u00edn registrado, las citas con Torres Amat y los argumentos con el estudio y los pasajes de los comentaristas. Consult\u00e9 tambi\u00e9n los textos griegos y latinos, incluidas ambas columnas de PG 62, 400, las versiones de Prevost y O\u2019Sullivan y la transcripci\u00f3n del cap\u00edtulo de Schuster. La cursiva de \u00abfieles\u00bb coincide con el impreso. Se distingue de qui\u00e9n hablan los ausentes sin identificar a qui\u00e9nes se lo cuentan. Figuran los once textos, sin opciones, los cuatro sentidos y ambos avisos. No repet\u00ed la colaci\u00f3n \u00edntegra de facs\u00edmiles ni recalcul\u00e9 las fechas. Hay que corregir dos atribuciones propias de la s\u00edntesis."
+}

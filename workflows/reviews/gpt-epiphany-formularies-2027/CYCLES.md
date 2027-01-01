@@ -478,3 +478,42 @@ paragraph numbers in Augustine to be distinguished from verses.
 The second review accepted both corrections.
 
 The homily passed on first reading.
+
+## Sixth Sunday after the Epiphany, U.S. Spanish
+
+1962, 17 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/evaluations/proper-study-results/7d4ea71f1770cae4/record.md) · accepted
+
+The revised dossier asked what the Greek, the Latin translation and
+Torres Amat tell us about who speaks and who listens. The researcher
+rechecked the eleven units of the Mass, eight biblical passages and
+seventeen dates. The summary and the two readings now distinguish
+Paul as the subject of a report from Paul as an imagined listener.
+The source registrar checked both page images and attached the
+Latin as a check on the translation. The Greek remains the text
+for the commentary.
+
+The research review confirmed the reading and suggested specifying
+whose listeners Chrysostom pictures in his homily on the parables.
+
+The study revision corrected the argument and checked 91 source
+marks. The review asked to restore the italics on *respetarán*
+in an inline quotation of Psalm 101 (102):16. The type shows
+which verb Torres Amat supplied.
+The second review verified the correction in the converted text.
+
+The new concise study distinguished *de nobis* from an address
+to Paul and named the people in the account of Jason. Its first
+review found two other compressions. Schuster’s point about the
+means God chooses is applied here to the messengers. Chrysostom
+asks what work love costs before explaining how much true love
+demands. A question in his argument had sounded like personal
+surprise.
+The second review accepted the corrected attributions and the
+clarification of the example after the Collect.
+
+In the revised homily a grandson tells his children how his
+grandmother came to Mass. The woman who gave her a ride
+recognizes the story as she hears him tell it. The review checked
+the homily, its note and the sources and accepted the revision on
+first reading.
