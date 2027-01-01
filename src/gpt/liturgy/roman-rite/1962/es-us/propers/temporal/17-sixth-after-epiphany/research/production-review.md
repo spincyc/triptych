@@ -27,3 +27,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revi
 Redacté el estudio, con 6948 palabras de exposición según el recuento de contenido. Incluí los once textos latinos y los ocho pasajes de Torres Amat, expliqué los textos por separado y desarrollé las dos interpretaciones de la levadura. La comparación vuelve a la hospitalidad de Jasón. Preparé los componentes, la publicación, la declaración de la edición web y los metadatos de generación.
 
 Revisé la hoja de citas y las frases corregidas frente a sus pasajes. La versión final tiene 87 marcas, 26 pasajes y 29 notas. Para el contexto inmediato de los versículos y los ecos del Santo comprobé también los lugares de la Vulgata clementina indicados en la investigación. Las versiones inglesas de los comentaristas se usaron solo en estilo indirecto. Pasaron las comprobaciones de contenido y la conversión web. Revisé la presentación de los textos y las dos interpretaciones en la conversión. No se preparó una edición impresa.
+
+## author-study · iteración 1 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revisión del servidor y demás parámetros no expuestos.
+
+Comprobé en las imágenes de las pp. 416–417 de Schuster dónde termina el comentario de la Epístola y dónde aparece la comparación de la Iglesia con el árbol. Corregí la cita y distinguí los dos lugares de la p. 417. Volví a Mt 13, 24-36 en Torres Amat y conté lo ocurrido en el campo antes de explicar la pregunta que Crisóstomo esperaba de sus oyentes. Actualicé las referencias y corregí la concordancia en la explicación de Belarmino.
+
+Aclaré las indicaciones del Misal sin alterar el latín. Separé los cuatro sentidos de cada interpretación con un subtítulo y comprobé su nivel en la página convertida. Revisé las 88 entradas de la hoja de citas, con 26 pasajes y 30 notas. Pasaron los controles de contenido, fuentes y conversión. El estudio tiene 7039 palabras de exposición. No se preparó una edición impresa.

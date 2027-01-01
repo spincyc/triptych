@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "af11d1419f135b6b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
+stage = "study-review"
 iteration = 0
-disposition = "PASS"
-standing = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,59 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "af11d1419f135b6b"
+workflow = "proper-study"
+workflow_version = 27
+standing = 4
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/30-witnesses.tex:45–48"
+problem = "La nota 17 remite solo a la p. 416 de Schuster. Allí están el ciento por uno y la difusión de la fe, pero la frase sobre la acción de gracias de Pablo y el origen sobrenatural del mensaje abre la p. 417. También se adelanta la comparación de la Iglesia con el árbol al decir «Al pasar al Evangelio». Schuster explica entonces la elección de instrumentos inadecuados y vuelve al árbol después de la Poscomunión, al final de la p. 417."
+required_result = "Citar «I, Sexto Domingo después de Epifanía, pp. 416–417» en la primera nota y distinguir los dos lugares de la segunda página. Por ejemplo, «Al comentar el Evangelio, Schuster se pregunta por qué se valió Dios de medios al parecer tan poco aptos. Los escogió para que nadie se atribuyera el mérito de la obra de Dios. Más adelante compara a la Iglesia con el árbol donde anidan las aves»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/20-commentary.tex:100–104"
+problem = "«Había hablado de un castigo tan grave» deja al lector buscando la amenaza en la mostaza y la levadura. El castigo no aparece en Mt 13, 31-35. El estudio menciona luego la cizaña y da por conocido el daño que causó, sin haber contado qué pasó en el campo. Crisóstomo viene de explicar las gavillas para el fuego en XLVI, 1, antes de tratar la mostaza y de volver a la amenaza en XLVII."
+required_result = "Situar el peligro y el castigo en su parábola antes de explicar por qué debían suscitar preguntas. Por ejemplo, «Poco antes del pasaje que se lee en la Misa, Jesús había contado que un enemigo sembró cizaña entre el trigo. A la hora de la siega, el dueño mandaría recogerla en gavillas para el fuego (Mt 13, 24-30). A juicio de Crisóstomo, la amenaza de semejante castigo bastaba para mover a los oyentes a preguntar». Mantener a continuación la distinción entre la multitud y los discípulos."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/30-witnesses.tex:78–87 y sections/40-love.tex:73–82"
+problem = "En la página convertida, los cuatro sentidos de la primera interpretación quedan dentro de «La voz de los mártires» y los de la segunda dentro de «El gozo y la espera». Ningún encabezado los separa de la última subsección, aunque recogen toda la interpretación, desde la masa hasta la conducta que se propone."
+required_result = "Abrir en cada caso una subsección del mismo nivel que la anterior antes de fourSenses. Pueden titularse «Los cuatro sentidos del testimonio de la Iglesia» y «Los cuatro sentidos de la caridad que alcanza a la persona entera». Verificar la jerarquía en la página convertida."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/10-appointed-text.tex:4, 14, 74, 88 y 108"
+problem = "«Ps. ibid., 1» aparece en cursiva dentro del canto sin que en ese bloque se haya dado el número del salmo. La única aclaración de «V.» se refiere al diálogo, aunque se usa antes en los tres cantos. «Credo.» queda en la misma cursiva y el mismo tipo de cita que el Evangelio. Falta explicar al lector qué son indicaciones del Misal y qué palabras se cantan o se leen."
+required_result = "Conservar el testimonio latino y distinguir las indicaciones con una breve explicación española. Por ejemplo, «En el Introito, “Ps. ibid., 1” remite al primer versículo del Sal 96 (97). En los cantos, “V.” señala el versículo. Las palabras “Gloria Patri” indican la doxología y “Credo” señala que después del Evangelio se profesa la fe». Conservar la clave propia del diálogo del Prefacio."
+repair_target = "study"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-005"
+severity = "advisory"
+location = "sections/20-commentary.tex:96"
+problem = "En «Una figura puede estar a la vista de todo un pueblo y ser muy pocos los que vean…» el segundo infinitivo necesita un sujeto plural y queda pendiente del singular «puede»."
+required_result = "«Todo un pueblo puede ver la figura sin que más que unos pocos entiendan lo que anuncia» o «Una figura puede estar a la vista de todo un pueblo, aunque solo unos pocos entiendan lo que anuncia»."
