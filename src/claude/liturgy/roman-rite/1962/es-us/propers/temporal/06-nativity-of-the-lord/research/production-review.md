@@ -172,3 +172,38 @@ The gate commands of `study-preflight` were run on the final text. Their exit
 codes stand in the stage result. A trial print was made to count the pages. It
 is not a print proof, and the finished pages were not reviewed as print. The later stages own the synthesis, the
 homily and the reviews.
+
+## Research, run `7a02d1df8763eba4`, iteration 0 (1 January 2027)
+
+Workflow `proper-study` v27. Model Claude Opus 5.6 (`claude-opus-5-6`), a Claude
+Code harness subagent, dispatched effort high.
+
+**Written.**
+
+- `research/source-pack.toml`, new: 122 passages, 116 of them compared by the
+  checker with the held text of the source. Where the rights or the lack of a
+  held text forbid quotation, the entry says so and gives no words.
+- `research/renderings.toml`, made again: 159 rows. The 49 rows of Torres Amat and
+  Vilariño are unchanged. The rest follow the pack, key by key.
+- `research/interpretations.md`, `research/scope.md` and `research/context.md`,
+  written again in the short form of v27. In words, before and after: 26,644 and
+  2,494; 19,375 and 2,002; 9,928 and 709. The long forms stay in the history of this
+  leaf.
+- `research/review-dependencies.toml`: ten files, where there had been 40 with the
+  commentary indexes.
+- `propers/verified.md`: two pointers to the older records. No Latin was changed.
+
+**Run.** Both commands of the chronology reported the files as current. Each row was
+read against its verses, and none was changed.
+
+**Limits for a later worker.**
+
+- The Missals, the two *Ordos* and the Spanish of 1883-84 were not opened again on
+  their pages. That reading is the work of earlier runs.
+- `research/source-bindings.toml` and `research/source-dispositions.toml` were left to
+  source registration. Their 582 bindings go far beyond the pack, and their notes
+  point to sections of the older scope record.
+- The sections and `proper-components.toml` are of the v26 study. They print renderings
+  whose words may since have changed. Author-study has to write them again.
+- Most of the Spanish from Latin and Greek is this study's own, and no second reader has
+  compared it with the originals yet.

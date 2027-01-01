@@ -1,33 +1,5 @@
-# Records outside this leaf that its research relies on and that
-# research/source-bindings.toml does not already seal. Declared on 31 December
-# 2026 by the research stage (iteration 0) of proper-study run e7adf299b4719916,
-# and revised on the same day by the research stage (iteration 0) of a second run,
-# 80b3458ad10f4b8c, which added the index of passage loci.
-#
-# - Rights and provenance behind propers/verified.md, the Spanish rights record
-#   that says which prayers of these Masses may be quoted in Vilariño's version
-#   (research/scope.md 5.3), and the es-US names of the Mass parts and books.
-# - Titles, calendar and rubric inputs for the three Masses and their appointed
-#   loci, and the expected-target rows of this formulary.
-# - Author standing (research/scope.md 6) and the records behind
-#   commentary-work-index: loci, passages, and what each collected volume holds
-#   (research/scope.md 1 and 13).
-#
-# Not declared: the research records of the English counterpart. They were read as
-# leads only. Every lead kept was read again at its source, which
-# research/source-bindings.toml binds (research/scope.md 10). They belong to another
-# language, and no file may be declared as an input across that boundary.
-#
-# - The index of passage loci, src/sources/commentary/fragment-loci/, book by book:
-#   the seven books that hold an appointed verse, and the nineteen others in which
-#   the script of research/scope.md 13.1 found a passage that reaches one. The counts
-#   there, and every row of research/source-dispositions.toml that says "admitted",
-#   rest on these files as they stood on 31 December 2026. They grow with every
-#   passage that the library registers for any guide.
-# - held-passage-review.yaml: why a passage bound here has no Scripture link
-#   (research/source-dispositions.toml).
-#
-# The chronology engine seals the corpus files it reads, so they are not listed.
+# Files under src/ that settled a date, a choice, a name, a standing or a right
+# here and are not registered sources.
 paths = [
   "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
   "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
@@ -35,40 +7,8 @@ paths = [
   "src/sources/inventories/liturgical-terms-es-us-v1.toml",
   "src/sources/inventories/missal-expected-targets-v1.toml",
   "src/sources/inventories/author-standing-v1.toml",
-  "src/sources/inventories/source-containment-v1.toml",
   "src/sources/calendars/roman-1962/propers.yaml",
   "src/sources/calendars/roman-1962/rubrics.yaml",
   "src/sources/calendars/roman-1962/titles.yaml",
-  "src/sources/calendar-ics/es-US/titles.yaml",
   "src/sources/commentary/formulary-loci.yaml",
-  "src/sources/commentary/passage-commentary-index.yaml",
-  # The books of the appointed verses.
-  "src/sources/commentary/fragment-loci/Is.yaml",
-  "src/sources/commentary/fragment-loci/Ps.yaml",
-  "src/sources/commentary/fragment-loci/Zach.yaml",
-  "src/sources/commentary/fragment-loci/Luke.yaml",
-  "src/sources/commentary/fragment-loci/John.yaml",
-  "src/sources/commentary/fragment-loci/Tit.yaml",
-  "src/sources/commentary/fragment-loci/Heb.yaml",
-  # Other books whose passages also reach an appointed verse.
-  "src/sources/commentary/fragment-loci/Gen.yaml",
-  "src/sources/commentary/fragment-loci/Matt.yaml",
-  "src/sources/commentary/fragment-loci/Acts.yaml",
-  "src/sources/commentary/fragment-loci/1John.yaml",
-  "src/sources/commentary/fragment-loci/Deut.yaml",
-  "src/sources/commentary/fragment-loci/2Pet.yaml",
-  "src/sources/commentary/fragment-loci/Col.yaml",
-  "src/sources/commentary/fragment-loci/1Pet.yaml",
-  "src/sources/commentary/fragment-loci/Mal.yaml",
-  "src/sources/commentary/fragment-loci/Rom.yaml",
-  "src/sources/commentary/fragment-loci/Apoc.yaml",
-  "src/sources/commentary/fragment-loci/Mark.yaml",
-  "src/sources/commentary/fragment-loci/2John.yaml",
-  "src/sources/commentary/fragment-loci/Eccles.yaml",
-  "src/sources/commentary/fragment-loci/Eph.yaml",
-  "src/sources/commentary/fragment-loci/Ex.yaml",
-  "src/sources/commentary/fragment-loci/1Cor.yaml",
-  "src/sources/commentary/fragment-loci/1Tim.yaml",
-  "src/sources/commentary/fragment-loci/Bar.yaml",
-  "src/sources/commentary/held-passage-review.yaml",
 ]

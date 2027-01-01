@@ -47,7 +47,7 @@ no others were seen:
   sacratíssimum celebrántes, quo)*; 1962 brackets the night's words only. The words are the same.
 
 In both editions the night Gradual is pointed *in die virtútis tuæ: in splendóribus sanctórum, ex
-útero*. Pustet, Ratisbon 1862, pp. 16-20, named in `research/context.md`, was not opened here.
+útero*. Pustet, Ratisbon 1862, pp. 16-20, was not opened.
 
 ## The thirty-five elements
 
@@ -419,7 +419,7 @@ The chants differ more. Those not named have the Clementine's words.
 | Day Communion | *fines terrae* | Ps 97, 3 *termini terrae* |
 
 The day Alleluia has no citation and is not a verse of Scripture. The Hebrew, the Greek and Torres Amat
-are compared in `research/scope.md`, section 3.
+are compared, where it matters to a reader, in `research/scope.md`, section 3.
 
 ## Rights
 
