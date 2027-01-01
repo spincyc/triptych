@@ -47,17 +47,17 @@ EXAMPLES = {
         Example(
             "tools/source-library validate",
             (
-                "source-library valid: artifact=10610 corpus=5 edition=14267 passage=9612 segment=10747 work=1093... [+15 chars]",
+                "source-library valid: artifact=19428 corpus=5 edition=16451 passage=149133 segment=14053 work=11... [+55 chars]",
             ),
         ),
         Example(
             "tools/source-library validate --help",
             (
-                "usage: source-library validate [-h]",
+                "usage: source-library validate [-h] [--full-evidence] [--fetch]",
+                "                               [--bindings PATH]",
                 "",
                 "options:",
-                "  -h, --help  show this help message and exit",
-                "... 5 more lines",
+                "... 12 more lines",
             ),
             "validation covers the whole library; --full-evidence also checks external witness bytes",
         ),
@@ -85,7 +85,7 @@ EXAMPLES = {
         Example(
             "tools/source-library fingerprint work.ambrose.de-mysteriis",
             (
-                "sha256:f028086439899293037453e690250c66666f5ea9c134aa06bb2c955411647b99",
+                "sha256:d081c029e667eb68fa5eaf2584baf5a93a0bc9306b0a8586ec5c88bc352bdf66",
             ),
         ),
         Example(
@@ -100,16 +100,17 @@ EXAMPLES = {
         Example(
             "tools/source-library uses work.ambrose.de-mysteriis",
             (
-                "articles/scripture/john-6-bread-from-heaven\tpassage.ambrose.de-mysteriis.english-npnf2-10-1896.47-49\t47-49\treception\tcat... [+116 chars]",
-                "liturgy/roman-rite/1962/propers/temporal/53-thirteenth-after-pentecost\tpassage.ambrose.de-mysteriis.english-npnf2-10-189... [+171 chars]",
-                "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-b\tpassage.ambrose.de-mysteriis.english-npnf2-10-1896.47-49\t47-49\treception\tcataloged,acquired,inspected,verified\tsrc/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunday-in-ordinary-time-year-b/research/source-bindings.toml",
+                "articles/es-us/faith/that-great-and-terrible-commerce\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467... [+145 chars]",
+                "articles/es-us/scripture/john-6-bread-from-heaven\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467\t45-... [+137 chars]",
+                "articles/es-us/scripture/john-6-bread-from-heaven\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467\t47-54\tdirect-witness\tcataloged,acquired,inspected,verified\tsrc/gpt/articles/es-us/scripture/john-6-bread-from-heaven/research/source-bindings.toml",
+                "... 43 more lines",
             ),
         ),
         Example(
             "tools/source-library uses work.ambrose.de-mysteriis --format json",
             (
                 "[",
-                "... 46 more lines",
+                "... 703 more lines",
             ),
         ),
     ),
@@ -117,17 +118,17 @@ EXAMPLES = {
         Example(
             "tools/source-library impact work.ambrose.de-mysteriis",
             (
-                "document\tarticles/scripture/john-6-bread-from-heaven\treception\tpassage.ambrose.de-mysteriis.english-npnf2-10-1896.47-49\t... [+125 chars]",
-                "document\tliturgy/roman-rite/1962/propers/temporal/53-thirteenth-after-pentecost\tcontext\tpassage.ambrose.de-mysteriis.eng... [+180 chars]",
-                "document\tliturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s44-eighteenth-sunda... [+311 chars]",
-                "... 3 more lines",
+                "document\tarticles/es-us/faith/that-great-and-terrible-commerce\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-librar... [+154 chars]",
+                "document\tarticles/es-us/scripture/john-6-bread-from-heaven\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-library.se... [+146 chars]",
+                "document\tarticles/es-us/scripture/john-6-bread-from-heaven\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-library.se... [+152 chars]",
+                "... 204 more lines",
             ),
         ),
         Example(
             "tools/source-library impact work.ambrose.de-mysteriis --format json",
             (
                 "[",
-                "... 67 more lines",
+                "... 1715 more lines",
             ),
         ),
     ),
