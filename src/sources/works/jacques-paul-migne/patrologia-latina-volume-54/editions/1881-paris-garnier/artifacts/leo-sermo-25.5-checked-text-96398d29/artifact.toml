@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-25.5-checked-text-96398d29"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed at Paris in 1881, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-leaf-n111-f2689bf2 (SHA-256 f2689bf246b38e612a7da0e4989012d727962b78817a3333898d00e4111a1b68), PL 54 columns 211-212. The volume's optical text was used to find the place."
+retrieved = "2026-12-31"
+sha256 = "96398d296af7c5f87c51ed7348a6eff6f7819162248dfca266be8cac236b41e6"
+byte_size = 1720
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-54/editions/1881-paris-garnier/artifacts/leo-sermo-25.5-checked-text-96398d29/leo-sermo-25.5.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-leaf-n111-f2689bf2"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. Printer’s spaces before punctuation are closed and missing spaces between words supplied. Note marks, column letters, bold page figures and the parenthesized Scripture references of the editors are omitted."
+indexable = true
+encoding = "utf-8"

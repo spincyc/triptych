@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.irenaeus.adversus-haereses.migne-pg-7-paris.3-21-1-and-3-21-7-checked-text-93415d0b"
+edition_id = "edition.irenaeus.adversus-haereses.migne-pg-7-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces two sections of the ancient Latin version of Irenaeus as printed in Migne's Patrologia Graeca 7, a nineteenth-century Paris printing in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0503-aecab6f1 (SHA-256 aecab6f1f8667aa2ae2cf4b3d19c0e8d247b133b60c29d64a9cb9931521abb0f), artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0504-c96c27ab (SHA-256 c96c27ab13094f36a07966df6205649f614c0dfab974367292a5c9bd4e3309f3), artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0507-6c4d1e87 (SHA-256 6c4d1e87a8f3fa0139f0486bd8e02eef844cfe8439dd34bd65a4972d300d6075), columns 946, 947 and 953. The optical text of the volume renders the Latin as unusable characters, so no comparison with it was possible; the Spanish of Sabbatismus was read beside it sentence by sentence."
+retrieved = "2026-12-31"
+sha256 = "93415d0b8202027cf985bc89e26930ba09b61f504b05d9012ba4849eec606891"
+byte_size = 1808
+path = "src/sources/works/irenaeus/adversus-haereses/editions/migne-pg-7-paris/artifacts/3-21-1-and-3-21-7-checked-text-93415d0b/3-21-1-and-3-21-7.txt"
+derived_from = "artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0503-aecab6f1"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. EXTRACTS: sections 1 and 7. The Latin alone is transcribed, and not the Greek of Eusebius beside the first half of section 1. The section numbers and note numbers are omitted, and the spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

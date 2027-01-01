@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.chapter-17-13-59b9869e"
+edition_id = "edition.augustine.de-civitate-dei.hoffmann-csel40-1899-1900"
+artifact_type = "verified-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "This print-collated adaptation of the University of Leipzig and Jouve encoding retains its CC BY-SA 4.0 license. The parent artifact retains project credits. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "International"
+source_url = "https://archive.org/details/corpusscriptoru07wiengoog/page/n260/mode/1up"
+provenance = "Emanuel Hoffmann, CSEL 40.2 (1900), pp. 244-245. The text follows the Leipzig and Jouve electronic edition, checked on 2026-12-31 against page images of the Harvard print, Internet Archive item corpusscriptoru07wiengoog, leaf n260 (SHA-256 38b85028e024d80aa8af9548597d17f709b48be12f3d7b070649c009eb142263), leaf n261 (SHA-256 b10eb0e6b1b8a6361343408565d5c5af1f0f1524ed9e9b05a53a5deab13f2571). It corrects two faults of the encoding from the print, a stop and the reading uidens Deum."
+retrieved = "2026-12-31"
+sha256 = "59b9869eb6d0631b1c0ada2b95f0873eaf5e43b89b9e32d0196170d2693c874e"
+byte_size = 1627
+path = "src/sources/works/augustine/de-civitate-dei/editions/hoffmann-csel40-1899-1900/artifacts/chapter-17-13-59b9869e/chapter-17-13.txt"
+derived_from = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+transformation = "Take the paragraphs of the chapter from the parent encoding, one to each LF-terminated UTF-8 line, without its heading. Join wrapped lines and divided words, omit the critical apparatus, page and line marks, and correct the encoding from the printed page."
+indexable = true
+encoding = "utf-8"

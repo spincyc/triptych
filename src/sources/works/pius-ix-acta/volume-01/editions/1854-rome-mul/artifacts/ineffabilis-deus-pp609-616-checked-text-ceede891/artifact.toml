@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.pius-ix-acta.volume-01.1854-rome-mul.ineffabilis-deus-pp609-616-checked-text-ceede891"
+edition_id = "edition.pius-ix-acta.volume-01.1854-rome-mul"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed at Rome in 1854, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.pius-ix-acta.volume-01.1854-rome-mul.ia-leaf-n615-db7d780b (SHA-256 db7d780bc4e8ac655dfcbc5d94fe1461aa314730abaed8d527c36666e148c393), artifact.pius-ix-acta.volume-01.1854-rome-mul.ia-leaf-n622-53747d0c (SHA-256 53747d0cf1534f1653f7fc2784168812277c5cf3b5e3c6aaab14e1403f84f48d), printed pp. 609 and 616. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "ceede89190ba549ce9529885d1b7c1528ead50c206ddc1029c26e6a59a737750"
+byte_size = 2040
+path = "src/sources/works/pius-ix-acta/volume-01/editions/1854-rome-mul/artifacts/ineffabilis-deus-pp609-616-checked-text-ceede891/ineffabilis-deus-pp609-616.txt"
+derived_from = "artifact.pius-ix-acta.volume-01.1854-rome-mul.ia-leaf-n615-db7d780b"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sentence to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. EXTRACTS: the sentence on the angel’s greeting (line 1), the definition (line 2) and the sentence after it (line 3)."
+indexable = true
+encoding = "utf-8"

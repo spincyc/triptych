@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-1.26-38-checked-text-f42a26fb"
+edition_id = "edition.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Bonaventure's Latin as printed in the Quaracchi edition of 1895, which is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n43-4ce304e0 (SHA-256 4ce304e0f807c3d7a00b2cbbf2bbee9a6b490833df2cdce5bfe591243716f5d2), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n46-df324e69 (SHA-256 df324e697cd5a34863d7265b5f77763f159061ce0e95c06e2d3940af46db2fdc), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n47-3c5abfe4 (SHA-256 3c5abfe47b3eec704e2b9fffb36cfc44f4501d8e51103c56f6667fee87327c83), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n48-f50f49c7 (SHA-256 f50f49c7540d96ad4b8d7bc950d2bf1fb61e84acd70e7738e49cdf94b1a41960), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n49-efb1b3ca (SHA-256 efb1b3ca2cb7461e191a42cdf2d38dbfcded107bfbdcc1b7e1efbd8e6bc5ff59), artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n50-57295c18 (SHA-256 57295c1839e5578fb405c31d9dcf24000768b05d2fa0ee942609491d7239a3ea), printed pp. 20 and 23-27. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "f42a26fb5b0499d439660174890eb062e372da2a1efd8c1598314dd5b9623fd7"
+byte_size = 11182
+path = "src/sources/works/bonaventure/commentarius-in-evangelium-lucae/editions/1895-quaracchi/artifacts/luke-1.26-38-checked-text-f42a26fb/luke-1.26-38.txt"
+derived_from = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n43-4ce304e0"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. EXTRACTS: the paragraphs that the passage records name; n. 56 and nn. 41-53 and 64-66 are not transcribed. The printed paragraph numbers, verse references, marginal headings, note numbers and notes are omitted."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-1.34-38-checked-text-54280e5a"
+edition_id = "edition.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Bede's Latin as printed in Migne's Patrologia Latina 92 (Paris, 1862), in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-leaf-n162-cdbb90d1 (SHA-256 cdbb90d187cbcb64d949026ed0456d50b4a85c0c41aff0ca697792a03c6ffc35), artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-leaf-n163-3517cfd8 (SHA-256 3517cfd8a0d1271dd84daed1441040e23c83a728760077c266333ef1783c7ace), columns 318-320. Afterwards it was set beside the optical text of the volume, which is too corrupt here for a comparison of every word; no word that can be made out there differs."
+retrieved = "2026-12-31"
+sha256 = "54280e5a0e154e003b943e054a4e465438c8e235194838e7c21729c682be95d4"
+byte_size = 3469
+path = "src/sources/works/bede/in-lucae-evangelium-expositio/editions/1862-latin-migne-pl92/artifacts/i-lk-1.34-38-checked-text-54280e5a/i-lk-1.34-38.txt"
+derived_from = "artifact.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ia-leaf-n162-cdbb90d1"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. EXTRACTS: the comment on Luke 1:36-37 is not transcribed. The Scripture references in parentheses belong to the print and are kept, with their numerals in capitals. The spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

@@ -41,7 +41,11 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   one reply of Summa Theologiae III q. 70 a. 4, six acts from the Enchiridion of 1911, a decretal of Innocent III
   and Guéranger on 1 January. The same day it adds the note of Jerome’s Commentarioli on Psalm 97, which expounds no verse.
   A 2026-12-31 review for a Spanish study of the Mass during the Day of the Nativity adds two sections of Leo the Great
-  in Spanish, Sermon 22.5, which expounds no verse, and Sermon 25.1, which cites three in passing.'
+  in Spanish, Sermon 22.5, which expounds no verse, and Sermon 25.1, which cites three in passing.
+  A 2026-12-31 review for a Spanish study of the Fourth Sunday of Advent adds Sicard on the title of that Sunday,
+  three passages of Guéranger and four of Schuster, which await a correction of their work records,
+  the definition of the Immaculate Conception in Ineffabilis Deus, which expounds no verse,
+  and a passage of Alphonsus on Isaiah 45:8, which awaits a translator''s name in its edition record.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -48062,3 +48066,74 @@ reviews:
     because it also holds the mystagogical lectures, whose author is disputed, and the author register knows Cyril alone,
     so the Catena refuses the edge. A record that parts the eighteen lectures from the five would admit the edge only for
     the author that such a record names for the five.
+- passage_id: passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.4-dominica-vacans
+  passage_sha256: c3326da29e24d364d997e3e1044f5732ceccccd79bd80b2d67d0a5bb73f15dff
+  disposition: incidental-citation
+  basis: Mitrale V.4, PL 213, on the title of the Fourth Sunday of Advent. Sicard gives reasons why the Sunday is called
+    vacant. For the last of them he quotes John 1:27 from its Gospel and does not explain it. The Introit is cited only
+    by its first word.
+- passage_id: passage.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.fourth-sunday-of-advent-introit-introduction
+  passage_sha256: 8697a38955755cc2b9ebb5be1b9c77ee2b9b160ad641b1890d383970b037b22f
+  disposition: needs-admission
+  basis: The Liturgical Year, Advent, p. 246, before the Introit of the Fourth Sunday of Advent. Guéranger explains the
+    dew and rain of Isaiah 45:8 as what gives new life to our hearts and makes them fruitful. The extent would be Isaiah
+    45:8. The volume is his own. But the one work record names Prosper Guéranger and continuators as responsible, because
+    it also holds the volumes written after his death, and the author register knows Guéranger alone, so the Catena refuses
+    the edge. A record that parts his volumes from the continuation would admit it.
+- passage_id: passage.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.fourth-sunday-of-advent-offertory-introduction
+  passage_sha256: e7ad691e7122462baa172e72921a5431faae04fee8ada09a92a383ebbd7b1b82
+  disposition: needs-admission
+  basis: 'The Liturgical Year, Advent, p. 250, before the Offertory of the Fourth Sunday of Advent. Guéranger turns the
+    greeting of Luke 1:28 into a prayer: the Lord is with her, and soon he will be with us, whose name is Emmanuel. The
+    extents would be Luke 1:28 and Isaiah 7:14. The volume is his own. But the one work record names Prosper Guéranger and
+    continuators as responsible, because it also holds the volumes written after his death, and the author register knows
+    Guéranger alone, so the Catena refuses the edge. A record that parts his volumes from the continuation would admit it.'
+- passage_id: passage.prosper-gueranger.the-liturgical-year.english-duffy-1870-volume-1.fourth-sunday-of-advent-communion-introduction
+  passage_sha256: 4ac1bab48c7fe217286591968aba35350f75831dcf6ffc1d7c25eb6eb44c24c0
+  disposition: needs-admission
+  basis: The Liturgical Year, Advent, pp. 250-251, before the Communion of the Fourth Sunday of Advent. Guéranger says that
+    the words of Isaiah on the Virgin Mother apply also to the Church, whom the same God has just visited. The extent would
+    be Isaiah 7:14. The volume is his own. But the one work record names Prosper Guéranger and continuators as responsible,
+    because it also holds the volumes written after his death, and the author register knows Guéranger alone, so the Catena
+    refuses the edge. A record that parts his volumes from the continuation would admit it.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ember-wednesday-introit-pp331
+  passage_sha256: 2c46a9ac293e675a615a35c4339e5838714e93144b09b9e3cf2e36f7e4dc4a0e
+  disposition: needs-admission
+  basis: The checked paragraphs from volume I, p. 331, comment on Isaiah 45:8 as the Introit of the Ember Wednesday of Advent
+    and on Psalm 18 as its psalm. The work record lists English beside Italian among its original languages, while this
+    English edition names a translator, so an edge is refused. Correct the language statement of the work record before
+    adding the edge.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ember-wednesday-gospel-pp332
+  passage_sha256: 355e4591ffbbd14acd0c578a300b14997b6bfad71c153bdf3bf13c57917f2b54
+  disposition: needs-admission
+  basis: The checked paragraph from volume I, p. 332, comments on Luke 1:26-38 as the Gospel of the Ember Wednesday of Advent,
+    and on the words of 1:38. The work record lists English beside Italian among its original languages, while this English
+    edition names a translator, so an edge is refused. Correct the language statement of the work record before adding the
+    edge.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ember-wednesday-communion-pp332-333
+  passage_sha256: 2a5760062239cedc1c8566ce50046bd2435f5cec99c40d7f2b38417cb98bf600
+  disposition: needs-admission
+  basis: The checked paragraph from volume I, pp. 332-333, comments on Isaiah 7:14 as the Communion of the Ember Wednesday
+    of Advent and finds the two natures of Christ in it. The work record lists English beside Italian among its original
+    languages, while this English edition names a translator, so an edge is refused. Correct the language statement of the
+    work record before adding the edge.
+- passage_id: passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.fourth-advent-introit-pp352-353
+  passage_sha256: 18544eaf5b9a4e4730f9d96eb6e0057324831dc5f3af1e33ab390cfcbaacdcb6
+  disposition: needs-admission
+  basis: The checked paragraphs from volume I, pp. 352-353, say where the chants of the Fourth Sunday of Advent come from
+    and comment on Isaiah 45:8 as its Introit. The work record lists English beside Italian among its original languages,
+    while this English edition names a translator, so an edge is refused. Correct the language statement of the work record
+    before adding the edge.
+- passage_id: passage.pius-ix.ineffabilis-deus.1854-rome-acta-pars-i-volume-01-latin.p616-definitio
+  passage_sha256: 6aaefa3c439b82dff1eebea725b6feae473d959dac317df4e648009a18d27a12
+  disposition: no-scripture-commentary
+  basis: 'Ineffabilis Deus, Pii IX Acta I (Rome, 1854), p. 616: the sentence that defines the Immaculate Conception and
+    the one that follows it. It cites and expounds no verse of Scripture.'
+- passage_id: passage.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.discourse-iii-rorate
+  passage_sha256: cbf771f5d11cfa2d04b1727127326f937edb6c75e3e6b32bf26c624c6a8c56a6
+  disposition: needs-admission
+  basis: Discourse III for the Novena of Christmas, pp. 54-55. Alphonsus explains Isaiah 45:8 as the unceasing cry of the
+    prophets and patriarchs, who asked for the Just One to appease God because all are sinners and did not see him born.
+    The extents would be Isaiah 45:8, Isaiah 16:1 and Psalm 84:8. The 1886 edition is an English translation that names
+    Eugene Grimm as editor and no translator, so the Catena refuses the edge. Once a translator is recorded, the edge can
+    be made.

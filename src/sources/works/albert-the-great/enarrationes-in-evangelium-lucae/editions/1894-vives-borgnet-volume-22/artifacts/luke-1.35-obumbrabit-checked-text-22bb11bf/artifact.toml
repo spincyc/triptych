@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-1.35-obumbrabit-checked-text-22bb11bf"
+edition_id = "edition.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces parts of Albert's Latin as printed at Paris in 1894, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n105-ca16ee22 (SHA-256 ca16ee22ab6c514b5a2409a8d30362845fac4f9449fd6c7bcebb71352d2f3d6a), artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n108-1d7bd26f (SHA-256 1d7bd26f2a14158cc996023088f93ec3f6f3e759dc256f577edacf3831603a78), artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n109-fc6d3864 (SHA-256 fc6d38644de3a50225ff4fd032377530ba75dce69b4c35c435eec662c84dbf84), printed pp. 98, 101 and 102. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "22bb11bf318515353571125194f93084ccf38492644e766ea67b569cdd614eb9"
+byte_size = 1443
+path = "src/sources/works/albert-the-great/enarrationes-in-evangelium-lucae/editions/1894-vives-borgnet-volume-22/artifacts/luke-1.35-obumbrabit-checked-text-22bb11bf/luke-1.35-obumbrabit.txt"
+derived_from = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n105-ca16ee22"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. EXTRACTS: only the parts that the passage records name. Note marks and notes are omitted. The spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

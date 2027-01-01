@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.discourse-iii-rorate-checked-text-aef901c0"
+edition_id = "edition.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of one discourse in the Grimm translation of Alphonsus, in a printing that is dated 1886 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-leaf-n57-2cc467cd (SHA-256 2cc467cdd7c0b8ddcd5856ce754d3dac477feff7804f9ebb5a305040a99e32a4), artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-leaf-n58-dd392665 (SHA-256 dd39266549b509c6d451435876cd3515d1b8b27acf6d2716203401911dbfddc1), printed pp. 54 and 55. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "aef901c0a7042ea9f19f3713a315b8a8bea65b8eb6cb96199cd321ae51d8b780"
+byte_size = 1328
+path = "src/sources/works/alphonsus-liguori/the-incarnation-birth-and-infancy-of-jesus-christ/editions/1886-grimm-benziger-volume-4/artifacts/discourse-iii-rorate-checked-text-aef901c0/discourse-iii-rorate.txt"
+derived_from = "artifact.alphonsus-liguori.the-incarnation-birth-and-infancy-of-jesus-christ.grimm-1886.ia-leaf-n57-2cc467cd"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The note numbers and the Latin of the notes are omitted, and the spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

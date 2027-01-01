@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.pimpollo-pp76-77-checked-text-583debb7"
+edition_id = "edition.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Luis de León's sixteenth-century Spanish is in the public domain, and Federico de Onís's printed volume 1 (Madrid, colophon 31 August 1914) was published before 1931 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). Onís’s notes are not reproduced. A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-leaf-n111-db31a828 (SHA-256 db31a8282dbfa09ff87f856db478bc1e931bf5a055d753f1d089d619731840be), artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-leaf-n112-22ff93bb (SHA-256 22ff93bbdf28945f9e1ae3f148c37089bbfde0abc1f00812ff9e6160e821e1f2), printed pp. 76 and 77 of volume 1. Afterwards it was compared word by word with the volume's tracked optical text; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "583debb7aa784741b177723df014f41f114aed80538aa28eb1539899c654613f"
+byte_size = 1788
+path = "src/sources/works/luis-de-leon/de-los-nombres-de-cristo/editions/1914-onis-clasicos-castellanos/artifacts/pimpollo-pp76-77-checked-text-583debb7/pimpollo-pp76-77.txt"
+derived_from = "artifact.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.ia-leaf-n111-db31a828"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. Note marks, line numbers and notes are omitted. The sixteenth-century spelling of the edition and its accents are kept."
+indexable = true
+encoding = "utf-8"

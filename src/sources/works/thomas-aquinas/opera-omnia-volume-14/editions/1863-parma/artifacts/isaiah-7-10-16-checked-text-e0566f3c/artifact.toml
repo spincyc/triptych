@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.isaiah-7-10-16-checked-text-e0566f3c"
+edition_id = "edition.thomas-aquinas.opera-omnia-volume-14.1863-parma"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The volume was printed in 1863 and is in the United States public domain by date of publication. The file was transcribed from the page images and contains no scan or text-layer matter."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n479-f86c4b5a (SHA-256 f86c4b5a33104dc00f52d45cca3a45d16e8536c7894a0e06f075d69eb32aec7a), artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n480-39988d6f (SHA-256 39988d6f62e8a5862ec434512bcaf302913ca6889561a86237a6733b5ca14501), artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n481-954a3ddd (SHA-256 954a3dddef0e521646f280cc18122d02d509b47ffc90683f5306490bdc362c90), printed pp. 460-462. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "e0566f3c232e25f000e110888aac01561a5d4e3e6deb4cde1deb4c922cf85ceb"
+byte_size = 8815
+path = "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/isaiah-7-10-16-checked-text-e0566f3c/isaiah-7-10-16.txt"
+derived_from = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n479-f86c4b5a"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one printed paragraph to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. Inline references are kept as printed; note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"

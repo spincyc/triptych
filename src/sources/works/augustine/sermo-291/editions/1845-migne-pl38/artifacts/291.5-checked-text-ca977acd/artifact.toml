@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.sermo-291.1845-migne-pl38.291.5-checked-text-ca977acd"
+edition_id = "edition.augustine.sermo-291.1845-migne-pl38"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one section of Augustine's Latin as printed in Migne's Patrologia Latina 38 (Paris, 1845), in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.augustine.sermo-291.1845-migne-pl38.ia-leaf-n665-3f3271a4 (SHA-256 3f3271a4938d3c5175fd18894445056a414103c87889c3467ed907bb7aac3627), artifact.augustine.sermo-291.1845-migne-pl38.ia-leaf-n666-59d50a26 (SHA-256 59d50a26821048d29fb12e5319feb43f068871f7853e0e8b664cbe1c530efe87), PL 38 columns 1318 and 1319. Afterwards it was compared word by word with the volume's tracked optical text; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "ca977acd4a09cffac382c17785746ae6cb9601aa3f8d6538fcb7a44cd479786f"
+byte_size = 2586
+path = "src/sources/works/augustine/sermo-291/editions/1845-migne-pl38/artifacts/291.5-checked-text-ca977acd/291.5.txt"
+derived_from = "artifact.augustine.sermo-291.1845-migne-pl38.ia-leaf-n665-3f3271a4"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The editors’ italic summary at the head of the section, note marks and the parenthesized Scripture references are omitted. The spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.8-missus-est-checked-text-8caf8336"
+edition_id = "edition.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed at Lyon in 1612, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n41-843ee4f8 (SHA-256 843ee4f853f0d213e96848292f16ab88ac2432aeef38a1a71b8241449fecec09), artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n42-d7b8fbfb (SHA-256 d7b8fbfb8e7785f7c006f9032ccf1ddcf1a34b5200a200b6278233b3b5559a63), folios 268 verso and 269 recto. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "8caf8336f6398012872b0d99344d08a2e192598e70ae3b65e55e0b57388726ed"
+byte_size = 2377
+path = "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.8-missus-est-checked-text-8caf8336/vi.8-missus-est.txt"
+derived_from = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n41-843ee4f8"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sentence or printed section to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The marks of abbreviation are kept as printed and not resolved. Marginal notes and article numbers are omitted."
+indexable = true
+encoding = "utf-8"

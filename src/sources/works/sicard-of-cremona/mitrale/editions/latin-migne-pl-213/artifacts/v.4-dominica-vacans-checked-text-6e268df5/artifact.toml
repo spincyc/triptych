@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.4-dominica-vacans-checked-text-6e268df5"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed in Migne's Patrologia before 1931, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n112-23b08a82 (SHA-256 23b08a8270375d1d8a9cd69b2f58355c2314e6d25b3978a1b8e6540df7a4594b), column 214. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "6e268df52179260583e3889d10fef94c3c7d73941fcc5d162950384ceec78207"
+byte_size = 626
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.4-dominica-vacans-checked-text-6e268df5/v.4-dominica-vacans.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n112-23b08a82"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one paragraph to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The note numbers of the edition are omitted."
+indexable = true
+encoding = "utf-8"
