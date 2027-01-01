@@ -25,3 +25,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del s
 Escribí el estudio extenso (7128 palabras de exposición), los textos de la Misa, las referencias y los registros de publicación. Declaré también los componentes de la síntesis y la homilía para sus autores. El texto latino y los pasajes de Torres Amat y Vilariño proceden del cotejo de esta Misa. Distinguí las versiones de la paz de Col 3,15 y los tiempos verbales del Gradual. Los ejemplos del viajero y del niño que oye noticias de un muchacho son aplicaciones del estudio.
 
 Leí las 38 entradas de la hoja de cotejo frente a los 18 pasajes, incluidas las cinco traducciones propias. Para el comienzo del sermón 73 y los apartados 11–12 del Salmo 117 consulté los dos originales de Augustinus.it que coinciden con las sumas registradas. Usé ambos en estilo indirecto, al igual que los dos fragmentos sobre Mateo de la homilía XLVI de Crisóstomo. La comprobación de estructura, las 33 notas, las 15 citas en bloque, las ocho referencias y la conversión web corresponden a esta edición del estudio. Corregí las dos alusiones numéricas a las interpretaciones y repetí todos los controles de contenido sin errores. No se preparó una edición impresa.
+
+## research · iteración 1
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del servidor y demás parámetros no expuestos.
+
+Volví a leer Mt 13 y la homilía XLVI, 1, de Crisóstomo en el griego de Field (líneas 210–211) y la versión de Prevost (27081–27201). Para STU-001 restituí en `chrys-sleep` la comparación entre las dos parábolas y distinguí la causa del engaño de la razón para velar. En `chrys-spare` precisé las razones para esperar y las dos maneras de entender qué trigo se perdería. Revisé las interpretaciones (1558 palabras) y el alcance (2117). Los dos pasajes siguen reservados a la exposición indirecta por las erratas de la transcripción griega.
+
+La cronología siguió al día al regenerarla. Revisé sus diecisiete filas frente a las lecturas, los cantos y las distinciones del registro cronológico. Se conserva el cotejo de los propios de la primera investigación. Queda trasladar las precisiones al estudio y ampliar la localización de Prevost en el registro de fuentes.
