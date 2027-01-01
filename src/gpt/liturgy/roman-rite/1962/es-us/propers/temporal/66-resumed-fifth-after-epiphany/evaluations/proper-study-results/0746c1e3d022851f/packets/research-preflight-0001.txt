@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 0746c1e3d022851f
+COMMIT: 176983656a864e8fbe5ea2f717fbf5d17a871923
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t66es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/scope.md:40,50","problem":"El resultado negativo de la b\u00fasqueda por formulario deja sin explicar qu\u00e9 se hizo con una pista del expediente previo. En la continuaci\u00f3n de Lucien Fromage, The Liturgical Year, XI, ap\u00e9ndice, pp. 524\u2013528, Dubl\u00edn, 1883, figuran los cinco cantos, las dos lecturas y las tres oraciones. Faltan el Prefacio de la Trinidad y una exposici\u00f3n del conjunto. Ninguna de las dos interpretaciones depende de este testimonio.","required_result":"Indicar si se descart\u00f3 esta pista o si se consult\u00f3 el ap\u00e9ndice y se prescindi\u00f3 de \u00e9l. Si se consult\u00f3, identificar la edici\u00f3n y el lugar entre las lecturas sin uso.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

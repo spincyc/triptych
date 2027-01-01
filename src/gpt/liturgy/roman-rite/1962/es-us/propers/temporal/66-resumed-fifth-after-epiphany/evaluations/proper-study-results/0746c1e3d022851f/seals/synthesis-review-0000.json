@@ -1,0 +1,306 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-inventory",
+        "kind": "front-matter",
+        "path": "sections/concise/01-inventory.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-overview",
+        "kind": "front-matter",
+        "path": "sections/concise/02-overview.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-chronology",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location-page.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml",
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-themes",
+        "kind": "front-matter",
+        "path": "sections/concise/04-themes.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-commentary",
+        "kind": "integrated-commentary",
+        "path": "sections/concise/10-commentary.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "concise-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/concise/90-apparatus.tex",
+        "references": [
+          "research/scope.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Jerome",
+          "Bede",
+          "Thomas Aquinas"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "patience-and-conversion"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion"
+        ],
+        "key": "patience-and-conversion",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/scope.md",
+          "research/interpretations.md"
+        ]
+      },
+      {
+        "authors": [
+          "Jerome",
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Robert Bellarmine",
+          "Bede",
+          "Thomas Aquinas"
+        ],
+        "carrying_authors": [
+          "Jerome",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "promise-prayer-and-pledge"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "promise-prayer-and-pledge",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/scope.md",
+          "research/interpretations.md"
+        ]
+      }
+    ],
+    "presentation": {
+      "chronology": "concise-chronology",
+      "commentary": "concise-commentary",
+      "inventory": "concise-inventory",
+      "overview": "concise-overview",
+      "themes": "concise-themes"
+    },
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/generated/scriptural-date-location-page.tex": "41109f77a33f6be7cc10907f033599c90707ee20b93fd82e3974aca7e34b9a52",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/chronology-annotations.tex": "111771e3e3dff2e6e11db39fabf0cde2061f1240d195a6309e74505244e3af99",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/chronology-table.tex": "c2a11a542b5bd762b1dafb67faf6b09716bf71f8f2669128d16158fbff4c8e78",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/chronology.toml": "db75259cdb7cf6226b44795df816053e2c7764a44a6b03f1da08a44748c14ac3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/interpretations.md": "bfc789c825269f419c2597fa29ec8cc689b7a45c4511eee5c3383d626291d06d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/scope.md": "ce6000e0f9adbfb6a7be51c215a75b990c7fc5e4fd083b6f0d0d65bb50d7ca0d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/source-bindings.toml": "3807ba6f5df41f5ecf86c3a26fce60b6fe3813d5f1c9b4b5e601692e9a3c4ba8",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/source-pack.toml": "79e76c452a540d47f1f5a19e5a440f17d9ad0ef23c481970bf5af46f7dc2534d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/sections/concise/01-inventory.tex": "14cccfe56f89a766c93202672b725af589d967fa072d78a5ab4c4e9cee92def1",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/sections/concise/02-overview.tex": "02143c91e5717c9f66c704397fdca6373821493381a67f8e880b0165da237fe5",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/sections/concise/04-themes.tex": "46b1eb7f26329a710581197f5aa238588530c8aa2945a4b892bbe3e08d1d3ecc",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/sections/concise/10-commentary.tex": "e9f45eca089dc1c13766b10b88d682c0e500815d4f9860cfd3186322367ec35e",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/sections/concise/90-apparatus.tex": "8543e9a9c03f45b3f203813b0c2e9c02abdcaf19e1a4574d80ecbe475309cf36",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/synthesis.tex": "63f51456b7ebfd8be4bdf3cc4995940ed58e241acca84b1cce2d3b9322486f8b"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "0746c1e3d022851f",
+          "176983656a864e8fbe5ea2f717fbf5d17a871923",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/0746c1e3d022851f/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.md": "cdde2301a358873e9a37b1f7803d90333b5f5a8efa445819480decf9a4f3107b"
+  },
+  "provider": "gpt",
+  "review": "synthesis",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

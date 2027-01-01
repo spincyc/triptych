@@ -1,0 +1,35 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex:11",
+      "problem": "En \u00abSi ya se sabe que fue obra de un enemigo y la ciza\u00f1a a la vista\u00bb falta el verbo de la segunda oraci\u00f3n.",
+      "required_result": "Se puede decir \u00abSi ya se sabe que fue obra de un enemigo y la ciza\u00f1a est\u00e1 a la vista, parece que lo \u00fanico que se ganar\u00eda con esperar es que la mala hierba siguiera creciendo\u00bb. Otra posibilidad es \u00abLos criados ya ven la ciza\u00f1a y saben qui\u00e9n la sembr\u00f3. \u00bfQu\u00e9 ganar\u00edan con dejar que siguiera creciendo?\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:90,95 y sections/concise/90-apparatus.tex:21",
+      "problem": "La primera nota que cita la Suma teol\u00f3gica da \u00abII-II\u00bb sin explicar a qu\u00e9 parte remite. Las referencias repiten la abreviatura y el lector de la s\u00edntesis queda sin la aclaraci\u00f3n que s\u00ed ofrece el estudio completo.",
+      "required_result": "En la nota 25 puede leerse \u00abSuma teol\u00f3gica, segunda parte de la segunda parte (II-II), cuesti\u00f3n 83, art\u00edculo 15, respuesta a la tercera objeci\u00f3n\u00bb. En las referencias basta \u00abSuma teol\u00f3gica, segunda parte de la segunda parte, cuesti\u00f3n 83, art\u00edculo 15, respuestas segunda y tercera, y art\u00edculo 16, cuerpo\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "escalated_to": "src/common/chronology-table.tex y scripts/_proper_chronology.py, render_orientation_table",
+      "id": "SYN-003",
+      "location": "generated/scriptural-date-location-page.tex:10",
+      "problem": "Adem\u00e1s de las filas en ingl\u00e9s previstas por el perfil, aparecen en ingl\u00e9s los encabezados fijos \u00abPassage\u00bb, \u00abContext\u00bb, \u00abDate\u00bb y la leyenda \u00abPsalm numbering\u00bb. La plantilla compartida y el generador fijan esas palabras fuera del texto que controla el autor.",
+      "required_result": "En la edici\u00f3n espa\u00f1ola, usar \u00abPasaje\u00bb, \u00abContexto\u00bb y \u00abFecha\u00bb y la leyenda \u00abNumeraci\u00f3n de los salmos. Vg. = Vulgata, Heb. = hebreo\u00bb. Conservar las filas del corpus.",
+      "severity": "escalation"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 19,
+    "path": "build/tpt-runs/0746c1e3d022851f/seals/synthesis-review-0000.json",
+    "sha256": "90eada399d6b105a3502a7ecabf3fa97e4561d6b27e957aeca901a54fd93cfa4"
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis se entiende por s\u00ed sola. \u00bfPor qu\u00e9 contenerse ante una ofensa cierta? Cris\u00f3stomo y Agust\u00edn muestran que quien hoy es ciza\u00f1a a\u00fan puede convertirse en trigo. Renunciar a la represalia le deja ese tiempo y permite proteger desde ahora al agredido. \u00bfPor qu\u00e9 seguir pidiendo si Dios ya prometi\u00f3 escucharnos? Seg\u00fan Jer\u00f3nimo, Dios invita a los cautivos a pedir para que merezcan recibir lo prometido. Seg\u00fan Agust\u00edn, quien ya nos perdon\u00f3 nos prometi\u00f3 la vida que todav\u00eda esperamos. Ante la misma calumnia, la primera interpretaci\u00f3n atiende a lo que ignoramos del porvenir del ofensor y la otra a lo que el agraviado puede pedir para s\u00ed con confianza, sin garant\u00eda de que el otro cambie. El paso de Col 3, 13 a Mc 11, 25 deja ver la diferencia. La tabla sit\u00faa la ense\u00f1anza de Jes\u00fas en par\u00e1bolas de Mt 13, 24-30 junto al mar de Galilea en el a\u00f1o 27 d. C., fecha derivada de la cronolog\u00eda de Maas. Le\u00ed la p\u00e1gina convertida antes del estudio completo. Cotej\u00e9 los once textos sin opciones, las cuatro s\u00edntesis, los dos avisos, las r\u00fabricas y las oraciones con el expediente y las im\u00e1genes del Misal. Contrast\u00e9 las 37 entradas con los 20 pasajes y sus fuentes, incluidas las im\u00e1genes de Migne para Jer\u00f3nimo y el serm\u00f3n 73, el texto de Torres Amat y los comentarios registrados. No hay citas en bloque en la s\u00edntesis. No comprob\u00e9 la paginaci\u00f3n impresa ni volv\u00ed a calcular las fechas del corpus. No encontr\u00e9 cambios de sentido ni defectos que impidan aprobarla."
+}

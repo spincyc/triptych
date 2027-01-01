@@ -1,0 +1,43 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:9",
+      "problem": "Con \u00abla ant\u00edfona\u00bb por sujeto, \u00abdejando entre ambos las palabras sobre la b\u00fasqueda\u00bb da a entender que el canto conserva entre las dos promesas la b\u00fasqueda de todo coraz\u00f3n. El Misal de 1962, p. 420, n.\u00ba 1749, pasa de la escucha al regreso sin esas palabras. Es en la carta donde se intercala Jer 29, 13. La distinci\u00f3n es necesaria para entender la cercan\u00eda de las dos acciones que explica la frase siguiente.",
+      "repair_target": "study",
+      "required_result": "Explicitar la omisi\u00f3n en el comentario al Introito. Por ejemplo, \u00abLa ant\u00edfona pasa de la promesa de escuchar a la de reunir a los dispersos. Omite las palabras de la carta sobre la b\u00fasqueda de todo coraz\u00f3n\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-patience-and-conversion.tex:82 y sections/40-promise-prayer-and-pledge.tex:87",
+      "problem": "En la p\u00e1gina convertida, los cuatro sentidos de la primera interpretaci\u00f3n quedan dentro de \u00abMientras el hermano tarda\u00bb y los de la segunda dentro de \u00abQu\u00e9 falta despu\u00e9s del perd\u00f3n\u00bb. Las listas recapitulan cada interpretaci\u00f3n completa, pero el lector que navega por los subt\u00edtulos las encuentra subordinadas a un solo paso de cada argumento.",
+      "repair_target": "study",
+      "required_result": "Dar a cada lista un subt\u00edtulo del mismo nivel que los anteriores dentro de su interpretaci\u00f3n, por ejemplo \u00abLos cuatro sentidos\u00bb antes de cada bloque fourSenses. Comprobar que la p\u00e1gina convertida cierre las dos subsecciones anteriores antes de \u00abLiteral\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/00-opening.tex:3-5",
+      "problem": "\u00abSabe hasta qui\u00e9n la sembr\u00f3\u00bb puede sugerir que el due\u00f1o identifica a una persona determinada, cuando en Mt 13, 28 responde que lo hizo un enemigo. \u00abUna ocasi\u00f3n\u00bb y \u00abahora su hermano espera de \u00e9l\u00bb dan detalles al caso hipot\u00e9tico de Col 3, 13 que pueden leerse como parte de la exhortaci\u00f3n de Pablo. El mandato vale tambi\u00e9n para el hermano que a\u00fan no busca el perd\u00f3n.",
+      "required_result": "Se puede precisar el comienzo con \u00abEl due\u00f1o del campo sabe que la sembr\u00f3 un enemigo\u00bb y \u00abSan Pablo le recuerda al agraviado que el Se\u00f1or lo ha perdonado y le pide que perdone tambi\u00e9n a su hermano\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/90-apparatus.tex:24",
+      "problem": "Las referencias identifican la colecci\u00f3n y los tomos ingleses de Cris\u00f3stomo, pero omiten los responsables de las dos versiones. Los preliminares de los propios tomos X y XIII distinguen expresamente a traductores y revisores.",
+      "required_result": "Completar los cr\u00e9ditos de ambas versiones. Para Mateo, \u00abtraducci\u00f3n inglesa de George Prevost, revisada por M. B. Riddle\u00bb. Para Colosenses, \u00abtraducci\u00f3n inglesa de J. Ashworth, revisada por John A. Broadus\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/0746c1e3d022851f/seals/study-review-0000.json",
+    "sha256": "8725b7d122b8508eb4dddce78e2206611466f15183889f7b19081db490a46aa5"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina completa y cotej\u00e9 las 57 entradas de la hoja con los 20 pasajes. Comprob\u00e9 las once piezas, las r\u00fabricas 12, 18 y 298 y el Prefacio en las im\u00e1genes del Misal de 1962, los antecedentes de Pustet, los 22 vers\u00edculos de Torres Amat y las cursivas de los ocho bloques. Consult\u00e9 los lugares de los seis comentaristas, incluidas las im\u00e1genes de Migne para Jer\u00f3nimo y el serm\u00f3n de Agust\u00edn. Para Cris\u00f3stomo, Belarmino y Tom\u00e1s comprob\u00e9 las versiones hist\u00f3ricas citadas. No reh\u00edce la investigaci\u00f3n de las fechas del ap\u00e9ndice ni la colaci\u00f3n griega. \u00bfPor qu\u00e9 frenar a los criados si han reconocido la ciza\u00f1a? La prisa por castigar puede destruir tanto al inocente como al culpable que a\u00fan puede convertirse, y el ofendido que ha recibido misericordia puede renunciar a vengarse sin desamparar a la v\u00edctima. En Cris\u00f3stomo, Homil\u00edas sobre Mateo XLVI, 1, comprob\u00e9 ambas razones para no matar, incluida la distinci\u00f3n entre quitar la vida y las otras medidas que \u00e9l admit\u00eda. El estudio las explica y muestra por qu\u00e9 Agust\u00edn, Serm\u00f3n 73, 3-4, vuelve tambi\u00e9n la advertencia hacia el que predica. \u00bfPor qu\u00e9 seguir pidiendo cuando Dios ha prometido el bien y ya nos ha dado su prenda? El Se\u00f1or invita a pedir lo prometido y el perd\u00f3n recibido nos da confianza para esperar la resurrecci\u00f3n que a\u00fan falta. En Jer\u00f3nimo, Comentario a Jerem\u00edas V, columna 893 B-D, comprob\u00e9 que Dios pod\u00eda cumplir la promesa sin las s\u00faplicas y exhorta a los cautivos a orar para que merezcan recibirla. El estudio explica esa dificultad y distingue, con Agust\u00edn sobre el Sal 129 (130), apartados 6 y 12, la deuda cancelada de la vida eterna prometida. Son argumentos distintos y necesarios para la comparaci\u00f3n final. Hay que aclarar la omisi\u00f3n de Jer 29, 13 y dar a los cuatro sentidos de cada interpretaci\u00f3n su lugar en la p\u00e1gina."
+}

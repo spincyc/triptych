@@ -111,3 +111,25 @@ The first homily review distinguished the centurion’s reply in
 Matthew 8 from the fear that Augustine ascribes to him. The revision
 gives his answer directly.
 The second review accepted the speech and source note.
+
+## Resumed Fifth Sunday after the Epiphany, U.S. Spanish
+
+1962, 66 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/evaluations/proper-study-results/0746c1e3d022851f/record.md) · accepted
+
+The first research review corrected the identifications in Matthew
+13 and distinguished the study’s questions from what Jerome and
+Augustine say. The revision accounted for the unused appendix by
+Fromage. The study review clarified that the Introit omits Jeremiah
+29:13. The revision also completed the credits for Chrysostom and
+gave each account of the four senses its own heading. Both revisions
+passed on rereading.
+
+The concise study passed with two suggestions for a later revision.
+Supply *está* before *a la vista* in the opening question about the
+weeds and spell out II-II at the citation to Aquinas. The reviewer
+also asked for Spanish headings on the shared chronology table. The
+[work register](../../../PROJECT-WORK.md) records that request.
+
+The homily passed on first reading. Its reviewer checked Chrysostom
+in the English editions cited by the study.

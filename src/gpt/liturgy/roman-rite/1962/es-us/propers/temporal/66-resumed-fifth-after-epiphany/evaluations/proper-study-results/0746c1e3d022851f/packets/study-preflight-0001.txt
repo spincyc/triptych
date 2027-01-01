@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 0746c1e3d022851f
+COMMIT: 176983656a864e8fbe5ea2f717fbf5d17a871923
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t66es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/00-opening.tex:3-5","problem":"\u00abSabe hasta qui\u00e9n la sembr\u00f3\u00bb puede sugerir que el due\u00f1o identifica a una persona determinada, cuando en Mt 13, 28 responde que lo hizo un enemigo. \u00abUna ocasi\u00f3n\u00bb y \u00abahora su hermano espera de \u00e9l\u00bb dan detalles al caso hipot\u00e9tico de Col 3, 13 que pueden leerse como parte de la exhortaci\u00f3n de Pablo. El mandato vale tambi\u00e9n para el hermano que a\u00fan no busca el perd\u00f3n.","required_result":"Se puede precisar el comienzo con \u00abEl due\u00f1o del campo sabe que la sembr\u00f3 un enemigo\u00bb y \u00abSan Pablo le recuerda al agraviado que el Se\u00f1or lo ha perdonado y le pide que perdone tambi\u00e9n a su hermano\u00bb.","severity":"advisory"},{"id":"STU-004","location":"sections/90-apparatus.tex:24","problem":"Las referencias identifican la colecci\u00f3n y los tomos ingleses de Cris\u00f3stomo, pero omiten los responsables de las dos versiones. Los preliminares de los propios tomos X y XIII distinguen expresamente a traductores y revisores.","required_result":"Completar los cr\u00e9ditos de ambas versiones. Para Mateo, \u00abtraducci\u00f3n inglesa de George Prevost, revisada por M. B. Riddle\u00bb. Para Colosenses, \u00abtraducci\u00f3n inglesa de J. Ashworth, revisada por John A. Broadus\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
