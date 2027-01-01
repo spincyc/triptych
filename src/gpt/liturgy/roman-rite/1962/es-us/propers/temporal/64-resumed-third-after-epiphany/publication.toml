@@ -1,0 +1,27 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = "Tercer Domingo después de Epifanía, reanudado · Missale Romanum de 1962 · Estudio"
+pdfsubject = "La petición del centurión y el mandato de dar de comer al enemigo nos enseñan a orar por otro."
+title = "Tercer Domingo después de Epifanía, reanudado"
+subtitle = "Dominica tertia quæ superfuit post Epiphaniam"
+source-line = "Missale Romanum de 1962 · Domingo de segunda clase"
+occasion-line = "La fe del que pide por otro"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "commentary" },
+  { component = "word" },
+  { component = "enemy" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

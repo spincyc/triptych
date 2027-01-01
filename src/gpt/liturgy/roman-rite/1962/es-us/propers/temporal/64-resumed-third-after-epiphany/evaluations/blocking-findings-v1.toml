@@ -50,38 +50,21 @@ run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-pack.toml:114"
-problem = "En aug-praise, Agustín repite «laudabimur» al preguntar por la misma expresión que acaba de citar dos veces. La versión pasa de «nos gloriaremos» a «¿Qué alabaremos?», que correspondería al activo «laudabimus». Cambia la acción de los que cantan y se pierde la relación de la pregunta con el versículo que Agustín explica."
-required_result = "Mantener el sentido de «laudabimur» también en la pregunta. Por ejemplo, «¿Por qué nos gloriaremos? ¿Por qué confesaremos tu nombre? Porque nos libraste de todos los que nos afligen, porque nos darás un reino perpetuo»."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-002"
-severity = "advisory"
-location = "research/source-pack.toml:22–23, 74–75"
-problem = "Dos marcas de omisión separan frases contiguas. En Sal 84, § 4, tras «(Rom. VII, 22-25).» sigue directamente «De hac gratia». En Sal 78, § 14, tras «ut Dei judicio vindicentur.» sigue «Ubi est ergo». En los dos originales solo hay un espacio en esos puntos."
-required_result = "Retirar esas dos marcas en el latín y en las versiones de trabajo. Conservar el primer corte de aug-justice, que sí omite texto."
