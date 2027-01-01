@@ -534,3 +534,29 @@ dispositions still name sections of the longer records.
 
 **Limits.** The orations, the Preface and the rubrics were not read again on page images in this stage: that reading is
 of 31 December 2026. Nor were the searches of the library repeated. The translations have had no second reader.
+
+## Source-registration, iteration 0 (proper-study v27)
+
+1 January 2027. Run b3a8d52bffb223d5. Author: Claude Opus 5.6 (`claude-opus-5-6`), reasoning effort high, in a Claude
+Code harness subagent.
+
+**Nothing new was registered.** Every source of the 106 passages, of `renderings.toml` and of the appointed texts already
+had a record and a binding. The credits that the licensed texts need are in `THIRD_PARTY.md`.
+
+**The pack against the sources.** A script looked for each quoted clause, accents included, in the text of the passage
+record that its `source_id` names, and found all of them there; the tracked files have their registered hashes. The
+Septuagint, the Hebrew (without its accents) and the Greek of Titus were compared with the verse texts, and the twelve
+Catechism numbers were found in the Holy See's pages fetched by the research stage. No `source_id`, locus or word of the
+pack was changed. This compares the pack with the library's texts, not with page images.
+
+**Bindings.** Still 294, in the same order. Roles now follow the pack: 57 authors who were read and are not in it went
+from `direct-witness` to `context`, and three who are in it (Bernard on *Missus est*, Cassian II.4, Cassiodorus on Ps
+97:3) the other way. The Missal and its passages are `official-control`. Catechism 1385 was missing from the loci of its
+page. Contexts that named sections of the longer scope record, or called an unused passage a support, were corrected. The
+two headers were rewritten shorter.
+
+**Dispositions.** One row for each binding: 210 admitted, 20 deferred, 64 not commentary, as before. Digests were brought
+up to date. No commentary passage was newly admitted.
+
+**Limits.** The unused bindings were not read again. Whether the pack's Spanish is a true translation was not judged
+here.

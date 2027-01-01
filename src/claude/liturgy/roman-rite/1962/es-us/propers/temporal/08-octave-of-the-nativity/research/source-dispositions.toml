@@ -1,34 +1,12 @@
-# Reusable-source dispositions for this leaf's research bindings
-# (proper-study-source-dispositions-v1). Written on 2026-12-31 by the
-# source-registration stage (iteration 0) of proper-study run f3b01cd6d389e679
-# (Claude Opus 5.6). Each binding in research/source-bindings.toml has one row,
-# in the same order, pinned to the binding's digest and to its source's reviewed
-# fingerprint. None is provisional.
-#
-# Research left 165 bindings. This stage put other records in the place of
-# seventeen of them, and added the works that the library did not hold;
-# research/scope.md, section 11, tells which.
-#
-# The second research stage (iteration 1, the same day) added 83 bindings and their
-# rows in answer to the review, and brought every digest up to date. "Checked and
-# not used" in a reason marks a witness that was opened and gives no statement of
-# this guide (research/scope.md 13.1).
-#
-# The second source-registration stage (iteration 1, the same day) read the source
-# of every row that iteration 1 of research had written, at its locus, and
-# confirmed the row or corrected it. Three deferred rows are now admitted, because
-# their passages were made: Jerome on Psalm 88, Quas primas, and Leo's Sermo 33.5.
-# Row 287 is new (research/scope.md, section 11.2).
-#
-# The comparison with the English counterpart's research (research/scope.md 11.3)
-# added rows 288-294 and changed the reasons of rows 55, 64, 79, 80, 114, 237 and
-# 261.
+# Reusable-source dispositions (proper-study-source-dispositions-v1). One row for
+# each binding of research/source-bindings.toml, in the same order, pinned to the
+# binding's digest and to its source's reviewed fingerprint. First written on
+# 31 December 2026 in run f3b01cd6d389e679, and brought into line with the source
+# pack on 1 January 2027 in run b3a8d52bffb223d5.
 #
 # admitted        a verified passage with a canonical Scripture edge in
-#                 src/sources/commentary/fragment-loci/. Admission says that the
-#                 excerpt may be reused, not that this guide uses it. A passage
-#                 whose binding stays at `inspected` was compared with its
-#                 edition's text and not with a page
+#                 src/sources/commentary/fragment-loci/. The excerpt may be
+#                 reused; it does not follow that this guide uses it
 # deferred        read, but not itself admissible; missing_criteria says what is
 #                 wanting
 # not-commentary  Bible text, liturgical text, calendar, an act of the Church's
@@ -46,7 +24,7 @@ numbering = "vulgate"
 [[sources]]
 id = "catholic-church-missale-romanum-vatican-typica-1962-cmaa-facsimile-pdf"
 binding_index = 1
-binding_sha256 = "726c4a51b42adfcc85a22d2aacc4921e1e2532d83971f961ae6d7d8cbb8f9130"
+binding_sha256 = "e153365f2212d3da9eedd90ad57496df6fcbd5f1fa5462b4f185b82049b5129e"
 source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
 source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
 locus = "PDF pp. 114-115, 365, 385 (the formulary, the Preface, the Communicantes); PDF p. 47 (Calendarium, January); PDF pp. 13, 15, 17 (Rubricae generales, nn. 67, 72, 91, 119); PDF pp. 26, 29-32 (Rubricae generales Missalis, nn. 384-386, 425-461, 474-501); PDF pp. 98, 101-103, 109-110, 116, 852-853 (Masses that share its texts)"
@@ -57,7 +35,7 @@ reason = "The Missal: its texts, rubrics or an earlier printing of them. Liturgi
 [[sources]]
 id = "catholic-church-missale-romanum-vatican-typica-1962-temporal-octava-nativitatis-domini-orations"
 binding_index = 2
-binding_sha256 = "c099b59482fbdc355582512f45575b337d9db329875416de77cb4fb3ceff6fa4"
+binding_sha256 = "70dedaf4348dc4b56f0dddb4cdd8e7f4d7d01eecee56f620df977878d2a0ad9e"
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations"
 source_fingerprint = "sha256:ad151fd6834a6e8a4da1086807816a26804287a55ed8bb9fd7e2c59adb05d972"
 locus = "Secret at printed p. 34, no. 233; artifact PDF p. 115 (marginal number read on the page image)"
@@ -68,7 +46,7 @@ reason = "The Missal: its texts, rubrics or an earlier printing of them. Liturgi
 [[sources]]
 id = "catholic-church-missale-romanum-vatican-typica-1962-next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
 binding_index = 3
-binding_sha256 = "f3d6e578fcb53dde07294b5e3015a28fc86ebb761f11e16b326868b465f5bdcc"
+binding_sha256 = "e104c147e16cd298fba6d9c04ebaa16fb4fe28300a9532ccd7ff0cb50f1bb61c"
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
 source_fingerprint = "sha256:54872444a61424acc627a10a62dd4829d14eb713628bdbc06f4b13923315b4d3"
 locus = "1962 PDF115, printed34, n235; octava-nativitatis-domini Postcommunion"
@@ -79,7 +57,7 @@ reason = "The Missal: its texts, rubrics or an earlier printing of them. Liturgi
 [[sources]]
 id = "catholic-church-missale-romanum-vatican-typica-1962-canon-communicantes"
 binding_index = 4
-binding_sha256 = "02d6e22e601f0e3fc1bfd1604c81bc7f7ce1fa644b5521d99f1aff92437b84b8"
+binding_sha256 = "7bc8f89c7b8abe343248924f8e34eecb676725aab6b03c361ed6043df5373eab"
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
 source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
 locus = "Canon Missae, Communicantes and its proper forms, artifact PDF pp. 383-386 (printed pp. 302-305), marginal nn. 1090 and 1093-1100"
@@ -90,7 +68,7 @@ reason = "The Missal: its texts, rubrics or an earlier printing of them. Liturgi
 [[sources]]
 id = "catholic-church-missale-romanum-vatican-typica-1962-sung-propers-sundays-and-feasts-of-the-lord"
 binding_index = 5
-binding_sha256 = "59689b94b3c9dfe842b6ad39daa9d8f48559de5d8c5512e28e615c8843f8b9eb"
+binding_sha256 = "5199a043c511a86d1ade337bc164d96175d98e24f2f5d1490fc5e13a5dea2a9c"
 source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
 source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
 locus = "Sung propers beginning on artifact PDF pp. 82, 83, 84, 85, 86, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 114, 115, 116, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 130, 131, 132, 133, 134, 135, 136, 144, 145, 146, 160, 161, 172, 173, 185, 186, 187, 199, 200, 216, 217, 221, 222, 235, 236, 239, 240, 243, 277, 278, 279, 289, 293, 410, 411, 422, 423, 424, 425, 426, 427, 428, 432, 433, 434, 435, 436, 453, 454, 455, 456, 457, 458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 491, 492, 493, 494, 495, 496, 497, 498, 503, 504, 654, 655, 695, 696, 736, 778, 779"
@@ -266,7 +244,7 @@ reason = "Vilariño’s Spanish of the Preface of the Nativity, printed with the
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-27-isaias-0eb1c68d"
 binding_index = 21
-binding_sha256 = "c08e9679e6cddce621ca4d8c7ae0ab48818da077024f5a76f650f0f257e3a1cb"
+binding_sha256 = "3e544722a43d4e40ee1bc3cbf8cf64a8652350f9a3e54cda69dccacb553c73f2"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
 locus = "Isa.7.1-25; Isa.8.1-22; Isa.9.1-21; Isa.10.20-22"
@@ -277,7 +255,7 @@ reason = "Bible text. It fixes wording, italics and verse boundaries and makes n
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-21-psalms-d20e21f8"
 binding_index = 22
-binding_sha256 = "156429102c8888861044f65b6c84b18f3ed60af33c6edd1d65be328dc54f8c19"
+binding_sha256 = "7f68cf9bf8102c2458d0778b827fa02766767bccc3771f7913356a18ecaa9541"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
 source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
 locus = "Ps.88.1-53; Ps.97.1-9"
@@ -288,7 +266,7 @@ reason = "Bible text. It fixes wording, italics and verse boundaries and makes n
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-63-titus-83aa7065"
 binding_index = 23
-binding_sha256 = "e0233fe411d4e8497d33bc0c60abc840b3576070dd6edcec2be8795a92be3546"
+binding_sha256 = "223cc5da34564aa86b53331b4eba915744a3b572c3ecbd4768f8673e50bff58d"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
 source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
 locus = "Titus.1.1-16; Titus.2.1-15; Titus.3.1-15"
@@ -299,7 +277,7 @@ reason = "Bible text. It fixes wording, italics and verse boundaries and makes n
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-65-hebrews-86bab25c"
 binding_index = 24
-binding_sha256 = "19fc6db5268907f5665b03007c128abf408538c7074f306d45f154545a16ca1a"
+binding_sha256 = "1807259d97e2fce840d64b608be1786e7b1089ca07745139a0b04548e96a2d1c"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
 source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
 locus = "Heb.1.1-14"
@@ -310,7 +288,7 @@ reason = "Bible text. It fixes wording, italics and verse boundaries and makes n
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-49-luke-28ae5d9a"
 binding_index = 25
-binding_sha256 = "6d0af527283a06d5fcaff83ba41cb658f8c8f42ed71ee3c8a9fc9bec457c2c3f"
+binding_sha256 = "c311c4569e3b4c522e0bb5ab749a21067c21872238ff8242ab9f18e0c4f9dc18"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
 source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
 locus = "Luke.1.13-13; Luke.1.26-38; Luke.1.57-66; Luke.2.1-40"
@@ -343,7 +321,7 @@ reason = "Bible text. It fixes wording, italics and verse boundaries and makes n
 [[sources]]
 id = "swete-old-testament-in-greek-first1kgreek-tei-ed91552c-verse-text-tlg0527-tlg027-1st1k-grc1-82ff6cdb"
 binding_index = 28
-binding_sha256 = "ffd23b05d3a2d483f97ac96426af71f46c84513ed8276e72748cfee41ab1b783"
+binding_sha256 = "5c01b06015128d9f5a246bf88dac6b68b98b408f61c3d9299e34e56620cc7472"
 source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
 source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
 locus = "Ps.88.1-53; Ps.97.1-4"
@@ -645,13 +623,13 @@ passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismu
 [[sources]]
 id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-epiphany-1-1-4"
 binding_index = 55
-binding_sha256 = "f34dd66e76550e3a8fb49c5e23f8d61c7458b0866cf78d9f2175c963996ebeeb"
+binding_sha256 = "d9e6053ca1fd4af57e16634e6993ea641fc8a83d78516098487bf4c7ace46b8a"
 source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.epiphany-1-1-4"
 source_fingerprint = "sha256:202a3495e01613b34ed55e261b4917863ed4d8872ef9c7bcdf1e8973eecc4c86"
 locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Epifanía del Señor, sermón I, §§ 1–4"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Published Spanish, CC BY-SA 4.0. For the Epiphany: kindness that has appeared, with Tit 3:4, Is 9 and Heb 1:1. Bernard joins the child given to us with God’s speech in the prophets. Support, reading 2. Verified, and linked to Is 9:6 in the index of loci."
+reason = "Published Spanish, CC BY-SA 4.0. For the Epiphany: kindness that has appeared, with Tit 3:4, Is 9 and Heb 1:1. Bernard joins the child given to us with God’s speech in the prophets. Read and not used. Verified, and linked to Is 9:6 in the index of loci."
 passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.epiphany-1-1-4"]
 
 [[sources]]
@@ -669,7 +647,7 @@ passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismu
 [[sources]]
 id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-circumcision-3-11"
 binding_index = 57
-binding_sha256 = "0506cb5f4f3c58cf96323a46e64ab3f867780c5a9cb85f1248d93959594ce503"
+binding_sha256 = "44513e0857236112a3d9e8b260c209bb9d0e6292a4825e36f651d5263bc3ee05"
 source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-3-11"
 source_fingerprint = "sha256:329f28ea187a5c80522635a7fd3af7850facd911987a9708452a446b2efc94d5"
 locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Circuncisión del Señor, sermón III, § 11"
@@ -753,13 +731,13 @@ passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-par
 [[sources]]
 id = "bernard-of-clairvaux-homiliae-super-missus-est-1854-paris-migne-pl183-3-14"
 binding_index = 64
-binding_sha256 = "f4ed0a7d780b73aa86ee5860fcbf1c282b3c8eea0dd722c03dfc5e3b5fed7869"
+binding_sha256 = "64005ce7f5f524f89571d03ceb1d6a6398a9b76afa86872baeeceac4b4074495"
 source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"
 source_fingerprint = "sha256:9f111f29f1674eb8f6bef7a07ec69023a4bec067b47e31269521c261171b7d5e"
 locus = "3.14"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "On Is 9:6 for the Annunciation: the Child given to us, to be imitated and offered. For the moral sense of reading 2. Verified, and linked to Is 9:6 in the index of loci."
+reason = "On Is 9:6 for the Annunciation: the Child given to us, to be imitated and offered. Reading 2, moral sense. Verified, and linked to Is 9:6 in the index of loci."
 passage_ids = ["passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"]
 
 [[sources]]
@@ -801,7 +779,7 @@ passage_ids = ["passage.ambrose.de-abraham.1845-migne-pl-14.2.79"]
 [[sources]]
 id = "ambrose-de-abraham-1845-migne-pl-14-2-81"
 binding_index = 68
-binding_sha256 = "c35a4165cee33fff740148cfe8fa9ea489b8e2134fc941fd498b9b85f7b4cb63"
+binding_sha256 = "318ccc713b4db7f7f3b35d657c13af438f143eee32020edc3b19bdd5492f1060"
 source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.81"
 source_fingerprint = "sha256:9393c0b42228c71bf5a373e3e55a21e41748e2ddf6181ba458872dc8102b23e2"
 locus = "2.81"
@@ -873,7 +851,7 @@ passage_ids = ["passage.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-
 [[sources]]
 id = "athanasius-of-alexandria-epistula-ad-epictetum-1857-migne-pg-26-5"
 binding_index = 74
-binding_sha256 = "df1d29de676cdafe2ecb3d20e1cacc098bcaaf25dc0c206446dc080f6d064b62"
+binding_sha256 = "875117f8353a08de332c3188baf03caacafab9a307e623e801e0e0f84b8cc302"
 source_id = "passage.athanasius-of-alexandria.epistula-ad-epictetum.1857-migne-pg-26.5"
 source_fingerprint = "sha256:7394127ad2304245dff4bfc8a3c7f8cf983a7ea522856dc73ad9a8bfd918661b"
 locus = "5"
@@ -885,7 +863,7 @@ passage_ids = ["passage.athanasius-of-alexandria.epistula-ad-epictetum.1857-mign
 [[sources]]
 id = "ambrosiaster-quaestiones-veteris-et-novi-testamenti-2026-sophia-scriptura-csel50-latin-q-050"
 binding_index = 75
-binding_sha256 = "86c3e4fa94ba25d1e715ffc2d26301129522fe92e4791ff301605c0a0c6c5574"
+binding_sha256 = "f9d528f42f30b9c3739d0c3e0865cb4b4a4bcf07f3aadf522a9bf5677ff4806b"
 source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050"
 source_fingerprint = "sha256:735a597f997bc3ced95b4553198a3a902e1f1c512d9b511d2e4655f81214d36d"
 locus = "Question 50"
@@ -921,7 +899,7 @@ passage_ids = ["passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-v
 [[sources]]
 id = "albert-the-great-enarrationes-in-evangelium-lucae-1894-vives-borgnet-volume-22-luke-2-21-causae-circumcisionis"
 binding_index = 78
-binding_sha256 = "9185faf26b6f92d58676f1852771e36b788f4b687ce0fa9711b1c8c1e6f4c985"
+binding_sha256 = "53c14d5b99b709308345ea2b5a422611e9a21d99e8238425af5142d4ddce4d81"
 source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-causae-circumcisionis"
 source_fingerprint = "sha256:53efede5e1349ecef263e1c3af31d10ad49b003e3af08a60961bb9397f107713"
 locus = "2.21"
@@ -933,25 +911,25 @@ passage_ids = ["passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-v
 [[sources]]
 id = "albert-the-great-enarrationes-in-evangelium-lucae-1894-vives-borgnet-volume-22-luke-2-21-consummati-sunt"
 binding_index = 79
-binding_sha256 = "bb02af08959c565deb8149455558dc3b642f94e1f073d3d757580c1a17a887eb"
+binding_sha256 = "423e6adcc0b43ef28960033dee399a8d2fb5daa7862ecfcb9fdfe9e87a98b0c0"
 source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-consummati-sunt"
 source_fingerprint = "sha256:6125e15f83d7c19f7bdcc31f9074d4d29e3255cd655c26b4badcfb5f7a83704d"
 locus = "2.21"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "On the days fulfilled: the height of humility, charity and obedience that he reached at the circumcision. He quotes Is 9:6, Parvulus natus est nobis, on the way down. Support, reading 1. Verified, and linked to Lk 2:21 in the index of loci."
+reason = "On the days fulfilled: the height of humility, charity and obedience that he reached at the circumcision. He quotes Is 9:6, Parvulus natus est nobis, on the way down. Read and not used. Verified, and linked to Lk 2:21 in the index of loci."
 passage_ids = ["passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-consummati-sunt"]
 
 [[sources]]
 id = "bonaventure-commentarius-in-evangelium-lucae-1895-quaracchi-luke-2-21-n46-47"
 binding_index = 80
-binding_sha256 = "ae12fa9680c1c4ad8b46dbb031a8ffb2f5719778c7050c70d2f6da4711268773"
+binding_sha256 = "651783615faea0a600226055ea0e1c37fdc888d95743f8d3ba8a81b23a6b60fa"
 source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n46-47"
 source_fingerprint = "sha256:547158bd05834f4632a82e7da38ff1163ddb80d9b01cb0e75869eecca13ee096"
 locus = "2.21"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The name shows that he was not circumcised for need of healing. Support, reading 2. Verified, and linked to Lk 2:21 in the index of loci."
+reason = "The name shows that he was not circumcised for need of healing. Read and not used. Verified, and linked to Lk 2:21 in the index of loci."
 passage_ids = ["passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n46-47"]
 
 [[sources]]
@@ -969,7 +947,7 @@ passage_ids = ["passage.bonaventure.commentarius-in-evangelium-lucae.1895-quarac
 [[sources]]
 id = "bonaventure-commentarius-in-evangelium-lucae-1895-quaracchi-luke-2-21-n48-49"
 binding_index = 82
-binding_sha256 = "b500c36e166f28d0f91aed8d13ba2d18b1ef30d051a5c0c641cb14ed050143bb"
+binding_sha256 = "717febf2a83d610707bffe61117dc5a8658500ef94f9df675f33e5d2f96a30d1"
 source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n48-49"
 source_fingerprint = "sha256:2466859b145a93ccee472efe6f23a757e472c500634408c467577795cb93e78c"
 locus = "2.21"
@@ -1017,7 +995,7 @@ passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-
 [[sources]]
 id = "thomas-aquinas-summa-theologiae-latin-corpusthomisticum-tertia-27-39-2026-12-09-iii-37-1-reply-2"
 binding_index = 86
-binding_sha256 = "6228cddc855056e9a6c478a5bbeae69c0a4460faf7ee733599386adf8f66faaf"
+binding_sha256 = "8633dab47ebea6b04d34a6ac867995ffcb59c4aaf2526475848972c18a5f189e"
 source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2"
 source_fingerprint = "sha256:f5eb51aaae8765aef3c07a7cf09b1cd1b61c653fbc66456fc5d7f96f1e16587c"
 locus = "III.37.1.reply-2"
@@ -1029,7 +1007,7 @@ passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-
 [[sources]]
 id = "thomas-aquinas-summa-theologiae-latin-corpusthomisticum-tertia-27-39-2026-12-09-iii-37-1-reply-3"
 binding_index = 87
-binding_sha256 = "263fc6f24f014e3baf3e77ddec660b3769bf932e416f66efbe5f29cc58187e89"
+binding_sha256 = "af56d9290db708347159e0599d73712c5037036e6454c33d2e046d606225b93d"
 source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-3"
 source_fingerprint = "sha256:3a1964b708eadc3e87eb29a8c6b81eab67c2257dd85eee232fa832c117cc4867"
 locus = "III.37.1.reply-3"
@@ -1089,7 +1067,7 @@ passage_ids = ["passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-
 [[sources]]
 id = "thomas-aquinas-summa-theologiae-latin-corpusthomisticum-tertia-27-39-2026-12-09-iii-37-3-reply-2"
 binding_index = 92
-binding_sha256 = "1ded62545750862d056514392e237551de3d5e0df83110d99ff29f41102fc45f"
+binding_sha256 = "8f9b1945e2984819441f94677b0b172dd224fc0c1e374581705d40c2b3a30083"
 source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-reply-2"
 source_fingerprint = "sha256:7423a8ff66d83d6f0e8aaa37ac26ae0cd892a7d5aea547179a63f2f3a6f3873f"
 locus = "III.37.3.reply-2"
@@ -1113,7 +1091,7 @@ passage_ids = ["passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-
 [[sources]]
 id = "thomas-aquinas-summa-theologiae-2026-12-16-latin-corpus-thomisticum-baptism-iii-70-4-reply-4"
 binding_index = 94
-binding_sha256 = "b3f9677c63a9337b3534d3827a12a694afc2718625f07f6c90d7b9929db81da7"
+binding_sha256 = "370f02ba2659623cfe06cf503480eaac04d6e9cad1170d530910afd7d96e9b26"
 source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.iii-70-4-reply-4"
 source_fingerprint = "sha256:7ffafaf9b7b4e7d2a3828c666f4abfc216972aa3647afbe6e1aaaeb921ebbae1"
 locus = "III.70.4.reply-4"
@@ -1148,19 +1126,19 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-7-16"
 binding_index = 97
-binding_sha256 = "4d62322a55231b6ae174a992a4f44af26d303c1314ce176dae8ed33560a55497"
+binding_sha256 = "f8eb48569f1b2ea33054f49e7360780f6510eb0c04729ff88034f05d2155649d"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-16"
 source_fingerprint = "sha256:e1b25bd9ef1391793b313237787bfb5bf873d119120b48e510740b169d7809de"
 locus = "3.7.16"
 relationship = "analogue"
 disposition = "admitted"
-reason = "Jerome in published Spanish on Is 7:16: Hezekiah was thirty-one when Samaria fell. Used for the question who the child is. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
+reason = "Jerome in published Spanish on Is 7:16: Hezekiah was thirty-one when Samaria fell. On the question who the child is. Read and not used. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-16"]
 
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-3-7-14"
 binding_index = 98
-binding_sha256 = "bb8c49a8de6de5f78b73a5453e113242d727cfba0005e3338090c8c6ed298d13"
+binding_sha256 = "2181de7c0100231dab4711f15479c99035bb8b051d6759272303974e3314e036"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-14"
 source_fingerprint = "sha256:4c967342bdc622fe932de07b2b517d7195cfb0153ec7886606fbbbf02f302f58"
 locus = "3.7.14"
@@ -1172,13 +1150,13 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-9-1"
 binding_index = 99
-binding_sha256 = "0e8ed4985a7edf2090694be219b5cfcb98cc390c3c2a8630b3417839ece3bc55"
+binding_sha256 = "6c27dee6bb78de8ebf80531bfd28a2d8c7112304ed3f252120dfb64aeab375f0"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-1"
 source_fingerprint = "sha256:5f270891b2475b224da0d260ec56532f3c6d71d75225be951bf03a44aae10dc1"
 locus = "3.9.1"
 relationship = "analogue"
 disposition = "admitted"
-reason = "Jerome in published Spanish on Is 9:1-2, with what Hebrews who believe in Christ say of the deportation of Zebulun and Naphtali. Used for the setting of the oracle. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
+reason = "Jerome in published Spanish on Is 9:1-2, with what Hebrews who believe in Christ say of the deportation of Zebulun and Naphtali. On the setting of the oracle. Read and not used. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
 passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-1"]
 
 [[sources]]
@@ -1244,7 +1222,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-5-21"
 binding_index = 105
-binding_sha256 = "6898233ad8d50fb94bfff854a7511f2520ce6ecc0c598f2f003ce1996b3dd086"
+binding_sha256 = "7bcec753c520e0d8a5c6b6d18fcabc3d667d4e3ac736261217770eef083abffd"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
 source_fingerprint = "sha256:e1ae21c679b9bdf5e3e07e48ba33b92d3102ae6be777ba8e46e114421db398ee"
 locus = "1.5.21"
@@ -1256,7 +1234,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-5-22"
 binding_index = 106
-binding_sha256 = "35e554977634afdbeb1cc1ad1611cdfc6415be35d4e4f023eda50954f9e0a3e6"
+binding_sha256 = "8761958ff6e12c7a59f16668f23a18125b8ed48cdd4255eeb7e6e1fd1de363f4"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"
 source_fingerprint = "sha256:2f75811152a3f5a37ff7dcaca401113c19c9d68c4b10657f8d91be22d057f390"
 locus = "1.5.22"
@@ -1304,7 +1282,7 @@ passage_ids = ["passage.ambrose.de-fide.1845-migne-pl16.3.7.53"]
 [[sources]]
 id = "hilary-of-poitiers-de-trinitate-1845-migne-pl-10-4-23"
 binding_index = 110
-binding_sha256 = "29851c260bfffa7f50f10c28df71f701dae8c95657d2d3b83b42d26aac570001"
+binding_sha256 = "a6eff9615a7b99d8cedbd1c19d6c0e179a21c82c3b60134ef388d50efddf2691"
 source_id = "passage.hilary-of-poitiers.de-trinitate.1845-migne-pl-10.4.23"
 source_fingerprint = "sha256:537a299dce917e0624991d31648bbd7640192df991b913c8dd7835280b3d6d5a"
 locus = "4.23"
@@ -1316,7 +1294,7 @@ passage_ids = ["passage.hilary-of-poitiers.de-trinitate.1845-migne-pl-10.4.23"]
 [[sources]]
 id = "hilary-of-poitiers-de-trinitate-1845-migne-pl-10-4-24"
 binding_index = 111
-binding_sha256 = "4a67d59ac68ad52953740573c3a908c6f6043cf4a7f8475cfd733a0e9d276756"
+binding_sha256 = "99fd024d19ab98b961863925f2c0c9efec837c717da6d278c154a69a69281824"
 source_id = "passage.hilary-of-poitiers.de-trinitate.1845-migne-pl-10.4.24"
 source_fingerprint = "sha256:6bf715c4ca31d60b854526fa558b45ac59c4b90990d931985c220b7cb9ce41b3"
 locus = "4.24"
@@ -1340,7 +1318,7 @@ passage_ids = ["passage.gregory-of-nyssa.contra-eunomium.1858-migne-pg-45.11-ang
 [[sources]]
 id = "basil-of-caesarea-enarratio-in-prophetam-isaiam-1888-garnier-migne-pg-30-226-angel-of-great-counsel"
 binding_index = 113
-binding_sha256 = "6b80d6f433e5f25720d74e25aebb8e62331a607d7d602394cd4084328d6503eb"
+binding_sha256 = "ad0413bffefaa5bb62d069d7bcd8dd162e4ef3559b2661082a62760174bb5e4d"
 source_id = "passage.basil-of-caesarea.enarratio-in-prophetam-isaiam.1888-garnier-migne-pg-30.226-angel-of-great-counsel"
 source_fingerprint = "sha256:698cdebd329f37af39ccc58b53b0fd59398fdc388583c43ac868b32762ba27e6"
 locus = "226, on Isaiah 9:6 (PG 30, 512)"
@@ -1352,19 +1330,19 @@ passage_ids = ["passage.basil-of-caesarea.enarratio-in-prophetam-isaiam.1888-gar
 [[sources]]
 id = "gregory-of-nazianzus-oration-38-1858-migne-pg-36-2"
 binding_index = 114
-binding_sha256 = "03b47d71f8525220437c54d990bd007c8dd840dad8b0d5ba7fe8277b6ebe96f6"
+binding_sha256 = "0c9a790a44561540abe34d89fe77377f72bef9b4c58bf01bb90d8e8e59a5a5de"
 source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
 source_fingerprint = "sha256:ca7a4de10f0fc5fb5b398cdfa64f634addf69e7d749f7894a7b0a0e5da1f0480"
 locus = "2"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "For the Theophany: the great counsel is the Father's, and the rule is on his shoulder because he is lifted up with the cross. Support, readings 1 and 2. Verified, and linked to Is 9:6 in the index of loci."
+reason = "For the Theophany: the great counsel is the Father's, and the rule is on his shoulder because he is lifted up with the cross. Read and not used. Verified, and linked to Is 9:6 in the index of loci."
 passage_ids = ["passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"]
 
 [[sources]]
 id = "severian-of-gabala-in-cosmogoniam-homiliae-pta-grc1-2018-homilia-4"
 binding_index = 115
-binding_sha256 = "1dde2aa2a1be85933e69a2d4fc8b80946c2faded3e386dcc13f4715cd0633243"
+binding_sha256 = "c3ee38e5b0aec00337aa7d8f7c126a6b06da977141cf91a3c0e2a48c54c22cb2"
 source_id = "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4"
 source_fingerprint = "sha256:271e29fbcc4fe6efa431383dab4e69c0739d6027a97ecbfc75fd988bfb2df611"
 locus = "4"
@@ -1388,7 +1366,7 @@ passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-p
 [[sources]]
 id = "thomas-aquinas-expositio-super-isaiam-ad-litteram-1863-parma-isaiah-9-1-5"
 binding_index = 117
-binding_sha256 = "4a8a0b84423ae85e6d2db0e69a48043094f9cafacb1612e4b160de2048cbb701"
+binding_sha256 = "a809f79f3d45fa1f169963fd5857a3fff4caa74574acb279339ced5bef08d1b0"
 source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"
 source_fingerprint = "sha256:bef76a179ddcf92b561a13a74d90373c36d03f67180dd47874eb06f11c9e8e65"
 locus = "9:1-5"
@@ -1460,7 +1438,7 @@ passage_ids = ["passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-
 [[sources]]
 id = "eusebius-of-caesarea-eclogae-propheticae-2026-sophia-scriptura-gaisford-greek-4-4"
 binding_index = 123
-binding_sha256 = "a380ed48b50abae111cca68d991b1fba60f51a7cec9850b8a2adf46ee743594b"
+binding_sha256 = "dce3047177c997e519dcbde297edd205573d0b1db4d482f9aa88f05d14812c7a"
 source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-4"
 source_fingerprint = "sha256:5a8ef6895cca43938c3f68063d239f7739bb6b15057d7b1b6b59ef37ba262ddb"
 locus = "4.4"
@@ -1472,19 +1450,19 @@ passage_ids = ["passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scr
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-4-21"
 binding_index = 124
-binding_sha256 = "e7eaee07fb987eb177025d74f598d33cf9f65f656f8dffa0f2f8a1964b3c7b5d"
+binding_sha256 = "87a640cf818900f9d3161d92b447b728dde5609c1b2620a06fcd9bbc06fa4eda"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"
 source_fingerprint = "sha256:6a88104d470409b42f84a5547a4957dcf19871f0d64944259fe3da4fdfd3e7f3"
 locus = "1.4.21"
 relationship = "analogue"
 disposition = "admitted"
-reason = "Cyril on Is 7:13-16: who ever called Hezekiah Emmanuel? Optical text with faults. The paragraph is sharp in tone: only the question is used. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
+reason = "Cyril on Is 7:13-16: who ever called Hezekiah Emmanuel? Optical text with faults. The paragraph is sharp in tone. Read and not used. A verified passage, linked in the index to the verses that it expounds; none of them is a verse of this Mass."
 passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"]
 
 [[sources]]
 id = "eusebius-of-caesarea-eclogae-propheticae-2026-sophia-scriptura-gaisford-greek-4-7"
 binding_index = 125
-binding_sha256 = "0d4fac8d0ae525266979bc40122360c8adaf661356e71c3b7ef902e6dafa1211"
+binding_sha256 = "aa365ff4e1c7a637024894bf60f0d00cd1663a2c6aedc8fdecb2a313013a59b3"
 source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-7"
 source_fingerprint = "sha256:af32f8c04b58705a5b4baeb07c277474e836736ece1be4b7b8bae776ee0124ed"
 locus = "4.7"
@@ -1605,13 +1583,13 @@ scripture_extents = []
 [[sources]]
 id = "luis-de-leon-de-los-nombres-de-cristo-onis-clasicos-castellanos-1914-jesus-los-nombres-de-isaias-pp168-170"
 binding_index = 135
-binding_sha256 = "4e4a0ad07b3bad41be434bbd854ce58a660de7cd2806b4ff462dc1506104815c"
+binding_sha256 = "6d1f0f3dc3e15a8db1106caa44b533e0da6d5836cc3e7bceb5f3f1d3e8971d28"
 source_id = "passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-los-nombres-de-isaias-pp168-170"
 source_fingerprint = "sha256:29f62ebd60152f4a6c77423db0619437ca2e552d759378421f7834aaac74b903"
 locus = "De los nombres de Cristo, Libro Tercero, Jesús, vol. 3, pp. 168-170"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "His own Spanish of Bernard on the names, from the page images of pp. 168-170. Verified, and linked to Is 9:6 in the index of loci."
+reason = "His own Spanish of Bernard on the names, from the page images of pp. 168-170. He is the translator of one sentence (In Circumcisione II, 5), and no witness of his own. Verified, and linked to Is 9:6 in the index of loci."
 passage_ids = ["passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-los-nombres-de-isaias-pp168-170"]
 
 [[sources]]
@@ -1629,7 +1607,7 @@ passage_ids = ["passage.john-cassian.de-incarnatione-domini-contra-nestorium.188
 [[sources]]
 id = "john-cassian-de-incarnatione-domini-contra-nestorium-1888-petschenig-csel-17-2-4-appeared"
 binding_index = 137
-binding_sha256 = "e4aa6f7e291968a2649b178388dcc89a899685ca611ee695447e61d07683ba99"
+binding_sha256 = "13138399b5a3365c756bb70ae7171ff5cfa49cecf3a08969f17f8be63faacd75"
 source_id = "passage.john-cassian.de-incarnatione-domini-contra-nestorium.1888-petschenig-csel-17.2.4-appeared"
 source_fingerprint = "sha256:de921afe125a0e16ff89dc884b7632e2d024876c7bc806ee37b095a8a9641544"
 locus = "II.4.1-3, on Titus 2:11-13 (CSEL 17, 253-254)"
@@ -1653,7 +1631,7 @@ passage_ids = ["passage.athanasius-of-alexandria.orationes-contra-arianos.1857-m
 [[sources]]
 id = "athanasius-of-alexandria-orationes-contra-arianos-1857-migne-pg-26-1-55-better-than-the-angels"
 binding_index = 139
-binding_sha256 = "d1dbe1e8d3ecfd4ff23bbf7fd26366e2ef88fccf5698f9cd0c67ff034c562bdf"
+binding_sha256 = "f06ee89f0f3c3e3876c8f98729b6a88ec7afa6feb02e42f3b123dcbfdb56c3d6"
 source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.1.55-better-than-the-angels"
 source_fingerprint = "sha256:78ef799a8d33cc50fbf31703e5ad8c9522d495bea77cf9166abb2547bb2f2db1"
 locus = "I.55, on the word better (PG 26, 128)"
@@ -1701,7 +1679,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-4"
 binding_index = 143
-binding_sha256 = "e964ce5aba8f66bbbcdaa53dd1afbf4fa449394704bfd175ce7aaa5bb058f954"
+binding_sha256 = "d18843cc9c075ceada9521d751d6533caa96ac081f1d0eec4418dbea9cc147e0"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.4"
 source_fingerprint = "sha256:20bd4e65c797172e1ce8dbc637af2beb06031474a4df988f5cf45510b7c29bca"
 locus = "97.4"
@@ -1713,7 +1691,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-88-sermo-i-12"
 binding_index = 144
-binding_sha256 = "ffd06e5d9cfcdd13b4bc86df7892bcf8701640012f7e1a50c22f254eb6dd1195"
+binding_sha256 = "ca42e33f5729ea129fcffe08ae2780df7db501875c471fcdc131a70f807ce124"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-12"
 source_fingerprint = "sha256:561e4cd93addd0aa4a7cb9c798f0e9070a39a88ee2d5e3a6d95099543f5016d9"
 locus = "88.12"
@@ -1737,7 +1715,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-88-sermo-i-3"
 binding_index = 146
-binding_sha256 = "ff34f9e2f97fb33254d9810713620a8fce4a67035079ba644c76a71ba3fbeda6"
+binding_sha256 = "0411f8b7b464378c2cdd5110a39ac131452aaee4b1c340beb162571bad8b5e32"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-3"
 source_fingerprint = "sha256:194189247ad3d94ff0eb0b26e8e23ee88be9cfe77c33d78594de61e5760309e9"
 locus = "88.3"
@@ -1797,7 +1775,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-88-sermo-ii-8"
 binding_index = 151
-binding_sha256 = "309e7117eae1c38f3853c74bdb4ce33980d4e325adad990460c117470e785d1e"
+binding_sha256 = "a5f1e9915cd73ea13f2d387fd6d8e18fc629a9e1fbb0ea1afcf563c21439e274"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-8"
 source_fingerprint = "sha256:3df9cdbc3b7f821cf1cb364285b7c5754b3edb98ed94cc523f0c9ff47f56cab6"
 locus = "88.8"
@@ -1906,13 +1884,13 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-09-05-ps97-9"
 binding_index = 160
-binding_sha256 = "af2eed6d933307d53dd7f4c7185d3043bc5626d08bc28af41bcaae0386716891"
+binding_sha256 = "c148bd858b425a567e78c2b46e184f979f8bfdeed5e65d5d3ddef2275584dc57"
 source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
 source_fingerprint = "sha256:8a617972f76639434e0074c50ac9343907cd102c658a80c55ab88ca857e631d9"
 locus = "97.9"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "On Ps 97:1-4. Ecclesiastical writer. Verified, and linked to Ps 97:1-4 in the index of loci."
+reason = "On Ps 97:3: the ends of the earth saw with the mind, that is, by faith. Ecclesiastical writer; supports. Verified, and linked to Ps 97:1-4 in the index of loci."
 passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"]
 
 [[sources]]
@@ -1930,7 +1908,7 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-12-07-ps88-16"
 binding_index = 162
-binding_sha256 = "6034a938fe70fd7dd9696551d1bb4ed337bfa5bb0caee938f6d2ac90107d62c0"
+binding_sha256 = "ccbaf9c3e0df8c66031e7990c235cd01848391cb248fc29fb04dfbb384a81d3f"
 source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-16"
 source_fingerprint = "sha256:bfccfb557ec35c814042843c173eef36374e6eb4271bea045d03c02a33670042"
 locus = "88.16"
@@ -1954,7 +1932,7 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-12-07-ps88-43"
 binding_index = 164
-binding_sha256 = "7858b1669468399e0d903a3289e39f5c899a30e92e48ba92caf994b0fa2aceae"
+binding_sha256 = "d211a2c7edd7ac136c831a7e665206bc3742dc468436556f5ab00c93ad28b37e"
 source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-43"
 source_fingerprint = "sha256:da9b2964157f7b245f9670c8f7ddf8e726d40c23dad45cfd9ed5c9bfab751de0"
 locus = "88.43"
@@ -2002,13 +1980,13 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "theodoret-of-cyrus-interpretatio-in-psalmos-2026-sophia-scriptura-pg80-greek-psalm-97"
 binding_index = 168
-binding_sha256 = "e247c01f81b0176fd9e970cae86e097236ad707dfed83430326bbef824b2cd80"
+binding_sha256 = "9bbaf04bed2af926723a4d0e8b09da13eb7ca56305c1ce511bd35a95237fab05"
 source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-97"
 source_fingerprint = "sha256:b12ae9f1869f07dbe509abbf61eed2e15f8dc6516771e9e99ff194eaa6c251a0"
 locus = "Psalm 97"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The psalm foretells both appearings, more of the first; the victory cry. Ecclesiastical writer, censured (research/scope.md 6). Verified, and linked to Ps 97:1-4 in the index of loci."
+reason = "The psalm foretells both appearings, more of the first; the victory cry. Ecclesiastical writer, censured (research/scope.md 5). Verified, and linked to Ps 97:1-4 in the index of loci."
 passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-97"]
 
 [[sources]]
@@ -2026,7 +2004,7 @@ passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-
 [[sources]]
 id = "theodoret-of-cyrus-interpretatio-in-psalmos-2026-sophia-scriptura-pg80-greek-psalm-88-vv-20-38"
 binding_index = 170
-binding_sha256 = "03491379805f016d0d3ab4d5940e3e0c7601be31eb5fdddf3601a4a640bd21f2"
+binding_sha256 = "602d57f7afea5b40d56827e566d1421eea896c19ec2213a86b1ab16d78f832e1"
 source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-88-vv-20-38"
 source_fingerprint = "sha256:fff174819b4adc962af7980939186b87732170c1c9457879c86f12781413dacd"
 locus = "Psalm 88 (vv. 20–38)"
@@ -2038,7 +2016,7 @@ passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-
 [[sources]]
 id = "theodoret-of-cyrus-interpretatio-in-psalmos-2026-sophia-scriptura-pg80-greek-psalm-88-vv-39-53"
 binding_index = 171
-binding_sha256 = "4e5091e74d7cad6c027d7f4aba880b82a1982c70258f330c16f2502935d68cb0"
+binding_sha256 = "ff401ec1c2b27dd33ee58e721f9ef2d6517efae65de6500ff9216093399e6b9e"
 source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-88-vv-39-53"
 source_fingerprint = "sha256:3ae0654a3b9824655349275bf38bd7b32592ab11a87e21e93374141142d052d3"
 locus = "Psalm 88 (vv. 39–53)"
@@ -2050,7 +2028,7 @@ passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-
 [[sources]]
 id = "eusebius-of-caesarea-commentaria-in-psalmos-2026-sophia-scriptura-pg23-24-greek-ps-97"
 binding_index = 172
-binding_sha256 = "37cedc8920de9d96f133000ff121609aab1e3a73c70312e38acf8e1f52ce4a9b"
+binding_sha256 = "bcb7ab69175507415bf96d13a217381f0fbc5a502332f5a9adf35ce73a3d6391"
 source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-97"
 source_fingerprint = "sha256:4780826f0ceee9896106556306753bf11ec6b14b9802fea12c9defc65ea21e65"
 locus = "97.1–97.2"
@@ -2062,7 +2040,7 @@ passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-
 [[sources]]
 id = "eusebius-of-caesarea-commentaria-in-psalmos-2026-sophia-scriptura-pg23-24-greek-ps-88-b"
 binding_index = 173
-binding_sha256 = "1e5461c4ca1bb5dde0de096d21e63d7e4ad93172c0e899f2075b9ba60312dea7"
+binding_sha256 = "0a04b0689f7345ade076991693dd658bc86387128a4c424474406c3a10ce8b7b"
 source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-b"
 source_fingerprint = "sha256:2963c075c18de4947e4d27caf017f4f17aae05eb1d2addeb31ba3e75e423b572"
 locus = "88.7–88.12"
@@ -2110,7 +2088,7 @@ passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-
 [[sources]]
 id = "eusebius-of-caesarea-commentaria-in-psalmos-2026-sophia-scriptura-pg23-24-greek-ps-88-e"
 binding_index = 177
-binding_sha256 = "75cf63a2afbbf313483d83c2a405918e944e7cea7611bb5335270d60e7aea1a3"
+binding_sha256 = "c5b3b4cb473bcf177d9367d28ed256eab9ca59a74ee6784d3831b8ca39f014bd"
 source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-e"
 source_fingerprint = "sha256:49a30708ee3aa44b3f5ba39ef38ccdd5c0ba1079eef923f2ddbd559a7a546dea"
 locus = "88.23–88.27"
@@ -2122,7 +2100,7 @@ passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-
 [[sources]]
 id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-scriptura-pg27-greek-88"
 binding_index = 178
-binding_sha256 = "ecb0ca9df8f174bec22b43490a81f21984e36fbc833d18d6fb9bb3cc416cc3de"
+binding_sha256 = "50529d90d74d21c18154a1902f1f7191bcd6218bc80461a31fa915ae61a27cc1"
 source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.88"
 source_fingerprint = "sha256:405a9752dae0e0fe1bbe435807a9ad9ea9d7944f2775dd194119ac5a1f923b88"
 locus = "88"
@@ -2134,7 +2112,7 @@ passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-so
 [[sources]]
 id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-scriptura-pg27-greek-97"
 binding_index = 179
-binding_sha256 = "9691befe79cd103ea0ad24f0548a437d67124bb94c65db5c0a90203479eb17f4"
+binding_sha256 = "19b0f0566a8a7c48f7fb6a6c292e7010b569247f8a95b406a8db6771116f63b2"
 source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.97"
 source_fingerprint = "sha256:45b4b81d5bab256f14084412d53cf2a867cb000ef2bcf8f56612bd4b3061a46a"
 locus = "97"
@@ -2194,7 +2172,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-88-explanation-14"
 binding_index = 184
-binding_sha256 = "2bc1c50e8f5f23382b58d3736b9f4ecc91b3f1554cab0d39b70e1a8331fefb72"
+binding_sha256 = "f5dccc82267d22227e554d02738597fe8e4ca21501e28d6958bad4a153dfdbad"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-14"
 source_fingerprint = "sha256:32501e50cec3ff910530c274b4bfb7bf8c9f86fe714d7c49e17eb561b5ced1c1"
 locus = "Psalm 88, explicatio 14 (Vivès, II, 96)"
@@ -2230,7 +2208,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-97-explanation-1"
 binding_index = 187
-binding_sha256 = "065e476209b3456827a9b163b0fe18a017116fa536e3e175cbd44e5b8ecf8b17"
+binding_sha256 = "c2312078fb6835ee1c483ab342a6da2e96122950df979b9b465917fd172067a9"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-explanation-1"
 source_fingerprint = "sha256:40432601e72081aea30e407e6b4ef2af1f401ae12cb8a7d5101c2aa638542b3e"
 locus = "Psalm 97, explicatio 1 (Vivès, II, 160)"
@@ -2242,7 +2220,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-97-explanation-3"
 binding_index = 188
-binding_sha256 = "df3a09c0db3dd2ca278d2b99c4f9d9e2e50fa719c1f58baca5ae660338a91a97"
+binding_sha256 = "c522c0ecb39f1586e392af82ca3df4b6a9c8a3baa5268e723a64b6dd3cd66455"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-explanation-3"
 source_fingerprint = "sha256:4d1e55cd48124d364b82b72b49b378c161a9df485ed5e3e444a7a46076d5eba2"
 locus = "Psalm 97, explicatio 3 (Vivès, II, 160–161)"
@@ -2266,7 +2244,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-88-title"
 binding_index = 190
-binding_sha256 = "556f579bda8a43592433f52e512a813a033137b8bd7d3c829bc735c8bcd902e1"
+binding_sha256 = "b4a09aa709600d80910b290976ddff9a233cdb87cc84b8de8b5cfabe0c565cb1"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-title"
 source_fingerprint = "sha256:7ffc8441e3ac43df9ae6be2fe6ee9143446231bd8660793a45769b83ac68005f"
 locus = "Psalm 88, titulus et argumentum (Vivès, II, 92)"
@@ -2302,7 +2280,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-88-explanation-28"
 binding_index = 193
-binding_sha256 = "46134d8ee623d72abb7a9c161a9dcee77531f5b42d04dc4bb1ecae4dc2f84be4"
+binding_sha256 = "4864009234880b8fae084f5dbbb72420f9266add89f466532c26389540a2e8af"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-28"
 source_fingerprint = "sha256:2bc7a4528fe989a074a5c4ff76b959e2cb1d19a059e0b3bee18f88b3eee4fc68"
 locus = "Psalm 88, explicatio 28 (Vivès, II, 99)"
@@ -2314,7 +2292,7 @@ passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-
 [[sources]]
 id = "nicholas-of-lyra-postilla-litteralis-super-totam-bibliam-1489-venice-locatellus-psalm-88-title-349-a"
 binding_index = 194
-binding_sha256 = "45263c9a46013a1665a8d876b39bf5c8484076f8aefdbd786f2cdf10e5ad72f0"
+binding_sha256 = "4db24d999cca960eac1ca98a5742cb1363a9f7a02435acb7906f774853639524"
 source_id = "passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-title-349-a"
 source_fingerprint = "sha256:4f3a74357288d5f55bab183cc063d5de72587b2f452605836a9c10c8d85b836e"
 locus = "Psalterium, Psalm 88, title and verse 2, PDF p. 349, note a"
@@ -2326,7 +2304,7 @@ passage_ids = ["passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam
 [[sources]]
 id = "nicholas-of-lyra-postilla-litteralis-super-totam-bibliam-1489-venice-locatellus-psalm-88-04-05-349-f-k"
 binding_index = 195
-binding_sha256 = "64deecedcbdd80a16147d3be467892949f67342512fd718cceb081f7d96aa479"
+binding_sha256 = "f23357fc0bdc68c998d638a5763daaad3cb3030ea2842027495d68c07d3f1c61"
 source_id = "passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-04-05-349-f-k"
 source_fingerprint = "sha256:c39e6ac56d608cb6da93e76aad2fffb5622c5c56539e243171741dde08bb0df3"
 locus = "Psalterium, Psalm 88:4–5, PDF p. 349, notes f (last sentence) to k"
@@ -2459,7 +2437,7 @@ passage_ids = ["passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.186
 [[sources]]
 id = "theophylact-of-ohrid-expositio-in-epistolam-ad-titum-1864-paris-pg125-titus-2-14"
 binding_index = 206
-binding_sha256 = "97fb0b929a408c31fddc8701c1c9f410a9d33d21cf97e91f7ba0176dc02afcf2"
+binding_sha256 = "e51b66166b96a85cfec5c39eda2f7f0e3f8fa5ad40da56ce79dd9de52f8caf83"
 source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.14"
 source_fingerprint = "sha256:50718e3e6e966bbb820a331a89af9dfe8740471a89a8df064d723602f9cf004b"
 locus = "2.14"
@@ -2471,7 +2449,7 @@ passage_ids = ["passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.186
 [[sources]]
 id = "cornelius-a-lapide-commentarius-in-epistolam-ad-titum-lapide-org-latin-chapter-2-verse-11"
 binding_index = 207
-binding_sha256 = "b5f37f239a64dcfad83f6d14d79e23c0013724811bab3aa3b51c3ecce879c713"
+binding_sha256 = "306d8f1af0262adb3b7d940e054ee34031cc114092d4f7e3da4258b337a9ca56"
 source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-11"
 source_fingerprint = "sha256:02bbe8b9776b2a77f5126c3cf0e9955a3d2f610848aff2d9844af30ec76edf24"
 locus = "Tit 2:11–13"
@@ -2567,7 +2545,7 @@ passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatis
 [[sources]]
 id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sabbatismus-spanish-ps-143"
 binding_index = 215
-binding_sha256 = "aec527b2588cb5c2d29c959939e1d9eeb3aeaf86f7a7585c00189474eee4046d"
+binding_sha256 = "b0829b8ee9c5cf3dff0a9d021a579c46f3f9e206c7501285bf76f641f33e3b72"
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-143"
 source_fingerprint = "sha256:62be12b7e6ec4647d58afa5b5d42d42ef767e9c1d635b97f4d6904018abff034"
 locus = "143.1-22"
@@ -2579,7 +2557,7 @@ passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatis
 [[sources]]
 id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sabbatismus-spanish-ps-62"
 binding_index = 216
-binding_sha256 = "a77f72766a95e4975ae7e0fb563748c7ce428df7950584dbf0c2292d071bdad7"
+binding_sha256 = "e1cd6242a41e428f7dfa7ccc75e833a12491c9284583177488f2c876e44340b4"
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-62"
 source_fingerprint = "sha256:4263b4e5dc4bff5c95e054c6cf8444c3c5407bd0193dd9b0432c85584a50833d"
 locus = "62.1-12"
@@ -2627,7 +2605,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.21.3"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-1"
 binding_index = 220
-binding_sha256 = "88036bee26d695d31f74e43cd5b714ca2787616ac5f132c50ea5e8d96d81a9f1"
+binding_sha256 = "2622c1c3f20e2f654e4b48431f2880ef62b047d5259d02edcd6c06b14c7ada74"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.1"
 source_fingerprint = "sha256:02408f021d03015fa373e95c33af9b54faf539bfbf6823e0c538aa695b2905e9"
 locus = "22.1"
@@ -2639,7 +2617,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.1"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-2"
 binding_index = 221
-binding_sha256 = "c5f727b7156ad8fb528e3e1b4ecc813234acfca81af4d36f32b6d4d49744f5ce"
+binding_sha256 = "b276ca4b306b534f7673b074aa7f64247d482749a048cf230fbb59469fd83b67"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
 source_fingerprint = "sha256:97ac1c817d186a65a21998ba8d3a5d38dfb6f9ab8ee73e6a894c4a2b557cdfa2"
 locus = "22.2"
@@ -2663,7 +2641,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.4"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-24-1"
 binding_index = 223
-binding_sha256 = "9ad10a7d9e3b0b80ab63df18cd6a78d7cf9148bda2e27eb3fab44848e31923e4"
+binding_sha256 = "14ef02c47c88857151d536f76eac883a8eafa4e63a454f570731062a89dfeb3c"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.1"
 source_fingerprint = "sha256:0aa82405fa2ce84be46b4ff571e255f0a17964fd06ff77d74017943da1dcabc3"
 locus = "24.1"
@@ -2687,7 +2665,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.3"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-63-2"
 binding_index = 225
-binding_sha256 = "fd12769cb2f8804cdcc00e01c18757a40dfd40f17eaaf19b43097ca0ad29b5bf"
+binding_sha256 = "07200338e8b50db6b3e19117626e648046491caa6c847056d3c8299254d5a8e7"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.63.2"
 source_fingerprint = "sha256:02488e2befb858456440e7b6a3902755e2393ee8664de8139516961e10c76585"
 locus = "63.2"
@@ -2827,13 +2805,13 @@ reason = "Guéranger on the mysteries of the day, in his own French, from pp. 49
 [[sources]]
 id = "prosper-gueranger-the-liturgical-year-french-oudin-1911-volume-2-facsimile-8db940d0"
 binding_index = 237
-binding_sha256 = "c4d3726ef249ef0190f445d5f115f5645eabeacb72323c71a926fca6420b2cee"
+binding_sha256 = "51d2c75b02f3ec199871b8ca4586a892620089263e1211d10f4d12d40d43ffbe"
 source_id = "artifact.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.facsimile-8db940d0"
 source_fingerprint = "sha256:524a9cdc2b9c6670d692f367fa1399d2a7b8f85a75683ee78e816166353cf397"
 locus = "vol-ii-p-511; vol-ii-p-512; vol-ii-p-513; vol-ii-p-514; vol-ii-p-515; vol-ii-p-516; vol-ii-p-517"
 relationship = "liturgical-commentary"
 disposition = "deferred"
-reason = "Guéranger’s Mass of this day, in his own French, printed pp. 511-517 (PDF pp. 520-526), for the comparison of its elements (research/scope.md 7). The remarks on pp. 512-516 were read on page images, the rest in the text layer. Fetched; equal to the registered hash. It prints the texts of the Mass with short remarks. Only pp. 497-498 have passage records."
+reason = "Guéranger’s Mass of this day, in his own French, printed pp. 511-517 (PDF pp. 520-526), for the comparison of its elements (research/scope.md 6). The remarks on pp. 512-516 were read on page images, the rest in the text layer. Fetched; equal to the registered hash. It prints the texts of the Mass with short remarks. Only pp. 497-498 have passage records."
 missing_criteria = ["verified-transcription", "passage-record", "scripture-extent"]
 scripture_extents = []
 
@@ -3008,20 +2986,20 @@ scripture_extents = []
 [[sources]]
 id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p2s2c1a3-sp-html-276b605c"
 binding_index = 251
-binding_sha256 = "622a5e138a7f1c38b413d1ebb409533e13a92b851ce27a01b453298efc3fd726"
+binding_sha256 = "4a5f1af5f9b906cd6c164054447fe2f45c11bb09398eaed57ec51deb63c2a8c3"
 source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p2s2c1a3-sp-html-276b605c"
 source_fingerprint = "sha256:805761c911e3e54852b768f2cd1e3ce8b031625ca9d179d16d6b24afb53467b1"
-locus = "1404"
+locus = "1385; 1404"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "Catechism, official Spanish: the Eucharist and the blessed hope. Fetched; equal to the registered hash. Rights restricted: paraphrased. It uses the verse in teaching. The text may not be kept or quoted, so it cannot carry a passage."
+reason = "Catechism, official Spanish: grave sin and confession before Communion; the Eucharist and the blessed hope. Fetched; equal to the registered hash. Rights restricted: paraphrased. It uses the verse in teaching. The text may not be kept or quoted, so it cannot carry a passage."
 missing_criteria = ["redistribution-rights", "tracked-text-controller", "passage-record"]
-scripture_extents = [{ token = "Tit", first_chapter = 2, first_verse = 13, last_chapter = 2, last_verse = 13 }]
+scripture_extents = [{ token = "1Cor", first_chapter = 11, first_verse = 27, last_chapter = 11, last_verse = 29 }, { token = "Tit", first_chapter = 2, first_verse = 13, last_chapter = 2, last_verse = 13 }]
 
 [[sources]]
 id = "denzinger-enchiridion-symbolorum-latin-patristica-web-2026-07-25-patristica-latin-html"
 binding_index = 252
-binding_sha256 = "487cab9419f2b3bb3301cc243368cd45e77839e95847528604abd33be46f1fd5"
+binding_sha256 = "f3619ebe6647dd244c3865514446bec6a79a5e261a07d7094d8f57133e7bafd7"
 source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
 source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
 locus = "178; 301-302; 623-624; 780; 1310; 1348; 1523"
@@ -3121,13 +3099,13 @@ passage_ids = ["passage.ambrose.de-fide.1845-migne-pl16.4.1.6"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-33-5"
 binding_index = 261
-binding_sha256 = "cb8ded96c824781338f0228bc73c18723adf4bcc6f6387f66e71319fb00546f0"
+binding_sha256 = "7730b409f23ffd4078110166383d588cf0534e76cd2bd77c2e58b8e5c312b97c"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.33.5"
 source_fingerprint = "sha256:3836b9e169d8ff3af14612d315b50b6d44b7272bd5a46f7677f0d05758f99d65"
 locus = "33.5"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Leo for the Epiphany, Sermo 33.5, in published Spanish: he quotes Ps 97:2 for the calling of the nations, as in 29.3. Used with 29.3, reading 1, Gradual. A verified passage, linked to Ps 97:2 in the index of loci."
+reason = "Leo for the Epiphany, Sermo 33.5, in published Spanish: he quotes Ps 97:2 for the calling of the nations, as in 29.3. Read and not used. A verified passage, linked to Ps 97:2 in the index of loci."
 passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.33.5"]
 
 [[sources]]
@@ -3482,13 +3460,13 @@ passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-s
 [[sources]]
 id = "ambrose-de-patriarchis-2014-leipzig-schenkl-csel-32-2-31"
 binding_index = 291
-binding_sha256 = "50f3734c54f68c6c1907f7ac9316d7d3395ec883334e820a4a60ebe349a49be5"
+binding_sha256 = "60d860e3c52e39be582169dac296e842bb31987d0d2f76cd66226c6dd74fa506"
 source_id = "passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.31"
 source_fingerprint = "sha256:57e78f740ee6d75fa22d3e7cf21d2e7a0c7fff229d521f3b03cb4bcf82081921"
 locus = "31"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "The rule on his shoulder: the power of the godhead over the body’s passion, or the cross that stands above the body. Reading 1, Introit. Verified, and linked to Is 9:6 in the index of loci."
+reason = "The rule on his shoulder: the power of the godhead over the body’s passion, or the cross that stands above the body. Read and not used. Verified, and linked to Is 9:6 in the index of loci."
 passage_ids = ["passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.31"]
 
 [[sources]]
@@ -3517,12 +3495,12 @@ reason = "John Beleth on this day: two Masses, Vultum tuum and Puer natus est no
 [[sources]]
 id = "justin-martyr-dialogus-cum-tryphone-2026-sophia-scriptura-archambault-greek-complete-greek-json-65c836be"
 binding_index = 294
-binding_sha256 = "b74d419f1f54aeadecd46d7201f41033e5466a87536d56c4cdfe6ea0adab331d"
+binding_sha256 = "f3630535e501882768a2c5be01c683d0ddf97a9483b5a6265ab757158d5c9cad"
 source_id = "artifact.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek.complete-greek-json-65c836be"
 source_fingerprint = "sha256:6c792ea05d280f364509af65152917cabcfc0cdb9caf4990da04556f4bb98fb1"
 locus = "41.4; 76.3; 126.1"
 relationship = "direct-exegesis"
 disposition = "deferred"
-reason = "Justin, Dialogus 41.4, 76.3 and 126.1, in Greek: the eighth day as a figure of the true circumcision, through him who rose on the first day; Isaiah’s Angel of great counsel, who alone taught openly what the Father had counselled for men. Web text, fetched; equal to the registered hash; not compared with a page. Support, readings 1 and 2. No passage of this Greek is registered."
+reason = "Justin, Dialogus 41.4, 76.3 and 126.1, in Greek: the eighth day as a figure of the true circumcision, through him who rose on the first day; Isaiah’s Angel of great counsel, who alone taught openly what the Father had counselled for men. Web text, fetched; equal to the registered hash; not compared with a page. Read and not used. No passage of this Greek is registered."
 missing_criteria = ["verified-transcription", "passage-record"]
 scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }]
