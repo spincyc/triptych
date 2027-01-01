@@ -60652,9 +60652,10 @@ fragments:
     first_verse: 22
     last_chapter: 20
     last_verse: 22
-  basis: Reconciles Christ asking the Father to send the Paraclete (John 14:16) with his sovereign breathing of the Holy
-    Spirit on the apostles (John 20:22, renewing Gen 2:7), expounding Nahum's prophecy of 'the one who breathes into your
-    face' (Nah 1:15–2:1 LXX/Vulgate) and Is 63:11. Migne PG 56 cols. 499–516 (Sophia Scriptura 5). https://sophiascriptura.com/fathers/severian-serpente/5/
+  basis: Reconciles Christ asking the Father to send the Paraclete (John 14:16) with his sovereign breathing of the Holy Spirit
+    on the apostles (John 20:22, renewing Gen 2:7), expounding Nahum's prophecy of 'the one who breathes into your face' (Nah
+    1:15–2:1 LXX/Vulgate) and Is 63:11. Migne PG 56 cols. 499–516 (Sophia Scriptura 5). On John 1:6 he says that «sent» means
+    no change of place but the showing of a ministry. https://sophiascriptura.com/fathers/severian-serpente/5/
   no_harvest_alias: Severian of Gabala's De serpente (PG 56:499–516, CPG 4196) is not aliased in work-aliases.yaml.
   additional_extents:
   - token: John
@@ -60672,6 +60673,11 @@ fragments:
     first_verse: 11
     last_chapter: 63
     last_verse: 11
+  - token: John
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
   english_versions:
   - passage_id: passage.severian-of-gabala.de-serpente.2026-sophia-scriptura-claude.5
     coverage: whole
@@ -60688,7 +60694,8 @@ fragments:
     last_verse: 22
   basis: Reconciles Christ asking the Father to send the Paraclete (John 14:16) with his sovereign breathing of the Holy
     Spirit on the apostles (John 20:22, renewing Gen 2:7), expounding Nahum's prophecy of 'the one who breathes into your
-    face' (Nah 1:15–2:1 LXX/Vulgate) and Is 63:11. Migne PG 56 cols. 499–516 (Sophia Scriptura 5). https://sophiascriptura.com/fathers/severian-serpente/5/
+    face' (Nah 1:15–2:1 LXX/Vulgate) and Is 63:11. Migne PG 56 cols. 499–516 (Sophia Scriptura 5). On John 1:6 he says that «sent» means
+    no change of place but the showing of a ministry. https://sophiascriptura.com/fathers/severian-serpente/5/
   no_harvest_alias: Severian of Gabala's De serpente (PG 56:499–516, CPG 4196) is not aliased in work-aliases.yaml.
   additional_extents:
   - token: John
@@ -60706,6 +60713,11 @@ fragments:
     first_verse: 11
     last_chapter: 63
     last_verse: 11
+  - token: John
+    first_chapter: 1
+    first_verse: 6
+    last_chapter: 1
+    last_verse: 6
 - passage_id: passage.severian-of-gabala.in-illud-in-principio-erat-verbum.2026-sophia-scriptura-pg63-greek.543
   work_id: work.severian-of-gabala.in-illud-in-principio-erat-verbum
   numbering: vulgate
@@ -68534,6 +68546,211 @@ fragments:
     and exaltation. The other verses are used in support.'
   composition_date_unestablished: The work record carries no composed field, and this dated web text does not date the
     Confessions.
+- passage_id: passage.gregory-the-great.homiliae-in-evangelia.latin-migne-pl76-garnier-1878.7.1-4
+  work_id: work.gregory-the-great.homiliae-in-evangelia
+  work_alias:
+    author: Gregory the Great
+    work: Homiliae in Evangelia
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 27
+  basis: Homily VII, sections 1–4, whole, on the page images of PL 76, cols. 1099–1103, expounding the lesson from John’s
+    confession that he is not the Christ (1:20) to the strap he is unworthy to loose (1:27). Verse 19 is the occasion and
+    verse 28 is not expounded. Section 4 draws the moral of humility. Supporting citations receive no extent.
+  composition_date_unestablished: The work description places the collection around 590–592. The printed heading names the
+    Fourth Sunday of Advent and the basilica and gives no year for this homily.
+  english_versions:
+  - passage_id: passage.gregory-the-great.homiliae-in-evangelia.1908-bute-winter.advent-3-lesson-7
+    coverage: excerpt
+    basis: Bute’s Advent III Mattins lesson VII renders the opening of Homily VII §1, from John’s humility to his membership
+      in Christ. It stops before the question of Elijah and translates none of §§2–4.
+- passage_id: passage.bonaventure.commentarius-in-evangelium-ioannis.1893-quaracchi.john-1.21-23-n51-52
+  work_id: work.bonaventure.commentarius-in-evangelium-ioannis
+  work_alias: &id001
+    author: Bonaventure
+    work: Commentarius in Evangelium S. Ioannis
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 21
+    last_chapter: 1
+    last_verse: 23
+  basis: 'Bonaventure on John 1:21–23, c. 1 nn. 51–52, whole: how John is and is not Elijah and a prophet, and four ways
+    in which a voice stands to the word. Supporting citations receive no extent.'
+  composition_date_unestablished: The pages read for this record do not date the commentary, and the work record gives no
+    year. The 1893 date is the printing’s.
+- passage_id: passage.bonaventure.commentarius-in-evangelium-ioannis.1893-quaracchi.john-1.24-27-n53-56
+  work_id: work.bonaventure.commentarius-in-evangelium-ioannis
+  work_alias: *id001
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 24
+    last_chapter: 1
+    last_verse: 27
+  basis: 'Bonaventure on John 1:24–27, c. 1 nn. 53–56, whole: the ill will of the questioners, the baptism in water, the
+    one unknown in their midst, and the strap of the shoe read as the union of the natures. Supporting citations receive
+    no extent.'
+  composition_date_unestablished: The pages read for this record do not date the commentary, and the work record gives no
+    year. The 1893 date is the printing’s.
+- passage_id: passage.bonaventure.collationes-in-ioannem.1893-quaracchi.coll-4.1-4
+  work_id: work.bonaventure.collationes-in-ioannem
+  no_harvest_alias: The Bonaventure groups in work-aliases.yaml name his Commentary on John and his Collationes in Hexaemeron.
+    None names the Collationes in Ioannem.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 26
+    last_chapter: 1
+    last_verse: 26
+  basis: 'Bonaventure, Collatio IV on John, nn. 1–4, on John 1:26: Christ is first to lead, last to protect and in the midst
+    to gather, and he is in the midst between God and man, angel and man, man and man. Supporting citations receive no extent.'
+  composition_date_unestablished: The pages read for this record do not date the conferences, and the work record gives
+    no year. The 1893 date is the printing’s.
+- passage_id: passage.irenaeus.adversus-haereses.1857-cambridge-harvey-volume-2.4.7.1
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: No harvested title group identifies Adversus haereses. Harvey’s title page identifies Irenaeus and the
+    work.
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 8
+    first_verse: 56
+    last_chapter: 8
+    last_verse: 56
+  additional_extents:
+  - token: Luke
+    first_chapter: 2
+    first_verse: 29
+    last_chapter: 2
+    last_verse: 32
+  - token: Luke
+    first_chapter: 2
+    first_verse: 8
+    last_chapter: 2
+    last_verse: 10
+  - token: Luke
+    first_chapter: 1
+    first_verse: 46
+    last_chapter: 1
+    last_verse: 47
+  - token: Gen
+    first_chapter: 15
+    first_verse: 5
+    last_chapter: 15
+    last_verse: 5
+  basis: Harvey II, pp. 162–163, the Latin of Massuet IV.7.1. Irenaeus explains John 8:56. The joy of Abraham, whose seed
+    was to be as the stars (Gen 15:5), is fulfilled in Simeon (Luke 2:29–32), in the shepherds (Luke 2:8–10) and in the
+    words of the Magnificat (Luke 1:46–47), and returns from the children to their father. Harvey prints Maria as the speaker
+    of the Magnificat; the Claromontanus and Vossianus manuscripts read Elisabeth.
+- passage_id: passage.irenaeus.adversus-haereses.1857-cambridge-harvey-volume-2.4.23.1
+  work_id: work.irenaeus.adversus-haereses
+  no_harvest_alias: No harvested title group identifies Adversus haereses. Harvey’s title page identifies Irenaeus and the
+    work.
+  text_date: 182
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 4
+    first_verse: 35
+    last_chapter: 4
+    last_verse: 38
+  additional_extents:
+  - token: Matt
+    first_chapter: 1
+    first_verse: 20
+    last_chapter: 1
+    last_verse: 24
+  - token: Luke
+    first_chapter: 4
+    first_verse: 18
+    last_chapter: 4
+    last_verse: 18
+  - token: Luke
+    first_chapter: 4
+    first_verse: 21
+    last_chapter: 4
+    last_verse: 21
+  basis: Harvey II, pp. 230–231, the Latin of Massuet IV.23.1. Irenaeus takes the sowers of John 4:35–38 to be the patriarchs
+    and prophets. He proves it by Joseph, whom the angel persuades with Isaiah’s words and who then takes Mary (Matt 1:20–24),
+    and by the Lord’s reading of Isaiah (Luke 4:18, 21).
+- passage_id: passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.4-hearers-sake
+  work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
+  work_alias:
+    author: Thomas Aquinas
+    work: Super Evangelium S. Ioannis lectura
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 7
+    last_chapter: 1
+    last_verse: 7
+  basis: Venice 1745, p. 414, chapter 1, lecture 4, the comment on John 1:7. John did not come as a witness for the sake
+    of the light, which is plain, but for the sake of the hearers, that all might believe through him.
+  composition_date_unestablished: The date of the course as a whole does not establish the date of this lecture.
+- passage_id: passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.12-elijah
+  work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
+  work_alias:
+    author: Thomas Aquinas
+    work: Super Evangelium S. Ioannis lectura
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 21
+    last_chapter: 1
+    last_verse: 21
+  basis: Venice 1745, p. 437, chapter 1, lecture 12, the comment on I am not in John 1:21. John was not Elijah in person
+    but in spirit and power, like him in office, in way of life and in zeal. Matthew 11:14 and Luke 1:17 are quoted to answer
+    the question and receive no extent.
+  composition_date_unestablished: The date of the course as a whole does not establish the date of this lecture.
+- passage_id: passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.13-sandal
+  work_id: work.thomas-aquinas.super-evangelium-ioannis-lectura
+  work_alias:
+    author: Thomas Aquinas
+    work: Super Evangelium S. Ioannis lectura
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 27
+    last_chapter: 1
+    last_verse: 27
+  basis: 'Venice 1745, p. 441, chapter 1, lecture 13, the whole comment on the sandal in John 1:27: the literal sense, the
+    humblest of services, then two mystical senses, the union of Godhead and manhood, given from Gregory, and the bridegroom’s
+    right under the law of Deuteronomy 25. Deuteronomy and John 3:29 are supporting citations and receive no extent.'
+  composition_date_unestablished: The date of the course as a whole does not establish the date of this lecture.
+- passage_id: passage.ambrose.de-institutione-virginis.latin-migne-corpus-corporum-web-2026-11-25.88
+  work_id: work.ambrose.de-institutione-virginis
+  no_harvest_alias: No group in work-aliases.yaml names De institutione virginis.
+  numbering: vulgate
+  extent:
+    token: John
+    first_chapter: 1
+    first_verse: 27
+    last_chapter: 1
+    last_verse: 27
+  additional_extents:
+  - token: Is
+    first_chapter: 53
+    first_verse: 8
+    last_chapter: 53
+    last_verse: 8
+  basis: Section 88. Ambrose reads the strap of the sandals in John 1:27 of the mystery of the Incarnation, which John was
+    not worthy to grasp or express, and beside it Isaiah 53:8, «who shall tell his generation».
 - passage_id: passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants
   work_id: work.rupert-of-deutz.de-divinis-officiis
   no_harvest_alias: The Rupert of Deutz groups in work-aliases.yaml cover his biblical commentaries. None names De divinis
