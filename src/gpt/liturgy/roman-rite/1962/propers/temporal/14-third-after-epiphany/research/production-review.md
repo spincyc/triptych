@@ -11,3 +11,9 @@ The finding aid points to the next Sunday's Alleluia. The controlling occurrence
 GPT-6 via Codex, high effort per packet, other settings unexposed. I made 65 bindings and their dispositions from existing records. Ten of the 28 source-pack passages already have verified commentary entries. Eighteen await separate passage and verse or formulary records. For eleven excerpts I narrowed the source from the NPNF volume to its registered constituent work. I tightened the last line of the selection from Chrysostom on Matthew XXVI §1 to 16724 and of Augustine’s Sermon 62 §§6–7 to 28569.
 
 I compared 25 selections with the held texts and read the remaining three on Guéranger’s printed pp. 572, 574 and 576. The complete PDF matches the registered digest, 32,290,330 bytes and 624 pages. It remains a remote witness. Chronology bindings marked acquired only rely on the library’s dated records. I did not reopen the underlying facsimiles or the restricted introduction for those entries. The rights findings remain in the inventories named in the review dependencies.
+
+## Research, iteration 1
+
+GPT-6 via Codex, high effort per packet, other settings unexposed. I checked the Gradual on p. 45 against Augustine on Psalm CII §§16–17 and Bellarmine on Psalm 101, explanation 16. I corrected the source pack and the interpretation plan to distinguish the future tense of Augustine’s quotation from his account of the work already under way. I also checked Matthew 8:5–8 and Chrysostom’s Homily XXVI and clarified that Christ offered a visit without an invitation. The plan now has 1,557 words.
+
+I added the shared chronology records to the review dependencies and checked the 17 rows against the appointed passages. Both chronology commands found the files current. The place where Luke wrote remains uncertain. No new sources or changes to the appointed texts were needed.
