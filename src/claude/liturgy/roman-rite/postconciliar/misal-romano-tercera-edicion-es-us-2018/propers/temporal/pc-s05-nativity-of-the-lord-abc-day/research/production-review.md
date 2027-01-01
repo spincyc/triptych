@@ -635,3 +635,30 @@ limit 2,500.
 again; both rest on run `cff531388314c3e3`. The bishops' Spanish page was not fetched again. The
 chronology table is in English and joins two Spanish names with *and*, which is the generator's doing.
 The prose of the three documents is still that of the earlier run.
+
+## Source-registration stage, iteration 0, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027
+
+`claude-opus-5-6`, dispatched reasoning effort high, in a Claude Code harness subagent.
+
+**Nothing new to register.** Every source of the pack and of `research/renderings.toml` was registered
+and bound already. The eleven restricted files that the research stage fetched again were hashed and
+agree with their records, and the numbers of the Catechism, the *Directorio* and the audience of
+John Paul II that the pack reports were found in them.
+
+**Checked.** By script, each of the 77 passages with their words stands inside the bounds of the passage
+it names, and the five published Spanish versions set beside a Latin original stand in theirs. The
+section numbers of Augustine, and those of Chrysostom's homily 12, were compared with numbered
+editions held here.
+
+**Changed.** In `source-bindings.toml` the roles now follow the pack: an author whose passage is in it is
+`direct-witness`, an author read and not in it is `reception`. References to sections that the new
+`scope.md` no longer has were removed; Cyril's section on Is 52:6-7 is described by its two verses; the
+homily of Benedict XVI has its paragraphs as loci; and the collation row for Is 9:6 is bound, the 233rd
+binding. `source-dispositions.toml` has the new digests and a row for that binding. In the pack, the two
+pieces of `cirilo-jn-1-12` stood in the reverse of their order in Cyril; they and their Spanish were put
+in his order.
+
+**Limits.** No page image was read. The bindings of works read and not used were kept as the earlier run
+left them, apart from those references. The records of Sabbatismus's Leo, Hilary and Jerome state the
+licence and no `rights_jurisdiction`; adding it would change fingerprints that other guides pin. The shared link of
+Cyril's section 5.1.5 names Is 52:7 only, though the section begins with v. 6.

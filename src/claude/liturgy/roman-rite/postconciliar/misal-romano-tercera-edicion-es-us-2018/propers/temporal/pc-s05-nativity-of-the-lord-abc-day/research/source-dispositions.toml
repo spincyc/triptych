@@ -1,14 +1,10 @@
-# Reusable-source dispositions for this leaf's research bindings
-# (proper-study-source-dispositions-v1). Written on 2026-12-31 by the
-# source-registration stage (iteration 0) of proper-study run
-# cff531388314c3e3 (Claude Opus 5.6). Each binding in
-# research/source-bindings.toml has one row, in the same order, pinned to the
-# binding's digest and to its source's reviewed fingerprint.
-#
-# Revised the same day by the source-registration stage (iteration 1): new rows
-# for bindings 186-232 and fresh rows for the bindings whose loci or context
-# had changed since (1, 2, 3, 22, 23, 24, 25, 33, 95, 106 and 182), each written
-# after its source was read at the locus. The other rows stand as they were.
+# What each binding of research/source-bindings.toml is for the shared commentary
+# (proper-study-source-dispositions-v1). One row for each binding, in the same
+# order, pinned to the binding's digest and to its source's fingerprint. The rows
+# were written in proper-study run cff531388314c3e3 on 31 December 2026. The
+# source-registration stage (iteration 0) of the v27 run b354b6f6c72a0887 gave new
+# digests on 1 January 2027 to the bindings it had changed, corrected the
+# rows of Benedict XVI and of Cyril on Is 52:6-7, and added the last row.
 #
 # admitted        the passage is verified and has a canonical Scripture link in
 #                 src/sources/commentary/fragment-loci/. Admission says that the
@@ -39,7 +35,7 @@ reason = "A liturgical text and its norms: the Latin Missal, for the formulary, 
 [[sources]]
 id = "catholic-church-ordo-lectionum-missae-latin-editio-typica-altera-1981-internet-archive-scan-pdf-ed4bc14e"
 binding_index = 2
-binding_sha256 = "b26ba79d74c65d0881e1679b94afdaaa30e7194496e74fc91624fc401591daa6"
+binding_sha256 = "a950826149f1c0654d0584ecb4c0f0a27546d7bf9f343f63c2a0c05581ef510a"
 source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
 source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
 locus = "no. 16; Praenotanda nos. 95, 122 e, 123; rubric after no. 13; nos. 173-174"
@@ -61,7 +57,7 @@ reason = "A calendar. It gives the rank, the Spanish title and the lessons of th
 [[sources]]
 id = "united-states-conference-of-catholic-bishops-lecturas-del-dia-2026-12-25-day-lectionary-16-html-7cfdbc53"
 binding_index = 4
-binding_sha256 = "28239649f2a36cc8e664212d99c459da052edac781621d89e01013aa79b32974"
+binding_sha256 = "b27acf5bafe56a089c7d94bd03748dee87ce5918a8ba5877cb388c00ae5a06cd"
 source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-25-day.lectionary-16-html-7cfdbc53"
 source_fingerprint = "sha256:b8da3748cc50af216babb972d41eef299eb33eb863b23740a06128f48f944bc1"
 locus = "whole page, Lectionary: 16"
@@ -72,7 +68,7 @@ reason = "A liturgical text: the words that the study explains, with the citatio
 [[sources]]
 id = "congregation-for-divine-worship-and-the-discipline-of-the-sacraments-homiletic-directory-2014-spanish-iglesia-cl-iglesia-cl-pdf-7743e884"
 binding_index = 5
-binding_sha256 = "e52eafbb7223dea6ac5ff7d09d0c2f770126377feb8d72834ae4362ed0213b10"
+binding_sha256 = "c895508c6796d33f7df2e85124ecd04b9fc7ca5a35baf1a5181d789799ab0d9d"
 source_id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory.2014-spanish-iglesia-cl.iglesia-cl-pdf-7743e884"
 source_fingerprint = "sha256:4c34a43f1892a08aab594aef63a325496f71ed9f9e643c0783bfc00d5f3a262f"
 locus = "110; 111; 112; 113; 114; 115; 116; 117; 118; 119"
@@ -138,7 +134,7 @@ reason = "Official teaching. It is kept apart from the reception. The Holy See�
 [[sources]]
 id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p122a3p3-sp-html-d3be7b4d"
 binding_index = 11
-binding_sha256 = "a365c67b8678c6c4eadf0b69be573fe2c77048acaaa055392a2aedb77c0e5567"
+binding_sha256 = "943655e7596f9e622a79e4265d3be565411af9d1d3645f7532e9334c22996698"
 source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p122a3p3-sp-html-d3be7b4d"
 source_fingerprint = "sha256:38f43ed9048320217bb3ea1c94c4ef21157bdf75e79901e9dd1967ba477bdc6b"
 locus = "525; 526"
@@ -237,10 +233,10 @@ reason = "Official teaching: the definitions of Chalcedon and of the Second Coun
 [[sources]]
 id = "benedict-xvi-homily-2010-12-24-2026-12-30-spanish-vatican-web-homily-html-ccbdd5a5"
 binding_index = 20
-binding_sha256 = "679ffff0f645a67e5d1fae1c75b42ee992e983724988998f51728e4bbeab7f18"
+binding_sha256 = "28c1e114adaae81c3abd00fc6ce139db6a3228c067b6d4afaf62b25d811220a5"
 source_id = "artifact.benedict-xvi.homily-2010-12-24.2026-12-30-spanish-vatican-web.homily-html-ccbdd5a5"
 source_fingerprint = "sha256:afaf11b7a7cd48c716fc0c747902760cb4b097a165a6fd405bb9a5593cdd837e"
-locus = "whole"
+locus = "1-5"
 relationship = "direct-exegesis"
 disposition = "deferred"
 reason = "Homily of Benedict XVI at the Mass of the Night, 2010, in the Holy See’s Spanish. On Ps 2:7 and the heir of the nations. The page may not be reproduced and is not kept, and the author-standing registry has no row for him."
@@ -250,7 +246,7 @@ scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_ch
 [[sources]]
 id = "john-paul-ii-general-audience-2002-11-06-2026-12-16-spanish-vatican-web-vatican-html-326753f3"
 binding_index = 21
-binding_sha256 = "56a1266aa011421257ade2a680e1e64f900bc5d08fc3eeb26a17b26ac91ec408"
+binding_sha256 = "c90ee67084ee18018162e79f1019180cb01bafc5cf37e4fb35121874b95fb90e"
 source_id = "artifact.john-paul-ii.general-audience-2002-11-06.2026-12-16-spanish-vatican-web.vatican-html-326753f3"
 source_fingerprint = "sha256:86e4838e0fa759f90121ca596baf2c80c5ca189ea07df2e542d490cce8f12f0e"
 locus = "whole audience"
@@ -263,7 +259,7 @@ scripture_extents = [{ token = "Ps", first_chapter = 97, first_verse = 1, last_c
 [[sources]]
 id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-27-isaias-9713dff8"
 binding_index = 22
-binding_sha256 = "ad60a49c59d763b6c82a58d4ea5f1bea860c886c859811a813b8a0ceb35b0841"
+binding_sha256 = "7e0bdb1441adc2b8fc2eae1f86ca273d14e6c213c90514e2742e98113999b907"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
 locus = "Is.7.1-17; Is.9.1-7; Is.51.17-52.15"
@@ -274,7 +270,7 @@ reason = "Bible text: the Spanish study text of Torres Amat, for the verses quot
 [[sources]]
 id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-21-salmos-cf02dd5e"
 binding_index = 23
-binding_sha256 = "c2bb599ff64769366e7174e767477d0a2f53e6695ffcfd56c7f767cc9b7b3625"
+binding_sha256 = "909dcff6e91e05d0fdcf496d2cfa28770500a77621337c340a1dc51431ff0d58"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
 locus = "Ps.2.1-13; Ps.97.1-9"
@@ -285,7 +281,7 @@ reason = "Bible text: the Spanish study text of Torres Amat, for the verses quot
 [[sources]]
 id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-65-hebreos-88555682"
 binding_index = 24
-binding_sha256 = "583c726c90ee1ee69acead74850d6e9c65751f50af3e9453b54e2f813824dcf1"
+binding_sha256 = "960b6fef3599463c5e82b42d9e883f24c9d2e6e3cdf2e476e6c7ccf7a38241d0"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
 source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
 locus = "Heb.1.1-2.4"
@@ -296,7 +292,7 @@ reason = "Bible text: the Spanish study text of Torres Amat, for Heb 1:1-6 and f
 [[sources]]
 id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-50-juan-0467ac80"
 binding_index = 25
-binding_sha256 = "db17368531f4475a22a28245dbfa3643722a1eab0ecbf7e13188b225f6c17669"
+binding_sha256 = "a7662ed451a72b24964ea8581fc449d4af856ca3029d8e135bbadc0e93036593"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
 source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
 locus = "Jn.1.1-34; Jn.2.11"
@@ -384,7 +380,7 @@ reason = "A collation table of the Bible text with the printed pages: 36 verses,
 [[sources]]
 id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-27-isaias-0eb1c68d"
 binding_index = 33
-binding_sha256 = "d231936fcd371aab0e6b7019d4e4b7286fea7faff96b335ff4dfc57350f64d3b"
+binding_sha256 = "1f75a0d5fd93dfeba60bdc24c9b1baf14226aa6f5859e8e93afa012b75b463de"
 source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
 source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
 locus = "Is.9.1-7; Is.52.1-15"
@@ -582,7 +578,7 @@ reason = "Bible text: the Byzantine form of the Greek New Testament, for the pla
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-victoria-html-6dc67ee8"
 binding_index = 51
-binding_sha256 = "c39a2267375c3bb183c01c33c168ca5774a6cec427cf3ec73e6f3fd03213af99"
+binding_sha256 = "dbe3877f8d462afd861fe3315b05a18e1bea595fb7219937710a800c1bd74f88"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.victoria-html-6dc67ee8"
 source_fingerprint = "sha256:db116b8f3b345db0eec2fa975f44b1788c00a2bf406a55d19c1adf87e2c5a74b"
 locus = "victoria"
@@ -593,7 +589,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-carne-html-8f0435f7"
 binding_index = 52
-binding_sha256 = "f12bbe4f16b68a8d956500e3d7d0ecd91c77cf309164b9cd54365151ba2d2cef"
+binding_sha256 = "b93974e876ac0146f65ee5c9c2ac00ad0658b850714b0706be1d870d5eb857bc"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.carne-html-8f0435f7"
 source_fingerprint = "sha256:85ef26bab89f9a43e5813998da8e7fc32c03c9061d266b65f02988012f031172"
 locus = "carne"
@@ -604,7 +600,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-clarin-html-eb523c82"
 binding_index = 53
-binding_sha256 = "80cf51d7745c1844ab71bf733821dba8d40c9d1c1e604dba55b321325098eba3"
+binding_sha256 = "5f0ed1e52cbb6dfda669d533ee256b66de0ad1b0f045f26a71ead5ba1fafc760"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.clarin-html-eb523c82"
 source_fingerprint = "sha256:359e1431466028afe7b96d6338bebd70d5909fa147558c65d924077647ab3a03"
 locus = "clarín"
@@ -615,7 +611,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-descubrir-html-7d934f13"
 binding_index = 54
-binding_sha256 = "c1c5b1879a5adc0bd9a93015cd9010ce16d97a8f0e104dab8907c9f13e816aa5"
+binding_sha256 = "9152b2aec9d5b03ae7bbc87dd8e8559d63bb8f0a5d322c45a7adef398d289343"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.descubrir-html-7d934f13"
 source_fingerprint = "sha256:1c8b22283401d92a4ed87a818fdcccfbd8648649365db9242d58ad9887c1234e"
 locus = "descubrir"
@@ -626,7 +622,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-habitar-html-efa0793f"
 binding_index = 55
-binding_sha256 = "4cf113be980f388d2ba2f7903a05a0bbb70c4d21c01b5af6d4269b5de0223d7d"
+binding_sha256 = "1377f35973b099f9b52ce94b41c1302db8cba8e0ab0b67d0ec21be0131cf945d"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.habitar-html-efa0793f"
 source_fingerprint = "sha256:3ac90f0be8c01efa64c3302c739499fe3462ff6fcc71d913fee7611d335107e0"
 locus = "habitar"
@@ -637,7 +633,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-hombre-html-f6acb62f"
 binding_index = 56
-binding_sha256 = "78e2fbd30358530349b88aab6e0f418e9c43a87c0884a556bd1ec648f0696b29"
+binding_sha256 = "913f4e8839f9e0de737d9e72c2b10c389268384fd7e7fd0c43f68604aca27e0f"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.hombre-html-f6acb62f"
 source_fingerprint = "sha256:df15bb536c420775035d3b9ab7291f920d9976f04c90a9cf74961dad770aecc4"
 locus = "hombre"
@@ -648,7 +644,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-imagen-html-5da9201c"
 binding_index = 57
-binding_sha256 = "740f423b60db7da2fff9f1a4c77e09ca0e490862106a3ce5d067ef5d09e0774e"
+binding_sha256 = "4aaf8cd845e9f3a75294a98971da6b0cd3f764027e86f849005f28596cf9edee"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.imagen-html-5da9201c"
 source_fingerprint = "sha256:1027e684b0b5b0494979379f6c5cf7e5ea05ce49a31788084914e7bb1a65399f"
 locus = "imagen"
@@ -659,7 +655,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-palabra-html-03af2dec"
 binding_index = 58
-binding_sha256 = "870933d1415492415512dd891de1c88e37c89ca36591aed735b5f29928a55f59"
+binding_sha256 = "d978ab74f51621d66bddc9a1d006d8b302b1f31dec029c12abba2e4a9861a65d"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.palabra-html-03af2dec"
 source_fingerprint = "sha256:41088ca373bfb7d1d5c3aade8de613128c5149199ab91099130728feee823db3"
 locus = "palabra"
@@ -670,7 +666,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-recibir-html-8cdaad1e"
 binding_index = 59
-binding_sha256 = "3418bb81a22aceb8b2d8549d47e88a23e25281e92973fdc3ff2b3a5f88f1e819"
+binding_sha256 = "2e625388aeefc71c9af708b92358765680ec72e78e343710a6d65d96f3c45de3"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.recibir-html-8cdaad1e"
 source_fingerprint = "sha256:121224c2ea066b38fd714451b3f0c8a4ca074048d3c4ae4444358f829d0b5c89"
 locus = "recibir"
@@ -681,7 +677,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-resplandor-html-36d80e96"
 binding_index = 60
-binding_sha256 = "32b44585387c7901a081bf16067eeba39214581fa6c34bb89cd3836336b3d684"
+binding_sha256 = "8f1d76adbd5b29906b964d9a838091af9ee7c577dc97717ae5a2cbc151df0583"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.resplandor-html-36d80e96"
 source_fingerprint = "sha256:df9f36814d23f9c23d4acb64aba41a91c4455610f181c5f9b34c3adc6840ce1e"
 locus = "resplandor"
@@ -692,7 +688,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-retornar-html-6895ed8b"
 binding_index = 61
-binding_sha256 = "5bfca1bba8d03f17520d6c00c0598a9c3bdff846d2a3d04cc7b8abd38dc68902"
+binding_sha256 = "d2cdf83938f4dca329cffdbf8732ec03f25f19db3dfdb415af19840f9c7fa00f"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.retornar-html-6895ed8b"
 source_fingerprint = "sha256:59aa4fcd83d43848f55f94c692bb7fdef8a5ff4a2cad07bd82f05ffe9e77d1a0"
 locus = "retornar"
@@ -703,7 +699,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-sobre-html-bf2b254b"
 binding_index = 62
-binding_sha256 = "b4077dff365d02681ce8a84450a9cd2eb99c2d52b6ec32fb9fd797e7ca3c2413"
+binding_sha256 = "a61b79ed1eab565f0c04c3a6e3a3ecb32c6facb5041eaa7f6eafd3f60097e644"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.sobre-html-bf2b254b"
 source_fingerprint = "sha256:c3598264c3bc304b8d8cbb58b2e48c189717968b2e2c17ed4054c63a59de66bc"
 locus = "sobre"
@@ -714,7 +710,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-unigenito-html-26789d22"
 binding_index = 63
-binding_sha256 = "f2e365d9b7b69dcedea299364ca8fed977970b4ef66318df5a2c06a12c419590"
+binding_sha256 = "bac2fd5670f9c523bdbb801a1727f7f57bbf063286b4b62177ada17cb82ddc3a"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.unigenito-html-26789d22"
 source_fingerprint = "sha256:8820da74a1dbf3880c0abf535319a9dae1df042494590cb35ac1519e6ca1c89b"
 locus = "unigénito"
@@ -725,7 +721,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-verbo-html-d4e388cd"
 binding_index = 64
-binding_sha256 = "589f431cc2e18ed41451efb569c848107b025aa9a181f772dd30906cc05bc5bb"
+binding_sha256 = "d07246af488e989c4fc43f257f26cc3c52c028a398ce34539db463ce1bc39038"
 source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.verbo-html-d4e388cd"
 source_fingerprint = "sha256:ba530e1020a5831d88f1d9c9fbf2332c11d9a7f6ca7f9aa4c2389b19f93fbb7e"
 locus = "verbo"
@@ -736,7 +732,7 @@ reason = "A dictionary entry. It fixes the sense of a word on the page and comme
 [[sources]]
 id = "catholic-church-sacramentarium-veronense-feltoe-1896-three-prayers-of-the-day-pages-159-164"
 binding_index = 65
-binding_sha256 = "ec54397db046f6cb62083f0aaca96d068da6568bec04d7ee566f98f7a1b5c09c"
+binding_sha256 = "98268f5b6d9abbfc7a83bc50e653d87554601b237bc02b0bf7ca9414253c0887"
 source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.three-prayers-of-the-day-pages-159-164"
 source_fingerprint = "sha256:eacdc29a9c0c319f1846e2a7161c4cb5b8178dde3abdc3f6bbcc26e543142afe"
 locus = "Section XL: I, p. 159, ll. 9–12; VIII, p. 163, ll. 25–28; VIIII, p. 164, ll. 17–19"
@@ -747,7 +743,7 @@ reason = "A liturgical text: the three prayers of this Mass in the Verona book, 
 [[sources]]
 id = "catholic-church-sacramentarium-gelasianum-vetus-wilson-1894-christmas-day-pages-4-5"
 binding_index = 66
-binding_sha256 = "b266c987c808121803c78a7e9b648f34765b9e3c8b2c318c927ddc976221a9a9"
+binding_sha256 = "44530b38a79061ac97797b4c64708456de2c69c9e9af92607d41c013524f8d3c"
 source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.christmas-day-pages-4-5"
 source_fingerprint = "sha256:d6ac3b4e731ce6ff5aa852dbe0839d2baa51334796efb46df3449d106526e56b"
 locus = "Book I, iv and v, printed pp. 4–5"
@@ -758,7 +754,7 @@ reason = "A liturgical text: the day Mass of the old Gelasian and the Collect am
 [[sources]]
 id = "catholic-church-sacramentarium-gregorianum-hadrianum-wilson-1915-christmas-day-pages-11-13"
 binding_index = 67
-binding_sha256 = "262deeb8819259d33c5976f3f8cb1833d0447cb05d287fa7ba0b4965d17eb427"
+binding_sha256 = "2c04b80f76c782dedeb1c4d7f99038cd66c174e5f7dba7d53901631b8d80ebbc"
 source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-day-pages-11-13"
 source_fingerprint = "sha256:556d5e806c94073d44208aff4c03a6b70886a262eb8e1e0e8f76aff75ca1cacf"
 locus = "In natale Domini ad sanctum Petrum, and one of the Aliae orationes de natale Domini, printed pp. 11–13"
@@ -769,7 +765,7 @@ reason = "A liturgical text: the day Mass of the Hadrianum and the Collect after
 [[sources]]
 id = "jacques-paul-migne-patrologia-latina-volume-78-latin-migne-pl-78-christmas-day-antiphons"
 binding_index = 68
-binding_sha256 = "3ee1f799ea6d3fa774c4d562382ce105ffcc2c7197afd89b3c8a575e92d16bf2"
+binding_sha256 = "940faa1b0387efdd39b5a50629bf3a4e6820677c200906ca35aa38070556c3ed"
 source_id = "passage.jacques-paul-migne.patrologia-latina-volume-78.latin-migne-pl-78.christmas-day-antiphons"
 source_fingerprint = "sha256:61c8bb9c582526d648aa6c32ed35d16703c48f4506bfa465215d5db47a11c2f1"
 locus = "Liber antiphonarius, In die Natalis Domini, PL 78, columns 646 C–647 A"
@@ -780,7 +776,7 @@ reason = "A liturgical text: the chants of the day Mass in the Gregorian antipho
 [[sources]]
 id = "catholic-church-missale-romanum-1922-tours-mame-editio-quarta-iuxta-typicam-christmas-nine-orations-la-checked-825c69f4"
 binding_index = 69
-binding_sha256 = "31b258f73daa86fb635cc554f2b03fa0e20b40302c9395665dbaa6fae42b1b49"
+binding_sha256 = "71b293ca634790a680775c50379ebf52af72fbf609cc4f29a4835a77f513909e"
 source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.christmas-nine-orations-la-checked-825c69f4"
 source_fingerprint = "sha256:89f3c4c0c23ea5f66e33c3062ab14c370dfa3a0b2a898d432510bfc6169be6ea"
 locus = "prayers of the third Mass"
@@ -791,7 +787,7 @@ reason = "A liturgical text: the prayers of the third Mass before the reform."
 [[sources]]
 id = "germain-morin-le-plus-ancien-comes-ou-lectionnaire-de-leglise-romaine-1910-revue-benedictine-volume-27-iiii-vii-christmas-day"
 binding_index = 70
-binding_sha256 = "622057b5d42507662cfeb058440a1c39e122febaa0df497ece96f3405c338e40"
+binding_sha256 = "eb0e4bb47c6436f4b8f7e4b86b70d543904a3cd61fd1c861568c8ca6eecd5d05"
 source_id = "passage.germain-morin.le-plus-ancien-comes-ou-lectionnaire-de-leglise-romaine.1910-revue-benedictine-volume-27.iiii-vii-christmas-day"
 source_fingerprint = "sha256:023ffbf3499d0f9797b07d47d2d2d9c4a0d033f2f49a4da3353433c67472260a"
 locus = "Epistle list, nos. IIII and VII, printed p. 46"
@@ -802,7 +798,7 @@ reason = "A list of lessons. It names Hebrews 1 and Isaiah 52 for the day and ex
 [[sources]]
 id = "andre-wilmart-le-comes-de-murbach-1913-revue-benedictine-volume-30-iiii-christmas-day"
 binding_index = 71
-binding_sha256 = "4310114d86bc5c99df33c3800615d98d240c52c5961d9c23bae5d1ababf3b5e6"
+binding_sha256 = "e7b3c9768634daf6e100f4bcf322f72857c2249cb5173de60a087855bec77598"
 source_id = "passage.andre-wilmart.le-comes-de-murbach.1913-revue-benedictine-volume-30.iiii-christmas-day"
 source_fingerprint = "sha256:4acb9fa4f5c9fdc07631aeb60e9c53742ddeefc1b68092e3d4fc4171bc1666d8"
 locus = "No. IIII, printed p. 35"
@@ -825,7 +821,7 @@ passage_ids = ["passage.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modu
 [[sources]]
 id = "rupert-of-deutz-de-divinis-officiis-latin-migne-pl-170-iii-22-chants"
 binding_index = 73
-binding_sha256 = "4638d7443398512d8c321eefe27bc24301a7fa75127ae2dc5f81f75886d0421f"
+binding_sha256 = "f274cf6ce84633f09c3f46597c7d2dcb65a59132bd598db0ae2ef15cd3a21e22"
 source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants"
 source_fingerprint = "sha256:0b3aac36fb8844f36df66c1443f68bce483fd1598ccecdf9aac2efad5f45f5f0"
 locus = "III.22"
@@ -849,7 +845,7 @@ passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.6-tertia-
 [[sources]]
 id = "honorius-augustodunensis-gemma-animae-1895-garnier-migne-pl-172-iv-106"
 binding_index = 75
-binding_sha256 = "f726b5735972020683fad32f8c8e221a7f07ac916e9d2101fe9876a4d2758b7a"
+binding_sha256 = "53a55c12ce5010f5cc5145f9aa578a17c1b78b7ac5d8a125089dce1a0d073014"
 source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.106"
 source_fingerprint = "sha256:6245b55653b099e4036af72d856eb1f4ced0a4d4dec8f032f4a423d8546618db"
 locus = "IV.106"
@@ -886,7 +882,7 @@ scripture_extents = []
 [[sources]]
 id = "thomas-aquinas-summa-theologiae-1854-parma-volume-4-iii-83-2-reply-2-christmas"
 binding_index = 78
-binding_sha256 = "a0aef9fcbcfa4bb7e758b02decdd71077bf925cd2d181cf5289f47445da32516"
+binding_sha256 = "d67a47fbd6171bb878fead92dfe06daf4fcc808edd802341d088cf8e3f891fa2"
 source_id = "passage.thomas-aquinas.summa-theologiae.1854-parma-volume-4.iii-83-2-reply-2-christmas"
 source_fingerprint = "sha256:8dd97eb3734de6c350cfb668b1d8d9108b72a6bf0938efff79b82a457e9176df"
 locus = "III.83.2.reply-2"
@@ -949,7 +945,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-2"
 binding_index = 83
-binding_sha256 = "20c87841259f6a1eb0e2a231ec976a2a57225289a9d14063f55e555e642e823e"
+binding_sha256 = "be821efd3c47e5eb2dc77807d4fdff17e923f7c432c07bd6965845076864bd32"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.2"
 source_fingerprint = "sha256:b802e7f840e822b3c402df7a303985485af46c9cd31874c64539d43c67e1ce5b"
 locus = "97.2"
@@ -961,7 +957,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-3"
 binding_index = 84
-binding_sha256 = "0cf1dc4c3f0b1f80b3d4b008178ddf01b344ca2f09bfbc9461e32102a37b9e6d"
+binding_sha256 = "ac73d00d2f679e13b313f20c66ee199b8a19dd1e1349ddf1417f4cebefe9bba6"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
 source_fingerprint = "sha256:fc645dd8d49561c93f1fd70c1757e724ef808e957e5827bd0aa2a1ac27a2bc76"
 locus = "97.3"
@@ -997,7 +993,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-cor
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-2026-12-16-latin-migne-wikisource-2-6"
 binding_index = 87
-binding_sha256 = "2a70e99297c653f9d337a0e51106db5de8688d3cdc4a8f2e60b218d22948f0ee"
+binding_sha256 = "c89d8eec01683413cd2255c6fa2c612b46f161bcd9aa7e4cc74da65a5771d219"
 source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.6"
 source_fingerprint = "sha256:cc2b0e8e13535d89ab2174856ca87466602939e7f096ce885086a672211564e7"
 locus = "2.6"
@@ -1009,7 +1005,7 @@ passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne
 [[sources]]
 id = "augustine-enarrationes-in-psalmos-2026-12-16-latin-migne-wikisource-2-7"
 binding_index = 88
-binding_sha256 = "822b76ed48fcc8fa0308640079ffa17aab0aef94929a7d9c05acef62a2f5918a"
+binding_sha256 = "d40c51e95bf2d9014012dcf1c11b8cfe56252132aa2321bad357d90f7bec5250"
 source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.7"
 source_fingerprint = "sha256:2c6e4032a557aae8af32a528db4efb6a8e461b795315859de4f2e82c2b2dc25a"
 locus = "2.7"
@@ -1033,7 +1029,7 @@ passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-s
 [[sources]]
 id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-002"
 binding_index = 90
-binding_sha256 = "645f4cad706a6d721dab63d96ed2081782c244fae897e080286e9f277e61a72a"
+binding_sha256 = "80127c2bc64b2bda95c2ab5e0a650e75c663e1466e691dd871b12a1e63d11edc"
 source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
 source_fingerprint = "sha256:92667e9e00be1a97da9c79e81de3052e683919c2ef4e5580a01375f697a2905e"
 locus = "2.1"
@@ -1045,7 +1041,7 @@ passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-s
 [[sources]]
 id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-003"
 binding_index = 91
-binding_sha256 = "9eaffb7ee5742ee9842007fbfd512019f4d7f35a68793935d8cac09781bc0b79"
+binding_sha256 = "e51abb9906fb3793fa96a011b4d164c6c97c01b534afe59d4db112aa15414e67"
 source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
 source_fingerprint = "sha256:6fa23ff9a93596cbc0f0ca3d48af4a0368abf2491c0b2c0946097d09db5f1c62"
 locus = "3.1"
@@ -1093,7 +1089,7 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-09-05-ps97-9"
 binding_index = 95
-binding_sha256 = "178da973c6ac7d3ec411c801268372fff30f069ac4e83e633c33aaacfa8cfb68"
+binding_sha256 = "f48d8f3f12d374a42993f3656a23cd35c7478d2604417c38e0fee246d9edecb9"
 source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
 source_fingerprint = "sha256:8a617972f76639434e0074c50ac9343907cd102c658a80c55ab88ca857e631d9"
 locus = "97.9"
@@ -1105,7 +1101,7 @@ passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-mo
 [[sources]]
 id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-10"
 binding_index = 96
-binding_sha256 = "63ae344bed05ea353b41868a35acce46b423fb0a166d5358e492526fcb5b59b0"
+binding_sha256 = "2a48ab886a217cfa488cc8e5a3831197dbd2eb0fdb24b425a45c09de9815f425"
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
 source_fingerprint = "sha256:14f3c6d9ad30d01aaa513e2b97c2de0310964572363b8d1266d3cbdd532fe2d2"
 locus = "10"
@@ -1117,7 +1113,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-p
 [[sources]]
 id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-11"
 binding_index = 97
-binding_sha256 = "de33a120893bf9be6148239e9ba00245e1ab58cf1397762db2f02c0772092840"
+binding_sha256 = "495c2e8e196acfae295dc71a68b74bc3c3eedcdfd112c6ebfd0e222f527b0986"
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11"
 source_fingerprint = "sha256:3ce7b981a6024832fe06844c9f988f9283e6e9590507b74edecf72c1162b0a24"
 locus = "11"
@@ -1129,7 +1125,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-p
 [[sources]]
 id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-12"
 binding_index = 98
-binding_sha256 = "5cf9d0c394579a5d63cbfea4c7b80bedd4893c3c6640d8f2b18e5e42e6f825e0"
+binding_sha256 = "7f0bb282add352127dc67124a3b79c014c2ea8274f01eb425a75636a8fe3543a"
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"
 source_fingerprint = "sha256:eff22eacd317abd8515c33d91c42eac26d66fd498e64100a0b6e23534e845160"
 locus = "12"
@@ -1154,7 +1150,7 @@ scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 14, last
 [[sources]]
 id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-1"
 binding_index = 100
-binding_sha256 = "55a53c65937a33c75fa52aea1a65520ea5dcaacf993733dc5a490b4bae6789f7"
+binding_sha256 = "96b5dcb2b65b22fef51a6d11764ba8178ed65ba3be7d2f283649036669a8bcf4"
 source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
 source_fingerprint = "sha256:29dd5f556c0aacc3e43b0597cbb29f6b7f18ca24777f7fe986efcbc61293626e"
 locus = "1"
@@ -1166,7 +1162,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homi
 [[sources]]
 id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-2"
 binding_index = 101
-binding_sha256 = "288e0f42b6f9b9d8ce026857031f5570ad871026a36dea66bdd00a137f49ce5e"
+binding_sha256 = "cfac9a63ff803ec69233ba550c5bfa048dc8b1e8efe0e8094d9db1d3b4b2368c"
 source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-2"
 source_fingerprint = "sha256:1216a9095f99209e41494207eb380c0a645f1d66eb5a886718ee00ac8ba03c1a"
 locus = "2"
@@ -1178,7 +1174,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homi
 [[sources]]
 id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-3"
 binding_index = 102
-binding_sha256 = "667a8bda60deb5304fdd1cb6b21559aa5be9bc6a5adb8c9d3aa41a1291ffb550"
+binding_sha256 = "f48b89030384da01a02f7e54a166761552e3d2d1033d048a3aaa509d237df15d"
 source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
 source_fingerprint = "sha256:c6eefeb5521e20268c492ff764081175df4bcf0676d77a67d90171f832d21631"
 locus = "3"
@@ -1190,7 +1186,7 @@ passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homi
 [[sources]]
 id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-12-13"
 binding_index = 103
-binding_sha256 = "5452333da7fb8b4589fe63d5d58528f66450b09f65d6b2adbacdcf98750c5319"
+binding_sha256 = "c3fc30819eb39095bcc89a2552d911a855e17e3a76cd252b8731a28ef992a88b"
 source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-12-13"
 source_fingerprint = "sha256:fc03d74eadd6ad5be6d76b8f40ca3176e1ba4285c0e74fbd506d1068f42868fe"
 locus = "1"
@@ -1202,7 +1198,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scrip
 [[sources]]
 id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-14-15"
 binding_index = 104
-binding_sha256 = "2b3e13e4bd6c783bd0c12e2e1b79e664adcfc526825785c16378c27f6fbae27e"
+binding_sha256 = "b03a330083e3e0aff0659e7cdd471f25b0d99c5782e5cb43ab882a72bda61afc"
 source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
 source_fingerprint = "sha256:4771760727ae673dbd970b140e47d7f2b235ecc412c2fb449f7cd0819a766f3e"
 locus = "1"
@@ -1238,7 +1234,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scrip
 [[sources]]
 id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-05-john-07-39-42"
 binding_index = 107
-binding_sha256 = "448e2acf2c091abd2481765a3678e301ba9b20737fcd4463a5c5fac1013acab6"
+binding_sha256 = "45017b812ff3b22dbf26987143981694891e8ae62be684d45fc178288f00a09f"
 source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-07-39-42"
 source_fingerprint = "sha256:fdc71a4b8d169e607f75b93dcdf657dd5c034d8db2db07dc14a733b4e40ca0e6"
 locus = "5"
@@ -1262,19 +1258,19 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-5"
 binding_index = 109
-binding_sha256 = "dae948f8c95732f25331b248acd7b3871800a4b7c92afa0dbaa358c6b2ee69d0"
+binding_sha256 = "c005e3ae74e4aef025226d867864c786a11e6acc9ae864330035d66e6f593881"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-5"
 source_fingerprint = "sha256:4137c97bf911ce76f1e80501663c34dd564c352c949610f7132b7ceb9b923262"
 locus = "5.1.5"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "V.1, on 52:7. He who spoke in the prophets is here: Cyril quotes Heb 1:1-2 for it. The Only-begotten appeared with flesh, and Christ, our peace, comes as one who runs with good news. The passage is verified and its link reaches Is 52:7."
+reason = "V.1, on 52:6-7. On v. 6 he quotes Heb 1:1-2: he who spoke in the prophets is here. On v. 7: The Only-begotten appeared with flesh, and Christ, our peace, comes as one who runs with good news. The passage is verified and its link reaches Is 52:7; v. 6, which the passage also explains, is not yet in the link."
 passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-5"]
 
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-6"
 binding_index = 110
-binding_sha256 = "4a60600ea57ef056481f39972b7e8630c083703792f2fe3ba7cd7bfa803e4d18"
+binding_sha256 = "5b3cf5cf472fa9e1caea2211b6d542612f52a0c79d144c6f22533a1ffdfd0eee"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-6"
 source_fingerprint = "sha256:d3fac197f5547dde56db682de1fc96489f2e304c6116268dcea85603f71ba93f"
 locus = "5.1.6"
@@ -1286,7 +1282,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-7"
 binding_index = 111
-binding_sha256 = "ef696572e90d034c441a266a5f936c46c980690d9c5d27b95b649bf3d3a7ee72"
+binding_sha256 = "eaa79e1e14663b30c1cd3b0db8cb509f34f98f6f206ca5ba9b752e378e8c640e"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-7"
 source_fingerprint = "sha256:2aa54ee2b87f166fd8129dc227e532cc5f877d8f157bca6cf4fa982c2f2bbd30"
 locus = "5.1.7"
@@ -1298,7 +1294,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-s
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-8"
 binding_index = 112
-binding_sha256 = "3da0b3ac999a3ac4fb9f81a0bc13a80cafb4ef7af0637f040c491ea6fd616b87"
+binding_sha256 = "fb9455002749b9898c8b846df520ef5b74eae87dbf8cc6d989171cf4c70ce8c0"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-8"
 source_fingerprint = "sha256:69659d665bbc972e753ea56420a3db35c9ae9e77f7e70baea6b791fc0d803a0c"
 locus = "5.1.8"
@@ -1323,7 +1319,7 @@ scripture_extents = [{ token = "Is", first_chapter = 52, first_verse = 8, last_c
 [[sources]]
 id = "ambrose-de-fide-1880-garnier-pl16-5-1-24-25"
 binding_index = 114
-binding_sha256 = "612ff62d613dd64665e29e7c282b80c93d198907b70330bf48c7f52a2461a13b"
+binding_sha256 = "211ffef122c469f96fd84a14ccbb9c0beecaaefb84a349239963cff044126f5b"
 source_id = "passage.ambrose.de-fide.1880-garnier-pl16.5.1.24-25"
 source_fingerprint = "sha256:51ead5d4c33cbb8c27ed29f1df0238152300b026db9e6bc5bb75fd0b9d2f75b3"
 locus = "5.1.24-25"
@@ -1335,7 +1331,7 @@ passage_ids = ["passage.ambrose.de-fide.1880-garnier-pl16.5.1.24-25"]
 [[sources]]
 id = "ambrose-expositio-evangelii-secundum-lucam-2026-sophia-scriptura-csel32-latin-2-40"
 binding_index = 115
-binding_sha256 = "86651c3402d521623ea5c9b01d699d8af7e7ce35a4a13623ffd9eef3c6935414"
+binding_sha256 = "9be7d80abb818be1ed76681b6f4febe6f16f22bacf2347066ec94eddc4c9798d"
 source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-40"
 source_fingerprint = "sha256:cde2b7d46947ea108d9f81af11651632da8f8d2956e9b373978e450cf329c91d"
 locus = "2.40"
@@ -1359,7 +1355,7 @@ passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-s
 [[sources]]
 id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sabbatismus-spanish-ps-2"
 binding_index = 117
-binding_sha256 = "07f92d4470867ced2ce107671b8d101050ca968eec80315deb2aeeaf014ac321"
+binding_sha256 = "fadebfc5c3745746e71e7a4d83d67a2675f0d8ea85ee4d56ded7e713c409cdbc"
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-2"
 source_fingerprint = "sha256:cf7f6dd4e48299dcfddf20858fbc4c8dc5f1844799a9552966739954ee6bbc17"
 locus = "2.1-50"
@@ -1395,7 +1391,7 @@ passage_ids = ["passage.bede.expositio-actuum-apostolorum.2026-12-23-migne-pl92-
 [[sources]]
 id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-5"
 binding_index = 120
-binding_sha256 = "50a039f1c16bb8a28112287794dfd7c7fdf045f8b918ae2752522ab4e0a0a76a"
+binding_sha256 = "fb7df7bd11a08d565f2866ef04744e594f17ec690c49b85903bda89579314d4e"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.5"
 source_fingerprint = "sha256:497245033e30fa5fb1f807aa8766c80d3de405ba5b97af89e5b3504bfa1847e6"
 locus = "I.7, on John 1:5"
@@ -1407,7 +1403,7 @@ passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.5"]
 [[sources]]
 id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-12"
 binding_index = 121
-binding_sha256 = "94ede36aaccb42a124b9e2b5c1dc0b1e9b304240d8bcb9e565f825e3a540c5a4"
+binding_sha256 = "a5052d966a8570715356d0db435ade1b20a204ce2d0f9fe475fb7ef12952fd23"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"
 source_fingerprint = "sha256:a4b9328b45c7f3b4b9006482ec1f15d679160c34a624a6da96a7c9e8a3d26f0f"
 locus = "I.7, on John 1:12"
@@ -1419,7 +1415,7 @@ passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"]
 [[sources]]
 id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-13-14"
 binding_index = 122
-binding_sha256 = "408206297af8dc86c951501703a24caf0018860a3d971296fb2d3549666f88ba"
+binding_sha256 = "64eae786c9d8ab44e039f16196b8c5ed8b0df55586a204e5f678598552574a5c"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-14"
 source_fingerprint = "sha256:ba7ef60a4aaebb39f314bd97173783803c86239547639164cce55ef1fa3141cc"
 locus = "I.7, on John 1:13-14"
@@ -1431,7 +1427,7 @@ passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-1
 [[sources]]
 id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-14-glory"
 binding_index = 123
-binding_sha256 = "555352584fcee393cd638896287544f3a4d61ce351f122052b70e597ea837fbd"
+binding_sha256 = "297309d3bbf89702c5b050cbf3f54887b81965f8609db353e2ecdb8a38d2aa96"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.14-glory"
 source_fingerprint = "sha256:63ab8309bc6ae2ef39017ae8665d0f38993b412959d281957ca63a159b5cb268"
 locus = "I.7, on the glory of John 1:14"
@@ -1455,7 +1451,7 @@ passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-two-natures
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-2"
 binding_index = 125
-binding_sha256 = "40dc78b617e63676f533a751012de7d81e63c1baf2357009230bdb13ed838adb"
+binding_sha256 = "6ce29e4c44535009552e77eed03f4e54cdf5ed4816ac077e9ecf4aaf1304e1e8"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
 source_fingerprint = "sha256:97ac1c817d186a65a21998ba8d3a5d38dfb6f9ab8ee73e6a894c4a2b557cdfa2"
 locus = "22.2"
@@ -1467,7 +1463,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-5"
 binding_index = 126
-binding_sha256 = "59b679667c4562c74b9a0da72089a9e2ddf8101a2d7eb92807ee1e7d7e4915ae"
+binding_sha256 = "0822a93f9e88e4f3834af2ba9d595b5dcd028df5c0fb5e115be67147a18f8d19"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.5"
 source_fingerprint = "sha256:bcdfbe60bf3ff0152dd495f468f83ab6b3f8b73fcb7480d340f9938a76ec5bed"
 locus = "22.5"
@@ -1492,7 +1488,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.1"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-24-2"
 binding_index = 128
-binding_sha256 = "5360a5d3da00dcbe184d14aa64c621ea6ab71ea9d0ffc40c70c9dbc3814e8708"
+binding_sha256 = "7160288f9d39865750c5552df99f25d3960827ccdf3bcee6a892315cb66b1707"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.2"
 source_fingerprint = "sha256:29c2fa181c5241f4d2550a0336bd18640e28c11faa44d106a8fa4ae7afff1a8c"
 locus = "24.2"
@@ -1529,7 +1525,7 @@ scripture_extents = [{ token = "Matt", first_chapter = 7, first_verse = 14, last
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-27-2"
 binding_index = 131
-binding_sha256 = "62c77f662ac8d22cd409bca0b88352fc4875cd113cf7c7dd583cc8ccaeb7c8b0"
+binding_sha256 = "39b09634fd3d4716f9e65602ac89e8264f5120bc84c598e4fc6424b9e29ae3d8"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.27.2"
 source_fingerprint = "sha256:991799d30329b1c75492fe26c93afb5dc858c3f49853c586a3d9d8469e599a8c"
 locus = "27.2"
@@ -1553,7 +1549,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.30.3"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-36-1"
 binding_index = 133
-binding_sha256 = "754d1646f70f5709b4ec322cd30b2d89f557f3e2d3c90a062767b117794a5a5a"
+binding_sha256 = "28f8d27f91f9bd8329e6eac3a19e9cf0e9bd33fc8c405eb58fd6cf742291dc98"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"
 source_fingerprint = "sha256:f9160e121a2618f4e2caca5e7fe1a465b0c3de8ee54d518b4745f26e5317c947"
 locus = "36.1"
@@ -1565,7 +1561,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"]
 [[sources]]
 id = "jacques-paul-migne-patrologia-latina-volume-54-1881-paris-garnier-leo-sermo-59-4"
 binding_index = 134
-binding_sha256 = "fd1d73a8fe1b8d7f0e20c3e1c03093b67b9dab516c1d602a006744e90a48bc74"
+binding_sha256 = "003dafb7cde980ee1cba98e44788e3d7c3e572e4b50ec60243fbf869f1f20e30"
 source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-59.4"
 source_fingerprint = "sha256:449ee61faf3314d9687b703b3a6ce9268fc3eb4dc7aa7d6171478e6173be7fe9"
 locus = "column-339; column-340"
@@ -1613,7 +1609,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.1"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-2"
 binding_index = 138
-binding_sha256 = "417e649b5476e6dd0b099d65b9c9f0273d74663f86b8871a10da8f1fd14687fa"
+binding_sha256 = "f3c25b9ae37cf29540220914ba7fdeec3dbe881e70cf7b7a534f58096cbe8bef"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"
 source_fingerprint = "sha256:a45da71da20b89570f5d9b0965aa46a7d1208e617c3327dabc51671c7d6cbaae"
 locus = "26.2"
@@ -1625,7 +1621,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-4"
 binding_index = 139
-binding_sha256 = "2e8df24a2103c4aab0dfc7ef0b2abf0f60ac13b8a39ad20bff13f429760c0102"
+binding_sha256 = "b0351978c1dd5d80a5da7f49954423c9d5415efc42cbb0d63e51e6cff342f9c9"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"
 source_fingerprint = "sha256:e485efa6c8eeb01f991ab4d10daf59cf9f909f9450d8f777ca18254cefddd278"
 locus = "26.4"
@@ -1637,7 +1633,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-25-5"
 binding_index = 140
-binding_sha256 = "99abe11b00264dbb525f5ee013354960d317c0fd17669341c6dbc90ef09946ad"
+binding_sha256 = "62fb71e72c5bfb599c79ff57b8a9d0561c5806eef90737661a24602c790ad92f"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.5"
 source_fingerprint = "sha256:1b803515659e2f89115c58e51e6d2f2241f8c9a9ab71ff2fb8ab11f6b8ce9d7f"
 locus = "25.5"
@@ -1661,7 +1657,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.5"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-29-3"
 binding_index = 142
-binding_sha256 = "1b1b3181b84b325bbbba76f52d5371208d605a62587a7d00c84591d1108ddd78"
+binding_sha256 = "d453222125dca5899632e470225465d25eb7c029231b53928748ddd921f6e834"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"
 source_fingerprint = "sha256:af817715f4c9c5220c15f1c2ba5c24bec2e02b52558a5dc5b94264f5045520d9"
 locus = "29.3"
@@ -1673,7 +1669,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"]
 [[sources]]
 id = "leo-the-great-sermones-2026-sabbatismus-spanish-59-4"
 binding_index = 143
-binding_sha256 = "4b2085f21505445ab2edb0536fa5328b8466aefceae9cf43bbd38ea85c5f27d5"
+binding_sha256 = "a8282fdf7a064c358a3f6a9e14e295c85d0973aaebc5ebdc04d392f8e57c0b7e"
 source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"
 source_fingerprint = "sha256:c1b3479a77a5b2a2663d7db8428b149bae1d00253ff60e0790e4fd9159aad295"
 locus = "59.4"
@@ -1685,7 +1681,7 @@ passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"]
 [[sources]]
 id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-vigil-1-2"
 binding_index = 144
-binding_sha256 = "81e0b1b73d162fa8ad40d64a7f33f1c201c4528ef1ff9e3097a8986cfd89be1a"
+binding_sha256 = "993e9ae37ccefd6fd383246e85624ebae5c24e81515e99968d105dbcbac74ad6"
 source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-1-2"
 source_fingerprint = "sha256:c651e28c34763a7f8fb9b4d3c3b0e0848dcac6adcc7b3ae929bdb768132c9a38"
 locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Vigilia de la Natividad del Señor, sermón I, § 2"
@@ -1697,7 +1693,7 @@ passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismu
 [[sources]]
 id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-vigil-6-6"
 binding_index = 145
-binding_sha256 = "4eab0d0ec76856f09a8f8a604a0bc95e682d7a828bb9913613d0ab58a77764a5"
+binding_sha256 = "cac0fd8e9cff673e65bff7d1109d11230acd06a8fed7922c26f724d262e30439"
 source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-6-6"
 source_fingerprint = "sha256:4faca8cc5f6881f6cbb66aea4bd7df0b5dbf01757150b11877e1a6face2fbb7c"
 locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Vigilia de la Natividad del Señor, sermón VI, § 6"
@@ -1709,7 +1705,7 @@ passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismu
 [[sources]]
 id = "jacques-paul-migne-patrologia-latina-volume-183-1854-paris-bernard-in-vigilia-nativitatis-6-6"
 binding_index = 146
-binding_sha256 = "5a218910580a19fcbd40bd0215b5de248ed51426c7128f63746f4058f21d4e6f"
+binding_sha256 = "2bdc98af417e738c8ecd11b9434b679212d46fb9f2e586f1e33b430fa92d2a18"
 source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6"
 source_fingerprint = "sha256:689bded6bb19458afd3c0119ee15529474b4f6020c4a692d5c1cb9c53eb0ca32"
 locus = "column-112"
@@ -1721,7 +1717,7 @@ passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-par
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-9-6"
 binding_index = 147
-binding_sha256 = "2542fb034aa1392799ffcd1e3d3d2aefeb41ee116abfdd8912472c477bd1cc26"
+binding_sha256 = "91ee5bbaffbd9b5a28203514a8a4092ac8654a5ef64a3f7f918885302295dee3"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"
 source_fingerprint = "sha256:1a64ea53c0c69ee3ef282d9c8f3b8777674e2cd65e030efc1c725599a414047c"
 locus = "3.9.6"
@@ -1733,7 +1729,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-14-52-7"
 binding_index = 148
-binding_sha256 = "68bdc1d0aa0527df1fe1a4a23bf49c07f7b2e74a4689ac318e3616bb0372f3be"
+binding_sha256 = "9c3b7d7cbeac3d1f9c54642f518fc6b77c747e865942192afdd65eac462c15a3"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"
 source_fingerprint = "sha256:e407f6d8c143ee05b49b86dc54e5c8cbb1ad0b3b97f82578a58edbee668c7740"
 locus = "14.52.7"
@@ -1745,7 +1741,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-14-52-9"
 binding_index = 149
-binding_sha256 = "d71dfcfbd0176035ef19c5f66158a2f5bf7ce22746409e461ab3f681cc4e612c"
+binding_sha256 = "2572feada7a9b4f2645d2cb98843d662e6361c44e2cd924d5b60b38fd7e2e3bd"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
 source_fingerprint = "sha256:85c1bbe3a124c1bbe9dccda7fbb65f9ea5d7edfb97071c26d9909e52097fa143"
 locus = "14.52.9"
@@ -1757,7 +1753,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14
 [[sources]]
 id = "irenaeus-adversus-haereses-sabbatismus-es-2026-11-14-section-3-19-1"
 binding_index = 150
-binding_sha256 = "8a89dd084bd4c5bd4960f528ebcf8b052374351d84dac1ba6d5295f69b1411f2"
+binding_sha256 = "8d13f23950e8ec0891820abe7341e85fc048c28bdf0cd2d243bb31a0dc43569b"
 source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-19-1"
 source_fingerprint = "sha256:7737041d4d2fd29177b318b25632044d0a8c2b9b6aa135e0c00a99a54ee959a5"
 locus = "3.19.1"
@@ -1769,7 +1765,7 @@ passage_ids = ["passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.sec
 [[sources]]
 id = "gregory-of-nazianzus-oration-38-1858-migne-pg-36-2"
 binding_index = 151
-binding_sha256 = "bd8e96f84311dec2fee572414d34755dc207298fd017c4d2f70815e72ec924ee"
+binding_sha256 = "3d2003abd97e7de77b0af152b29ce0e255e16acfee97fe0f34851a7d3efe90c5"
 source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
 source_fingerprint = "sha256:ca7a4de10f0fc5fb5b398cdfa64f634addf69e7d749f7894a7b0a0e5da1f0480"
 locus = "2"
@@ -1843,7 +1839,7 @@ scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_c
 [[sources]]
 id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l1-heir"
 binding_index = 157
-binding_sha256 = "d62031b719a17fb75ed38d9bb8165c641914fe99930b551f6d783331398c1a4c"
+binding_sha256 = "cf9e3ab821b94dc620aa3e42b4862701bdf32465e48a6331205764c4d32dff87"
 source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l1-heir"
 source_fingerprint = "sha256:eb2d2ff7d46cccf7d60ffc3feecf5e3f4b1239b447b1e0294eab91306396b23a"
 locus = "1.l1"
@@ -1855,7 +1851,7 @@ passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l
 [[sources]]
 id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l3-today"
 binding_index = 158
-binding_sha256 = "6311d29a0cc96f189869b3047d5f61022771757688592b2360d6ad94ba39ee4e"
+binding_sha256 = "bac8060655ed966f7711803517694a23825342249956fed9199510b438f95343"
 source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-today"
 source_fingerprint = "sha256:c733873e40d81dc640598dc2ee84e24204bcafbe8318350a7afd8dad32f4c68f"
 locus = "1.l3"
@@ -1867,7 +1863,7 @@ passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l
 [[sources]]
 id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l3-first-born-into-the-world"
 binding_index = 159
-binding_sha256 = "46c56af39db03efe80f0c06ef069df3925236723aa7fec39b66d47efa4066ee6"
+binding_sha256 = "46824466378e032be5b672b2ecd8c1699ccc37ddf191defe497ebb86f4588d36"
 source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-first-born-into-the-world"
 source_fingerprint = "sha256:275b08db1385da8161da41e9714c3d3b49a2ef82713f98224488c78ef44e7664"
 locus = "1.l3"
@@ -1879,7 +1875,7 @@ passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l
 [[sources]]
 id = "thomas-aquinas-super-psalmos-1863-parma-psalm-2-n5"
 binding_index = 160
-binding_sha256 = "6206c00715a9a40d0c3e44ef3322a6c08246b5f3a5774cfdbb28b87b5207cf26"
+binding_sha256 = "5f2bfb27469d346430b6f008842a424c25d0060b7145aab70b2d6d821c8f8513"
 source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"
 source_fingerprint = "sha256:452b941c6c4e72f9b90420249903f21f9ffe4d1f3a43755d1bb082e00262598b"
 locus = "2.n5"
@@ -1891,7 +1887,7 @@ passage_ids = ["passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"]
 [[sources]]
 id = "thomas-aquinas-super-psalmos-1863-parma-psalm-2-n6"
 binding_index = 161
-binding_sha256 = "415b987d86a8e6c1d5599235c2cd62dd68f613ea17057650ca0c8bb13d23209f"
+binding_sha256 = "85c0fa9dfdc0ad0863a4b41258bc470581780704b2d09bca4d4d8abb4d8f3367"
 source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6"
 source_fingerprint = "sha256:6d721de471e1d672bfb753a0069be0dcb8ab52f560373433b2e6c1ca3d3b9538"
 locus = "2.n6"
@@ -2011,7 +2007,7 @@ passage_ids = ["passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-
 [[sources]]
 id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-2-explanation-7"
 binding_index = 171
-binding_sha256 = "817becdc59dae6d75f2a4d07a5258e0c6577a575b3fb8e4e434ee52147ad3cf8"
+binding_sha256 = "c8b156c4d0a08ec27ff5c652fe70b3345007caccaadf1b6ca720d5e97020a176"
 source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-2-explanation-7"
 source_fingerprint = "sha256:6c3474ada3f84927a6db7541f92907cf6f1e82372a36756be48c4599684e5f81"
 locus = "Psalm 2, explicatio 7 (Vivès, I, 16a–b, PDF 18)"
@@ -2179,7 +2175,7 @@ passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-s
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-3-9-6"
 binding_index = 185
-binding_sha256 = "93aec4a1f3ad3e39ecf2df204292ef0dbfd3f7cc4e1c5b99879adece3dbe0232"
+binding_sha256 = "8f8a273c3b0dd2dd0da2b902e4471f9fe62e0becd3b6d790197963ec83bdbe52"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"
 source_fingerprint = "sha256:c0d36fd707ff5cf74d95774a074edf55f6599f2ee0dbcc2f775cbe46105ec972"
 locus = "3.9.6"
@@ -2203,7 +2199,7 @@ passage_ids = ["passage.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-p
 [[sources]]
 id = "gregory-of-nyssa-homiliae-in-ecclesiasten-2026-sophia-scriptura-pg44-greek-2"
 binding_index = 187
-binding_sha256 = "b4b4394761d57a6cfa145888e820ef3e3ccca3a3f46e2eda57551d3edaec1fb2"
+binding_sha256 = "8427e40eb2127f82e1740af804aa0b904caeb9cfb52a3b3a9a1de84a4dee006a"
 source_id = "passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.2"
 source_fingerprint = "sha256:d37146e68f51a30873cf7205b24490fbaeca36ada14cfc69f790e3e66a4eeeb3"
 locus = "2"
@@ -2215,7 +2211,7 @@ passage_ids = ["passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-sc
 [[sources]]
 id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-15"
 binding_index = 188
-binding_sha256 = "f8a802fd0d350754b7b32ab3e4415b0e8e7c51c9b8d97abb23db12882445c006"
+binding_sha256 = "07f2a0aa6d484389eec6efc4ea76e41cd2f609821c71834833e412e1ce881812"
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
 source_fingerprint = "sha256:20e07e952f4981a4b5312240a126bd899880ffacca61cf32e6168b1527d6328d"
 locus = "15"
@@ -2347,7 +2343,7 @@ passage_ids = ["passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scrip
 [[sources]]
 id = "jerome-commentariorum-in-epistolam-ad-galatas-2026-sabbatismus-spanish-liber-2-4-7"
 binding_index = 199
-binding_sha256 = "9150fc43f59369d1a89c889ef5690f8e6cbe4b24796ee5843bdd4daf2b09e55d"
+binding_sha256 = "c610652310cbf6e0854534d9255d674e273fff693320d0cbf18a61f4e727ebe6"
 source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.liber-2-4-7"
 source_fingerprint = "sha256:0e2f522bee87f028599741184f3305da29317081d69b18680cd50f24178e323f"
 locus = "liber-2.4.7"
@@ -2359,7 +2355,7 @@ passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabba
 [[sources]]
 id = "thomas-aquinas-expositio-super-isaiam-ad-litteram-1863-parma-isaiah-9-1-5"
 binding_index = 200
-binding_sha256 = "447c78e5a92aa24d77d894ae958b660b42bb40a45ca40d329745723b1acd286f"
+binding_sha256 = "57594c06edd9390600b1d9b2604c52c4ac8dc5ea93f5354cffa19fdf422fd1b3"
 source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"
 source_fingerprint = "sha256:bef76a179ddcf92b561a13a74d90373c36d03f67180dd47874eb06f11c9e8e65"
 locus = "9:1-5"
@@ -2371,7 +2367,7 @@ passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-p
 [[sources]]
 id = "thomas-aquinas-expositio-super-isaiam-ad-litteram-1863-parma-isaiah-9-6-7"
 binding_index = 201
-binding_sha256 = "6f8cec9d35a76084aaa7781192f59328237a421b46dd56b42e7d19c068d4b9eb"
+binding_sha256 = "88b228e7f7cc7d0e27597030bc5a3907d96c3371998fed4ec3ffbfbad5ca4f62"
 source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-7"
 source_fingerprint = "sha256:4fb1af54045ad4fda79e098680f740f0ac278adcf158987184aeb0b7a9cf1849"
 locus = "9:6-7"
@@ -2431,7 +2427,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-14-52-7"
 binding_index = 206
-binding_sha256 = "ea1d858d67220ff10ff9f4b3241c7f45385d34dad69eeadb9c683cde79b78ba7"
+binding_sha256 = "5ea602cfc9f9e6c14ac90d73129bfe3672c735e07bf6ddc560ea44490822b27b"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-7"
 source_fingerprint = "sha256:69c378adb89883e3e66ba48d1f521f7f5aa680c9eda27136b5685f7568d43453"
 locus = "14.52.7"
@@ -2443,7 +2439,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-14-52-9"
 binding_index = 207
-binding_sha256 = "233b2e3acba5409419c94646682a33f84afd478c1794cf8c52789d6f83769d48"
+binding_sha256 = "d630d3fdcce55665b48983dfe2456e4a37659ca43c954fe165e8e290a7f97549"
 source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-9"
 source_fingerprint = "sha256:f6b96d0449d67323105288ea7ef3dd70411674a29b6fd621eadb0bd28a1ac97c"
 locus = "14.52.9"
@@ -2455,7 +2451,7 @@ passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-
 [[sources]]
 id = "jerome-commentariorum-in-epistolam-ad-galatas-2026-sophia-scriptura-pl26-latin-liber-2-4-7"
 binding_index = 208
-binding_sha256 = "cad2811a01e2eebf61f2154eae8cbbaa1d03676d241801e56da7d9e795cab5c9"
+binding_sha256 = "80b454e9428075d15e94acb0b1795a1090c1f112ec78da71bf89f27f5c874403"
 source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7"
 source_fingerprint = "sha256:81b2c326ea742e14321fa5f4744f56819660a7ebf789150c5d6537a2bb608898"
 locus = "liber-2.4.7"
@@ -2467,7 +2463,7 @@ passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophi
 [[sources]]
 id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sophia-scriptura-csel22-latin-ps-2"
 binding_index = 209
-binding_sha256 = "50385fb5c4dcb182590145325d60c0ddbcdbcab093e3636597b85edc69b2c873"
+binding_sha256 = "6facabbc21e87305a9abc0f509c0c2d9d36716ec7e3d705ab245acbc6872d4dd"
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2"
 source_fingerprint = "sha256:2cf6dac09037eee0b7536d8f6456c36fb762b1ca196f3c687ec85af1e204bf1f"
 locus = "2.1-50"
@@ -2479,7 +2475,7 @@ passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-s
 [[sources]]
 id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-5-21"
 binding_index = 210
-binding_sha256 = "3a35890a7327d229de458134177b81b2adb94450f65d7955d01a8d1254dc7581"
+binding_sha256 = "308adeed62f0d0714c2ee6319a47faf385eb0710f356b78cc97d80b758c87847"
 source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
 source_fingerprint = "sha256:e1ae21c679b9bdf5e3e07e48ba33b92d3102ae6be777ba8e46e114421db398ee"
 locus = "1.5.21"
@@ -2587,7 +2583,7 @@ passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2
 [[sources]]
 id = "jacques-paul-migne-patrologia-latina-volume-54-1881-paris-garnier-leo-sermo-29-3"
 binding_index = 219
-binding_sha256 = "e8ee25a4b910678ac5b2ffbe39b874e106e705454f65fae808ba2f36e061df58"
+binding_sha256 = "fceaafe38c7bcd09b8b6440dbf290ba1a2d23c7e9036e340cc780580b795300c"
 source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-29.3"
 source_fingerprint = "sha256:071ce0884d4f4bd9eef06522f2ac09a70a13a53a4f56f554b86145e4af07479a"
 locus = "column-229"
@@ -2702,7 +2698,7 @@ reason = "A liturgical book: Eucharistic Prayer I in a publisher’s sample of t
 [[sources]]
 id = "cyril-of-alexandria-commentary-on-john-1859-migne-pg73-book-01-john-01-18-visions"
 binding_index = 229
-binding_sha256 = "613316426ab1ce8fe28adb06110cb4e6299e216ddbf3601764abc7583fb2dc89"
+binding_sha256 = "2f21fbcbaed1a6b3d6ec12d15080b2fee144b06fb0def2fcb35561164698ed60"
 source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
 source_fingerprint = "sha256:4f342224766b91ae49b10053bbd123d14cd628d94f78a9bb7ab00ae7477bb46a"
 locus = "1"
@@ -2714,7 +2710,7 @@ passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.b
 [[sources]]
 id = "irenaeus-adversus-haereses-migne-pg-7-paris-3-19-1"
 binding_index = 230
-binding_sha256 = "88142a340a42a7d385007d26f372b838be1256fd9b18436e156d39f3ff13fba8"
+binding_sha256 = "cb5a2f2ddd1bc79dcffefc3a6060d8aaa1af30eaea5e6ec50847ff0831af2c03"
 source_id = "passage.irenaeus.adversus-haereses.migne-pg-7-paris.3.19.1"
 source_fingerprint = "sha256:b5a62191b76bc4e95c63e9968f0ba88d0616357c7ea2227e12fcc68e7b660aa1"
 locus = "3.19.1"
@@ -2748,3 +2744,14 @@ disposition = "rejected"
 reason = "The printed page with Bede’s second note on Acts 13:33, read to check the electronic text, which it confirms. An image carries no passage of its own; the note is admitted at binding 186."
 missing_criteria = ["verified-transcription"]
 scripture_extents = [{ token = "Acts", first_chapter = 13, first_verse = 33, last_chapter = 13, last_verse = 33 }, { token = "Ps", first_chapter = 2, first_verse = 7, last_chapter = 2, last_verse = 7 }]
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-scan-collation-a4eb54a7"
+binding_index = 233
+binding_sha256 = "27e8bd24d8e8df7a31403dc79bdd1f7adecd5d5be363410fea961b91d4e82db9"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-a4eb54a7"
+source_fingerprint = "sha256:6129f2bc97b3381805b16478c9d88b53f0d5938be60f93e9f069b384722710f8"
+locus = "Is.9.6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A collation table of the Bible text with the printed page, read for one verse. A control, not a comment."
