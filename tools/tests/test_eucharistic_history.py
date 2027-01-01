@@ -111,6 +111,25 @@ source_ids=["library"]
         self.assertIn("2 isolated reconstruction branches and 4 native text version branches", output.getvalue())
         self.assertNotIn("6 isolated", output.getvalue())
 
+    def test_text_sets_share_one_library_and_the_last_check_opens_another(self):
+        import _eucharistic_texts as texts
+
+        graphs = []
+        verify = history.verify_adapter
+
+        def seen(payload, root):
+            graphs.append(texts._REPLAY_GRAPH.get())
+            return verify(payload, root)
+
+        with mock.patch.object(history, "verify_adapter", seen):
+            self.emit()
+        self.assertEqual(len(graphs), 4)
+        self.assertIsNotNone(graphs[0])
+        self.assertIs(graphs[0], graphs[1])
+        self.assertIs(graphs[2], graphs[3])
+        self.assertIsNot(graphs[0], graphs[2])
+        self.assertIsNone(texts._REPLAY_GRAPH.get())
+
     def test_semantic_file_directory_collision_preserves_prior_corpus(self):
         before = self.emit()["branches"]
         self.payload["units"][0]["native_path"] = ["canon"]

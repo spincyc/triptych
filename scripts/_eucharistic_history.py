@@ -1513,9 +1513,9 @@ def _text_versions(data: dict, accepted: list, root: Path) -> list:
 
 
 def corpus(source: Path, root: Path, out: Path, *, ventilator, adapter_loader=None, supported_adapters=None) -> dict:
+    from _eucharistic_texts import adapter_ids, load_adapter, replay_library
     root = root.resolve()
     if adapter_loader is None:
-        from _eucharistic_texts import load_adapter, adapter_ids
         adapter_loader, supported_adapters = load_adapter, adapter_ids(root)
     data, routing_inputs = route(source, root)
     rows = data.get("text_sets", [])
@@ -1523,21 +1523,25 @@ def corpus(source: Path, root: Path, out: Path, *, ventilator, adapter_loader=No
         raise HistoryError("no text_sets configured")
     _owned_output(out)
     accepted = []
-    for row in sorted(rows, key=lambda row: row["id"]):
-        adapter = row.get("adapter")
-        if adapter not in supported_adapters:
-            raise HistoryError(f"unknown text adapter: {adapter!r}")
-        payload = adapter_loader(adapter, root)
-        verify_adapter(payload, root)
-        inputs = {**routing_inputs, **{item["path"]: item for item in payload["inputs"]}}
-        accepted.append((row, payload, reconstruction_tree(payload, row["id"], inputs, ventilator=ventilator)))
-    versions = _text_versions(data, accepted, root)
+    # The sets share one source library: it is identified before the first set
+    # and again after the last, instead of for every set.
+    with replay_library(root):
+        for row in sorted(rows, key=lambda row: row["id"]):
+            adapter = row.get("adapter")
+            if adapter not in supported_adapters:
+                raise HistoryError(f"unknown text adapter: {adapter!r}")
+            payload = adapter_loader(adapter, root)
+            verify_adapter(payload, root)
+            inputs = {**routing_inputs, **{item["path"]: item for item in payload["inputs"]}}
+            accepted.append((row, payload, reconstruction_tree(payload, row["id"], inputs, ventilator=ventilator)))
+        versions = _text_versions(data, accepted, root)
     # All source/permission checks happen before touching a previous artifact.
     for expected in routing_inputs.values():
         if fingerprint(root, inside(root, expected["path"]))["sha256"] != expected["sha256"]:
             raise HistoryError(f"routing input changed during reconstruction: {expected['path']}")
-    for _, payload, _ in accepted:
-        verify_adapter(payload, root)
+    with replay_library(root):
+        for _, payload, _ in accepted:
+            verify_adapter(payload, root)
     for _, _, files, _ in versions:
         for expected in json.loads(files["inputs.json"]):
             if fingerprint(root, inside(root, expected["path"])) != expected:
