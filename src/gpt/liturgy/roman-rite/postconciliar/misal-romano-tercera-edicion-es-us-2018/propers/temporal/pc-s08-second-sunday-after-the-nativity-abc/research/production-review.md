@@ -157,3 +157,23 @@ Comprobé en la conversión web los cuadros, los títulos, las citas
 y las referencias. No se imprimió un PDF. Se mantienen los límites
 del cotejo de la p. 46 del Misal estadounidense y del Leccionario
 mexicano. La serie del n.º 19 es la latina.
+
+## Homilía (derive-homily), iteración 0
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. Redacté la homilía
+para una asamblea parroquial adulta, la nota y las referencias.
+En Jn 1, 12-14, Juan habla de los que reciben el poder de ser hijos
+de Dios antes de nombrar al Hijo único. La predicación sigue la
+interpretación de la herencia y termina con la invitación a compartir
+una comida en casa con alguien que suele comer solo.
+
+Revisé el texto como para proclamarlo. El recuento dio 1435 palabras
+en la homilía y 187 en la nota. A razón de 130 a 140 palabras por
+minuto se estiman de 10 a 11 minutos, sin cronometrar la lectura.
+Leí la hoja de cotejo completa (23 marcas, 8 pasajes) y comprobé
+la oración sobre las ofrendas y la antífona de la Comunión en la
+p. 112 del Misal latino digital. Pasaron los controles de contenido
+y fuentes. Revisé el comienzo, la conclusión y la nota con las
+referencias en la conversión web. No se imprimió un PDF. No se
+dispone del texto de proclamación mexicano para este domingo.

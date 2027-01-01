@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -72,6 +72,18 @@ observation_count = 0
 [[stages]]
 stage = "study-review"
 iteration = 1
+disposition = "PASS"
+run_id = "8bf2699b63a651dc"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
@@ -96,3 +108,11 @@ severity = "advisory"
 location = "sections/90-referencias.tex:8"
 problem = "En «la Misa con el pueblo del propio del tiempo» parece que «del propio del tiempo» modifica a «pueblo». Al leer en voz alta hay que volver atrás para entender a qué se refiere."
 required_result = "Separar la ubicación en el Misal de la forma de celebración. Por ejemplo, «Esta Misa figura en el propio del tiempo. Se estudia su celebración con el pueblo, sin asignarle fecha civil ni trasladarla a una feria»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/05-commentary.tex:38"
+problem = "Al oír «Juan llama a los que le abrieron la puerta» parece que Juan los convoca. Solo al llegar a «creyentes en su nombre» se descubre que se trata de identificar a quienes recibieron al Verbo. El «también» de la frase siguiente sugiere además otro grupo de beneficiarios."
+required_result = "Unir las dos frases de modo que se reconozca al mismo grupo en todo el versículo. «Según Juan, quienes recibieron al Verbo son los que creen en su nombre. A ellos les dio el poder de llegar a ser hijos de Dios»."
