@@ -61,6 +61,24 @@ This affects other studies that import the same material. Keep the
 shared generator stable during the runs and check all affected guides
 together when making that change.
 
+The Spanish resumed Fifth Sunday reviewer also identified the shared
+column headings and key in English. Provide *Pasaje*, *Contexto*,
+*Fecha* and *Numeración de los salmos. Vg. = Vulgata, Heb. = hebreo*
+in the Spanish version of the table. Its labels belong to
+`src/common/chronology-table.tex` and `render_orientation_table` in
+`scripts/_proper_chronology.py`. The common evidence rows stay in
+their original language.
+
+**Homilies read in sequence.** Several independently written English
+homilies begin with siblings caring for their mother. The Nativity
+homily asks whether a gift to another takes anything away from us.
+The winter Fourth asks whose work we let others credit to us. The
+winter Fifth asks what harm we may do in the act of correcting an
+injustice. A writer can see the other openings only with information
+from outside the single guide. In the next workflow revision let
+authors check the scenes used in neighboring homilies before choosing
+theirs. Keep the independent review of each speech.
+
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
 <!-- promised-deliverable: gemini-septuagesima-to-quinquagesima-2026-12-28 -->
