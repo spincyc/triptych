@@ -1,0 +1,118 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "0543817b2a6c3b8f"
+workflow = "proper-study"
+workflow_version = 26
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "PASS"
+run_id = "0543817b2a6c3b8f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 6
+observation_count = 0
+
+[[advisories]]
+stage = "research-review"
+id = "RES-IRENAEUS-IS-7-11"
+severity = "advisory"
+location = "research/scope.md section 3.10, row Irenaeus III.21.4, III.21.5 and III.21.6 (line 953); research/interpretations.md, Reading 3, Irenaeus bullet (line 803) and Inference (line 899)"
+problem = "Irenaeus III.21.6, a passage that carries Reading 3, opens with his own reading of Is 7, 11: the depth and the height mean that he who descended is the same who ascended (Eph 4, 10) (binding 338: «En lo profundo abajo, o en lo alto arriba (Is 7,11), significaba que el que descendía era el mismo que también ascendía»). Neither record reports it, though scope.md reports the like reading for Eusebius. Reading 3 takes the same two words, depth and height, in Aquinas's sense: from below on the part of the virgin who gives birth, from above on the part of God who is born. The two do not conflict on the sign itself, but a study writer who has only this record could think that Irenaeus shares Aquinas's sense of v. 11."
+required_result = "Add one clause to the scope row, and one to Reading 3 where v. 11 is explained: Irenaeus reads the depth and the height of Christ's descent and ascent (III.21.6, with Eph 4, 10), as Eusebius does; the sense «from below, from above» is Aquinas's."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-SWEEP-ATHANASIUS-AD-MARCELLINUM"
+severity = "advisory"
+location = "research/scope.md section 1, table of the 521 entries, row Treatises on the whole Psalter (line 498); section 4, items 8 and 9 (lines 1586-1621)"
+problem = "The row sets all 26 entries of Athanasius, Ad Marcellinum, among texts «whose extent covers every psalm» and says that the psalm's number was found «at §14 alone». Both statements are wrong for two sections. Section 18 is linked to Ps 88, 1-53 and names the psalm in its Greek (πηʼ) among those for one who wishes to remember God's benefits to the fathers. Section 6 is not linked to the Psalter but to Lc 1, 28: Athanasius says that Ps 44, 11, «Hear, O daughter», is like Gabriel's Χαῖρε, κεχαριτωμένη, and that Gabriel, a stranger to her by birth, calls Mary by name, while David calls her daughter because she comes of his seed. That is a Father on a verse of this Gospel, and on Mary's descent from David, which item 9 discusses; the record does not have him."
+required_result = "Correct the row (sections 14 and 18 name the psalm; section 6 belongs to Lc 1, 28), read section 6 in the Greek, and either bind it with its row and add Athanasius to items 8 and 9 as a support, or say why it is left out."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-BOUND-HOMILIES-ON-LC-1-34"
+severity = "advisory"
+location = "research/scope.md section 3.10, row Chrysostom, Hom. in Matth. 4-5 (line 965); section 3.7, row with Bede Hom. I.6 (line 901); section 5, Whether an author says that Mary doubted (line 1682)"
+problem = "Two bound homilies speak of Mary's question, and the record does not report it. (1) Chrysostom, Hom. in Matth. 4 (binding 210): she who was to receive so great a grace «suffers something human» (ἀνθρώπινόν τι πάσχει) and says How shall this be, so Joseph would have doubted much more (πολλῷ μᾶλλον ἐκεῖνος ἀμφέβαλλεν ἄν). It is a second place for the dissent that section 5 gives to Hom. in Gen. 49.2 alone; the word search for ἀμφιβ- does not find the past tense ἀμφεβ-. (2) Bede, Hom. I.6 (binding 268), on Lc 2, 19: «Legerat modum nativitatis ejus, non nisi angelo revelante, potuisse cognosci, dicente Isaia: Generationem autem ejus quis enarrabit». Mary had read in Isaiah that only an angel could make the manner known. This supports Reading 2's distinction of that and how, in an author who already carries it; the scope row says that nothing rests on this homily."
+required_result = "Report both sentences in their rows, add Hom. in Matth. 4 to the account of the dissent in section 5, and, if Reading 2 uses Bede's sentence, give it as Bede's on Lc 2, 19, a verse outside this Mass."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-STALE-IRENAEUS-STATUS"
+severity = "advisory"
+location = "research/scope.md section 10, item 11 (lines 2577-2584)"
+problem = "The item says that Irenaeus's Latin is transcribed «at III.21.1 and 21.7 only» and lists the keyed sections as 21.6, 21.10, 22.4, 10.2 and 21.5. Since then III.21.9 has been transcribed in Latin (binding 417), admitted in Spanish (binding 416) and keyed (irenaeus-3-21-9-rey-eterno), as sections 6 and 7 of the same file say. The file contradicts itself on which Irenaeus may be quoted."
+required_result = "Bring item 11 up to date: Latin transcribed at III.21.1, 21.7 and 21.9; Spanish keyed at III.10.2, 21.5, 21.6, 21.9, 21.10 and 22.4; admitted and not keyed at 21.1 and 21.7."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-BERNARD-2-1-NOTE-LATIN"
+severity = "advisory"
+location = "research/renderings.toml, notes of the Bernard 2.1 key (line 913)"
+problem = "The note quotes the Latin as 'cui et virginitatis inspiraverat votum'. The bound passage (binding 224, PL 183, 2.1) reads 'Dedit ergo Virgini partum, qui ei jam ante et virginitatis inspiraverat votum, et humilitatis praerogaverat meritum'. The Spanish rendering follows the true text («el mismo que ya antes le había inspirado el voto de virginidad»); only the note's Latin is wrong."
+required_result = "Quote the Latin of the passage in the note: 'qui ei jam ante et virginitatis inspiraverat votum, et humilitatis praerogaverat meritum. Alioquin quomodo …'."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-DISPOSITION-IRENAEUS-21-9-CRITERIA"
+severity = "advisory"
+location = "research/source-dispositions.toml, row irenaeus-adv-haer-3-21-9-pg7-0507 (line 1209)"
+problem = "The row is rejected because III.21.9 is now a passage with rows of its own (bindings 416 and 417), and its reason says so. Its missing_criteria still name the passage record, its verification and its link as missing, which is no longer true. The other rows rejected on this ground give duplicate-of-admitted-passage."
+required_result = "Set missing_criteria to duplicate-of-admitted-passage, as in the other rows of this kind."

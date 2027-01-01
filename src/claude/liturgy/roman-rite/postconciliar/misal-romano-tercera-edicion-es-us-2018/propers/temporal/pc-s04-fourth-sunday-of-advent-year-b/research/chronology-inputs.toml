@@ -1,0 +1,127 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Written on 2026-12-14 by the research stage (iteration 0) of proper-study run
+# 2d6de448b1aa07b4; comments revised on 2026-12-23 by the research stage
+# (iteration 0) of proper-study run 86728406da1ee331 (Claude Opus 5.5), with
+# no change to any element or citation. Citations are those of
+# research/context.md (the Ordo
+# lectionum Missae no. 11 and the es-US owner's formulary); Missal elements are
+# owned by the es-US Fourth Sunday of Advent shared owner, Lectionary elements
+# by this leaf. The refs here are the chronology tool's citation form; the
+# documents print the Spanish liturgical style of research/context.md.
+#
+# - Entrance antiphon: the first half of Is 45:8, printed without Cf. (owner
+#   finding 3): appointed. Its Latin keeps the Clementine iustum / Salvatorem,
+#   not the Nova Vulgata's iustitiam / salvationem (propers/verified.md 7).
+# - First reading: the half-verse letters 8b and 14a survive in the ref; the
+#   corpus query is a whole-verse envelope (propers/verified.md 1).
+# - Responsorial psalm: the Ordo's psalm numbering (Praenotanda 119 and note
+#   123: the 1969 Liber Psalmorum), Ps 88, 2-3. 4-5. 27 et 29; the response is
+#   printed (cf. 2a) in the second person, the Septuagint's and Augustine's Old
+#   Latin reading of v. 2a, where the Nova Vulgata reads the third person, so
+#   it is entered with its Cf. as an adaptation. The Hebrew is Psalm 89 with the
+#   same verse numbers. The Mexican psalter's division is unread.
+# - Acclamation: Luke 1:38, printed without Cf. in the Ordo. It repeats words
+#   of the Gospel's last verse.
+# - Communion antiphon: Is 7:14 from ecce, printed without Cf. (owner finding
+#   3): appointed.
+# - Collect, Prayer over the Offerings, Preface, Prayer after Communion and
+#   solemn blessing: composed texts with no scriptural locator.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S04-B"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 45:8", citation = "Isaiah 45:8", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. It names the angel's message of the incarnation, which the Gospel narrates, but cites no verse; the link to Luke 1:26-38 is a textual observation, not a source."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "2 Samuel 7:1-5, 8b-12, 14a, 16", citation = "2 Samuel 7:1-5, 8b-12, 14a, 16", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Psalm 88:2-3, 4-5, 27, 29", citation = "Psalm 88:2-3, 4-5, 27, 29", system = "vulgate", kind = "appointed" },
+  { ref = "Cf. Psalm 88:2a", citation = "Psalm 88:2a", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Romans 16:25-27", citation = "Romans 16:25-27", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:38", citation = "Luke 1:38", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:26-38", citation = "Luke 1:26-38", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. The Spirit who filled Mary's womb with his power echoes Luke 1:35 by the editor's comparison; no verse is cited."
+
+[[elements]]
+key = "preface"
+name = "Prefacio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Preface II of Advent, De duplici exspectatione Christi: a composed text with no scriptural locator."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Isaiah 7:14", citation = "Isaiah 7:14", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Bendición solemne"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Advent solemn blessing, a composed text with no scriptural locator."
