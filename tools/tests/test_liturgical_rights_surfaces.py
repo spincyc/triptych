@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import csv
 import functools
+import gzip
 import hashlib
 import importlib.machinery
 import importlib.util
@@ -35,6 +36,7 @@ import unittest
 import zipfile
 from collections import defaultdict
 from pathlib import Path
+from unittest import mock
 
 import yaml
 
@@ -44,10 +46,13 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from _scanning import markers_for, present  # noqa: E402
 from _tooling import code_fingerprint, prune_cache  # noqa: E402
+import _artifact_store  # noqa: E402
 import _qualified_public_domain  # noqa: E402
+import _reviewed_permissions  # noqa: E402
+from _gzip_packs import bucket_name  # noqa: E402
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _product_data import browser_data_root
+from _product_data import browser_data_root, data_file, read_json
 
 ROOT = Path(__file__).resolve().parents[2]
 TPT = ROOT / "tools" / "tpt"
@@ -62,17 +67,10 @@ def repository_relative(path: Path) -> Path:
 
 WORKS_ROOT = ROOT / "src" / "sources" / "works"
 ICEL_MARKER = "international-commission-on-english-in-the-liturgy"
-FDLC_WORK_ROOT = (
-    WORKS_ROOT
-    / "federation-of-diocesan-liturgical-commissions"
-    / "mystagogical-reflections"
-)
-FDLC_PUBLIC_EDITIONS = (
-    STRUCTURE_ROOT
-    / "sources"
-    / "editions"
-    / "federation-of-diocesan-liturgical-commissions"
-    / "mystagogical-reflections"
+FDLC_ROOT = WORKS_ROOT / "federation-of-diocesan-liturgical-commissions"
+FDLC_WORK_ROOT = FDLC_ROOT / "mystagogical-reflections"
+FDLC_PUBLIC_PREFIX = (
+    "structure/sources/editions/federation-of-diocesan-liturgical-commissions/"
 )
 FDLC_INVENTORY = (
     ROOT
@@ -318,6 +316,7 @@ FDLC_ARTIFACTS = {
         "combo-col-pac-78e-ordinary-31-christ-the-king"
     ),
 }
+FDLC_FIRST_EDITIONS = ("2012-2013-collects", "2016-collect-and-prayer-after-communion")
 FDLC_QUARANTINE_NOTE = (
     "An exact approved-English exemplar and locator were recorded, but the "
     "applicable permission is limited to a free non-commercial Internet display. "
@@ -642,7 +641,6 @@ NON_NEUTRAL_ABSENCE_KEY_PARTS = (
 )
 SOURCE_INVENTORIES = ROOT / "src" / "sources" / "inventories"
 LITURGICAL_ENGLISH_RIGHTS = SOURCE_INVENTORIES / "liturgical-english-rights-v1.toml"
-PUBLIC_SOURCE_TEXT = STRUCTURE_ROOT / "sources" / "text"
 PUBLIC_LITURGY_ROOTS = (
     STRUCTURE_ROOT / "ordinary",
     STRUCTURE_ROOT / "propers",
@@ -701,6 +699,45 @@ def files_under(*roots: Path) -> list[Path]:
         for path in root.rglob("*")
         if path.is_file()
     )
+
+
+def public_text(path: Path) -> str:
+    """One browser product as text, unpacked where it is a gzip pack.
+
+    Since 2026-12-12 (95badbddf6, ae175ad49e) nearly every public JSON file is
+    a `.json.gz` pack. A scan that still asked for `*.json` found four small
+    files and passed without reading the corpus.
+    """
+    content = path.read_bytes()
+    if content[:2] == b"\x1f\x8b":
+        content = gzip.decompress(content)
+    return content.decode("utf-8")
+
+
+def public_json(path: Path):
+    return json.loads(public_text(path))
+
+
+def public_liturgy_files(roots: tuple[Path, ...] | None = None) -> list[Path]:
+    """Every Ordinary and Propers product, at any depth and in either form."""
+    files = files_under(*(PUBLIC_LITURGY_ROOTS if roots is None else roots))
+    unread = [path for path in files if not path.name.endswith((".json", ".json.gz"))]
+    if unread:
+        raise AssertionError(f"public liturgy files of an unscanned kind: {unread[:5]}")
+    return files
+
+
+def public_source_packs(kind: str):
+    """Yield each complete Sources pack (`text_packs` or `edition_packs`)."""
+    packs = read_json("structure/sources/index.json")[kind]
+    prefix = STRUCTURE_ROOT.parent / packs["prefix"]
+    paths = sorted(path for path in prefix.iterdir() if path.is_file())
+    if len(paths) != packs["buckets"] or any(
+        not path.name.endswith(packs["suffix"]) for path in paths
+    ):
+        raise AssertionError(f"{kind}: the packs on disk are not those of the index")
+    for path in paths:
+        yield path, public_json(path)
 
 
 def tracked_files(*pathspecs: str) -> list[Path]:
@@ -1268,14 +1305,55 @@ def identities_in(value: object, identities: set[str], *, bibliography=None) -> 
     which is the original question exactly. Nothing is normally found, so the
     exact pass normally does no work at all, and when it does find something it
     reports precisely what the loop reported before.
+
+    The library has since grown to about 19,000 protected identities, so the
+    join is searched through `present`, which answers the same membership
+    question from the distinct identifier runs.
     """
     strings = [text for _, text in walk_strings(value, bibliography=bibliography)]
     haystack = _HAYSTACK_SEPARATOR.join(strings)
-    return sorted(
+    return [
         identity
-        for identity in identities
-        if identity in haystack
-        and any(identity in text for text in strings)
+        for identity in present(haystack, sorted(identities))
+        if any(identity in text for text in strings)
+    ]
+
+
+def without_citations(value: object, bibliography: dict[int, set[str]]) -> object:
+    """The same record minus the registered citation fields, keys included."""
+    if isinstance(value, dict):
+        excluded = bibliography.get(id(value), ())
+        return {
+            key: without_citations(child, bibliography)
+            for key, child in value.items()
+            if key not in excluded or not isinstance(child, str)
+        }
+    if isinstance(value, list):
+        return [without_citations(child, bibliography) for child in value]
+    return value
+
+
+def text_without_citations(path: Path, decoded: str, citations) -> str:
+    """The text to search for identities. The parsed copy is freed on return."""
+    if citations is None or not path.name.lower().endswith((".json", ".json.gz")):
+        return decoded
+    document = json.loads(decoded)
+    registered = citations(path, document)
+    if not registered:
+        return decoded
+    return json.dumps(without_citations(document, registered), ensure_ascii=False)
+
+
+@functools.lru_cache(maxsize=1)
+def missal_bibliography():
+    """The release gate's own check of registered Missal citations (b769501160)."""
+    return postconciliar_quarantine_owner(FDLC_INVENTORY)._MissalBibliography()
+
+
+def ordinary_citations(ordinary: dict) -> dict[int, set[str]]:
+    """The same check for the Ordinary record that the command line prints."""
+    return missal_bibliography().metadata(
+        ("structure", "ordinary", f"{ordinary.get('calendar')}.json"), ordinary
     )
 
 
@@ -1311,6 +1389,9 @@ def restricted_liturgy_row(row: dict) -> bool:
 # status, basis, attribution/conditions, CC exclusion, payload hash and extent.
 # BSB NoC-NC remains conditional permission, not CC/public-domain clearance.
 # Tournai remains a mixed legal exception, including its two non-PD covers.
+# Its pin moved on 2026-12-27 (061d698123), which rewrote only the `notes` of the
+# parent edition. The artifact record is unchanged since 93410ec2d7, and with the
+# former notes put back the fingerprint is again 2163dbbe...
 RETAINED_SOURCE_FIXTURES = {
     "artifact.archdiocese-of-toledo.missale-mixtum-mozarabicum.rome-fulgoni-1804.bsb-canvas22-176accd2": [
         "toledo1804",
@@ -1374,7 +1455,7 @@ RETAINED_SOURCE_FIXTURES = {
     ],
     "artifact.diocese-of-tournai.missale-tornacense.1498-paris-higman-ghent-bhsl-res1379.google-images-1c403b1c": [
         "tournai1498",
-        "sha256:2163dbbef7de61a143a8f3bfe8b6b9e7773ba122c2cbde08a23d4aef13c22cf9"
+        "sha256:fecc61617b05706ce55ca9af9942b39bfceae4757e8d43effe5e9cbcfec863d4"
     ]
 }
 RETAINED_SOURCE_NOTICE_PINS = {
@@ -1385,9 +1466,12 @@ RETAINED_SOURCE_NOTICE_PINS = {
         ]
     ],
     "carthusian1627": [
+        # Since 2026-12-28 (24c9a414d8) one paragraph covers Pavia 1561 and Lyon
+        # 1627. For Lyon it still names canvases 7 and 229-231, the library's
+        # NoC-NC condition and the exclusion from CC BY.
         [
-            "The Carthusian witness",
-            "34b4d83de9d9375ac5dcb54900049af8e90954332d117041ede9877f918113f4"
+            "The Carthusian page images",
+            "2c6722acb8504c8794ed8969b8024c36a274ee98f0033c0eb272d7526268e1ed"
         ],
         [
             "Bounded Cistercian, Dominican",
@@ -1511,6 +1595,26 @@ def scoped_source_problems(library) -> list[str]:
     owner = source_reader_module().source_library()
     library.errors.clear()
     library.payload_paths.clear()
+    library.external_payloads.clear()
+    # Since 2026-11-02 (84c2f7e041) image bytes live outside Git and the reviewed
+    # delivery index binds each one to its manifest path, hash, size and type.
+    # Entries for artifacts outside this bounded graph have no owner in it.
+    owner._validate_external_deliveries(library)
+    library.errors[:] = [
+        problem for problem in library.errors
+        if "external source payload has no artifact owner: " not in problem
+    ]
+    # The owner does not open a delivered image. One that is present here must
+    # still be the pinned one.
+    for path in library.external_payloads:
+        local = library.root / path
+        if local.is_file():
+            record = next(
+                one for one in library.records.values() if one.data.get("path") == path
+            )
+            digest = hashlib.sha256(local.read_bytes()).hexdigest()
+            if digest != record.data.get("sha256"):
+                library.error(record.path, f"sha256 mismatch for {path}: {digest}")
     for record in library.records.values():
         owner._validate_common_record(library, record.path, record.data)
         owner._validate_strings(library, record)
@@ -1674,13 +1778,28 @@ def source_artifact_findings(path: Path, record: dict, *, library=None) -> list[
         return []
     label = str(path)
     findings = []
-    if record.get("storage") not in {"remote", "restricted"}:
+    # One exact grant is reviewed (noncommercial-permissions-v1.json, 3c92df7f98 of
+    # 2026-11-08): Pearse and Hooker, Origen on Ezekiel. `allowed` compares the
+    # artifact id, the whole record and the payload with that grant. Only the
+    # granted file itself is then expected beside the manifest.
+    granted = None
+    if _reviewed_permissions.allowed(ROOT, record):
+        granted = ROOT / record["path"]
+        if granted.parent != path.parent:
+            granted = None
+    # `unavailable` (guidance/sources.md, storage classes) records bytes that
+    # could not be obtained, so like the other two it can hold none here.
+    if granted is None and record.get("storage") not in {
+        "remote", "restricted", "unavailable"
+    }:
         findings.append(
             f"{label}: protected artifact storage is not remote or restricted"
         )
-    if str(record.get("path") or "").strip():
+    if granted is None and str(record.get("path") or "").strip():
         findings.append(f"{label}: protected artifact declares a payload path")
     for sibling in sorted(path.parent.rglob("*") if path.parent.is_dir() else []):
+        if sibling == granted:
+            continue
         if sibling.is_file() and sibling != path and sibling.suffix != ".toml":
             findings.append(
                 f"{label}: protected artifact retains {sibling.relative_to(path.parent)}"
@@ -1688,10 +1807,37 @@ def source_artifact_findings(path: Path, record: dict, *, library=None) -> list[
     return findings
 
 
+_IDENTITY_RUN = re.compile(r"[A-Za-z0-9._:@+-]+")
+
+
+def names_other_records(
+    value: object, identity: str, registered: frozenset[str]
+) -> bool:
+    """Whether *identity* occurs only as the start of a longer, registered id.
+
+    `work.x.missale-parisiense` is restricted and `work.x.missale-parisiense-1738`
+    is another work. Any run that is not itself a registered id still counts.
+    """
+    return all(
+        run.rstrip(".:") in registered
+        for _, text in walk_strings(value)
+        for run in _IDENTITY_RUN.findall(text)
+        if identity in run
+    )
+
+
 def source_inventory_findings(
-    document: object, protected_identities: set[str], label: str, *, library=None
+    document: object,
+    protected_identities: set[str],
+    label: str,
+    *,
+    library=None,
+    registered: frozenset[str] = frozenset(),
 ) -> list[str]:
-    """Reject protected words/controllers, not independently proved target testimony."""
+    """Reject protected words/controllers, not independently proved target testimony.
+
+    *registered* holds the ids of unprotected records, if the caller has them.
+    """
     findings = []
     for address, row in walk_json(document):
         payload = [
@@ -1716,7 +1862,10 @@ def source_inventory_findings(
             or row.get("rights_status")
             not in (None, *SOURCE_DISTRIBUTABLE_RIGHTS)
             or (
-                identities_in(row, protected_identities)
+                any(
+                    not names_other_records(row, identity, registered)
+                    for identity in identities_in(row, protected_identities)
+                )
                 and not common_i_verification_only_provenance(
                     row, protected_identities, library=library
                 )
@@ -2065,7 +2214,13 @@ def download_findings(
     text_fingerprints: frozenset[str] = frozenset(),
     exact_text_fingerprints: frozenset[str] | None = None,
     pdftotext: str | None = None,
+    citations=None,
 ) -> list[str]:
+    """`citations(path, document)` names registered citation fields, if any.
+
+    They are left out of the identity search only. Every string, theirs
+    included, is still compared with the quarantined wording.
+    """
     findings = []
     text_suffixes = {".csv", ".html", ".json", ".tsv", ".txt", ".yaml", ".yml"}
     # Derived once for the whole sweep rather than per file; see _scanning.
@@ -2086,10 +2241,14 @@ def download_findings(
         if path.suffix.lower() in text_suffixes or path.name.lower().endswith(".json.gz"):
             raw_text = content
             if path.name.lower().endswith(".json.gz") and content[:2] == b"\x1f\x8b":
-                import gzip
                 raw_text = gzip.decompress(content)
             decoded = raw_text.decode("utf-8", errors="replace")
-            for identity in present(decoded, ordered_identities, identity_markers):
+            named = present(
+                text_without_citations(path, decoded, citations),
+                ordered_identities,
+                identity_markers,
+            )
+            for identity in named:
                 findings.append(f"{path}: exposes protected identity {identity}")
             findings.extend(
                 protected_text_findings(
@@ -2213,6 +2372,138 @@ def ellc_output_findings(
     return findings
 
 
+# Where a quarantined text came from. A place that has since received lawful
+# English may name none of these as the source of its words.
+QUARANTINED_ENGLISH_MARKERS = (
+    ICEL_MARKER,
+    "icel-antiphonary",
+    "federation-of-diocesan-liturgical-commissions",
+    "fdlc-mystagogy",
+    "australian-liturgy-us-emissal",
+    "liturgies-net",
+)
+
+
+def ledger_target(row: dict) -> tuple:
+    """The place in the Missal that one ledger row is about."""
+    return (
+        row.get("mass"),
+        row.get("form_id", "main"),
+        row.get("proper"),
+        row.get("cycle", "all"),
+        row.get("occurrence", 1),
+    )
+
+
+def quarantine_baseline_rows(document: dict, target: tuple) -> list[dict]:
+    """The conserved record of what was removed there; it outlives the open row."""
+    return [
+        row
+        for row in document["english_quarantine"]["baseline"]
+        if ledger_target(row) == target and row.get("lang") == "en"
+    ]
+
+
+def english_entries(document: dict, target: tuple) -> list[tuple[dict, dict]]:
+    return [
+        (entry, translation)
+        for entry in document.get("entries") or []
+        if ledger_target(entry) == target
+        for translation in entry.get("translations") or []
+        if translation.get("lang") == "en"
+    ]
+
+
+def text_digests(text: str) -> set[str]:
+    return {
+        hashlib.sha256(value.encode("utf-8")).hexdigest()
+        for value in (text, normalized_words(text))
+    }
+
+
+def lawful_replacement_findings(
+    document: dict, target: tuple, *, quarantined: frozenset[str] | None = None
+) -> list[str]:
+    """English now standing where a text was quarantined must have its own basis.
+
+    It is not the removed text, it names none of the removed text's sources, and
+    it is either a registered public-domain printing or project English made from
+    a named Latin witness. Findings name the place, never the words.
+    """
+    label = "|".join(map(str, target))
+    if quarantined is None:
+        quarantined = postconciliar_quarantine_hashes() | POSTCONC_QUARANTINE_SHA256
+    entries = english_entries(document, target)
+    if len(entries) != 1:
+        return [f"{label}: {len(entries)} English entries where one was expected"]
+    entry, translation = entries[0]
+    findings = []
+    text = str(translation.get("text") or "")
+    if not text.strip():
+        findings.append(f"{label}: the English entry is empty")
+    if text_digests(text) & quarantined:
+        findings.append(f"{label}: the quarantined English is back")
+    provenance = json.dumps(
+        [
+            {key: value for key, value in entry.items() if key != "translations"},
+            {key: value for key, value in translation.items() if key != "text"},
+        ],
+        ensure_ascii=False,
+    ).casefold()
+    findings.extend(
+        f"{label}: names the quarantined source {marker}"
+        for marker in QUARANTINED_ENGLISH_MARKERS
+        if marker in provenance
+    )
+    paths = source_record_paths()
+
+    def source(identifier: object) -> dict:
+        path = paths.get(str(identifier or ""))
+        return tomllib.loads(path.read_text(encoding="utf-8")) if path else {}
+
+    rights = translation.get("rights")
+    if rights == "public-domain":
+        artifact = source(entry.get("publication_artifact_id"))
+        passage = source(entry.get("publication_passage_id"))
+        if artifact.get("rights_status") != "public-domain":
+            findings.append(f"{label}: its printing is not a public-domain artifact")
+        if (
+            not artifact.get("sha256")
+            or artifact["sha256"] != entry.get("publication_artifact_sha256")
+        ):
+            findings.append(f"{label}: its printing is not the pinned one")
+        if not artifact or passage.get("artifact_id") != artifact.get("id"):
+            findings.append(f"{label}: its passage is not in the named printing")
+    elif rights == "project-created":
+        latin = [
+            entry[field]
+            for field in ("source_latin_passage_id", "ancient_passage_id")
+            if entry.get(field)
+        ]
+        if not latin or not all(source(one) for one in latin):
+            findings.append(f"{label}: study English names no registered Latin source")
+        if entry.get("source_latin_passage_id"):
+            controller = source(
+                source(entry["source_latin_passage_id"]).get("artifact_id")
+            )
+            if controller.get("rights_status") not in SOURCE_DISTRIBUTABLE_RIGHTS:
+                findings.append(f"{label}: its Latin has no publication basis")
+    else:
+        findings.append(f"{label}: rights {rights!r} do not clear this English")
+    return findings
+
+
+@functools.lru_cache(maxsize=1)
+def fdlc_public_editions() -> dict[str, tuple[str, dict]]:
+    """Every public FDLC edition record, by edition id, from the edition packs."""
+    return {
+        document["edition"]["id"]: (path, document)
+        for _, pack in public_source_packs("edition_packs")
+        for path, document in pack.items()
+        if path.startswith(FDLC_PUBLIC_PREFIX)
+    }
+
+
 class TrackedSourceBoundary(unittest.TestCase):
     def test_english_rights_record_does_not_seek_a_redundant_web_grant(self) -> None:
         document = tomllib.loads(LITURGICAL_ENGLISH_RIGHTS.read_text(encoding="utf-8"))
@@ -2316,10 +2607,15 @@ class TrackedSourceBoundary(unittest.TestCase):
             self.assertIn(marker, note)
 
     def test_false_icel_gospel_acclamations_are_typed_text_free_candidates(self) -> None:
-        """Lectionary candidates cannot inherit the Antiphonary's permission."""
+        """Lectionary candidates cannot inherit the Antiphonary's permission.
+
+        Since 2026-11-02 (0ba4c1db0f), 2026-11-13 (c4da57836c) and 2026-11-14
+        (7fc9db1a59) older public-domain English stands in all six places. The
+        rejection itself is conserved in `english_quarantine.baseline`.
+        """
         document = tomllib.loads(FDLC_INVENTORY.read_text(encoding="utf-8"))
         unavailable = document.get("untranslated") or []
-        positive = document.get("entries") or []
+        failures: list[str] = []
         for (
             target,
             detector,
@@ -2327,11 +2623,27 @@ class TrackedSourceBoundary(unittest.TestCase):
             _,
         ) in FALSE_ICEL_ACCLAMATION_CANDIDATES:
             label = tuple(target.values())
+            place = ledger_target(target)
+            baseline = quarantine_baseline_rows(document, place)
+            self.assertEqual(len(baseline), 1, label)
+            self.assertEqual(
+                baseline[0].get("source_provenance"),
+                {"rejected_detectors": [detector]},
+                label,
+            )
+            self.assertEqual(
+                baseline[0].get("quarantined_text_sha256"), [quarantine_digest], label
+            )
+            self.assertFalse(set(baseline[0]) & FDLC_BODY_FIELDS, label)
+            self.assertIn(quarantine_digest, postconciliar_quarantine_hashes(), label)
             rows = [
                 row
                 for row in unavailable
                 if all(row.get(field) == value for field, value in target.items())
             ]
+            if not rows:
+                failures.extend(lawful_replacement_findings(document, place))
+                continue
             self.assertEqual(len(rows), 1, label)
             row = rows[0]
             self.assertEqual(row.get("reason"), {"kind": "no-exemplar"}, label)
@@ -2358,17 +2670,14 @@ class TrackedSourceBoundary(unittest.TestCase):
             ):
                 self.assertIn(marker, note, (label, marker))
             self.assertFalse(
-                any(
-                    entry.get("mass") == target["mass"]
-                    and entry.get("proper") == target["proper"]
-                    and any(
-                        translation.get("lang") == "en"
-                        for translation in entry.get("translations") or []
-                    )
-                    for entry in positive
-                ),
+                english_entries(document, place),
                 f"{label}: a false-ICEL positive remains",
             )
+        assert_no_findings(
+            self,
+            failures,
+            "a rejected acclamation was replaced without its own lawful basis",
+        )
 
     def test_palm_procession_metadata_preserves_verified_corrections(self) -> None:
         """Line count and spelling emendation remain explicit, text-free facts."""
@@ -2382,43 +2691,78 @@ class TrackedSourceBoundary(unittest.TestCase):
         self.assertIn("blesssed -> blessed", context)
 
         document = tomllib.loads(FDLC_INVENTORY.read_text(encoding="utf-8"))
-        by_proper = {
-            row.get("proper"): row
-            for row in document.get("untranslated") or []
-            if row.get("mass") == "palm-sunday"
-            and row.get("form_id") == "main"
-            and row.get("proper") in {"Procession Antiphon 1", "Procession Antiphon 2"}
-        }
-        self.assertEqual(
-            set(by_proper), {"Procession Antiphon 1", "Procession Antiphon 2"}
-        )
-        for proper, row in by_proper.items():
-            self.assertEqual(row.get("witness_passage_id"), PALM_PROCESSION_PASSAGE_ID)
-            self.assertIn("three sense lines", str(row.get("note") or ""), proper)
-        self.assertIn(
-            "blesssed -> blessed",
-            str(by_proper["Procession Antiphon 2"].get("note") or ""),
+        failures: list[str] = []
+        for proper in ("Procession Antiphon 1", "Procession Antiphon 2"):
+            place = ("palm-sunday", "main", proper, "all", 1)
+            baseline = quarantine_baseline_rows(document, place)
+            self.assertEqual(len(baseline), 1, proper)
+            self.assertEqual(
+                baseline[0]["source_provenance"].get("witness_passage_id"),
+                PALM_PROCESSION_PASSAGE_ID,
+            )
+            self.assertTrue(
+                set(baseline[0]["quarantined_text_sha256"])
+                <= postconciliar_quarantine_hashes(),
+                proper,
+            )
+            held = [
+                row
+                for row in document.get("untranslated") or []
+                if ledger_target(row) == place and row.get("lang") == "en"
+            ]
+            if not held:
+                # Since 2026-11-02 (0ba4c1db0f) both places carry Lasance and
+                # Walsh 1945, a public-domain hand missal, not the ICEL text.
+                failures.extend(lawful_replacement_findings(document, place))
+                continue
+            self.assertEqual(len(held), 1, proper)
+            note = str(held[0].get("note") or "")
+            self.assertEqual(
+                held[0].get("witness_passage_id"), PALM_PROCESSION_PASSAGE_ID
+            )
+            self.assertIn("three sense lines", note, proper)
+            if proper == "Procession Antiphon 2":
+                self.assertIn("blesssed -> blessed", note)
+        assert_no_findings(
+            self,
+            failures,
+            "a procession antiphon was replaced without its own lawful basis",
         )
 
     def test_fdlc_container_metadata_is_fail_closed_and_text_free(self) -> None:
-        """FDLC container records neither clear the PDFs nor quote the orations."""
-        source_paths = [FDLC_WORK_ROOT / "work.toml"]
-        source_paths.extend(sorted(FDLC_WORK_ROOT.glob("editions/*/edition.toml")))
-        source_paths.extend(
-            sorted(FDLC_WORK_ROOT.glob("editions/*/artifacts/*/artifact.toml"))
-        )
-        projection_paths = sorted(FDLC_PUBLIC_EDITIONS.glob("*.json"))
-        self.assertEqual(len(source_paths), 11, "FDLC source graph is incomplete")
+        """FDLC container records neither clear the PDFs nor quote the orations.
+
+        Until 2026-11-30 the library held one FDLC work with two editions. A 2014
+        edition (e2003a9545) and four more works (155bb86619, 238e595c92,
+        20676c43ff, e2003a9545) have come since. Every record is read, so a later
+        one falls under the same rules without a new count here.
+        """
+        source_paths = sorted(FDLC_ROOT.rglob("*.toml"))
+        known = {
+            FDLC_WORK_ROOT / "work.toml",
+            *(FDLC_WORK_ROOT / "editions" / name / "edition.toml"
+              for name in FDLC_FIRST_EDITIONS),
+        }
+        self.assertEqual(known - set(source_paths), set(), "FDLC source graph lost a record")
+        editions = {
+            tomllib.loads(path.read_text(encoding="utf-8"))["id"]
+            for path in FDLC_ROOT.glob("*/editions/*/edition.toml")
+        }
+        projections = fdlc_public_editions()
         self.assertEqual(
-            len(projection_paths), 2, "FDLC public edition projection is incomplete"
+            set(projections), editions, "FDLC public edition projection is incomplete"
         )
 
         failures: list[str] = []
-        for path in source_paths + projection_paths:
-            value = decoded_text(path)
-            self.assertIsNotNone(value, f"{path}: FDLC metadata is not UTF-8 text")
+        texts = [
+            (str(repository_relative(path)), decoded_text(path)) for path in source_paths
+        ] + [
+            (path, json.dumps(document, ensure_ascii=False, indent=1))
+            for path, document in projections.values()
+        ]
+        for label, value in texts:
+            self.assertIsNotNone(value, f"{label}: FDLC metadata is not UTF-8 text")
             assert value is not None
-            label = str(repository_relative(path))
             failures.extend(protected_snippet_findings(value, label))
             if re.search(r"\(c\)\s*2010\b", value, re.IGNORECASE):
                 failures.append(f"{label}: substitutes (c) for the copyright symbol")
@@ -2429,6 +2773,7 @@ class TrackedSourceBoundary(unittest.TestCase):
             if "passed through a model" in value.casefold():
                 failures.append(f"{label}: asserts an unprovable model-handling fact")
 
+        # The reflections embed ICEL orations; the other works are not that series.
         for path in sorted(FDLC_WORK_ROOT.glob("editions/*/edition.toml")):
             edition = tomllib.loads(path.read_text(encoding="utf-8"))
             label = str(repository_relative(path))
@@ -2454,23 +2799,33 @@ class TrackedSourceBoundary(unittest.TestCase):
         )
 
     def test_fdlc_artifact_types_layers_and_projection_match(self) -> None:
-        """Rehosted 2012 and publisher-issued 2016 PDFs remain distinct."""
+        """Mirrored PDFs and publisher-issued PDFs remain distinct."""
         manifests = [
             (path, tomllib.loads(path.read_text(encoding="utf-8")))
-            for path in sorted(
-                FDLC_WORK_ROOT.glob("editions/*/artifacts/*/artifact.toml")
-            )
+            for path in sorted(FDLC_ROOT.glob("*/editions/*/artifacts/*/artifact.toml"))
         ]
-        self.assertEqual(len(manifests), 8, "expected all eight FDLC artifacts")
+        self.assertEqual(
+            set(FDLC_ARTIFACTS.values()) - {record.get("id") for _, record in manifests},
+            set(),
+            "one of the first eight FDLC artifacts is gone",
+        )
         by_edition: dict[str, list[tuple[Path, dict]]] = defaultdict(list)
         failures: list[str] = []
         for path, record in manifests:
             label = str(repository_relative(path))
             edition_id = str(record.get("edition_id") or "")
             by_edition[edition_id].append((path, record))
+            # Since 2026-11-30 the newer records say restricted/restricted, which
+            # withholds at least as much as the first eight remote/unresolved ones.
+            custody = (record.get("storage"), record.get("rights_status"))
+            allowed = (
+                {("remote", "unresolved")}
+                if record.get("id") in FDLC_ARTIFACTS.values()
+                else {("remote", "unresolved"), ("restricted", "restricted")}
+            )
+            if custody not in allowed:
+                failures.append(f"{label}: storage and rights {custody!r} are not withheld")
             for key, expected in (
-                ("storage", "remote"),
-                ("rights_status", "unresolved"),
                 ("media_type", "application/pdf"),
                 ("indexable", False),
             ):
@@ -2478,69 +2833,65 @@ class TrackedSourceBoundary(unittest.TestCase):
                     failures.append(f"{label}: {key} is not {expected!r}")
             if record.get("path"):
                 failures.append(f"{label}: unresolved FDLC PDF declares a payload path")
+
+            source_url = str(record.get("source_url") or "")
+            mirrored = "www.evdio.org" in source_url
+            if mirrored:
+                if record.get("artifact_type") != "rehosted-pdf":
+                    failures.append(f"{label}: Evansville mirror is not rehosted-pdf")
+            else:
+                if "fdlc.org" not in source_url:
+                    failures.append(f"{label}: artifact is tied to neither FDLC nor its mirror")
+                if record.get("artifact_type") not in (
+                    {"publisher-issued-pdf"}
+                    if record.get("id") in FDLC_ARTIFACTS.values()
+                    else {"publisher-issued-pdf", "publisher-pdf"}
+                ):
+                    failures.append(f"{label}: official FDLC artifact type drifted")
+            if "2012-2013-collects" in edition_id and not mirrored:
+                failures.append(f"{label}: 2012 artifact is not tied to its mirror")
+            if "2016-collect-and-prayer" in edition_id and mirrored:
+                failures.append(f"{label}: 2016 artifact is not tied to FDLC")
+
+            if FDLC_WORK_ROOT not in path.parents:
+                continue
             provenance = str(record.get("provenance") or "")
             if not all(
                 marker in provenance
                 for marker in ("rendered page images", "text layer", "only as a locator")
             ):
                 failures.append(f"{label}: visual-check provenance is incomplete")
-
             rights_basis = re.sub(
                 r"\s+", " ", str(record.get("rights_basis") or "")
             ).strip()
-            if "2012-2013-collects" in edition_id:
-                if record.get("artifact_type") != "rehosted-pdf":
-                    failures.append(f"{label}: Evansville mirror is not rehosted-pdf")
-                if "www.evdio.org" not in str(record.get("source_url") or ""):
-                    failures.append(f"{label}: 2012 artifact is not tied to its mirror")
-                required_layers = (
-                    "FDLC compilation",
-                    "contributor-authored",
-                    "artwork or images",
-                    "ICEL",
-                    "composite PDF",
-                    "rehosted-byte provenance",
-                )
+            required_layers = (
+                "FDLC compilation",
+                "contributor-authored",
+                "ICEL",
+                "composite PDF",
+            )
+            if mirrored:
+                required_layers += ("artwork or images", "rehosted-byte provenance")
             else:
-                if record.get("artifact_type") != "publisher-issued-pdf":
-                    failures.append(f"{label}: official FDLC artifact type drifted")
-                if "fdlc.org" not in str(record.get("source_url") or ""):
-                    failures.append(f"{label}: 2016 artifact is not tied to FDLC")
-                required_layers = (
-                    "FDLC compilation",
-                    "contributor-authored",
-                    "Archdiocese of Chicago",
-                    "ICEL",
-                    "composite PDF",
-                )
+                required_layers += ("Archdiocese of Chicago",)
                 if any(token in str(record.get("id") or "") for token in ("78c", "78d")):
                     required_layers += ("Paul Turner", "World Library Publications")
             for marker in required_layers:
                 if marker not in rights_basis:
                     failures.append(f"{label}: rights basis omits {marker!r}")
 
-        self.assertEqual(
-            sorted(len(records) for records in by_edition.values()),
-            [4, 4],
-            "FDLC artifact grouping is not four per edition",
-        )
-        projected_by_edition = {}
-        for path in sorted(FDLC_PUBLIC_EDITIONS.glob("*.json")):
-            document = json.loads(path.read_text(encoding="utf-8"))
-            projected_by_edition[document["edition"]["id"]] = (path, document)
+        projections = fdlc_public_editions()
         for edition_id, records in by_edition.items():
-            if edition_id not in projected_by_edition:
+            if edition_id not in projections:
                 failures.append(f"{edition_id}: public source projection is absent")
                 continue
-            projection_path, document = projected_by_edition[edition_id]
+            projection_path, document = projections[edition_id]
             projected = {
                 row.get("id"): row for row in document.get("artifacts") or []
             }
             expected_ids = {record.get("id") for _, record in records}
             if set(projected) != expected_ids:
-                failures.append(
-                    f"{repository_relative(projection_path)}: projected artifact ids drift"
-                )
+                failures.append(f"{projection_path}: projected artifact ids drift")
                 continue
             for _, record in records:
                 row = projected[record["id"]]
@@ -2557,7 +2908,7 @@ class TrackedSourceBoundary(unittest.TestCase):
                 ):
                     if row.get(public_key) != record.get(source_key):
                         failures.append(
-                            f"{repository_relative(projection_path)}: {record['id']} "
+                            f"{projection_path}: {record['id']} "
                             f"{public_key} does not match its manifest"
                         )
 
@@ -2592,12 +2943,28 @@ class TrackedSourceBoundary(unittest.TestCase):
             for row in document.get("untranslated") or []
             if str(row.get("witness") or "").startswith("fdlc-mystagogy-")
         ]
-        self.assertEqual(len(held), 40, "FDLC hash-only quarantine count drifted")
         self.assertEqual(
             len(FDLC_QUARANTINE_EVIDENCE),
             40,
             "the independent FDLC evidence fixture is incomplete",
         )
+        # All forty removals stay on record. Between 2026-11-02 (0ba4c1db0f) and
+        # 2026-12-26 (1c3b9f4828) eighteen of the places received project study
+        # English from old Latin witnesses, which closed their open rows.
+        quarantined = postconciliar_quarantine_hashes()
+        for target, evidence in FDLC_QUARANTINE_EVIDENCE.items():
+            baseline = quarantine_baseline_rows(document, target[:5])
+            if [
+                (
+                    row["source_provenance"].get("witness_artifact_id"),
+                    row["source_provenance"].get("verified_artifact_page"),
+                    *row["quarantined_text_sha256"],
+                )
+                for row in baseline
+            ] != [evidence]:
+                failures.append(f"FDLC removal record drifted for {target!r}")
+            if evidence[2] not in quarantined:
+                failures.append(f"FDLC removed text is no longer guarded: {target!r}")
         actual_evidence = {}
         actual_antecedents = {}
         for index, row in enumerate(held):
@@ -2697,7 +3064,24 @@ class TrackedSourceBoundary(unittest.TestCase):
                 "relation": "revised",
             },
         }
-        if actual_antecedents != expected_antecedents:
+        # ot-32 and ot-33 left the open rows on 2026-11-13 (c4da57836c); the
+        # antecedents they had are conserved with the removal records.
+        conserved = {
+            target: {
+                field: value
+                for row in quarantine_baseline_rows(document, target[:5])
+                for field, value in row["source_provenance"].items()
+                if field.startswith("antecedent_") or field == "relation"
+            }
+            for target in FDLC_QUARANTINE_EVIDENCE
+        }
+        if {key: value for key, value in conserved.items() if value} != expected_antecedents:
+            failures.append(f"FDLC conserved antecedents drifted: {conserved!r}")
+        if actual_antecedents != {
+            target: value
+            for target, value in expected_antecedents.items()
+            if target in actual_evidence
+        }:
             failures.append(
                 "FDLC text-free revised antecedents drifted: "
                 f"{actual_antecedents!r}"
@@ -2733,10 +3117,12 @@ class TrackedSourceBoundary(unittest.TestCase):
                     f"{len(source_propers)} Roman-1962 propers"
                 )
 
-        missing = sorted(set(FDLC_QUARANTINE_EVIDENCE) - set(actual_evidence))
         unexpected = sorted(set(actual_evidence) - set(FDLC_QUARANTINE_EVIDENCE))
-        if missing:
-            failures.append(f"FDLC evidence fixture targets missing: {missing!r}")
+        for target in sorted(set(FDLC_QUARANTINE_EVIDENCE) - set(actual_evidence)):
+            failures.extend(lawful_replacement_findings(document, target[:5]))
+        for target in actual_evidence:
+            if english_entries(document, target[:5]):
+                failures.append(f"FDLC held row also has published English: {target!r}")
         if unexpected:
             failures.append(f"FDLC evidence targets unreviewed: {unexpected!r}")
         for target in sorted(set(actual_evidence) & set(FDLC_QUARANTINE_EVIDENCE)):
@@ -2801,11 +3187,39 @@ class TrackedSourceBoundary(unittest.TestCase):
         )
 
 
+def public_english_at(document: dict, target: dict) -> list[dict]:
+    """The English rows the public Propers show at one exact place."""
+    rows = []
+    for mass in document["masses"]:
+        if mass.get("key") != target["mass"]:
+            continue
+        for owner in (mass, *(mass.get("forms") or [])):
+            for proper in owner.get("propers") or []:
+                if (
+                    proper.get("name") != target["proper"]
+                    or proper.get("form_id", "main") != target["form_id"]
+                ):
+                    continue
+                bodies = (
+                    [proper]
+                    if target["cycle"] == "all"
+                    else [(proper.get("cycles") or {}).get(target["cycle"]) or {}]
+                )
+                rows.extend(
+                    row
+                    for body in bodies
+                    for row in body.get("translations") or []
+                    if row.get("lang") == target["lang"] and row.get("text")
+                )
+    return rows
+
+
 class PublicDataBoundary(unittest.TestCase):
     def test_palm_simple_entrance_projects_only_a_restricted_state(self) -> None:
         """Its exact witness remains private audit metadata, never browser payload."""
-        path = STRUCTURE_ROOT / "propers" / "postconciliar.json"
-        document = json.loads(path.read_text(encoding="utf-8"))
+        path = data_file("structure/propers/postconciliar.json")
+        encoded = public_text(path)
+        document = json.loads(encoded)
         public_target = {
             field: value
             for field, value in PALM_SIMPLE_TARGET.items()
@@ -2821,9 +3235,19 @@ class PublicDataBoundary(unittest.TestCase):
         for row in rows:
             self.assertEqual(set(row), {"target", "lang", "state"})
             self.assertEqual(row.get("state"), "rights-restricted")
-        encoded = path.read_text(encoding="utf-8")
-        self.assertNotIn(PALM_SIMPLE_ARTIFACT_ID, encoded)
-        self.assertNotIn(PALM_SIMPLE_PASSAGE_ID, encoded)
+        # Registered Missal citations (b769501160) may name the Antiphonary for
+        # other places. Nothing else in the file may.
+        cited = missal_bibliography().metadata(
+            path.relative_to(STRUCTURE_ROOT.parent).parts, document
+        )
+        self.assertEqual(
+            identities_in(
+                document,
+                {PALM_SIMPLE_ARTIFACT_ID, PALM_SIMPLE_PASSAGE_ID},
+                bibliography=cited,
+            ),
+            [],
+        )
         assert_no_findings(
             self,
             protected_text_findings(
@@ -2837,11 +3261,17 @@ class PublicDataBoundary(unittest.TestCase):
         )
 
     def test_false_icel_acclamations_project_only_unavailable_states(self) -> None:
-        """Rejected Lectionary candidates expose neither bodies nor audit data."""
-        path = STRUCTURE_ROOT / "propers" / "postconciliar.json"
-        encoded = path.read_text(encoding="utf-8")
+        """Rejected Lectionary candidates expose neither bodies nor audit data.
+
+        A place is either still unavailable, or shows exactly the lawful English
+        that the ledger now holds for it (0ba4c1db0f, c4da57836c, 7fc9db1a59).
+        """
+        path = data_file("structure/propers/postconciliar.json")
+        encoded = public_text(path)
         document = json.loads(encoded)
+        ledger = tomllib.loads(FDLC_INVENTORY.read_text(encoding="utf-8"))
         for target, _, _, _ in FALSE_ICEL_ACCLAMATION_CANDIDATES:
+            label = tuple(target.values())
             public_target = {
                 field: value for field, value in target.items() if field != "lang"
             }
@@ -2851,16 +3281,31 @@ class PublicDataBoundary(unittest.TestCase):
                 if row.get("target") == public_target
                 and row.get("lang") == target["lang"]
             ]
-            self.assertTrue(rows, tuple(target.values()))
             for row in rows:
                 self.assertEqual(set(row), {"target", "lang", "state"})
                 self.assertEqual(row.get("state"), "unavailable")
+            entries = english_entries(ledger, ledger_target(target))
+            if not entries:
+                self.assertTrue(rows, label)
+                continue
+            self.assertEqual(rows, [], label)
+            self.assertEqual(
+                {
+                    (row.get("rights"), hashlib.sha256(row["text"].encode()).hexdigest())
+                    for row in public_english_at(document, target)
+                },
+                {
+                    (row["rights"], hashlib.sha256(row["text"].encode()).hexdigest())
+                    for _, row in entries
+                },
+                f"{label}: the reader does not show the ledger's own English",
+            )
         findings = protected_text_findings(
             encoded,
             set(),
             str(repository_relative(path)),
             path=path,
-            text_fingerprints=FALSE_ICEL_ACCLAMATION_SHA256,
+            text_fingerprints=FALSE_ICEL_ACCLAMATION_SHA256 - ADMITTED_LATIN_RELEASES,
         )
         assert_no_findings(
             self,
@@ -2949,14 +3394,26 @@ class PublicDataBoundary(unittest.TestCase):
         """The Sources reader is another browser/download surface."""
         protected = protected_artifact_manifests()
         identities = protected_artifact_identities(protected)
+        registered = frozenset(source_record_paths()) - identities
         failures: list[str] = []
-        for path in sorted(PUBLIC_SOURCE_TEXT.glob("*.json")):
-            document = json.loads(path.read_text(encoding="utf-8"))
+        passages = 0
+        for path, pack in public_source_packs("text_packs"):
+            passages += len(pack)
+            # An identity absent from the whole pack is absent from each row.
+            within = set(identities_in(pack, identities))
             failures.extend(
                 source_inventory_findings(
-                    document, identities, str(repository_relative(path))
+                    pack,
+                    within,
+                    str(repository_relative(path)),
+                    registered=registered,
                 )
             )
+        self.assertEqual(
+            passages,
+            read_json("structure/sources/index.json")["counted"]["readable"],
+            "the scan did not read every readable passage",
+        )
         assert_no_findings(
             self,
             failures,
@@ -3030,17 +3487,19 @@ class PublicDataBoundary(unittest.TestCase):
         ellc = ellc_identities()
         source = ellc_source_rows()
         bodies = ellc_bodies(source[2]) if source else {}
-        authority = postconciliar_quarantine_owner(FDLC_INVENTORY)._MissalBibliography()
+        authority = missal_bibliography()
         failures: list[str] = []
-        files = sorted(
-            path
-            for root in PUBLIC_LITURGY_ROOTS
-            for path in root.glob("*.json")
-            if path.is_file()
-        )
-        self.assertTrue(files, "no generated Ordinary/Propers data was found")
+        files = public_liturgy_files()
+        for calendar in RUBRICS_ALLOWED_LATIN_PATHS:
+            for kind in ("ordinary", "propers"):
+                self.assertIn(data_file(f"structure/{kind}/{calendar}.json"), files)
+            self.assertTrue(
+                any(path.parent == STRUCTURE_ROOT / "propers/mass-packs" / calendar
+                    for path in files),
+                f"{calendar}: no Mass pack was found",
+            )
         for path in files:
-            document = json.loads(path.read_text(encoding="utf-8"))
+            document = public_json(path)
             parts = path.relative_to(STRUCTURE_ROOT.parent).parts
             bibliography = authority.metadata(parts, document)
             failures.extend(
@@ -3065,9 +3524,8 @@ class PublicDataBoundary(unittest.TestCase):
         if source is None:
             leaked = []
             identities = ellc_identities()
-            for path in sorted(PUBLIC_SOURCE_TEXT.glob("*.json")):
-                document = json.loads(path.read_text(encoding="utf-8"))
-                if identities_in(document, identities):
+            for path, pack in public_source_packs("text_packs"):
+                if identities_in(pack, identities):
                     leaked.append(str(repository_relative(path)))
             self.assertEqual(
                 leaked,
@@ -3082,11 +3540,12 @@ class PublicDataBoundary(unittest.TestCase):
             "the ELLC source-study exception lost a licence condition",
         )
         projections = []
-        for path in (STRUCTURE_ROOT / "sources" / "editions").glob("**/*.json"):
-            document = json.loads(path.read_text(encoding="utf-8"))
-            edition = document.get("edition") or {}
-            if edition.get("id") == ELLC_EDITION_ID:
-                projections.append((path, document))
+        for _, pack in public_source_packs("edition_packs"):
+            projections.extend(
+                (path, document)
+                for path, document in pack.items()
+                if (document.get("edition") or {}).get("id") == ELLC_EDITION_ID
+            )
         self.assertEqual(len(projections), 1, "ELLC source-study edition projection drifted")
         path, document = projections[0]
         artifacts = {
@@ -3124,6 +3583,15 @@ class PublicDataBoundary(unittest.TestCase):
                 identities,
                 text_fingerprints=POSTCONC_QUARANTINE_PUBLIC_SHA256,
                 pdftotext=pdftotext,
+                # The packs carry the registered Missal citations that b769501160
+                # reviewed for the browser. Each is checked against its owner.
+                citations=lambda path, document: (
+                    missal_bibliography().metadata(
+                        path.relative_to(STRUCTURE_ROOT.parent).parts, document
+                    )
+                    if path.is_relative_to(STRUCTURE_ROOT)
+                    else {}
+                ),
             ),
             "a protected artifact reached a download",
         )
@@ -3393,6 +3861,12 @@ class CliBoundary(unittest.TestCase):
             ellc_identities(),
             "mass-today JSON",
             ellc_bodies(source[2]) if source else {},
+            bibliography={
+                key: fields
+                for day in payload["days"]
+                if day.get("ordinary")
+                for key, fields in ordinary_citations(day["ordinary"]).items()
+            },
         )
         assert_no_findings(
             self,
@@ -3403,9 +3877,10 @@ class CliBoundary(unittest.TestCase):
     def test_latin_unresolved_witnesses_are_text_free_public_capabilities(self) -> None:
         """Gaps stay text-free; Vianney alone now has an accepted Latin Collect.
 
-        St Albert's three orations are published for the 1962 reader on the
-        qualified (priority-6) basis, so the withheld exemplar is the 1920
-        reader's St Albert, whose provenance admits no qualified row.
+        St Albert's three orations are published on the qualified (priority-6)
+        basis for the 1962 reader and, since 2026-12-24 (b53308c0dc), for the 1920
+        reader. Neither calendar withholds any Latin now, so the withheld exemplar
+        is Advent I in the postconciliar reader, whose three orations are removed.
         """
         from tools.tests.test_roman_1962_octnov_commemoration_source_repair import phase5_owner
         from _proper_latin import (LatinKey, SURFACES, decision_for,
@@ -3425,39 +3900,50 @@ class CliBoundary(unittest.TestCase):
         refused = sanitize_proper(damaged, vianney_key, records, SURFACES)
         self.assertIsNone(refused.get("text"))
         self.assertTrue(refused["latin"]["withheld"])
+        removed = {
+            row["proper"]
+            for row in tomllib.loads(
+                (SOURCE_INVENTORIES / "postconciliar-proper-latin-provenance-v1.toml")
+                .read_text(encoding="utf-8")
+            )["entries"]
+            if row.get("mass") == "advent-1" and row.get("body_status") == "removed"
+        }
+        self.assertEqual(
+            {"Collect", "Prayer over the Offerings", "Prayer after Communion"}, removed
+        )
         cases = (
             (
-                "mass-propers St Albert",
+                "mass-propers Advent I",
                 (
                     "mass-propers",
                     "show",
                     "--calendar",
-                    "roman-pre-1955",
+                    "postconciliar",
                     "--mass",
-                    "s-alberti-magni-episcopi-confessoris-ecclesiae",
+                    "advent-1",
                     "--lang",
                     "la",
                     "--format",
                     "json",
                 ),
-                {"Collect", "Secret", "Postcommunion"},
+                removed,
                 False,
             ),
             (
-                "mass-today St Albert",
+                "mass-today Advent I",
                 (
                     "mass-today",
                     "show",
                     "--date",
-                    "2027-11-15",
+                    "2027-11-28",
                     "--calendar",
-                    "roman-pre-1955",
+                    "postconciliar",
                     "--lang",
                     "la",
                     "--format",
                     "json",
                 ),
-                {"Collect", "Secret", "Postcommunion"},
+                removed,
                 True,
             ),
             # Schott1929 independently carries sanctum and Per eundem Dominum.
@@ -3554,22 +4040,32 @@ class CliBoundary(unittest.TestCase):
                 self.assertEqual({"Secret", "Postcommunion"}, {r["name"] for r in inherited})
                 self.assertTrue(all(r["taken_from"]["mass"] ==
                                     "commune-confessoris-non-pontificis-1" for r in inherited))
-        # The 1962 reader's St Albert carries the qualified words with the
-        # adopted record's notice, never as plain public domain.
-        run = self.run_tool("mass-propers", "show", "--calendar", "roman-1962",
-                            "--mass", "s-alberti-magni-episcopi-confessoris-ecclesiae",
-                            "--lang", "la", "--format", "json")
-        self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
-        qualified = {p["name"]: p for p in json.loads(run.stdout)["mass"]["propers"]
-                     if p.get("name") in {"Collect", "Secret", "Postcommunion"}}
-        self.assertEqual({"Collect", "Secret", "Postcommunion"}, set(qualified))
-        for name, proper in qualified.items():
-            self.assertTrue(proper.get("text"), name)
-            latin = proper["latin"]
-            self.assertIs(False, latin["withheld"], name)
-            self.assertEqual(("permitted", "qualified-public-domain"),
-                             (latin["publication"]["status"], latin["publication"]["basis"]),
-                             name)
+        # St Albert carries the qualified words with the adopted record's notice,
+        # never as plain public domain, and the 1920 reader has no other carrier
+        # than the one that was reviewed for 1962.
+        carriers = {}
+        for calendar in ("roman-1962", "roman-pre-1955"):
+            run = self.run_tool("mass-propers", "show", "--calendar", calendar,
+                                "--mass", "s-alberti-magni-episcopi-confessoris-ecclesiae",
+                                "--lang", "la", "--format", "json")
+            self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
+            qualified = {p["name"]: p for p in json.loads(run.stdout)["mass"]["propers"]
+                         if p.get("name") in {"Collect", "Secret", "Postcommunion"}}
+            self.assertEqual({"Collect", "Secret", "Postcommunion"}, set(qualified))
+            for name, proper in qualified.items():
+                with self.subTest(calendar=calendar, qualified=name):
+                    self.assertTrue(proper.get("text"), name)
+                    latin = proper["latin"]
+                    self.assertIs(False, latin["withheld"], name)
+                    self.assertEqual(
+                        ("permitted", "qualified-public-domain"),
+                        (latin["publication"]["status"], latin["publication"]["basis"]),
+                        name,
+                    )
+                    self.assertTrue(str(latin["publication"].get("notice") or "").startswith(
+                        "Published on a qualified basis"), name)
+                    carrier = (latin["text_sha256"], latin["publication"]["source_ids"])
+                    self.assertEqual(carriers.setdefault(name, carrier), carrier, name)
 
     def test_mass_ordinary_machine_surface_contains_only_public_states(self) -> None:
         run = self.run_tool(
@@ -3582,11 +4078,19 @@ class CliBoundary(unittest.TestCase):
         )
         self.assertEqual(run.returncode, 0, run.stdout + run.stderr)
         protected = protected_artifact_manifests()
+        payload = json.loads(run.stdout)
+        # Since 2026-11-24 (79ce1bc506) each element may cite where a reader can
+        # consult the Missal. A citation counts only where the register has it.
         findings = public_liturgy_findings(
-            json.loads(run.stdout),
+            payload,
             protected_artifact_identities(protected),
             ellc_identities(),
             "mass-ordinary JSON",
+            bibliography={
+                key: fields
+                for ordinary in payload["ordinary"]
+                for key, fields in ordinary_citations(ordinary).items()
+            },
         )
         assert_no_findings(
             self,
@@ -3755,8 +4259,9 @@ class RetainedSourceScopeBoundary(unittest.TestCase):
         return tempfile.TemporaryDirectory(prefix="retained-rights-", dir=scratch)
 
     def common_i_row(self):
-        path = PUBLIC_SOURCE_TEXT / f"{COMMON_I_PASSAGE}.json"
-        return json.loads(path.read_text(encoding="utf-8"))
+        packs = read_json("structure/sources/index.json")["text_packs"]
+        bucket = bucket_name(COMMON_I_PASSAGE, packs["buckets"])
+        return read_json(f"{packs['prefix']}{bucket}{packs['suffix']}")[COMMON_I_PASSAGE]
 
     def test_retained_sixteen_are_source_git_only_not_reader_clearance(self) -> None:
         self.assertEqual(len(RETAINED_SOURCE_FIXTURES), 16)
@@ -3853,15 +4358,42 @@ class RetainedSourceScopeBoundary(unittest.TestCase):
                 artifact.path, artifact.data, library=library
             ))
             self.assertTrue(any("sha256 mismatch" in one for one in library.errors))
-            payload.write_bytes((ROOT / artifact.data["path"]).read_bytes())
+            # Since 2026-11-02 (84c2f7e041) the reviewed delivery index stands for
+            # bytes held outside Git. Without an entry a missing image is refused.
+            payload.unlink()
+            self.assertTrue(source_artifact_findings(
+                artifact.path, artifact.data, library=library
+            ))
+            self.assertTrue(any("file does not exist" in one for one in library.errors))
+            index = mirror / _artifact_store.INDEX_PATH
+            index.parent.mkdir(parents=True, exist_ok=True)
+            index.write_bytes((ROOT / _artifact_store.INDEX_PATH).read_bytes())
             self.assertEqual(source_artifact_findings(
                 artifact.path, artifact.data, library=library
             ), [])
-            (payload.parent / "unreviewed.bin").write_bytes(b"Synthetic extra bytes")
+            # The entry excuses absence only, never other bytes or extra files.
+            payload.write_bytes(b"Synthetic corrupt retained payload")
+            self.assertTrue(source_artifact_findings(
+                artifact.path, artifact.data, library=library
+            ))
+            self.assertTrue(any("sha256 mismatch" in one for one in library.errors))
+            payload.unlink()
+            extra = payload.parent / "unreviewed.bin"
+            extra.write_bytes(b"Synthetic extra bytes")
             self.assertTrue(source_artifact_findings(
                 artifact.path, artifact.data, library=library
             ))
             self.assertTrue(any("unreviewed.bin" in one for one in library.errors))
+            extra.unlink()
+            with self.subTest(real_image=identifier):
+                try:
+                    held = _artifact_store.resolve(ROOT, artifact.data["path"], fetch=False)
+                except FileNotFoundError:
+                    self.skipTest("the image is kept outside Git and is not on this machine")
+                payload.write_bytes(Path(held).read_bytes())
+                self.assertEqual(source_artifact_findings(
+                    artifact.path, artifact.data, library=library
+                ), [])
 
     def test_retention_decision_and_outbound_exclusion_are_required(self) -> None:
         group = "tournai1498"
@@ -3998,11 +4530,24 @@ class RetainedSourceScopeBoundary(unittest.TestCase):
                 }
                 library.root = mirror
                 library.source_root = mirror / "src/sources"
+                index = mirror / _artifact_store.INDEX_PATH
+                index.parent.mkdir(parents=True, exist_ok=True)
+                index.write_bytes((ROOT / _artifact_store.INDEX_PATH).read_bytes())
                 for record in library.records.values():
                     if record.record_type == "artifact" and record.data.get("path"):
-                        target = mirror / record.data["path"]
+                        relative = record.data["path"]
+                        # Since 2026-11-02 (84c2f7e041) the scan is delivered from
+                        # outside Git; both transcriptions are still here.
+                        if (not (ROOT / relative).is_file()
+                                and _artifact_store.known_external(ROOT, relative)):
+                            continue
+                        target = mirror / relative
                         target.parent.mkdir(parents=True, exist_ok=True)
-                        target.write_bytes((ROOT / record.data["path"]).read_bytes())
+                        target.write_bytes((ROOT / relative).read_bytes())
+                # The faithful mirror passes, so what follows is the corruption.
+                self.assertEqual(source_inventory_findings(
+                    row, identities, "faithful mirror", library=library
+                ), [])
                 target = mirror / library.records[identifier].data["path"]
                 # Mutate inside the selected physical lines, not a header or
                 # a different reading, while leaving all manifest pins intact.
@@ -4467,6 +5012,140 @@ class RightsMutationBoundary(unittest.TestCase):
                 any("exposes protected identity" in finding for finding in download_failures),
                 download_failures,
             )
+
+    def test_public_packs_are_opened_and_citations_clear_nothing_else(self) -> None:
+        """A gzip pack is read at any depth; a citation excuses only itself."""
+        link = missal_bibliography().sources("ordinary", "postconciliar")[
+            "ritus-initiales/introitus"
+        ][0]
+        identity = link["source_id"]
+        element = {
+            "key": "ritus-initiales/introitus", "missal_witness_links": [dict(link)]
+        }
+        document = {"schema": "triptych-ordinary-structure/v1",
+                    "calendar": "postconciliar", "sections": [{"elements": [element]}]}
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            pack = root / "mass-packs" / "postconciliar" / "000.json.gz"
+            pack.parent.mkdir(parents=True)
+
+            def scan(citations=lambda path, value: ordinary_citations(value), **options):
+                pack.write_bytes(gzip.compress(json.dumps(document).encode("utf-8")))
+                self.assertEqual(public_liturgy_files((root,)), [pack])
+                self.assertEqual(public_json(pack), document)
+                return download_findings(
+                    public_liturgy_files((root,)), {}, {identity},
+                    exact_text_fingerprints=options.get("quarantined", frozenset()),
+                    citations=citations,
+                )
+
+            self.assertEqual(scan(), [])
+            self.assertTrue(scan(citations=None), "an unchecked citation was accepted")
+            quarantined = frozenset({hashlib.sha256(link["locus"].encode()).hexdigest()})
+            self.assertTrue(scan(quarantined=quarantined), "a citation hid quarantined words")
+            for field, payload in (("text", identity), (identity, "a key"),
+                                   ("publication", {"source_ids": [identity]})):
+                element[field] = payload
+                self.assertTrue(scan(), field)
+                del element[field]
+            (root / "unread.txt").write_text("Synthetic\n", encoding="utf-8")
+            with self.assertRaisesRegex(AssertionError, "unscanned kind"):
+                public_liturgy_files((root,))
+
+    def test_one_reviewed_grant_admits_only_its_own_record_and_file(self) -> None:
+        """The Pearse and Hooker grant is not a licence for permission scans."""
+        path, record = next(
+            (path, record) for path, record in protected_artifact_manifests()
+            if record.get("id") == _reviewed_permissions.ARTIFACT_ID
+        )
+        self.assertEqual(source_artifact_findings(path, record), [])
+        for change in (
+            {"id": "artifact.synthetic.other-permission"},
+            {"rights_basis": "Unreviewed wider use."},
+            {"rights_status": "unresolved"},
+            {"sha256": "0" * 64},
+            {"license": "LicenseRef-Synthetic"},
+        ):
+            with self.subTest(change=list(change)):
+                self.assertTrue(source_artifact_findings(path, {**record, **change}))
+        self.assertTrue(source_artifact_findings(path.parent.parent / "artifact.toml", record))
+        with tempfile.TemporaryDirectory() as temporary:
+            mirror = Path(temporary)
+            for relative in (_reviewed_permissions.INVENTORY, Path(record["path"])):
+                (mirror / relative).parent.mkdir(parents=True, exist_ok=True)
+                (mirror / relative).write_bytes((ROOT / relative).read_bytes())
+            manifest = mirror / path.relative_to(ROOT)
+            with mock.patch.dict(source_artifact_findings.__globals__, ROOT=mirror):
+                self.assertEqual(source_artifact_findings(manifest, record), [])
+                extra = manifest.with_name("unreviewed.txt")
+                extra.write_text("Synthetic extra text.\n", encoding="utf-8")
+                self.assertTrue(source_artifact_findings(manifest, record))
+                extra.unlink()
+                (mirror / record["path"]).write_text("Synthetic other text.\n", encoding="utf-8")
+                self.assertTrue(source_artifact_findings(manifest, record))
+
+    def test_unavailable_storage_cannot_hold_bytes(self) -> None:
+        record = {"rights_status": "unresolved", "storage": "unavailable"}
+        with tempfile.TemporaryDirectory() as temporary:
+            path = Path(temporary) / "artifact.toml"
+            self.assertEqual(source_artifact_findings(path, record), [])
+            self.assertEqual(
+                len(source_artifact_findings(path, {**record, "path": "payload.pdf"})), 1
+            )
+            (path.parent / "payload.pdf").write_bytes(b"Synthetic")
+            self.assertEqual(len(source_artifact_findings(path, record)), 1)
+
+    def test_replacement_english_needs_its_own_basis(self) -> None:
+        """A quarantined place cannot be filled by relabelling the same words."""
+        document = tomllib.loads(FDLC_INVENTORY.read_text(encoding="utf-8"))
+        old = ("ot-15", "main", "Gospel Acclamation", "A", 1)
+        study = ("ot-13", "main", "Collect", "all", 1)
+        for place in (old, study):
+            self.assertEqual(lawful_replacement_findings(document, place), [], place)
+        for place, owner, change in (
+            (old, 1, {"text": "Synthetic quarantined words."}),
+            (old, 1, {"text": "Synthetic  quarantined\nwords."}),
+            (old, 1, {"text": " "}),
+            (old, 1, {"rights": "permission"}),
+            (old, 1, {"rights": "project-created"}),
+            (old, 1, {"source_id": f"edition.{ICEL_MARKER}.synthetic"}),
+            (old, 0, {"publication_artifact_sha256": "0" * 64}),
+            (old, 0, {"publication_artifact_id": PALM_SIMPLE_ARTIFACT_ID}),
+            (old, 0, {"publication_passage_id": PALM_SIMPLE_PASSAGE_ID}),
+            (study, 1, {"rights": "public-domain"}),
+            (study, 0, {"source_latin_passage_id": "passage.synthetic.unknown"}),
+            (study, 0, {"source_latin_passage_id": PALM_SIMPLE_PASSAGE_ID}),
+        ):
+            with self.subTest(place=place[0], change=list(change)):
+                rows = english_entries(document, place)[0]
+                before = dict(rows[owner])
+                rows[owner].update(change)
+                self.assertTrue(lawful_replacement_findings(
+                    document, place,
+                    quarantined=frozenset(text_digests("Synthetic quarantined words.")),
+                ))
+                rows[owner].clear()
+                rows[owner].update(before)
+        document["entries"].append(english_entries(document, old)[0][0])
+        self.assertTrue(lawful_replacement_findings(document, old), "a second body passed")
+
+    def test_longer_registered_id_is_not_its_protected_prefix(self) -> None:
+        protected, other = "work.synthetic.missal", "work.synthetic.missal-1738"
+        row = {"language": "la", "rights": "public-domain", "text": "Synthetic.",
+               "work_id": other}
+        known = frozenset({other})
+        self.assertEqual(
+            source_inventory_findings(row, {protected}, "prefix", registered=known), []
+        )
+        for changed, names in (
+            (row, frozenset()),
+            ({**row, "work_id": protected}, known),
+            ({**row, "locus": protected}, known),
+            ({**row, "text": f"Synthetic.{protected}"}, known),
+        ):
+            self.assertTrue(source_inventory_findings(
+                changed, {protected}, "prefix", registered=names
+            ))
 
     def test_consultation_cannot_authorize_a_body_or_another_owner(self) -> None:
         authority = postconciliar_quarantine_owner(FDLC_INVENTORY)._MissalBibliography()
