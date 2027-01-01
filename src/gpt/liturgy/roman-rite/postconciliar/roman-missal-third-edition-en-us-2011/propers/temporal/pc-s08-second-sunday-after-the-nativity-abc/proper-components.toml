@@ -142,16 +142,16 @@ references = ["research/scope.md"]
 
 [[components]]
 key = "spoken"
-path = "sections/homily-10-spoken.tex"
+path = "sections/homily/10-spoken.tex"
 kind = "homily"
 modes = ["homily"]
-element_keys = ["second-reading", "gospel-long", "gospel-short", "communion"]
+element_keys = ["second-reading", "gospel-long", "gospel-short", "offerings", "communion"]
 depends_on = []
-references = ["research/interpretations.md"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "homily-notes"
-path = "sections/homily-90-notes.tex"
+path = "sections/homily/90-notes.tex"
 kind = "terminal-apparatus"
 modes = ["homily"]
 element_keys = []

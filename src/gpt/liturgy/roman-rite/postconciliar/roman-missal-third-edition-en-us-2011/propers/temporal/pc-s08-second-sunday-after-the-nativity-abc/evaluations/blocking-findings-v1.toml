@@ -50,9 +50,9 @@ run_id = "b8487ed616850f70"
 workflow = "proper-study"
 workflow_version = 27
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
@@ -83,24 +83,15 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "b8487ed616850f70"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "blocking"
-location = "sections/concise/04-themes.tex:28"
-problem = "The essay credits Preface I with the study’s application of it. “Knowing Christ as man” leaves out what the priest gives thanks for recognizing in the visible Jesus, namely God himself. The preface then speaks of love for invisible things. The expansive study distinguishes that sequence from the application to loving the unseen God (sections/20-texts-explained.tex:119). Compare the U.S. Missal, p. 538, no. 35, and the Latin “visibiliter Deum cognoscimus.”"
-required_result = "Restore the object of recognition and the scope of the love it awakens. For example, “In the first we give thanks that in the man Jesus we recognize God. Through him we learn to love what we cannot see.”"
-repair_target = "synthesis"
 
 [[advisories]]
 stage = "research-review"

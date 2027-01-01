@@ -139,3 +139,24 @@ passages and the records for protected texts. The 41 notes were
 marked. I checked the revised paragraph and its note on the converted
 page. The U.S. Lectionary sample still ends with Sirach. I did not
 test the print layout.
+
+## Derive-homily, iteration 0
+
+On January 1, 2027, gpt-6.3-astra via OpenAI Codex CLI 0.180.0,
+high effort per packet, other settings and server revision unexposed.
+I wrote the homily and note, declared their components and refreshed
+the entrypoint. John 1:12–14 speaks of the birth of God's children
+just before the witnesses describe the glory of his only Son. Both
+Gospel forms keep that sequence. The example of a sister at a hospital
+bed and at Communion applies Augustine's account of the inheritance
+and Paul's thanksgiving for the gifts of others.
+
+Preflight counted 1,343 spoken words and 148 words in the note.
+At 120 words per minute the speech would take about 11 minutes
+12 seconds. I read it as if aloud and revised it for the ear.
+The estimate is not a timed delivery. Content and source checks
+passed. I checked the converted page and the 25 worksheet entries
+against the passages, the biblical text and the records for protected
+texts. The U.S. Lectionary sample ends with Sirach. The remaining
+verse divisions follow the Latin order. No parish chant choice is
+assumed. I did not test a print layout.
