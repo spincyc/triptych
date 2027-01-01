@@ -50,81 +50,29 @@ run_id = "56e90a75a8f8f0dc"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "56e90a75a8f8f0dc"
 workflow = "proper-study"
 workflow_version = 27
-standing = 4
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-bindings.toml:326"
-problem = "El testimonio directo 62.1-7-checked-excerpts-26699a83 del Sermón 62 de Agustín omite una palabra en la línea 2 de augustine-sermo-62-excerpts.txt. La imagen de PL 38, col. 415, §1 (n214), dice «discubuit et in domo cujusdam pharisæi superbi, nomine Simonis». El extracto presentado como continuo y ag-casa en research/source-pack.toml:139–140 dicen «discubuit in domo»."
-required_result = "Restituir «et» en la transcripción registrada y en ag-casa, con su equivalente en la versión de estudio, por ejemplo «También se sentó a la mesa en casa de cierto fariseo soberbio llamado Simón». Actualizar la identificación y las huellas del testimonio, sus vínculos y disposiciones y las referencias de ag-casa, ag-poder y ag-mesa."
-repair_target = "registration"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/source-pack.toml:49"
-problem = "Dos cortes en la Homilía XXVI sobre Mateo alteran el argumento de Crisóstomo. En cris-oferta, §1, se suprime «οὐχὶ» justo antes de «θεραπεῦσαι ἐπαγγέλλεται μόνον», con lo que queda «promete solo curar» donde la negación da sentido a la oferta de ir. En cris-reino, líneas 75–79, §5, el corte tras «προκείσεται» suprime «καὶ ἐκείνοις μᾶλλον ἢ τούτοι». La frase española cierra la comparación con «tanto a los judíos como a los gentiles» y pierde el énfasis que el predicador da a los gentiles en su interpretación de Mt 8,11–12."
-required_result = "En cris-oferta incluir la negación del griego, que ya respeta el sentido de la versión española. En cris-reino conservar el comparativo y traducirlo, por ejemplo «Por eso el don se ofrecerá a los judíos y también a los gentiles, y más a estos últimos que a los primeros». Atribuir la comparación al predicador y distinguirla de las palabras de Mateo."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/interpretations.md:24"
-problem = "«La disposición que el centurión creía que le faltaba» atribuye al centurión el juicio de que le faltaba precisamente lo pedido en la Poscomunión. En Mt 8,8 se considera indigno de recibir a Jesús bajo su techo. Agustín, Sermón 62, §1, y Crisóstomo, Homilía XXVI, §5, destacan la fe y la humildad que ya tiene. La oración pide a Dios que disponga a quienes ya participaron de los misterios para recibir sus efectos. También en la línea 49 se añade a la Colecta la petición de ver la mano extendida, cuando se pide que el Señor extienda la mano para ayudarnos."
-required_result = "Distinguir lo que pide cada oración de la comparación que hace el estudio. Por ejemplo, «El centurión se juzga indigno de recibir a Jesús en su casa. Nosotros, que ya hemos participado de los misterios, todavía pedimos al Señor que nos disponga a recibir sus frutos». Para la Colecta, «La mano que pedimos al Señor que extienda para ayudarnos toca al leproso en Mateo»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/interpretations.md:13"
-problem = "El plan afirma que Crisóstomo empieza la Homilía XXV con el primer enfermo. El §1 comienza con la admiración de la gente por la enseñanza de Jesús en Mt 7,28 y su autoridad. El comentario sobre la petición del leproso citado en cris-voluntad pertenece al §2."
-required_result = "Situar el comienzo del argumento sobre el leproso en el §2, por ejemplo «Después de explicar el asombro de la gente ante la autoridad de Jesús, Crisóstomo se detiene en la petición del leproso»."
-repair_target = "research"
-
 [[advisories]]
 stage = "research-review"
-id = "RES-005"
+id = "RES-008"
 severity = "advisory"
-location = "research/source-pack.toml:242"
-problem = "En ag-juez, la elipsis entre «exoptat» y «Quomodo» salta precisamente la explicación de las ascuas que research/interpretations.md:44 atribuye con razón al comentario del Sal 78, §14. La referencia completa lo permite comprobar, pero quien use el extracto solo verá la pregunta sobre vencer el mal."
-required_result = "Conservar alguna de las palabras que aplican la prueba a Rom 12,20, en particular «non intelligens illum ignem esse poenitentiae urentem dolorem», y dar su versión española. Conviene aclarar que el clamor bajo el altar procede de Ap 6,9–10."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-006"
-severity = "advisory"
-location = "propers/verified.md:79"
-problem = "En el Prefacio de la Trinidad, M, p. 293, n.º 1082, imprime «omnipotens aeterne Deus». La coma tras «omnipotens» que conserva el cotejo está en P. La diferencia no altera el sentido."
-required_result = "Mantener «omnipotens aeterne Deus» como en M o indicar el criterio de normalización de la puntuación."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-007"
-severity = "advisory"
-location = "research/source-pack.toml:143"
-problem = "En ag-casa la oración «Los otros dos anfitriones proceden de Lucas» sigue inmediatamente a la mención de Simón, de modo que cabe entender que esos dos son el oficial y Zaqueo."
-required_result = "Precisar los nombres, por ejemplo «Al comentar Mt 8, Agustín recuerda a Simón el fariseo y a Zaqueo, de Lc 7 y 19»."
+location = "research/source-dispositions.toml:363"
+problem = "La ficha del vínculo 33 sigue indicando «Homilía XXV sobre Mateo, §§ 2–3». El pasaje cris-voluntad ahora empieza en el §1 con el asombro de la multitud ante la autoridad de Jesús. El vínculo lleva a la homilía entera y el repertorio ya da el lugar correcto."
+required_result = "Ampliar el lugar de la ficha a «Homilía XXV sobre Mateo, §§ 1–3» para incluir el comienzo de cris-voluntad."

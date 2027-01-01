@@ -31,3 +31,11 @@ El plan tiene 1774 palabras. El control de los 24 pasajes cotejó 21 con los tex
 gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Comprobé las catorce sumas del registro de descargas y cotejé de nuevo los once extractos del *Sermón* 62 de Agustín con las imágenes de PL 38, cols. 415–417. En la col. 415, §1, se lee «discubuit et in domo». Restituí *et* en la segunda línea de la transcripción y en `ag-casa`, donde la versión española dice «También se sentó a la mesa».
 
 Registré la transcripción corregida como un testimonio nuevo y conservé la anterior con su propia suma. Actualicé el vínculo y la ficha de uso del sermón y las referencias de `ag-casa`, `ag-poder` y `ag-mesa`. Los extractos siguen siendo discontinuos. Queda pendiente fijar el texto continuo para el comentario común.
+
+## author-study, iteración 0
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Redacté el estudio extenso del Tercer Domingo después de Epifanía, con 7400 palabras de exposición. Preparé la organización de las tres obras, la ficha web y los datos de generación. Seguí la estructura de la edición inglesa sin consultar su prosa.
+
+Comprobé los once textos latinos y los diez bloques españoles contra el cotejo de la etapa de investigación, incluidas las cursivas de Torres Amat. Para el Prefacio de la Santísima Trinidad se ofrece una descripción sin versión española de la oración. Expuse en estilo indirecto los argumentos de Crisóstomo, Agustín, Beda y Guéranger. Revisé la hoja de pasajes y precisé la diferencia entre la curación que refiere san Mateo y el don del reino que reconoce Crisóstomo, así como el efecto que este espera de dar de comer al enemigo.
+
+El primer control pidió nombrar las interpretaciones en la comparación. Corregí las dos remisiones. Pasaron los controles de estructura, contenido, procedencia y pasajes. El resultado tiene 55 marcas sobre 24 pasajes y 38 notas. Comprobé la conversión web. No había observaciones anteriores ni pendientes. La revisión independiente corresponde a la etapa siguiente.

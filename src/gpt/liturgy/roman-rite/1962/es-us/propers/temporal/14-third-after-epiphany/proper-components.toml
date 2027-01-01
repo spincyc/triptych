@@ -1,0 +1,177 @@
+schema = 2
+appointed_text_completeness = "complete"
+presentation_contract = "interpretive-pagination-v1"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+coverage_contract = "argued-elements-v1"
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+kind = "front-matter"
+path = "sections/00-apertura.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "appointed-texts"
+kind = "appointed-text"
+path = "sections/10-textos.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/scope.md", "propers/verified.md", "research/renderings.toml"]
+
+[[components]]
+key = "each-element"
+kind = "proper-treatment"
+path = "sections/20-comentario.tex"
+modes = ["research"]
+depends_on = ["appointed-texts"]
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "under-my-roof"
+kind = "interpretive-lane"
+path = "sections/30-casa.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["introit", "epistle", "gradual", "alleluia", "gospel", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "a-hungry-enemy"
+kind = "interpretive-lane"
+path = "sections/40-enemigo.tex"
+modes = ["research"]
+depends_on = ["each-element"]
+element_keys = ["collect", "epistle", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "comparison"
+kind = "front-matter"
+path = "sections/50-comparacion.tex"
+modes = ["research"]
+depends_on = ["under-my-roof", "a-hungry-enemy"]
+element_keys = ["epistle", "gospel", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "historical-appendix"
+kind = "front-matter"
+path = "generated/scriptural-date-location.tex"
+modes = ["research"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/chronology.toml", "research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "study-apparatus"
+kind = "terminal-apparatus"
+path = "sections/90-referencias.tex"
+modes = ["research"]
+depends_on = []
+element_keys = []
+references = ["research/context.md", "research/scope.md", "research/source-bindings.toml", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-inventory"
+kind = "front-matter"
+path = "sections/concise/01-inventory.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-overview"
+kind = "front-matter"
+path = "sections/concise/02-overview.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["epistle", "gospel", "offertory"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-chronology"
+kind = "front-matter"
+path = "generated/scriptural-date-location-page.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/chronology.toml", "research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+kind = "front-matter"
+path = "sections/concise/04-themes.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "preface", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-commentary"
+kind = "integrated-commentary"
+path = "sections/concise/10-commentary.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = ["introit", "collect", "epistle", "gradual", "alleluia", "gospel", "offertory", "secret", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-apparatus"
+kind = "terminal-apparatus"
+path = "sections/concise/90-apparatus.tex"
+modes = ["synthesis"]
+depends_on = []
+element_keys = []
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "homily-body"
+kind = "homily"
+path = "sections/homily/10-body.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = ["epistle", "gospel", "communion", "postcommunion"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "homily-apparatus"
+kind = "terminal-apparatus"
+path = "sections/homily/90-apparatus.tex"
+modes = ["homily"]
+depends_on = []
+element_keys = []
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[lanes]]
+key = "under-my-roof"
+authors = ["John Chrysostom", "Augustine of Hippo", "Bede"]
+carrying_authors = ["John Chrysostom", "Augustine of Hippo"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["introit", "epistle", "gradual", "alleluia", "gospel", "communion", "postcommunion"]
+component_keys = ["under-my-roof"]
+sources = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[lanes]]
+key = "a-hungry-enemy"
+authors = ["John Chrysostom", "Augustine of Hippo", "Prosper Guéranger"]
+carrying_authors = ["John Chrysostom", "Augustine of Hippo"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["collect", "epistle", "gospel", "offertory", "secret", "communion", "postcommunion"]
+component_keys = ["a-hungry-enemy"]
+sources = ["research/interpretations.md", "research/source-pack.toml"]
