@@ -57,3 +57,24 @@ de las páginas archivadas de la USCCB recibieron la respuesta 429.
 Para los derechos se conservan los datos que el registro del español
 documentó el 12 de diciembre de 2026. El color se cotejó en la IGMR
 latina, n.º 346a.
+
+## Investigación, iteración 1
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. Cotejé las líneas
+1229 y 1235 de PL 109 con *De Trinitate* VII, 3, 4 y *De vera
+religione* 16, 30. Restituí la explicación de la tienda y de las
+raíces, distinguí los dos argumentos de Agustín que Rábano recoge
+y precisé qué añade el colirio en el tratado sobre Juan. Revisé
+el alcance (1805 palabras), el plan (1703), el repertorio y la
+indicación de cita de Rábano. El contexto conserva sus 495 palabras.
+En el Salmo 147, 22, restituí el paso del Verbo a la movilidad
+de la Sabiduría.
+
+La comprobación de pasajes aceptó las 40 fichas y comparó 27 con
+los textos disponibles. Los dos cotejos latinos de Augustinus.it
+requieren registro restringido y la actualización de la atribución
+en las fichas de uso de Rábano. Las traducciones del comentario
+siguen PL 109. Revisé las filas de la cronología y comprobé que
+el registro y las anotaciones seguían al día. Se mantienen los
+límites del cotejo de los libros litúrgicos en español.

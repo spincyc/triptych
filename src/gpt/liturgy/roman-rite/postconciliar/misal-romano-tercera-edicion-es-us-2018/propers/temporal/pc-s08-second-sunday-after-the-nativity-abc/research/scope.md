@@ -79,6 +79,8 @@ encontró en esa consulta un comentario de la disposición entera.
    vienen los árboles y más adelante la Ley (vv. 17-18 y 32-33).
    Rábano, `rab-creada`, `rab-jacob`, `rab-siglos` y `rab-raiz`,
    lee un lema latino donde el Creador descansa en la tienda.
+   Identifica la tienda con la humanidad del Hijo, cabeza de la
+   Iglesia, y a los santos con los miembros de su cuerpo.
    Torres Amat dice que estableció la morada de la Sabiduría. No
    trasladar el primer giro al segundo ni identificar el español
    del estudio con el del Leccionario.
@@ -147,6 +149,19 @@ BAC de Agustín en Augustinus.it está restringida, tanto en Juan
 (Miguel Fuertes Lanero y José Anoz Gutiérrez) como en el Salmo 147
 (Balbino Martín Pérez). No reproducirla.
 
+Se cotejó el comentario de Rábano en PL 109 con el latín de
+[Augustinus.it](https://www.augustinus.it/). En la línea 1229,
+tras explicar la tienda, Rábano retoma desde «Quaeritur ergo»
+la distinción de Agustín en *De Trinitate* VII, 3, 4
+(`ag-sabiduria`). En la línea 1235, tras explicar las raíces,
+desde «Nullo igitur modo» recoge *De vera religione* 16, 30
+(`ag-hombre`). Los dos pasajes de Agustín incluyen Jn 1, 14.
+En ambos casos nombrar a Agustín y citar también el comentario
+de Rábano que transmite sus palabras con variantes. El latín
+para la traducción procede de PL 109. Las dos páginas de
+Augustinus.it son de consulta restringida. El colirio procede
+de otro pasaje de Agustín, *Tratados sobre Juan* 2, 16.
+
 Identificar cada traducción propia por su lengua. En cada cita de
 Agustín y en las referencias dar crédito al texto latino de PL 35
 digitalizado por [Sophia Scriptura](https://sophiascriptura.com/fathers/augustine-tractatus-ioannem/)
@@ -164,3 +179,9 @@ SHA-256 `6383c71c0f40f4ab121a1576ada01b153b19295d9a66518f803562214b0c6759`.
 Se leyeron los comienzos sobre la paz y la nieve para situar el
 comentario del v. 15. Se prescinde del desarrollo sobre la nieve,
 fuera de las estrofas de este domingo.
+
+Agustín, *De Trinitate* VII, 3, apartado 4, comienzo, en la
+[transcripción de PL 42 de Sophia Scriptura](https://sophiascriptura.com/data/idx/text/augustine-trinitate.json),
+unidad 7.3, SHA-256 `d1308711490e31e95934c53c9f1abd91b9e34e765494876bc479f92cd8988d59`.
+Se descartó esa transcripción para el cotejo por los errores de
+lectura en el pasaje sobre la Sabiduría.

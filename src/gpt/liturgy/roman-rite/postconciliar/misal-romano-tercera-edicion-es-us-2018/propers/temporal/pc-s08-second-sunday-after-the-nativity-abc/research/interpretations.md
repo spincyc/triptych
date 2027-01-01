@@ -80,22 +80,32 @@ y de la gracia dones de dioses rivales.
 ## El Verbo sana los ojos que no lo reconocieron (`sight`)
 
 **Pregunta y respuesta.** El mundo desconoce a quien lo hizo.
-¿Cómo pasan los testigos a decir que han visto su gloria? El Verbo
-asume la humanidad herida para que, curados de la ceguera del
-pecado, podamos reconocerlo.
+¿Cómo pasan los testigos a decir que han visto su gloria? El Hijo
+se hizo hombre y, como cabeza de la Iglesia, sana en sus miembros
+la mirada que el pecado oscureció.
 
-**Rábano Mauro.** En su texto de Eclo 24 la Sabiduría habla del que
-la creó. ¿Cómo entenderlo a la luz del Verbo que ya era cuando todo
-fue hecho por él (`ag-era`)? Rábano distingue la Sabiduría
-engendrada de la sabiduría que nace en quienes se vuelven hacia
-ella y reciben su luz. Ofrece también otra explicación de lo que
-llegó a ser. El Verbo se hizo hombre (`rab-creada`). Al comentar
-el v. 14 refiere la anterioridad al designio de la Encarnación
-(`rab-siglos`). En el v. 16 plantea una dificultad decisiva. Para
-ser visto le habría bastado un cuerpo acomodado a nuestros ojos.
-¿Por qué asumir al hombre entero? Precisamente nuestra naturaleza
-necesitaba ser liberada (`rab-raiz`). Mantener el orden del
-comentario cristiano y distinguirlo del primer sentido del poema.
+**Rábano Mauro.** La Sabiduría echa raíces en Israel. Rábano lee
+el poema a la luz de Cristo. ¿Cómo puede el Verbo, por quien todo
+fue hecho (`ag-era`), hablar del que lo creó? En el latín de
+Eclo 24, 12 que comenta Rábano, el Creador descansa en la tienda
+de la Sabiduría. Rábano reconoce en la tienda la humanidad que
+el Hijo recibió de María. En cuanto cabeza de su cuerpo, la
+Iglesia, Cristo es la tienda en que habita la plenitud de la
+divinidad (`rab-creada`). Aquí Rábano recoge la distinción de Agustín
+en *De Trinitate* VII, 3, 4 (`ag-sabiduria`). La Sabiduría
+engendrada ilumina. La sabiduría creada puede ser la que nace
+en quienes reciben esa luz. También se dice que Cristo fue hecho
+sabiduría porque se hizo hombre.
+
+Rábano refiere la anterioridad del v. 14 al designio de la
+Encarnación (`rab-siglos`). ¿Dónde echa raíces la Sabiduría?
+El final del v. 16 le permite pasar de la cabeza a los miembros.
+Los santos en quienes permanece la Sabiduría pertenecen al cuerpo
+del Hijo (`rab-raiz`). Rábano recoge entonces el argumento de
+Agustín en *De vera religione* 16, 30 (`ag-hombre`). Para dejarse
+ver habría bastado un cuerpo etéreo al alcance de nuestros ojos.
+El Hijo asumió al hombre entero porque había que liberar nuestra
+misma naturaleza.
 
 **San Agustín.** El mundo de Jn 1, 10 puede designar la creación y
 también a los que tienen puesto en ella su corazón. El amor decide
@@ -104,10 +114,15 @@ pregunta por qué una herida causada por el polvo se trata con un
 remedio hecho de tierra. El ojo del corazón se cegó al consentir
 en los afectos carnales. En la humildad del Verbo hecho carne el
 médico prepara un colirio. El testimonio sobre la gloria viene
-después de la cura (`ag-colirio`). Rábano explica la necesidad de
-asumir nuestra naturaleza. Agustín muestra cómo esa humanidad
-cura una ceguera en la que interviene la voluntad. Ni la carne es
-mala ni la enfermedad de los ojos acredita una culpa.
+después de la cura (`ag-colirio`, *Tratados sobre Juan* 2, 16).
+La carne es buena. La enfermedad de los ojos no acredita una culpa.
+
+**Lo que une la guía.** El colirio explica cómo se cura la mirada.
+La lectura que hace Rábano de la tienda y las raíces permite
+preguntar a quiénes cura hoy el Hijo. Si los santos son miembros
+suyos, los fieles que oyen el Evangelio también pueden necesitar
+que su cabeza les dé luz. Así cobra peso el plural de la súplica
+de Pablo por los ojos del corazón de los creyentes.
 
 **La objeción.** Si los fieles ya conocen a Cristo, ¿por qué pide
 Pablo luz para los ojos de su corazón? Crisóstomo subraya que su
@@ -149,8 +164,10 @@ La relación oficial de las lecturas es la Encarnación
 aclamación saluda a Cristo. Las oraciones y la bendición tienen una
 relación ritual y de tiempo litúrgico. La presencia de Jn 1, 14 en
 una respuesta y de Jn 1, 12 en la Comunión se observa en el texto.
-Las interpretaciones de los autores, incluidos los enlaces que
-Rábano establece con Juan, son recepción documentada. Las demás
+La aplicación de Eclo 24 a la cabeza y los miembros y el uso que
+hace Rábano de los dos pasajes de Agustín que citan Jn 1, 14 son
+recepción documentada. Vincularlos con el colirio y con la súplica
+de Ef 1, 18 es interpretación de esta guía. Las demás
 conexiones entre elementos son síntesis de la guía fundada en esos
 testimonios. Las acciones concretas son propuestas propias. No se
 postula una lectura semicontinua ni se atribuye a los comentaristas
