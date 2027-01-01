@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "56e90a75a8f8f0dc"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 6
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
@@ -68,6 +68,72 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "56e90a75a8f8f0dc"
+workflow = "proper-study"
+workflow_version = 27
+standing = 6
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/00-apertura.tex:3"
+problem = "«Jesús se vuelve hacia los que lo siguen y les dice cuánto admira la fe de ese hombre» añade a Mt 8, 10 el gesto que sí refiere Lc 7, 9 (conversus) y confunde lo que cuenta Mateo con lo que Jesús dice. En el Misal, n.º 311, el narrador refiere la admiración y Jesús compara la fe del centurión con la que ha encontrado en Israel."
+required_result = "Distinguir la reacción que cuenta Mateo de las palabras dirigidas a los seguidores, sin añadir un gesto. Por ejemplo, «Jesús se admira y dice a quienes lo siguen que ni en Israel ha encontrado una fe tan grande»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/20-comentario.tex:5"
+problem = "El párrafo atribuye a dos grupos sendas reacciones ya producidas, «Quedan confundidos los que sirven a los ídolos» y «Sion y las hijas de Judá se alegran». En el Sal 96 (97), 7, la Vulgata dice Confundantur y Torres Amat «Confúndanse». El salmista pide la confusión de los idólatras. En el v. 8 sí refiere lo que ocurrió."
+required_result = "Conservar la diferencia de modo. Por ejemplo, «El salmista pide que queden confundidos los que dan culto a los ídolos. De Sion y de las hijas de Judá cuenta que se alegraron. Entre la petición y la noticia del gozo viene la orden de adorar al Señor»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/20-comentario.tex:24"
+problem = "«Después de llamar hermanos a quienes lo escuchan, el Apóstol…» presenta el saludo como parte de la exhortación de Pablo en Rom 12, 16. El versículo pasa de sed humilibus consentientes a Nolite esse prudentes. El saludo Fratres lo añade el Misal al principio de la Epístola, como distingue propers/verified.md, n.º 308."
+required_result = "Precisar de quién es cada frase. Por ejemplo, «Al retomar el versículo, el Misal añade el saludo Fratres, “hermanos”. Luego oímos cómo san Pablo nos previene contra la buena opinión que podamos tener de nuestra propia prudencia». Marcar el latín y emplear las comillas españolas de la guía."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/20-comentario.tex:54"
+problem = "«El primer versículo del Sal 96 (97) vuelve entero» contradice los dos testigos bíblicos. En la Vulgata el v. 1 incluye Huic David, quando terra ejus restituta est y en Torres Amat, III, col. 70, el número 1 precede al título «Salmo de David, cuando fué restaurada su tierra». Ni el Introito ni el Aleluya lo cantan, como registra research/renderings.toml."
+required_result = "Distinguir el versículo del canto de la extensión del versículo bíblico. Por ejemplo, «Antes del Evangelio volvemos a cantar el anuncio del reinado del Señor y la invitación a la tierra y a las islas a alegrarse. Tanto el Introito como el Aleluya omiten el título con que empieza el Sal 96 (97), 1»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-005"
+severity = "blocking"
+location = "sections/30-casa.tex:50,70 y sections/40-enemigo.tex:18"
+problem = "Las citas breves de palabras suplidas por Torres Amat pierden las cursivas que sí conserva la sección de textos. Ocurre con «Gentiles» y «los Judíos» (IV, col. 11), «el carpintero» en la nota (col. 87) y «que se pase» (col. 232). En el último caso la frase dice expresamente que se intercalan en cursiva."
+required_result = "Conservar en cursiva las cuatro adiciones también al citarlas en el cuerpo y en la nota. Por ejemplo, «A “muchos” añade “\\textit{Gentiles}”» y «Intercala en cursiva las palabras “\\textit{que se pase}”», con comillas angulares en el texto de la guía."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-006"
+severity = "blocking"
+location = "sections/30-casa.tex:76 y sections/40-enemigo.tex:98"
+problem = "En la página convertida los cuatro sentidos de cada interpretación quedan dentro del último apartado, «El peligro de conocer a la familia» y «Una victoria que se confundió con la muerte de la Iglesia». El lector que sigue los encabezados encuentra allí, por ejemplo, el sentido literal de la curación del criado bajo el comentario de Beda a Nazaret, y el del hambre del enemigo bajo el de los mártires."
+required_result = "Abrir antes de cada bloque un apartado al mismo nivel que los demás de su interpretación, por ejemplo «Los cuatro sentidos» en ambos casos, y comprobar la jerarquía en la página convertida. Conservar los cuatro rótulos y el contenido propio de cada interpretación."
+repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
