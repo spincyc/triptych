@@ -113,7 +113,7 @@ Read the **one work** column to find where a second commentary would help the mo
 | Judith (`Jdt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-judith-catalogues.json) | 52 | 39 | 13 | 0 | 3 | 3 | 663 |
 | Esther (`Esth`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-esther-catalogues.json) | 77 | 41 | 36 | 0 | 4 | 4 | 586 |
 | Job (`Job`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-job-catalogues.json) | 99 | 69 | 30 | 0 | 30 | 28 | 2092 |
-| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 254 | 208 | 45 | 1 | 86 | 90 | 10254 |
+| Psalms (`Ps`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-psalms-catalogues.json) | 254 | 209 | 44 | 1 | 86 | 90 | 10254 |
 | Proverbs (`Prov`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-proverbs-catalogues.json) | 130 | 92 | 38 | 0 | 36 | 38 | 3528 |
 | Ecclesiastes (`Eccles`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-ecclesiastes-catalogues.json) | 72 | 52 | 20 | 0 | 25 | 26 | 615 |
 | Song of Songs (`Cant`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-canticles-catalogues.json) | 120 | 75 | 45 | 0 | 23 | 24 | 825 |
@@ -131,10 +131,10 @@ Read the **one work** column to find where a second commentary would help the mo
 | Obadiah (`Abd`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-obadiah-catalogues.json) | 117 | 44 | 70 | 3 | 6 | 6 | 129 |
 | Jonah (`Jon`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-jonah-catalogues.json) | 102 | 64 | 37 | 1 | 14 | 17 | 342 |
 | Micah (`Mich`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-micah-catalogues.json) | 131 | 78 | 52 | 1 | 16 | 17 | 595 |
-| Nahum (`Nah`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nahum-catalogues.json) | 92 | 55 | 36 | 1 | 6 | 7 | 298 |
+| Nahum (`Nah`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-nahum-catalogues.json) | 92 | 56 | 35 | 1 | 6 | 7 | 298 |
 | Habakkuk (`Hab`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-habakkuk-catalogues.json) | 102 | 65 | 36 | 1 | 12 | 11 | 456 |
 | Zephaniah (`Soph`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zephaniah-catalogues.json) | 74 | 45 | 29 | 0 | 7 | 7 | 299 |
-| Haggai (`Agg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-haggai-catalogues.json) | 82 | 32 | 48 | 2 | 6 | 6 | 176 |
+| Haggai (`Agg`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-haggai-catalogues.json) | 82 | 33 | 47 | 2 | 6 | 6 | 176 |
 | Zechariah (`Zach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-zechariah-catalogues.json) | 97 | 58 | 38 | 1 | 14 | 17 | 1060 |
 | Malachi (`Mal`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-malachi-catalogues.json) | 98 | 54 | 43 | 1 | 19 | 19 | 397 |
 | 1 Maccabees (`1Mach`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-1-maccabees-catalogues.json) | 58 | 38 | 20 | 0 | 1 | 2 | 2228 |
@@ -144,7 +144,7 @@ Read the **one work** column to find where a second commentary would help the mo
 
 | Book | Catalogue search | Queued | Eligible | Pending standing | Excluded | Verified original | Verified English | Fragments |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 230 | 201 | 29 | 0 | 93 | 96 | 5859 |
+| Matthew (`Matt`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-matthew-catalogues.json) | 230 | 202 | 28 | 0 | 93 | 96 | 5859 |
 | Mark (`Mark`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-mark-catalogues.json) | 103 | 70 | 33 | 0 | 28 | 28 | 1191 |
 | Luke (`Luke`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-luke-catalogues.json) | 214 | 181 | 33 | 0 | 69 | 71 | 4359 |
 | John (`John`) | [2026-12-03](../src/sources/commentary/acquisitions/2026-12-03-john-catalogues.json) | 194 | 166 | 28 | 0 | 79 | 76 | 4480 |
