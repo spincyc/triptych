@@ -51,3 +51,11 @@ Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
 I wrote the concise study and declared its opening and body. The commentary uses all eleven texts already listed for it. It compares the danger of destroying wheat with the duty to teach one another while the field remains mixed. The example of an accusation is an application. The appointed Gospel ends at the barn. Christ's later explanation and Augustine's sermon each have their own place.
 
 Preflight counted 3,618 words, with 76 in the overview, 861 in the essay and 2,681 in the comparison. Overlap with the expansive study was 0.5 percent. I read the worksheet's 25 entries against the 17 passages and checked the revised reports again. All 22 notes are marked. Source checks, content preflight and web conversion passed. I inspected the converted opening, headings, revised prose and notes. I used the recorded collation and source pack without a fresh inspection of editions or a print review.
+
+## Derive-homily, iteration 0, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
+
+I wrote the speech and its source note for an adult parish assembly. In Matthew 13:29 the master fears that even a servant pulling up the right weed could pull up wheat with it. Augustine's observation that a sinner may change gives the family example its turn. The invitation is to tell the friend who heard of an injury how the offender has since made amends. The homily uses the Epistle, Gospel and Secret already declared for it.
+
+Preflight counted 1,350 spoken words and a 174-word note. At 115 to 125 words per minute the estimate is 10.8 to 11.7 minutes. I read the converted speech as if aloud without timing a delivery. The source checks, content preflight and web conversion passed. I compared the 22 worksheet entries with six patristic passages, the appointed texts and Matthew's later explanation in the house. I used the study's collation and did no print review.
