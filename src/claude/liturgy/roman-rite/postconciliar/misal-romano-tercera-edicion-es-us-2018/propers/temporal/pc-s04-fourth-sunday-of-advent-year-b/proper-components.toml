@@ -4,6 +4,7 @@ authority_contract = "authority-standing-v1"
 appointed_text_completeness = "rights-limited"
 presentation_contract = "interpretive-pagination-v1"
 chronology_presentation = "orientation-v4"
+coverage_contract = "argued-elements-v1"
 # The twelve keys of propers/verified.md, in liturgical order, as the
 # counterpart's architecture declares them. The Preface is the second of Advent,
 # said from 17 to 24 December; the solemn blessing is optional.
@@ -39,7 +40,7 @@ path = "sections/05-textos.tex"
 modes = ["research"]
 depends_on = []
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/renderings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "each-element"
@@ -48,7 +49,7 @@ path = "sections/10-cada-texto.tex"
 modes = ["research"]
 depends_on = ["appointed-texts"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "house-for-ever"
@@ -56,8 +57,8 @@ kind = "interpretive-lane"
 path = "sections/20-la-casa.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["first-reading", "responsorial-psalm", "second-reading", "gospel"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "mystery-made-known"
@@ -65,8 +66,8 @@ kind = "interpretive-lane"
 path = "sections/30-el-misterio.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "dew-and-the-opened-earth"
@@ -74,8 +75,8 @@ kind = "interpretive-lane"
 path = "sections/40-el-rocio.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["entrance-antiphon", "collect", "gospel", "prayer-over-offerings", "communion-antiphon"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "comparison"
@@ -83,7 +84,7 @@ kind = "front-matter"
 path = "sections/50-comparacion.tex"
 modes = ["research"]
 depends_on = ["house-for-ever", "mystery-made-known", "dew-and-the-opened-earth"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["entrance-antiphon", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
 references = ["format.tex", "research/interpretations.md"]
 
 # The study's terminal historical appendix, generated from the chronology
@@ -114,7 +115,7 @@ path = "sections/90-alcance-y-referencias.tex"
 modes = ["research"]
 depends_on = []
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-pack.toml", "research/source-bindings.toml"]
 
 # --- Concise study (synthesis.tex), written at the derive-synthesis stage ------
 
@@ -161,7 +162,7 @@ path = "sections/sintesis/10-comentario.tex"
 modes = ["synthesis"]
 depends_on = ["concise-themes"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-apparatus"
@@ -181,7 +182,7 @@ path = "sections/homilia/10-homilia.tex"
 modes = ["homily"]
 depends_on = []
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "homily-note"
@@ -190,41 +191,39 @@ path = "sections/homilia/90-nota.tex"
 modes = ["homily"]
 depends_on = ["homily-body"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-pack.toml", "research/source-bindings.toml"]
 
 # --- Interpretations of the whole Mass ----------------------------------------
 #
-# Lane keys are those of research/interpretations.md. `authors` names every
-# Father, Doctor or saint whose own exegesis the lane's section develops, as
-# src/sources/inventories/author-standing-v1.toml names them;
-# `carrying_authors` names those whose checked reasoning carries the
-# interpretation. Cornelius a Lapide, Nicholas of Lyra, Eusebius, Rupert of
-# Deutz, Luis de Leon and Ambrosiaster support or dissent without carrying and
-# are not listed.
+# Lane keys are those of research/interpretations.md. `authors` names the Fathers,
+# Doctors and saints whose reasoning the section reports, as
+# src/sources/inventories/author-standing-v1.toml names them; `carrying_authors`
+# those on whom the claim rests. Cornelius a Lapide, Luis de Leon and Ambrosiaster
+# support or dissent without carrying and are not listed.
 
 [[lanes]]
 key = "house-for-ever"
-authors = ["Augustine of Hippo", "Ambrose of Milan", "Irenaeus of Lyons", "Bede", "Bernard of Clairvaux", "Robert Bellarmine", "Bonaventure", "Leo the Great", "Thomas Aquinas", "Albert the Great"]
-carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Irenaeus of Lyons", "Bede", "Bernard of Clairvaux", "Robert Bellarmine"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Augustine of Hippo", "Ambrose of Milan", "Bede", "Bernard of Clairvaux", "Robert Bellarmine"]
+carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Bede", "Bernard of Clairvaux", "Robert Bellarmine"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml", "research/source-pack.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["first-reading", "responsorial-psalm", "second-reading", "gospel"]
 component_keys = ["house-for-ever"]
 
 [[lanes]]
 key = "mystery-made-known"
-authors = ["John Chrysostom", "Jerome", "Ambrose of Milan", "Bede", "Augustine of Hippo", "Bernard of Clairvaux", "Bonaventure", "Albert the Great", "Irenaeus of Lyons", "Gregory the Great"]
-carrying_authors = ["John Chrysostom", "Jerome", "Ambrose of Milan", "Bede", "Augustine of Hippo", "Bernard of Clairvaux", "Bonaventure"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Ambrose of Milan", "Bede", "Augustine of Hippo", "Bernard of Clairvaux", "John Chrysostom", "Jerome", "Irenaeus of Lyons", "Peter Chrysologus"]
+carrying_authors = ["Ambrose of Milan", "Bede", "Augustine of Hippo", "Bernard of Clairvaux", "Irenaeus of Lyons"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml", "research/source-pack.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["responsorial-psalm", "second-reading", "acclamation", "gospel", "communion-antiphon"]
 component_keys = ["mystery-made-known"]
 
 [[lanes]]
 key = "dew-and-the-opened-earth"
-authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Leo the Great", "Bernard of Clairvaux", "Bede", "Albert the Great", "Augustine of Hippo", "Ambrose of Milan", "Bonaventure", "Robert Bellarmine", "Alphonsus Liguori"]
-carrying_authors = ["Jerome", "Thomas Aquinas", "Irenaeus of Lyons", "Leo the Great", "Bernard of Clairvaux", "Bede"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Bernard of Clairvaux", "Irenaeus of Lyons", "Leo the Great", "Thomas Aquinas", "Jerome", "Ambrose of Milan", "Augustine of Hippo"]
+carrying_authors = ["Bernard of Clairvaux", "Irenaeus of Lyons", "Leo the Great", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml", "research/source-pack.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["entrance-antiphon", "collect", "gospel", "prayer-over-offerings", "communion-antiphon"]
 component_keys = ["dew-and-the-opened-earth"]
