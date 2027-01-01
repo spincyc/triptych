@@ -28,7 +28,15 @@ records. The U.S. Lectionary sample confirms no. 19 for all three cycles
 through the first reading. The complete series was checked in the Latin
 order of readings. The U.S. Spanish altar book index confirms the title
 and page. The full Spanish proper and the Mexican Lectionary remain
-unverified. Research and independent review of the guides are in progress.
+unverified.
+
+Initial research is recorded for the six English editions of 14–17 and
+64–65 and the two Spanish editions of 66–67. The winter and resumed
+formularies have separate collations. The remaining Spanish research
+will use the corresponding English records as leads once the section
+order is settled. Source registration and independent review are still
+open. The temporary link in row 16 of each catalog is to give way to
+the winter guide when it is ready. Row 66 retains the resumed guide.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
