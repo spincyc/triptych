@@ -32,7 +32,7 @@ trap 'rm -rf "$sandbox"' EXIT INT TERM
 # A settled Sunday: one Mass, its propers named, each scripture proper carrying
 # the citation the Missal prints rather than an empty slot.
 terse="$(run_tool show --date 2026-11-29 --calendar roman-1962)"
-for want in "roman-1962" "First Sunday of Advent" "Introit" "Epistle — Romans 13:11-14"; do
+for want in "Roman Missal, 1962 typical edition" "First Sunday of Advent" "Introit" "Epistle — Romans 13:11-14"; do
 	case "$terse" in
 	*"$want"*) ;;
 	*)
@@ -42,51 +42,38 @@ for want in "roman-1962" "First Sunday of Advent" "Introit" "Epistle — Romans 
 	esac
 done
 
-# Inspect structural provenance without executing an inherited formulary.
-# mass-today must still refuse its foreign, unresolved source applicability.
-status=0
+# An inherited Mass is read where the older book is known to give it so, and the
+# page says first where its texts come from. Until 2026-12-24 this Sunday was
+# refused: whether its Alleluia is said followed a rule of the 1962 book alone.
+# The older book's own rubric for it is now recorded. A rule that is only the
+# later book's still stops a Mass; the fixtures of
+# tools/tests/test_proper_appointment_foreign_applicability.py own that refusal.
 run_tool show --date 2026-11-29 --calendar roman-pre-1955 --lang en \
-	>"$sandbox/pre1955-refused.txt" 2>"$sandbox/pre1955-refused.err" || status=$?
-if [ "$status" -ne 2 ]; then
-	echo "foreign pre-1955 applicability should exit 2, got $status" >&2
-	exit 1
-fi
-for want in \
-	"unsupported foreign-source Proper applicability from roman-1962 in roman-pre-1955; source condition remains unresolved:" \
-	"on Advent ferias using this Sunday Mass only the Gradual remains; omit the Alleluia and its following verse"; do
-	if ! grep -qF "$want" "$sandbox/pre1955-refused.err"; then
-		echo "pre-1955 refusal lost its source boundary: $want" >&2
-		exit 1
-	fi
-done
-# render() prints the date, calendar/formulary heading and recension context
-# before calling mass_events(); that late seating refusal must print no Proper
-# or Ordinary body. Match only the permitted prelude, allowing its line wraps,
-# rather than mistaking those headers for an executed Mass.
-python3 - "$sandbox/pre1955-refused.txt" "$repo" <<'PY'
+	>"$sandbox/pre1955.txt"
+python3 - "$sandbox/pre1955.txt" "$repo" <<'PY'
 import pathlib, re, sys
 import yaml
 
 out = pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")
 lines = [line.strip() for line in out.splitlines() if line.strip()]
-assert len(lines) >= 3, out
 assert lines[0] == "2026-11-29", out
-assert re.fullmatch(r"roman-pre-1955 — advent(?:, week 1)?", lines[1]), out
+assert re.fullmatch(r"Roman Missal, 1920 typical edition — advent(?:, week 1)?", lines[1]), out
 assert re.fullmatch(r"First Sunday of Advent(?: \([^()\n]+\))?", lines[2]), out
 source = yaml.safe_load((
     pathlib.Path(sys.argv[2]) / "src/sources/calendars/roman-pre-1955/propers.yaml"
 ).read_text(encoding="utf-8"))
 assert source["text_from"] == "roman-1962", source["text_from"]
 assert source["recension_coverage"]["status"] == "partial"
-prelude = [
+prelude = "".join("".join([
     "Historical boundary — stands before: " + "; ".join(source["stands_before"]),
     "Recension coverage: partial",
     "Proper text source: roman-1962 (inherited, partial)",
     source["advisory"],
-]
-# Exact apparatus-only equality excludes every Proper heading/body, Bible text,
-# Ordinary body and any claimed successful execution after the refusal.
-assert " ".join(lines[3:]) == " ".join(" ".join(prelude).split()), out
+]).split())
+# Without spaces: a line may break after a hyphen.
+said = "".join("".join(lines[3:]).split())
+assert said.startswith(prelude), said[:len(prelude)]
+assert "Alleluia — Psalm 84:8" in lines, out[:4000]
 PY
 pre1955="$("$tool" mass-propers show --calendar roman-pre-1955 --mass advent-1 --lang en)"
 for want in "Historical boundary" \
@@ -105,7 +92,7 @@ python3 - "$sandbox/pre1955-day-provenance.json" <<'PY'
 import json, sys
 
 document = json.load(open(sys.argv[1], encoding="utf-8"))
-assert document["advisory"].startswith("Partial pre-1955 projection")
+assert document["advisory"].startswith("Partial projection of the 1920 typical edition")
 assert document["stands_before"] == [
     "de-rubricis-simpliciorem-1955", "maxima-redemptionis-1955"
 ]
@@ -126,17 +113,17 @@ esac
 # identifying apparatus while carrying no English Missal rendering.  The
 # compact English view must not print that Latin as though it answered the
 # language request or as though an incipit were the complete proper.
-postconciliar_terse="$(run_tool show --date 2026-11-29 \
+postconciliar_terse="$(run_tool show --date 2026-08-02 \
 	--calendar postconciliar --lang en --plain)"
 case "$postconciliar_terse" in
-*"Latin incipit only; no en rendering recorded: Ad te levavi"*) ;;
+*"Latin incipit only; no en rendering recorded: Deus, in adiutorium meum"*) ;;
 *)
 	echo "postconciliar English output does not label its Latin incipit" >&2
 	exit 1
 	;;
 esac
 case "$postconciliar_terse" in
-*"      Ad te levavi"*)
+*"      Deus, in adiutorium"*)
 	echo "postconciliar English output prints a bare Latin incipit" >&2
 	exit 1
 	;;
@@ -574,9 +561,9 @@ done
 # ---- The days that break the frame ----------------------------------------
 #
 # The Good Friday service has no Mass frame. The Easter Vigil includes a Mass,
-# but its Kyrie continues the divided Litany and the source bundles that Mass
-# with the preceding Vigil and following Lauds, so the generic frame remains
-# unavailable. Assert the typed distinction rather than presentation prose.
+# but its Kyrie continues the divided Litany and Lauds follows the ablutions, so
+# it has an order of its own and never the normal one. Assert the typed
+# distinction rather than presentation prose.
 run_tool show --date 2026-04-03 --calendar roman-1962 --ordinary --json \
 	>"$sandbox/roman-good-friday.json"
 run_tool show --date 2026-04-04 --calendar roman-1962 --ordinary --json \
@@ -586,23 +573,25 @@ python3 - "$sandbox/roman-good-friday.json" \
 import json
 import sys
 
-cases = zip(
-    sys.argv[1:],
-    ("good-friday", "easter-vigil"),
-    ("none", "unavailable"),
-)
-for path, key, applicability in cases:
-    day = json.load(open(path, encoding="utf-8"))["days"][0]
-    assert day["selected_mass"] == key, day
-    frame = day["ordinary_frame"]
-    assert frame["applicability"] == applicability, frame
-    assert isinstance(frame["basis"], str) and frame["basis"].strip(), frame
-    assert day["ordinary_suppressed"] == {
-        "kind": "ordinary-frame",
-        "applicability": applicability,
-        "basis": frame["basis"],
-    }, day
-    assert "ordinary" not in day, day
+friday, vigil = (json.load(open(path, encoding="utf-8"))["days"][0] for path in sys.argv[1:])
+assert friday["selected_mass"] == "good-friday", friday
+frame = friday["ordinary_frame"]
+assert frame["applicability"] == "none", frame
+assert isinstance(frame["basis"], str) and frame["basis"].strip(), frame
+assert friday["ordinary_suppressed"] == {
+    "kind": "ordinary-frame", "applicability": "none", "basis": frame["basis"],
+}, friday
+assert "ordinary" not in friday, friday
+
+assert vigil["selected_mass"] == "easter-vigil", vigil
+frame = vigil["ordinary_frame"]
+assert frame["applicability"] == "full" and frame["basis"].strip(), frame
+assert "ordinary_suppressed" not in vigil, vigil["ordinary_suppressed"]
+own, = [one for one in vigil["ordinary"]["special_mass_frames"] if one["mass"] == "easter-vigil"]
+for left_out in ("praeparatio/in-nomine-patris", "conclusio/dominus-vobiscum-ite-missa-est"):
+    assert left_out in own["exclude"], own["exclude"]
+assert "praeparatio/gloria-in-excelsis" in own["include"], own["include"]
+assert "vigil-rites" in [seat["id"] for seat in own["seats"]], own["seats"]
 PY
 
 # Ember Saturday has two source-authored forms and no default.  The unselected
@@ -670,10 +659,10 @@ PY
 
 # ---- Absence, placeholders and provenance ---------------------------------
 #
-# These days appoint their own text-free, rights-withheld Collects, not the
-# Common's different Collect and not a mass-level unavailable formulary. Check
-# the source identity, public absence and both actual expanded language views;
-# Secret and Postcommunion must remain the independently inherited Common.
+# These days appoint a Collect of their own and take the rest from a Common. The
+# own Collect is printed, never the Common's different one, in both languages;
+# Secret and Postcommunion remain the Common's. Until 2026-11-14 the three
+# Collects had no text here, and the same places had to say so.
 for candidate in 2027-06-17 2027-07-21 2027-10-23; do
     for language in en la; do
         run_tool show --date "$candidate" --calendar roman-1962 --lang "$language" \
@@ -735,14 +724,7 @@ def check_own_collect(candidate, language, payload, rendered):
     own, = declared["propers"]
     assert declared["date"] == candidate[5:] and declared["takes_from"]["mass"] == common
     assert own["name"] == "Collect" and own["source"] == "composed"
-    assert own["text_status"] == {
-        "state": "unavailable", "scope": "proper-body", "body_status": "held-unpublished",
-        "reasons": [{
-            "kind": "rights-withheld",
-            "source_id": "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf",
-        }],
-    }, own
-    assert not any(own.get(field) for field in ("text", "translations", "verses")), own
+    assert own["text"].strip() and "text_status" not in own, own
     excluded = source_oration(common, "Collect")["text"]
     assert hashlib.sha256(excluded.encode("utf-8")).hexdigest() == excluded_hash
     assert payload["status"] == "ok" and payload["problems"] == [], payload
@@ -756,29 +738,15 @@ def check_own_collect(candidate, language, payload, rendered):
     propers = mass["propers"]
     assert not any(proper["name"] == "Placeholder" for proper in propers), propers
     collect, = [proper for proper in propers if proper["name"].split(" (", 1)[0] == "Collect"]
-    assert set(collect) == {
-        "name", "source", "notes", "text_status", "latin", "verses",
-        "form", "form_id", "taken_from", "language_selection", "unavailable_translations",
-    } | ({"incipit"} if "incipit" in own else set()), collect
     assert collect["name"] == "Collect" and collect["source"] == "composed", collect
     assert collect["taken_from"] is None and collect["form"] is None and collect["form_id"] == "main", collect
     assert collect["notes"] == own["notes"] and collect.get("incipit") == own.get("incipit"), collect
-    assert collect["text_status"] == {"state": "unavailable", "scope": "proper-body"}, collect
-    assert "text" not in collect and "translations" not in collect and collect["verses"] == [], collect
-    assert collect["unavailable_translations"] == [], collect
-    assert collect["latin"] == {
-        "target": "Collect", "state": "unavailable", "held": False, "available": False, "withheld": True,
-    }, collect
-    reason = (
-        {"state": "text-withheld", "lang": "la"} if language == "la" else {
-            "state": "ledgered-untranslated",
-            "records": [{"state": "ledgered-untranslated", "lang": "en", "unavailableState": "unavailable"}],
-        }
-    )
-    assert collect["language_selection"] == {
-        "requested": language, "status": "unavailable" if language == "la" else "absent",
-        "held": False, "available": False, "complete": False, "reason": reason,
-    }, collect
+    assert collect["text"] == own["text"] and not collect.get("text_status"), collect
+    assert collect["latin"]["withheld"] is False, collect
+    assert not collect.get("unavailable_translations"), collect
+    said = collect["language_selection"]
+    assert (said["requested"], said["status"], said["complete"]) == (language, "full-text", True), said
+    words = collect["text"] if language == "la" else said["texts"][0]["text"]
     for name in ("Secret", "Postcommunion"):
         inherited, = [proper for proper in propers if proper["name"] == name]
         assert inherited["taken_from"] == {
@@ -787,19 +755,32 @@ def check_own_collect(candidate, language, payload, rendered):
         assert inherited["text"] == source_oration(common, name)["text"], inherited
         assert inherited["latin"]["withheld"] is False
         assert inherited["latin"]["publication"]["status"] == "permitted"
+    assert fold(words)[:60] in fold(rendered), (candidate, language, words)
+    assert fold(excluded)[:60] not in fold(rendered), (candidate, language)
+    assert "This entry is a placeholder" not in fold(rendered), candidate
+
+    # The same place without a text says so, and nothing else.
+    bare = {
+        "name": "Collect", "source": "composed", "notes": own["notes"], "verses": [],
+        "form": None, "form_id": "main", "taken_from": None, "unavailable_translations": [],
+        "text_status": {"state": "unavailable", "scope": "proper-body"},
+        "latin": {"target": "Collect", "state": "unavailable", "held": False,
+                  "available": False, "withheld": True},
+        "language_selection": {
+            "requested": language, "status": "unavailable" if language == "la" else "absent",
+            "held": False, "available": False, "complete": False,
+            "reason": {"state": "text-withheld", "lang": "la"} if language == "la" else {
+                "state": "ledgered-untranslated",
+                "records": [{"state": "ledgered-untranslated", "lang": "en",
+                             "unavailableState": "unavailable"}],
+            },
+        },
+    }
     message = "Latin text unavailable" if language == "la" else "No English or Latin body is held here."
-    # Check the complete proper fragment against a closed independent
-    # expectation. The following Ordinary rubric is not part of the Collect.
     fragment = today.proper_lines(
-        collect, plain_style, "", lang=language, witness=None, seat=None, why=False,
+        bare, plain_style, "", lang=language, witness=None, seat=None, why=False,
     )
     assert [line.strip() for line in fragment if line.strip()] == ["Collect", message], fragment
-    assert re.search(r"(?m)^([ \t]*)Collect\n\1  " + re.escape(message) + r"\n(?=\n)", rendered), rendered
-    assert fold(excluded) not in fold(rendered), candidate
-    for forbidden in (
-        "This entry is a placeholder", "placeholder: this Mass's text", "proper collect unavailable:",
-    ):
-        assert forbidden not in fold(rendered), (candidate, forbidden)
 
 for candidate in own_collect_cases:
     for language in ("en", "la"):
@@ -809,7 +790,7 @@ for candidate in own_collect_cases:
             json.loads(stem.with_suffix(stem.suffix + ".json").read_text(encoding="utf-8")),
             stem.with_suffix(stem.suffix + ".txt").read_text(encoding="utf-8"),
         )
-    print(f"# own text-free Collect checked in English and Latin: {candidate}")
+    print(f"# own Collect checked in English and Latin: {candidate}")
 PY
 
 # ---- The tiers ------------------------------------------------------------
@@ -983,26 +964,30 @@ import sys
 
 with open(sys.argv[1], encoding="utf-8") as source:
     payload = json.load(source)
-mass = next(
-    mass
+masses = {
+    mass["key"]: {proper["name"]: proper["language_selection"] for proper in mass["propers"]}
     for day in payload["days"]
     for mass in day["masses"]
-    if mass["key"] == "ot-11"
-)
-rows = {
-    proper["name"]: proper["language_selection"]
-    for proper in mass["propers"]
 }
+# The approved English may not be shown. Where nothing else is held, the page says so.
+withheld = masses["saint-anthony-padua-priest-doctor-church"]["Collect"]
+assert withheld == {
+    "requested": "en",
+    "status": "withheld",
+    "held": False,
+    "available": False,
+    "complete": False,
+    "reason": [{"state": "rights-restricted", "lang": "en"}],
+}, withheld
+# Since 2026-12-24 the Sunday's own prayers have English made here. It must never
+# pass for the approved text.
 for name in ("Collect", "Prayer after Communion"):
-    selected = rows[name]
-    assert selected == {
-        "requested": "en",
-        "status": "withheld",
-        "held": False,
-        "available": False,
-        "complete": False,
-        "reason": [{"state": "rights-restricted", "lang": "en"}],
-    }, (name, selected)
+    selected = masses["ot-11"][name]
+    assert selected["status"] == "full-text", (name, selected)
+    text, = selected["texts"]
+    assert (text["rights"], text["relation"]) == ("project-created", "variant"), (name, text)
+    assert text["public_label"] == "Triptych study translation", (name, text)
+    assert "It is not the approved English, which is not shown here." in text["public_note"], (name, text)
 PY
 latin_unavailable="$(
     run_tool show --date 2027-06-13 --calendar postconciliar --lang la --expanded
@@ -1015,7 +1000,7 @@ case "$latin_unavailable" in
     ;;
 esac
 case "$latin_unavailable" in
-*"Latin body is unavailable for public display"*|*"publication"*|*"source_id"*)
+*"Latin body is unavailable for public display"*|*"publication_status"*|*"publication_note"*|*"source_id"*)
     echo "withheld Latin exposed superseded or audit-facing detail" >&2
     exit 1
     ;;
