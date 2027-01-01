@@ -17,3 +17,9 @@ GPT-6 via Codex, high effort as assigned. Other settings unexposed. Bound 25 exi
 I checked the five retrieved files against their recorded digests and byte counts. The Benziger extract matches lines 21143–21277. All 25 continuous excerpts from the fourteen text-backed entries matched the cited lines after whitespace normalization. I checked the two remaining entries on the Duffy images, pp. 580–582. The supplementary Collect and the Sunday page in Lasance remain distinct. Use “beset” from p. 193.
 
 Three verified passages already have shared commentary records, Bellarmine on Psalm 101 and Lapide on Luke 4:22. Eight further selections await separate verification of passage bounds or transcriptions for that corpus. No shared records changed.
+
+## Research, iteration 1 — 2027-01-01
+
+GPT-6 via Codex, high effort as assigned. Other settings unexposed. Restored the full example in Augustine, Sermon XIII (63) §2, NPNF I.6, lines 29046–29068. The second interpretation now follows the man's change of will from his threats through the thought of dying unrepentant to Christ's promise of forgiveness. It connects that promise to the homecoming in §3. The plan is 1,530 words.
+
+I checked the context of Psalms 96:7, 101:18 and 117:19 in the Clementine and Douay–Rheims texts and the Postcommunion on the Missal and Lasance page images. The revised scope (1,730 words) preserves the petitions and identifies the prayer of the humble. Both chronology commands reported current records. I checked the seventeen rows against the verses and their date labels. The storm's date remains open. The research source check passed for 16 entries and compared 14 with held texts. The two Guéranger image checks are recorded above.
