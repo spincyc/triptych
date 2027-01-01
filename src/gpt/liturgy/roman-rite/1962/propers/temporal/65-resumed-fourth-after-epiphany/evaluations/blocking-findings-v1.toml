@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "8c4d01be191f4249"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 2
+stage = "study-review"
+iteration = 1
 disposition = "PASS"
-standing = 3
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -71,39 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "8c4d01be191f4249"
 workflow = "proper-study"
 workflow_version = 27
-standing = 3
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "research/source-pack.toml:110, with consequences for sections/40-revenge.tex:64 and sections/90-apparatus.tex:26"
-problem = "The argument from Psalm 129:4 to the sacrifice uses Augustine’s identification of propitiation with the price of innocent blood. Bellarmine, the other expositor of this very psalm in the study, explicitly weighs that interpretation. He affirms the Redeemer’s blood is propitiation, yet thinks it simpler to take these words here as God’s readiness to pardon penitents, since the price of redemption comes at the end of the psalm. That material difference over the very word used to reach the altar is absent from the records and the study. See the registered Latin passage psalm-129-explanation-4, Vivès II, pp. 372b–373a, from ‘Nota præterea illud’ through ‘ut paulo post videbimus’."
-required_result = "Add Bellarmine’s judgment and its reason to the evidence for the argument, including the passage and its binding. The study should be able to set it briefly beside Augustine at the word ‘propitiation’ and retain Augustine’s route to the offering. Keep clear that the difference concerns what this verse means, with both men affirming the sacrifice."
-repair_target = "research"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/20-commentary.tex:5,23"
-problem = "Two instructions change in the retelling. In Jeremiah 29:5 ‘eat the fruit’ is part of the command, whereas ‘They will eat the fruit’ makes it a prediction. Romans 13:7 distinguishes those to whom each payment is due. ‘Some owe tribute and others customs duties’ divides the payers into groups Paul does not specify."
-required_result = "Keep the commands and the direction of the debt. For example, ‘God tells the exiles to build houses and live in them, to plant orchards and eat their fruit.’ And ‘Paul tells the Romans to pay tribute and customs duties to those entitled to them and to give honor and respect where they are due.’"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/30-sleeping.tex:68 and sections/40-revenge.tex:72"
-problem = "On the converted page the four senses belong to the last subsection in each argument, ‘When the sick person dies’ and ‘The offering for the guilty’. Neither heading describes what the literal, allegorical, moral and anagogical paragraphs cover."
-required_result = "Give each existing list a heading at the same level as those subsections, for example ‘The four senses of the rescue’ and ‘The four senses of waking Christ in the heart’. Check the converted page to see that both lists close their entire interpretations."
-repair_target = "study"

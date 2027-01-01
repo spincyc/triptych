@@ -50,11 +50,11 @@ run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,64 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 4
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/20-commentary.tex:85"
-problem = "“We can bring the gifts to the altar ourselves” tells a parish assembly it can perform a liturgical action for which this Mass gives it no such direction. The 1962 Ritus servandus VII.2–4 and 9, pp. LVIII–LIX, describes the celebrant taking the paten and receiving the wine from a minister, and the subdeacon, deacon and acolyte handling the gifts at solemn Mass."
-required_result = "Remove the claim about carrying the gifts. The last application can proceed directly from the people making the offering to their need to ask God for what it can do in them."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/20-commentary.tex:83"
-problem = "“We occur just once in the Latin” counts only nos. The worshippers are also the subject of quaesumus, “we beseech thee.” The striking grammatical fact concerns the one object shared by four verbs."
-required_result = "Distinguish the speakers from the recipients of the four actions. For example, “We ask God for four things. The Latin says ‘us’ just once, between ‘this’ and ‘oblation.’ That one word serves all four verbs.”"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/30-witnesses.tex:58 and sections/40-love.tex:57"
-problem = "On the converted page the four senses fall under “Can a martyr sing the Offertory?” and “The time between eating and being satisfied,” respectively. Each set interprets the entire argument, and the first even begins with the Epistle instead of the Offertory."
-required_result = "Give each set of four senses its own sibling subsection at the same level as the preceding subsection. Verify on the converted page that neither set appears inside the final discussion."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/30-witnesses.tex:4 and sections/20-commentary.tex:66"
-problem = "The retellings of the weeds change the timing. Matthew 13:25 says the enemy came while men slept, without naming the time of day. In 13:30 the owner tells the servants what he will say to the reapers at harvest. “The reapers have orders” makes him sound as if he has already given the orders."
-required_result = "Keep the two moments as Matthew gives them. “In the next parable an enemy sows weeds among the wheat while the men are asleep.” “The owner tells his servants that at harvest he will have the reapers tie the weeds in bundles for burning.”"
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-005"
-severity = "advisory"
-location = "sections/20-commentary.tex:7,10 and sections/30-witnesses.tex:36"
-problem = "The phrases about the angel sending Cornelius to Peter reproduce Augustine’s shorthand faithfully. Without his next clause a reader could take Cornelius to be the traveler. Augustine immediately adds in §11 that Peter came to Cornelius, in agreement with Acts 10:5–8, 22–25."
-required_result = "Keep the angel’s role and clarify the direction at the first telling. “The angel directed Cornelius to send for Peter.” Later, “Cornelius has already seen and heard the angel when he is told to send for a man.”"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-006"
-severity = "advisory"
-location = "sections/20-commentary.tex:93"
-problem = "The Isaiah reference stops with the prophet volunteering in verse 8. The commission itself follows in verse 9."
-required_result = "Extend the reference to Isaiah 6:3–9 or end the account with Isaiah offering to go."

@@ -31,3 +31,9 @@ Refreshed the entrypoint and date appendix. The proper-study source check, conte
 GPT-6, Codex, high effort per assignment, remaining settings unexposed. Revised the account of Matthew 8:1–10 and the conditional instruction in Mark 11:25. Checked the details against the appointed Gospel and the Challoner text. Compared the Gradual and Secret again with the Clementine text of Psalm 43 (44):7–9 and Romans 12:1–2. The Gradual adds the address “Lord” to a verse already in the second person. The Secret and Paul both speak of bodies and minds, with different Latin terms for mind. Gave the four senses of each interpretation a separate subsection.
 
 Preflight counted 6,844 words of exposition. The refresh found the entrypoint current. The source check, content preflight, source-pack check and conversion passed. Read all 29 worksheet entries against the 15 passages. In the converted page both new headings stand at the same level as the preceding discussions and each introduces all four senses. No print edition was tested.
+
+## Derive-synthesis, iteration 0
+
+GPT-6, Codex, high effort per assignment, remaining settings unexposed. Wrote the concise study and declared its components. Preflight counted 3,576 words, including 82 in the overview, 889 in the essay and 2,605 in the comparison. Overlap with the expansive study was 0.8 percent. The comparison asks how Christ can help someone at a distance and what good the petitioner desires for an enemy.
+
+The entrypoint and date page are current. The proper-study source check, content preflight, source-pack check and web conversion passed. Read the worksheet against all fifteen passages and checked the revised sentences again. All twenty-one notes have passage keys. The contrast between Chrysostom and Augustine concerns what becomes of the giver's wish for revenge. Bede's assurance of pardon belongs to his explanation of Mark 11:25. No print edition was tested.

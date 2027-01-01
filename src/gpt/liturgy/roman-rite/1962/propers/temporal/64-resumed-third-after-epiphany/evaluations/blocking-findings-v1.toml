@@ -50,9 +50,9 @@ run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 3
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -71,39 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
-standing = 3
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/20-commentary.tex:60,66,97"
-problem = "The commentary supplies details as though the Gospels narrated them. ‘On the way down’ places the scene during the descent, whereas Matthew 8:1 opens with ‘when he was come down’ (cum descendisset). ‘The men carry out the orders elsewhere’ gives both soldiers a location Matthew 8:9 does not supply, and the second man comes at the officer's call. ‘In verse 25 the disciples stand to pray with something against another person’ makes Mark 11:25 an event. Jesus is giving directions for when they pray, conditional on their having a grievance."
-required_result = "Keep the setting and the examples as precise as their texts. ‘Jesus has come down from the mountain, and great crowds follow him.’ ‘At the officer’s word one soldier goes and another comes.’ ‘Jesus tells the disciples that when they stand to pray, they must forgive anyone against whom they have a grievance.’"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/20-commentary.tex:39,83"
-problem = "The comparisons overstate what changes or repeats in the Latin. The words of Psalm 43:8 do not first ‘become a direct address’ in the Gradual. The psalm already addresses God in the second person, ‘salvasti enim nos’, and the chant makes the address explicit with ‘Domine’. The Secret and Romans 12:1–2 share the themes of body and mind, but ‘the same two words’ suggests a verbal identity the Latin lacks. The Clementine text has ‘corpora vestra’ and ‘in novitate sensus vestri’, the Secret ‘corpora mentesque’."
-required_result = "Describe the actual changes and keep the sound comparison. For instance, ‘The singers address God directly in the psalm. The Gradual adds “Domine,” “Lord.”’ ‘Paul speaks of offering our bodies and being renewed in mind. In the Secret we ask that the offering sanctify our bodies and minds.’"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/30-word.tex:66 and sections/40-enemy.tex:71"
-problem = "On the converted page each four-senses list belongs to the last subsection, respectively ‘What the centurion took home’ and ‘A petition we can make with confidence’. The first list starts with the leper and the second with Paul's charge to feed an enemy. Both close the entire interpretation and reach beyond the heading that currently governs them."
-required_result = "Give each fourSenses block a subsection heading at the same level as the preceding subsection, for example ‘The four senses of the two cures’ and ‘The four senses of mercy for an enemy’. Check that both appear as siblings of the final discussions in the converted page."
-repair_target = "study"

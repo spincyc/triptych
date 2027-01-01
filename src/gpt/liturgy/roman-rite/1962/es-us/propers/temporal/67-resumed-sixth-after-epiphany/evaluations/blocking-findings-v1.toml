@@ -50,9 +50,9 @@ run_id = "87ff12e30701dc11"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 5
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
@@ -71,65 +71,20 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "87ff12e30701dc11"
 workflow = "proper-study"
 workflow_version = 27
-standing = 5
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/20-commentary.tex:15"
-problem = "«El Introito termina con la alabanza al Padre» confunde el final del texto impreso en el n. 1759 con el final del canto. El Missale Romanum de 1962, Rubricae generales Missalis romani, p. XXXI, nn. 427 y 430, manda repetir la antífona después del versículo y del Gloria Patri. El lector pierde la vuelta a la promesa de Jeremías."
-required_result = "Dejar el latín como está en el n. 1759. Distinguir la indicación impresa de lo que se canta. Por ejemplo, «Al versículo del salmo sigue la doxología, la breve alabanza que empieza con el Gloria Patri. Al repetirse la antífona volvemos a oír la promesa que el Señor hizo a los desterrados». Citar el n. 427 si se explica la repetición. También basta decir «Al versículo del salmo sigue la doxología, la breve alabanza que el Misal indica con sus primeras palabras»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/00-opening.tex:10"
-problem = "«Pide a Dios que nos enseñe a desear» presenta como petición de la Poscomunión una interpretación sobre el aprendizaje. El n. 1768 pide que deseemos siempre esos mismos bienes. La duración del deseo, expresada por semper, es precisamente lo que la apertura ha de plantear y aquí se pierde."
-required_result = "Conservar la pregunta por la transformación del deseo y dar la petición como en el comentario al n. 1768. Por ejemplo, «Después de alimentarnos, la Iglesia todavía pide a Dios que deseemos siempre lo que acabamos de recibir»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/30-word-received-in-trial.tex:17"
-problem = "«El que los amenazaba con hacerles daño si persistían en escucharla» introduce como hecho una amenaza condicionada a seguir escuchando. En 1 Tes 1, 6 se habla de tribulación. Crisóstomo, Homilía I, remite al tumulto de Hch 17, 5-10, y Tomás, n. 87862, a la tribulación que amenazaba por causa de la palabra. Ninguno de esos lugares refiere esa condición impuesta a los oyentes."
-required_result = "Mantener el contraste entre sufrimiento y alegría sin inventar el contenido de una amenaza. Por ejemplo, «La persecución les causaba dolor. Con todo, podían alegrarse de haber recibido la palabra, porque amaban a Cristo y el Espíritu Santo les daba ese gozo». También se puede presentar una amenaza de ese tipo como situación expresamente imaginada."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/20-commentary.tex:100"
-problem = "«La multitud que recibe a Jesús en Jerusalén» cambia quién pronuncia la bendición de Mt 21, 9. Son los que van delante de Jesús y los que lo siguen en el camino. La ciudad aparece al entrar Jesús en ella en el v. 10, con la pregunta de quién es."
-required_result = "Identificar a quienes aclaman como hace Mt 21, 9. Por ejemplo, «Camino de Jerusalén, los que van delante de Jesús y los que lo siguen lo aclaman con esa misma bendición»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-005"
-severity = "blocking"
-location = "sections/90-apparatus.tex:30"
-problem = "«Párr. 339» en la referencia de Beda convierte una coordenada de trabajo en una división de la edición. El registro de Mc 11, 20-26 señala las líneas físicas 337-339. La 339 corresponde al comentario al v. 25 en la transcripción que cuenta incluso las dos líneas iniciales de título. El lector no encontrará esa numeración en Migne."
-required_result = "Citar el libro y el versículo que permiten encontrar el lugar, como ya se hace en las notas 53 y 54. Por ejemplo, «San Beda, Comentario a Marcos, III, sobre Mc 11, 20-26, en particular el v. 25. Patrologia Latina, 92, transcripción de Wikisource en latín». Reservar la cifra 339 para el registro interno."
-repair_target = "study"
-
 [[advisories]]
 stage = "study-review"
-id = "STU-006"
+id = "STU-007"
 severity = "advisory"
-location = "sections/40-whole-person-and-desire.tex:44"
-problem = "El lector que abra el Sal 129 (130), 4 de Torres Amat encontrará «clemencia» donde la exposición se detiene en la palabra «propiciación». La elección de ese término depende del latín que comenta Agustín."
-required_result = "Se puede situar la palabra en su testigo al presentar la pregunta. Por ejemplo, «En el versículo 4, donde Torres Amat habla de la clemencia de Dios, Agustín lee propitiatio, propiciación»."
+location = "sections/30-word-received-in-trial.tex:38"
+problem = "En el título «La levadura desaparece en la harina», «desaparece» puede entenderse como «se pierde de vista», pero también como «deja de existir». Crisóstomo distingue precisamente entre quedar oculta y desaparecer (Homilías sobre Mateo 46, 2, οὐκ ἀφανίζεται). El desarrollo aclara que la levadura sigue obrando."
+required_result = "Bastaría titular «La levadura escondida en la harina» o «Cómo la masa se vuelve levadura»."
