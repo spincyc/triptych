@@ -35,19 +35,19 @@ EXAMPLES = {
             "tools/research-staleness status",
             (
                 "stale claude articles/canon-law/clerical-celibacy-chastity-and-continence",
-                "stale claude articles/canon-law/natural-positive-divine-human-law",
-                "stale claude articles/faith/against-the-instrumentalists",
-                "stale claude articles/faith/at-the-end-of-every-why",
-                "... 171 more lines",
+                "stale claude articles/canon-law/natural-positive-divine-human-law [cross-provider diagnostic only; staleness grants no authority to change this provider]",
+                "stale claude articles/faith/against-the-instrumentalists [cross-provider diagnostic only; staleness grants no authority to change this provider]",
+                "stale claude articles/faith/at-the-end-of-every-why [cross-provider diagnostic only; staleness grants no authority to change this provider]",
+                "... 631 more lines",
             ),
         ),
         Example(
             "tools/research-staleness status --provider claude",
             (
                 "stale claude articles/canon-law/clerical-celibacy-chastity-and-continence",
-                "stale claude articles/canon-law/natural-positive-divine-human-law",
-                "stale claude articles/faith/against-the-instrumentalists",
-                "... 61 more lines",
+                "stale claude articles/canon-law/natural-positive-divine-human-law [cross-provider diagnostic only; staleness grants no authority to change this provider]",
+                "stale claude articles/faith/against-the-instrumentalists [cross-provider diagnostic only; staleness grants no authority to change this provider]",
+                "... 105 more lines",
             ),
         ),
     ),
@@ -55,19 +55,19 @@ EXAMPLES = {
         Example(
             "tools/research-staleness explain claude articles/faith/four-last-things-01-death",
             (
+                "new input src/claude/articles/faith/four-last-things-01-death/research/revision-2026-10-26.md",
                 "changed input src/claude/articles/faith/four-last-things-01-death/research/scope.md",
                 "changed input src/claude/articles/faith/four-last-things-01-death/research/source-audit.md",
-                "changed input src/claude/articles/faith/four-last-things-01-death/research/source-bindings.toml",
-                "... 1477 more lines",
+                "... 12159 more lines",
             ),
         ),
         Example(
             "tools/research-staleness explain gpt articles/faith/last-supper-calvary-and-the-mass",
             (
+                "changed input src/gpt/articles/faith/last-supper-calvary-and-the-mass/research/source-audit.md",
                 "changed input src/gpt/articles/faith/last-supper-calvary-and-the-mass/research/source-bindings.toml",
-                "new input src/sources/works/augustine/de-civitate-dei/editions/1887-dods-english-web-2026-09-29/artifacts/book-11-html-b943e02f/artifact.toml",
-                "new input src/sources/works/augustine/de-civitate-dei/editions/1887-dods-english-web-2026-09-29/artifacts/book-11-text-adefed6a/artifact.toml",
-                "... 1152 more lines",
+                "new input src/sources/works/augustine/de-civitate-dei/editions/1610-george-eld-tcp/edition.toml",
+                "... 6536 more lines",
             ),
         ),
     ),
@@ -140,6 +140,20 @@ def sha256_file(path: Path) -> str:
     return _digest_at(path, stat.st_mtime_ns, stat.st_size)
 
 
+@functools.lru_cache(maxsize=None)
+def _path_below(root: str, path: str) -> str:
+    return Path(path).relative_to(root).as_posix()
+
+
+def repository_path(path: Path) -> str:
+    """The file's path from the repository root.
+
+    Every leaf that cites a work names every record file of that work, so the
+    same few thousand paths are asked for hundreds of times.
+    """
+    return _path_below(str(ROOT), str(path))
+
+
 def work_records(work_dir: Path) -> tuple[Path, ...]:
     """Every record file under one work.
 
@@ -208,16 +222,16 @@ def edition_inputs(
     inputs: dict[str, str] = {}
     own_dir = editions[(provider, leaf)]
     for path in research_files(own_dir):
-        inputs[path.relative_to(ROOT).as_posix()] = sha256_file(path)
+        inputs[repository_path(path)] = sha256_file(path)
     for other in PROVIDERS:
         if other == provider:
             continue
         sibling = editions.get((other, leaf))
         if sibling is not None:
             for path in research_files(sibling):
-                inputs[path.relative_to(ROOT).as_posix()] = sha256_file(path)
+                inputs[repository_path(path)] = sha256_file(path)
     for path in bound_source_records(own_dir):
-        inputs[path.relative_to(ROOT).as_posix()] = sha256_file(path)
+        inputs[repository_path(path)] = sha256_file(path)
     return inputs
 
 
