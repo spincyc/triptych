@@ -1,0 +1,88 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany"
+provider = "gpt"
+run_id = "f01fc1e85581ddd7"
+workflow = "proper-study"
+workflow_version = 27
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "f01fc1e85581ddd7"
+workflow = "proper-study"
+workflow_version = 27
+standing = 2
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/interpretations.md:32 and research/source-pack.toml:69–73 (aug-coals)"
+problem = "The plan calls the psalm a plea for vengeance and the limits call it an appeal. Augustine explicitly distinguishes the psalmist’s apparent petition from a wish. In NPNF I.8, Psalm LXXIX §14, he opens with “a prophecy, not a wish” (39313), introduces the widow and the martyrs before asking about love of enemies (39314–39322), and returns to the appearance of asking and the saints’ desire for their enemies’ good (39341–39347). The excerpt cuts both explanations. The distinction matters in an argument about what a person may want when praying."
+required_result = "Give the plan and pack Augustine’s distinction between the apparent prayer and the prophecy, retaining his test of delight in another’s punishment. Include the relevant words from the same registered §14 if the plan keeps the psalm’s role in the argument, or confine the claim to the test supported by the existing excerpt."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-pack.toml:59–63 (chrys-feed) and research/interpretations.md:30–38"
+problem = "The cut just before ψωμίζων removes the first half of Chrysostom’s paired inference in Homily 22 on Romans, normalized line 116. He says even a beastlike enemy who receives food does not remain an enemy (οὐ μένει ψωμιζόμενος ἐχθρός), then says even a very small-minded giver will stop desiring punishment. The plan reduces his expectation to what might happen and leaves the warning against promising reconciliation indistinct from his own reasoning. Augustine’s warning that the act can conceal malice makes the difference consequential."
+required_result = "Preserve the paired inference in the excerpt and English, and state Chrysostom’s confidence in what giving does to both people. Retain the practical caution about safety and reconciliation as the study’s judgment. Distinguish his expectation from Augustine’s test of the giver’s remaining motive and show where they agree on the end Paul commands."
+repair_target = "research"

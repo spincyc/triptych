@@ -9,3 +9,9 @@ The facsimile’s own text layer supplied the focused finding extract. Its image
 ## Source registration, iteration 0
 
 GPT-6, Codex, high effort per assignment, other settings unexposed. Bound 46 existing witnesses and recorded their dispositions. All fifteen excerpts matched the underlying text in order across cuts. The twelve distinct passages already belong to the shared commentary. Retained their identifiers and narrowed the opening line of the Psalm CXXX excerpt to 62174, where the quotation starts. The two Maas passages were read in the tracked article. Other dates retain the evidence of the shared chronology, without a new inspection of the remote articles or historical scans. The rights inventories cited with the two missals govern the uses described in scope.
+
+## Research, iteration 1
+
+GPT-6, Codex, high effort per assignment, other settings unexposed. Restored Augustine’s reading of the apparent petition as prophecy and his test of the giver’s joy in Psalm 78 (79), §14. Restored Chrysostom’s paired account of what feeding does to enemy and giver in Homily 22 on Romans, with an English rendering. The plan now distinguishes their accounts of the giver’s motive and identifies the caution about safety and reconciliation as the study’s judgment.
+
+All fifteen excerpts passed the source-pack check and matched their registered passages exactly across cuts. The Greek retains the digital witness’s errors and Augustine’s English retains the abridgment’s omissions. The chronology commands found the record and annotations current. Reviewed the fifteen rows and checked the event and era conversion for Mark against Maas. The appointments and editions remain as established in iteration 0. The next registration should expand the line range for Augustine to 39313–39349 and bring both binding summaries into agreement with the revised excerpts.
