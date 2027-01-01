@@ -1,0 +1,172 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "offertory"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Ildefonso Schuster",
+          "Augustine of Hippo",
+          "Robert Bellarmine"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Ildefonso Schuster"
+        ],
+        "component_keys": [
+          "witnesses"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface"
+        ],
+        "key": "witnesses",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "Bede",
+          "Robert Bellarmine",
+          "John Chrysostom"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "Bede"
+        ],
+        "component_keys": [
+          "love"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "love",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/homily.tex": "9c04466d01b91ef878ed33b32a1684b149aa513322b5f40e9e75509e85541138",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/interpretations.md": "bf422ab7fac278afcb3a2658a6e39be4e86d4fdf005bc3b354b5205fd80f0217",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/scope.md": "7adabc1c9dbf488ebc00086b3805cd2c3b02c16092d1dbd0d0cb8cf02e507ead",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/source-bindings.toml": "a0dcfcd428b5fafa8cba16a889c364f86ef78301fff46227e160e62362d89078",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/source-pack.toml": "0ba8e86cf3a5cb5dd997ddbd2cb03431721b50e789e60a57bba7fae158beccca",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/homily/10-body.tex": "3a7c26b3b2b99beac9efdf3cdd286c454ad166f5267074ca106eea551606cea2",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/sections/homily/90-apparatus.tex": "339739a1d7ec5fd61139f3b3b1b48628173c1d421618274b0a532a2e773da609"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "af11d1419f135b6b",
+          "7d673b0958d7b5fe73f691396ae7e350d8a59d1c",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/af11d1419f135b6b/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany-homily.md": "b8b9100b6d38c97f8e3100d30345660002610257cdacaab70e76f7e7ce3813e0"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

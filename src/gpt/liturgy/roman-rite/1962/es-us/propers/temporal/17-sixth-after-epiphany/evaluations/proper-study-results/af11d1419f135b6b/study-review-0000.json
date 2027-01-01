@@ -1,0 +1,52 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-witnesses.tex:45\u201348",
+      "problem": "La nota 17 remite solo a la p. 416 de Schuster. All\u00ed est\u00e1n el ciento por uno y la difusi\u00f3n de la fe, pero la frase sobre la acci\u00f3n de gracias de Pablo y el origen sobrenatural del mensaje abre la p. 417. Tambi\u00e9n se adelanta la comparaci\u00f3n de la Iglesia con el \u00e1rbol al decir \u00abAl pasar al Evangelio\u00bb. Schuster explica entonces la elecci\u00f3n de instrumentos inadecuados y vuelve al \u00e1rbol despu\u00e9s de la Poscomuni\u00f3n, al final de la p. 417.",
+      "repair_target": "study",
+      "required_result": "Citar \u00abI, Sexto Domingo despu\u00e9s de Epifan\u00eda, pp. 416\u2013417\u00bb en la primera nota y distinguir los dos lugares de la segunda p\u00e1gina. Por ejemplo, \u00abAl comentar el Evangelio, Schuster se pregunta por qu\u00e9 se vali\u00f3 Dios de medios al parecer tan poco aptos. Los escogi\u00f3 para que nadie se atribuyera el m\u00e9rito de la obra de Dios. M\u00e1s adelante compara a la Iglesia con el \u00e1rbol donde anidan las aves\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:100\u2013104",
+      "problem": "\u00abHab\u00eda hablado de un castigo tan grave\u00bb deja al lector buscando la amenaza en la mostaza y la levadura. El castigo no aparece en Mt 13, 31-35. El estudio menciona luego la ciza\u00f1a y da por conocido el da\u00f1o que caus\u00f3, sin haber contado qu\u00e9 pas\u00f3 en el campo. Cris\u00f3stomo viene de explicar las gavillas para el fuego en XLVI, 1, antes de tratar la mostaza y de volver a la amenaza en XLVII.",
+      "repair_target": "study",
+      "required_result": "Situar el peligro y el castigo en su par\u00e1bola antes de explicar por qu\u00e9 deb\u00edan suscitar preguntas. Por ejemplo, \u00abPoco antes del pasaje que se lee en la Misa, Jes\u00fas hab\u00eda contado que un enemigo sembr\u00f3 ciza\u00f1a entre el trigo. A la hora de la siega, el due\u00f1o mandar\u00eda recogerla en gavillas para el fuego (Mt 13, 24-30). A juicio de Cris\u00f3stomo, la amenaza de semejante castigo bastaba para mover a los oyentes a preguntar\u00bb. Mantener a continuaci\u00f3n la distinci\u00f3n entre la multitud y los disc\u00edpulos.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-witnesses.tex:78\u201387 y sections/40-love.tex:73\u201382",
+      "problem": "En la p\u00e1gina convertida, los cuatro sentidos de la primera interpretaci\u00f3n quedan dentro de \u00abLa voz de los m\u00e1rtires\u00bb y los de la segunda dentro de \u00abEl gozo y la espera\u00bb. Ning\u00fan encabezado los separa de la \u00faltima subsecci\u00f3n, aunque recogen toda la interpretaci\u00f3n, desde la masa hasta la conducta que se propone.",
+      "repair_target": "study",
+      "required_result": "Abrir en cada caso una subsecci\u00f3n del mismo nivel que la anterior antes de fourSenses. Pueden titularse \u00abLos cuatro sentidos del testimonio de la Iglesia\u00bb y \u00abLos cuatro sentidos de la caridad que alcanza a la persona entera\u00bb. Verificar la jerarqu\u00eda en la p\u00e1gina convertida.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/10-appointed-text.tex:4, 14, 74, 88 y 108",
+      "problem": "\u00abPs. ibid., 1\u00bb aparece en cursiva dentro del canto sin que en ese bloque se haya dado el n\u00famero del salmo. La \u00fanica aclaraci\u00f3n de \u00abV.\u00bb se refiere al di\u00e1logo, aunque se usa antes en los tres cantos. \u00abCredo.\u00bb queda en la misma cursiva y el mismo tipo de cita que el Evangelio. Falta explicar al lector qu\u00e9 son indicaciones del Misal y qu\u00e9 palabras se cantan o se leen.",
+      "repair_target": "study",
+      "required_result": "Conservar el testimonio latino y distinguir las indicaciones con una breve explicaci\u00f3n espa\u00f1ola. Por ejemplo, \u00abEn el Introito, \u201cPs. ibid., 1\u201d remite al primer vers\u00edculo del Sal 96 (97). En los cantos, \u201cV.\u201d se\u00f1ala el vers\u00edculo. Las palabras \u201cGloria Patri\u201d indican la doxolog\u00eda y \u201cCredo\u201d se\u00f1ala que despu\u00e9s del Evangelio se profesa la fe\u00bb. Conservar la clave propia del di\u00e1logo del Prefacio.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-commentary.tex:96",
+      "problem": "En \u00abUna figura puede estar a la vista de todo un pueblo y ser muy pocos los que vean\u2026\u00bb el segundo infinitivo necesita un sujeto plural y queda pendiente del singular \u00abpuede\u00bb.",
+      "required_result": "\u00abTodo un pueblo puede ver la figura sin que m\u00e1s que unos pocos entiendan lo que anuncia\u00bb o \u00abUna figura puede estar a la vista de todo un pueblo, aunque solo unos pocos entiendan lo que anuncia\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/af11d1419f135b6b/seals/study-review-0000.json",
+    "sha256": "8dc1ddb33155cc03faeb56e6614b3ff1ed9527f262f6011cfefcc2743ede2b78"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina convertida completa y cotej\u00e9 las 87 entradas de la hoja, los once textos latinos con el Misal de 1962 (pp. 48\u201349 y 293), los ocho pasajes espa\u00f1oles y sus cursivas con las hojas de Torres Amat, los avisos, las referencias y los argumentos con los pasajes citados. Consult\u00e9 a Agust\u00edn y Beda en lat\u00edn, a Cris\u00f3stomo sobre 1 Tes en griego y sobre Mateo en Prevost y Riddle, a Belarmino en O\u2019Sullivan y a Schuster en las p\u00e1ginas impresas de Levelis-Marke. No repet\u00ed el cotejo hist\u00f3rico completo de los misales del siglo XIX ni la investigaci\u00f3n de las fechas del ap\u00e9ndice generado. Primera interpretaci\u00f3n. \u00bfC\u00f3mo alcanzar\u00e1 el Evangelio a tantos si se pierde tanta semilla y son tan pocos los predicadores? Cristo da a quienes acogen la palabra la fuerza de transmitirla al convivir incluso con sus adversarios, y el fruto se debe a Dios. En Cris\u00f3stomo, Homil\u00edas sobre Mateo XLVI, 2, comprob\u00e9 el paso de esconder la levadura a mezclarla con la harina y de la masa fermentada a una nueva levadura para el resto. El estudio ense\u00f1a bien ese razonamiento y la raz\u00f3n que da Schuster para elegir instrumentos d\u00e9biles, con un error de localizaci\u00f3n. Segunda interpretaci\u00f3n. Si todos se maravillan en Nazaret, \u00bfha fermentado ya la masa entera en cada oyente? La caridad debe alcanzar tambi\u00e9n la mente y el coraz\u00f3n del que reconoce a Cristo y todav\u00eda puede despreciarlo. En Agust\u00edn, Cuestiones sobre los Evangelios I, 12, se conserva la primera de tres posibilidades y en Beda, Comentario a Lucas II, Lc 4, 22, col. 375 A\u2013C, se explica c\u00f3mo la pregunta por Jos\u00e9 delata el desprecio de quienes acaban de reconocer al Ungido y su propia necesidad. Ambas interpretaciones son distintas y necesarias para entender las dos preguntas sobre Jas\u00f3n. Los textos se explican una vez en su lugar. Hacen falta las correcciones de cita, contexto evang\u00e9lico y presentaci\u00f3n que se detallan abajo."
+}

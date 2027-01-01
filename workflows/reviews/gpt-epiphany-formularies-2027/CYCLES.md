@@ -237,3 +237,39 @@ which family setting had already appeared twice in the series.
 
 The homily passed on first reading. The reviewer suggested making
 clear that Chrysostom corrects his own phrasing as he explains Paul.
+
+## Sixth Sunday after the Epiphany, U.S. Spanish
+
+1962, 17 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/evaluations/proper-study-results/af11d1419f135b6b/record.md) · accepted
+
+The research passed on first reading. The reviewer used the
+electronic texts and collation records for several dates from the
+*Catholic Encyclopedia* without reopening the print facsimiles.
+
+The study review found that Schuster’s argument runs onto the next
+page. It also asked for the context of the warning before the short
+parables, a local explanation of the psalm number and separate
+headings for the four senses.
+The revision resolved the four findings and the advisory on
+agreement. The second review accepted it.
+
+The concise review accepted the study and suggested naming Paul
+and Jason again where the pronouns obscure who took the risk.
+
+The homily passed with a suggestion to name Augustine again in
+the sentence on the martyrs. The reviewer assessed the written
+speech without timing a live delivery.
+
+**Further check before closing the edition.** Reading the Spanish
+and English studies together raised a question about the audience
+in 1 Thessalonians 1:9. An independent check of Chrysostom,
+Homily II, PG 62, col. 400, compared the
+[Greek](https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n402/mode/1up)
+and the [Latin](https://archive.org/details/bim_early-english-books-1641-1700_patrologiae-cursus-completus-_1860_62/page/n401/mode/1up).
+The later witnesses tell the story before the eyewitnesses can.
+Chrysostom leaves their listeners unnamed. The translation in
+the research record preserves that distinction, but its summary
+and the homily say they tell the story to the eyewitnesses.
+The initial reviews missed the inference. Keep the edition open
+for a revision including both studies.

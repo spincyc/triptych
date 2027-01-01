@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: af11d1419f135b6b
+COMMIT: 7d673b0958d7b5fe73f691396ae7e350d8a59d1c
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t17es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/20-commentary.tex:96","problem":"En \u00abUna figura puede estar a la vista de todo un pueblo y ser muy pocos los que vean\u2026\u00bb el segundo infinitivo necesita un sujeto plural y queda pendiente del singular \u00abpuede\u00bb.","required_result":"\u00abTodo un pueblo puede ver la figura sin que m\u00e1s que unos pocos entiendan lo que anuncia\u00bb o \u00abUna figura puede estar a la vista de todo un pueblo, aunque solo unos pocos entiendan lo que anuncia\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

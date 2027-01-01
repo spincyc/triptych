@@ -1,0 +1,315 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: af11d1419f135b6b
+COMMIT: 7d673b0958d7b5fe73f691396ae7e350d8a59d1c
+STAGE: study-review
+ITERATION: 0
+EXECUTION: single
+REVIEW_INPUTS: {"files":23,"path":"build/tpt-runs/af11d1419f135b6b/seals/study-review-0000.json","sha256":"8dc1ddb33155cc03faeb56e6614b3ff1ed9527f262f6011cfefcc2743ede2b78"}
+EFFORT: xhigh
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t17es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany
+REPAIR_TARGETS: ["research","study"]
+EARLIER_FINDINGS: []
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+--- FRAGMENT: proper-study/brief.md ---
+# Your task
+
+You are one worker in the making of a guide to one Mass. The guide is three
+documents: an expansive study, a concise study and a homily. This packet is
+your whole instruction. The header above states the facts of this run. The
+sections below give the form of your result, what every stage shares, and your
+own stage's work.
+
+Where the packet writes a header's name in angle brackets, such as `<RUN_ID>`
+or `<STAGE>`, use its value; `<version>` is the number in `WORKFLOW`.
+`DOCUMENT_ROOT` is the leaf, the directory that holds everything about this
+Mass. Names such as `research/scope.md` and `sections/` are inside it. Paths
+that begin with `guidance/`, `scripts/`, `src/`, `tools/`, `workflows/`,
+`library/`, `es/` or `build/` start at the repository root, where every command
+runs. `ARGS` gives the requested date, the homily's audience, the language, and
+an earlier research dossier if there is one.
+
+- Read in full the guidance files this packet tells you to read. They were
+  chosen for this task and are the whole of its reading list.
+- Keep downloads, drafts and tool output in
+  `build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/`.
+- Change only the files your stage owns. Others may be working in the same
+  checkout, and the driver makes the commits.
+- Do the whole stage yourself, without sub-agents: the run records one worker
+  for each packet.
+- Write that something was read, checked or verified only when you did it, or
+  when the record you cite says who did.
+- Leave machine paths, user names and session identifiers out of the leaf.
+
+--- FRAGMENT: proper-study/result-review.md ---
+# Your result
+
+Write one JSON object to the path the driver gives you.
+
+```json
+{
+  "stage": "<STAGE>",
+  "iteration": 0,
+  "disposition": "CHANGES_REQUIRED",
+  "summary": "What you checked against its source, what you did not check, and the verdict.",
+  "findings": [
+    {
+      "id": "STU-003",
+      "severity": "blocking",
+      "location": "sections/40-first.tex:118",
+      "problem": "What is wrong.",
+      "required_result": "What would resolve it.",
+      "repair_target": "study"
+    }
+  ],
+  "observations": [
+    {"location": "sections/50-second.tex:12", "note": "Something real that your criteria do not reach."}
+  ]
+}
+```
+
+- `stage` and `iteration` repeat the header exactly; `iteration` is a number.
+- `PASS`: no blocking finding. `CHANGES_REQUIRED`: at least one. `BLOCKED`:
+  revision cannot resolve it, and the run stops.
+- `findings` is always present, empty if there are none. `observations` is
+  optional.
+- `REVIEW_INPUTS` names the sealed list of the files under review. You need not
+  open it, and it does not go in your result.
+
+## Findings
+
+Every finding has `id`, `severity`, `location`, `problem` and `required_result`.
+Ids are unique within the result. `location` starts with the file's path
+relative to `DOCUMENT_ROOT`.
+
+| Severity | Use it when | Also carries |
+| --- | --- | --- |
+| `blocking` | the defect must be repaired before this stage passes | `repair_target`: its owner, one of the header's `REPAIR_TARGETS` |
+| `advisory` | it is worth fixing and not worth a round | nothing |
+| `accepted` | it is real, repair would cost settled prose, and no reader is misled | `accepted_because` |
+| `escalation` | no stage of this run may repair it, as with guidance or a tool | `escalated_to` |
+
+Decide the severity once, on the evidence, when you first see the defect, and
+report every blocking defect now, however many there are.
+
+## Second and later rounds
+
+`EARLIER_FINDINGS` holds your stage's own earlier findings: the last blocking
+ones with the `outcome` the author reported, the last advisories, and all that
+were accepted. Check each blocking one in the text itself, whatever the outcome. Use its id again only if
+the same defect stands, and give a new defect an unused id. An earlier
+`advisory` or `accepted` finding is never raised as blocking; if accepting it
+was wrong, escalate it.
+
+`REVIEW_SCOPE` lists the files that changed since your stage last judged this
+work. Without that header, read everything. With it, read those files and the
+passages your earlier findings name. It can list research records or library
+files and none of the work you are judging: that work was not rewritten, because
+no finding was addressed to its author. Then ask of each statement that rests on
+a changed file whether it is still true.
+
+A new blocking finding whose `location` names none of the listed files also needs
+`out_of_scope_reason`: what makes it true now, and why it was not raised before.
+
+The engine refuses a result that breaks these rules and changes nothing.
+Correct it and submit it again.
+
+--- FRAGMENT: proper-study/contract.md ---
+# The guide
+
+Triptych publishes this guide for adult Catholics who want to understand the Mass
+they are going to hear. The expansive study (`main.tex`) explains every text of the
+Mass and argues two to five interpretations of the whole from the Fathers and saints.
+The concise study (`synthesis.tex`) compares those interpretations for a reader with
+half an hour. The homily (`homily.tex`) works out one argument for the audience named
+in `ARGS`.
+
+A good guide lets its reader see what the texts say, what the Fathers and saints found
+puzzling in them, and how they answered. Every claim in it can be followed back to words
+that someone read.
+
+## What the leaf holds
+
+| File | What it is |
+| --- | --- |
+| `research/context.md` | which Mass this is: edition, date and options |
+| `research/scope.md` | its texts in order, what was searched, and what may be printed |
+| `propers/verified.md` | the appointed texts, collated |
+| `research/source-pack.toml` | the passages the documents rely on, in their own words |
+| `research/interpretations.md` | the plan of the interpretations |
+| `research/source-bindings.toml`, `research/source-dispositions.toml` | the registered sources this leaf uses |
+| `publication.toml`, `proper-components.toml` | what the documents are made of |
+| `sections/` | their prose |
+| the three entrypoints, `generated/` | written by `tools/tpt document-types refresh`, never by hand |
+
+Print an appointed text only in a wording `research/scope.md` allows. Describe one it
+withholds, without translating or closely paraphrasing it.
+
+--- FRAGMENT: proper-study/review.md ---
+# How to review
+
+You did not write this work and have not seen its author's reasons. Judge it from the
+files and their sources, and change nothing in it.
+
+## First: is it true?
+
+Most defects found in these guides are sentences that misreport their source. Take each
+statement that reports one and compare it with the passage: who speaks, what he says,
+about which words, and with what qualification. Four misreports are easy to miss:
+
+- agreement claimed for several authors when one of them says it, or only part of it;
+- a prayer said to ask for what it states, or to state what it asks;
+- a biblical scene given details Scripture does not report;
+- a translation, work or page credited wrongly.
+
+Where an argument turns on a passage, open the source at its place and read around it; the
+source pack can be wrong too. For a document, your stage gives the worksheet command. Of
+each sentence the worksheet does not list, ask whose claim it is.
+
+## Then: does it serve its reader?
+
+Read the document from beginning to end on the converted page your stage names, as the
+person it was written for. Can that reader follow each step without help, and does each
+paragraph add something? The page also shows what the source hides:
+
+- a heading that puts text under the wrong part, such as an interpretation's four senses
+  inside its last subsection;
+- a rubric, a cue or a mark of omission lost in an italic quotation;
+- an abbreviation, shorthand code or psalm numbering never explained;
+- a broken link, or a file's line numbers where a reader needs the printed place;
+- TeX commands, file names or the vocabulary of production.
+
+A program has already checked that the page holds the whole text, and that structure,
+references and generated files are in order.
+
+## What to report
+
+- Block on a false or unsupported statement, a passage that misleads or loses its reader,
+  an unmet requirement of this packet, and a fault of prose that recurs. A single lapse of
+  prose is advisory. A preference between two sound sentences is not a finding.
+- Write one finding for one cause and list every place. For prose, give a plain rewrite of
+  at least two of them in `required_result`.
+- `repair_target` owns the file that is wrong. A document that faithfully follows a wrong
+  record leaves the fault with the record. When the TeX is right and only the page is
+  wrong, target the document if other TeX would come out right, and otherwise use
+  `escalation`.
+- After a repair, compare the new sentence with its source: a rewrite can shift who said
+  what, or drop a qualification.
+- When you have reached your own judgement, read `notes` in the latest results of the
+  author stages before you, in `build/tpt-runs/<RUN_ID>/results/`. An author who found an
+  earlier file wrong says so there, and only a reviewer can send it back.
+
+--- FRAGMENT: proper-study/study-review.md ---
+# Review the expansive study
+
+Decide whether this study is true and worth its reader's time. The concise study and the
+homily are drawn from it, so what passes here is what they will repeat.
+
+Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
+`guidance/liturgy/propers/`, `study.md` and `models.md`. For a postconciliar Mass
+read also "Published text and English" and "Appendix: Liturgical Resolution" in
+`guidance/liturgy/postconciliar-propers.md`, and check that the notice and the appendix are
+printed.
+
+```sh
+python3 scripts/_source_pack.py worksheet --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany --edition research --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+```
+
+The page to read is `build/tpt-runs/<RUN_ID>/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany.md`.
+
+Apply the reading test in `study.md`, and ask besides:
+
+- **Is each interpretation an argument?** Write its question and its answer in one sentence
+  each. If you cannot, or if two of them come out alike, say where the reasoning is
+  missing. Put these sentences in `summary`.
+- **Is the reasoning the author's own?** For each interpretation, take one consequential
+  difficulty to the place cited, and judge whether the prose teaches the inference he makes
+  there. Put the place and the outcome in `summary`.
+- **Do both carrying authors contribute reasoning the argument needs?** A real disagreement
+  between them stays visible, and a difference of emphasis is not presented as a dispute.
+- **Is each appointed text explained fully once**, in its own place, and printed in a
+  wording that `research/scope.md` allows, with its translation named?
+- **What should go?** Look for the same point made again, authorities who add no reasoning,
+  and texts brought in only to be mentioned. When this hides the argument, it blocks.
+- **Is the apparatus honest** about editions, translations and limits?
+
+Use `STU-` ids. The repair target is `research` when a record or passage is wrong or
+missing, and `study` for how the evidence is chosen, reasoned through or written.
+
+--- FRAGMENT: proper-study/contract-es.md ---
+# The Spanish edition
+
+`ARGS.language` is `es-US`: this leaf is a Spanish guide for Hispanic Catholics in the
+United States, written in Spanish from its own research. Where this packet says English
+for the language of the guide or its study translation, read Spanish. Where it says
+Douay–Rheims, read the Torres Amat Bible.
+
+Read also the section "Published text in Spanish (es-US)" in
+`guidance/liturgy/postconciliar-propers.md`. It holds the rules both rites share. For a
+1962 leaf, read the section of the same name in `guidance/liturgy/roman-1962-propers.md`
+too, which says what differs.
+
+The counterpart is this provider's English guide to the same Mass. This command names it
+and prints the structure that both share:
+
+```sh
+python3 scripts/_proper_study.py handoff --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany
+```
+
+Keep the same component keys and kinds in the same regions and order, the same
+interpretations and the same element keys. The counterpart's research records are leads, to
+be checked again at their sources. Leave its `sections/` and entrypoints unopened, so that
+the Spanish is written and judged as Spanish.
+
+`research/renderings.toml` records the witness behind each block quotation.
+
+--- FRAGMENT: proper-study/spanish-authoring-es.md ---
+# Spanish prose and quotations
+
+Read `guidance/editorial/spanish.md`. It is the standard for the Spanish, for the author
+and for the reviewer.
+
+- **Translate from the original.** The `english` of a passage in the source pack is a
+  working help for the reader of the record. Print an identified Spanish witness, or the
+  guide's own Spanish made from `original`.
+- **Set each block quotation** as
+  `\begin{spanishwitness}{<printed label>}{<key in research/renderings.toml>}`. The label
+  names the witness, and for the guide's own version adds the language it was made from:
+  *traducción propia del latín*. Put « » inside such a version only around words the author
+  himself quotes.
+- **Say what the *Leccionario* reads only from the USCCB's Spanish page for the date.** If
+  `research/scope.md` records that the page could not be read, make no statement about the
+  proclaimed wording.
+- **Use the Church's Spanish names** for the parts of the Mass, from
+  `src/sources/inventories/liturgical-terms-es-us-v1.toml`: `[[mass_parts]]` for a
+  postconciliar Mass, `[[mass_parts_1962]]` for a 1962 one.
+- **Label the four senses** `Literal`, `Alegórico`, `Moral` and `Anagógico`, and head the
+  references `\section*{Referencias}`. The document type adds the fixed Spanish captions and
+  notices.
+
+--- FRAGMENT: proper-study/review-es.md ---
+# Reviewing the Spanish
+
+Read as a native speaker of the Spanish of Hispanic Catholics in the United States would.
+The English counterpart plays no part in your judgement.
+
+- **Does it sound translated?** Look for English word order, false friends, English
+  capitals, names and punctuation, and phrases that no Catholic writing in Spanish would
+  choose.
+- **Does it speak from within the faith**, with *ustedes* in the guide's own prose and its
+  own versions, and in the Church's received vocabulary?
+- **Is each quotation from a Spanish witness or from the original?** Compare a version of the
+  guide's own with the original words, not with an English translation. Torres Amat is
+  quoted as printed, and his supplied words stay in italics.
+- **Are the liturgical books respected?** No Spanish wording of the *Misal* or the
+  *Leccionario*, or of a protected hand missal, is printed or closely paraphrased, and no
+  prayer is composed. Titles, names of the Mass's parts and citations follow the Spanish
+  forms, with both psalm numbers. The Torres Amat notice stands where Scripture first
+  appears and in the scope appendix.
+
+Write each rewrite you propose in Spanish.
