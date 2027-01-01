@@ -50,55 +50,21 @@ run_id = "16c464b829d2fcb9"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "16c464b829d2fcb9"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-pack.toml:183 y research/interpretations.md:27"
-problem = "El resumen de «nave» y el plan invierten la condición de Agustín. En el Sermón 63, §1, PL 38, col. 424, «si autem in vobis vigilat Christus, vigilat fides vestra» parte de que Cristo vela en sus oyentes. La traducción de trabajo conserva ese orden. «Cuando la fe vela, Cristo vela en nosotros» atribuye al predicador la inferencia inversa."
-required_result = "Conservar el sentido de la condición en ambos lugares. En «nave» puede decirse «Si Cristo vela en sus oyentes, vela también la fe de ellos. La nave representa a la Iglesia y cada uno navega en su corazón». En el plan, «Cuando Cristo vela en nosotros, también vela nuestra fe»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/interpretations.md:35"
-problem = "Al resolver la dificultad se dan como datos de los autores dos precisiones que los pasajes no ofrecen. En el Sermón 63, §§1–2, Agustín habla a quien oye el Evangelio y ha olvidado a Cristo. El sermón no precisa que ese oyente esté bautizado. Guéranger, pp. 653–654, describe una voluntad que sigue unida a Dios en la tentación. La aplicación al consentimiento en la venganza es del estudio."
-required_result = "Ajustar el destinatario a las palabras del sermón y dar la aplicación concreta en voz del estudio. Por ejemplo, «Agustín se dirige a quien, al oír un insulto, olvidó las palabras de Cristo en la cruz». Y «Guéranger observa que la voluntad puede seguir unida a Dios en plena tentación. Aplicado al agravio, esto nos ayuda a distinguir entre sentir el impulso de vengarnos y consentir en él»."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-003"
-severity = "advisory"
-location = "research/scope.md:38"
-problem = "«Atribuye a los dones recibidos su liberación» identifica el sujeto de la acción, pero puede leerse como un efecto ya cumplido. En el n.º 1748, expediant e instaurent expresan lo que se pide."
-required_result = "Explicitar la petición. Por ejemplo, «Después de comulgar, la Iglesia pide a Dios que los dones recibidos la liberen del apego a los placeres terrenos y la renueven continuamente con el alimento del cielo»."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-004"
-severity = "advisory"
-location = "research/review-dependencies.toml:1"
-problem = "La lista deja fuera src/sources/chronology/orientation.yaml. Allí se justifican las estimaciones de 740–536 y 598–597 a. C. que aparecen impresas. El registro cronológico local conserva las formulaciones relativas de los testimonios."
-required_result = "Incluir src/sources/chronology/orientation.yaml entre las dependencias para que queden identificadas las filas que justifican esas estimaciones."

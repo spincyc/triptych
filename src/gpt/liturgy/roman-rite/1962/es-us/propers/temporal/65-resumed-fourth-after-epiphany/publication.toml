@@ -1,0 +1,27 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = "Cuarto Domingo después de Epifanía, reanudado · Missale Romanum de 1962 · Estudio de los propios"
+pdfsubject = "Dos interpretaciones de la súplica de los discípulos y del poder de Cristo sobre el mar y sobre el corazón del ofendido."
+title = "Cuarto Domingo después de Epifanía, reanudado"
+subtitle = "Dominica quarta quae superfuit post Epiphaniam"
+source-line = "Missale Romanum de 1962 · Domingo de segunda clase"
+occasion-line = "El sueño de Cristo y la súplica de los discípulos"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "commentary" },
+  { component = "sleeping" },
+  { component = "revenge" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

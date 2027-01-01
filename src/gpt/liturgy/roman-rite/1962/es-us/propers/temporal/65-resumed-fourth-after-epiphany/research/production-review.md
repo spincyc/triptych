@@ -27,3 +27,13 @@ gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y
 Volví a leer el Sermón 63, §§1–2, en PL 38, col. 424. Corregí el resumen y el plan para respetar el orden de la condición de Agustín e identifiqué al oyente por su reacción al insulto. Cotejé la respuesta de Crisóstomo a la objeción en PG 57, col. 351, y la explicación de Guéranger en las pp. 653–654. La distinción entre el impulso de vengarse y el consentimiento queda como aplicación del estudio.
 
 Comprobé en la p. 420 del Misal que la Poscomunión expresa una petición. Añadí a las dependencias el registro que fundamenta las estimaciones para la colección de los hijos de Coré y la deportación de Jeconías. Revisé las quince filas y volví a generar la cronología y las anotaciones sin que cambiaran. El control de los diecinueve pasajes comparó doce con los textos disponibles. Para los versículos de Torres Amat conservé el cotejo de la primera iteración.
+
+## author-study · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Escribí el estudio extenso, con 7163 palabras de exposición según el recuento de contenido. Preparé el orden de publicación, los componentes de las tres obras, los créditos y la declaración de la edición web. Mantuve las claves y el orden indicados por el expediente paralelo, sin abrir la prosa ni los documentos de entrada de la edición inglesa.
+
+Comparé las once piezas latinas y los diecisiete versículos españoles con el cotejo de la investigación. Conservé las cursivas españolas. Para las oraciones di descripciones. Traduje el pasaje de Belarmino sobre la atención del que escucha a partir del latín. La cita de Beda reproduce con un corte la traducción de Sabbatismus. Las escenas de la madre y del hombre ofendido ante sus amigos son aplicaciones del estudio. Para Agustín seguí la lección «cedens» y traté el gusto de desquitarse al aplicar la Poscomunión.
+
+Leí la hoja de cotejo y volví a contrastar los cambios con sus pasajes. La versión final contiene 41 indicaciones sobre 19 pasajes y 20 notas, todas identificadas. Pasaron la actualización del documento, los controles de contenido, estructura, fuentes y presentación, y la conversión para la web. Revisé en la conversión el inicio, los textos, las citas y los créditos. La revisión independiente y la redacción de la síntesis y la homilía quedan para las etapas siguientes.
