@@ -57,3 +57,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Wrote the concise study and its manifest entries. The comparison follows a visitor who brings news of the Thessalonians. Chrysostom takes the three measures as a multitude. The account of a single person's love draws on one of Augustine's three suggestions. The question about Joseph comes from the full verse in Luke. The Preface appears in the inventory and essay only.
 
 Preflight counted 3,611 words, with 79 in the overview, 853 in the essay and 2,679 in the commentary. Overlap with the expansive study was 0.5 percent. Read the 25 worksheet entries against 17 passages and the appointed texts. All 23 notes are marked. The refresh, source check, content preflight, passage check and conversion passed. Inspected the converted tables and commentary. Independent review and any assessment of print layout remain separate.
+
+## Derive-synthesis, iteration 1 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Rechecked Acts 17:5–10 and Chrysostom’s first homily on 1 Thessalonians 1:3. Neither says what Paul could see. The comparison now follows Jason from his house to the city rulers, where his accusers charge him with receiving the missionaries.
+
+Preflight counted 3,585 words, with 79 in the overview, 853 in the essay and 2,653 in the commentary. Overlap with the expansive study was 0.5 percent. The refresh, source check, content preflight, passage check and conversion passed. Read all 26 worksheet entries against the 17 passages and the appointed texts and checked the revised paragraph in the web conversion. All 23 notes are marked. Independent review and print layout remain separate.
