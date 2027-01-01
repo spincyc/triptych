@@ -35,3 +35,9 @@ I checked the two psalms in the Douay–Rheims, the 1962 Missal on pp. xxxiii–
 GPT-6 via Codex, high effort per packet, other settings unexposed. I wrote the concise study, comparing the faith revealed in the centurion's answer with the wish for vengeance that can survive an act of kindness. I added the synthesis declaration, adjusted the coverage of the overview and themes and confirmed the commentary uses its ten declared texts. Preflight counted 3,649 words (overview 99, themes 819, commentary 2,731), with 0.4 percent overlap.
 
 The refresh, source check, content preflight, source pack check and web conversion passed. I read all 32 worksheet entries against the passages, checked the revisions against the first worksheet and inspected the converted opening, headings and notes. The final worksheet cites 25 passages with no unmarked notes. I used the expansive study and its evidence. Print layout and independent review remain outside this stage.
+
+## Derive-synthesis, iteration 1
+
+GPT-6 via Codex, high effort per packet, other settings unexposed. I checked Augustine's rule and example in *On Christian Doctrine* III.16.24 (Shaw, lines 48081–48100). The commentary now distinguishes the apparent command to harm an enemy, which signals a figure, from the charity that guides its interpretation. I checked the occurrence against the Sunday context and clarified the conditions of date and precedence.
+
+The refresh, source check, content preflight, source pack check and web conversion passed. I read the 32 worksheet entries against their passages and checked both changes in the converted text. The worksheet reports 25 passages and no unmarked notes. Preflight counted 3,649 words (overview 99, themes 819, commentary 2,731), with 0.4 percent overlap. I did no print or independent review.
