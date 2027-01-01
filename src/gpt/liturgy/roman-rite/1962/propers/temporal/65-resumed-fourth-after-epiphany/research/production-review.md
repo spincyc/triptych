@@ -107,3 +107,12 @@ chronology commands found the records current. Reviewed the fifteen rows
 against the verses and rechecked the composition estimates in the held
 Catholic Encyclopedia articles and Maas’s account of the fig tree.
 No appointment or date changed.
+
+## Source registration, iteration 1
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Bound Bellarmine’s fourth explanation of
+Psalm 129 to the existing Latin passage and recorded its place in the
+shared commentary at verse 4. Checked the hash of the registered text
+and compared the excerpt with line 6. The Vivès page references follow
+the passage record. I did not reopen the scan.
