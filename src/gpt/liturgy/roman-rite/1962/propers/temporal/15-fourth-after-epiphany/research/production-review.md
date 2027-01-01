@@ -9,3 +9,11 @@ I matched the three local PDF digests to their registered artifacts, read the La
 I checked the seventeen generated rows against the appointed passages and the corpus's source labels. The two uses of Psalm 96 retain separate settings, disputed traditional attribution and prophetic referent. The Psalter boundary dates no episode. Psalms 101 and 117 leave their occasions open. Matthew's storm remains undated, apart from composition proposals concerning a putative Semitic Gospel. Luke's synagogue scene is located at Nazareth after the temptation, independently of disputed composition dates. The Romans row concerns the letter and its destination. No shared chronology change was needed.
 
 The research passage check passed before binding. It compared no held texts at this stage. I separately matched the 25 continuous extracts in fourteen entries to their registered reading texts, normalizing whitespace, and read the two Guéranger excerpts on the Duffy page images. Registration and independent review remain for the following stages. Bellarmine's English is the registered abridgment. Attribute the alternative about the Nazareth congregation to Lapide's report of Bede.
+
+## Source registration, iteration 0 — 2027-01-01
+
+GPT-6 via Codex, high effort as assigned. Other settings unexposed. Bound 25 existing records and supplied the Duffy facsimile identifier for both Guéranger passages. The register includes 17 textual, rubrical, translation and rights controls. The shared chronology record carries its own source references. The two rights inventories are listed in the review dependencies.
+
+I checked the five retrieved files against their recorded digests and byte counts. The Benziger extract matches lines 21143–21277. All 25 continuous excerpts from the fourteen text-backed entries matched the cited lines after whitespace normalization. I checked the two remaining entries on the Duffy images, pp. 580–582. The supplementary Collect and the Sunday page in Lasance remain distinct. Use “beset” from p. 193.
+
+Three verified passages already have shared commentary records, Bellarmine on Psalm 101 and Lapide on Luke 4:22. Eight further selections await separate verification of passage bounds or transcriptions for that corpus. No shared records changed.

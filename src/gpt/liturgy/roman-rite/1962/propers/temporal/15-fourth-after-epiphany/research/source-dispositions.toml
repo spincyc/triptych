@@ -1,0 +1,331 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "missale-romanum"
+binding_index = 1
+binding_sha256 = "53fbee27d8c5ffab50e17be71fa7dc041a3067ced93951292fd3baea042d6b9d"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "General Rubrics 12, 14, 16–18, 73, 77, 91, 127a, Rubrics of the Mass 298, 480–483, 485b, 494b, 500–501, Proprium de tempore pp. 1–2, 44, 46–47, nos. 1, 8, 316–325, p. 293, no. 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Vatican typical edition supplies the rubrics and appointed Latin texts."
+
+[[sources]]
+id = "sunday-orations"
+binding_index = 2
+binding_sha256 = "fafb949b27a32f6a9bc32ab08d3121a5c5b023cdd8fb800733f79b3affee1e63"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-4-orations"
+source_fingerprint = "sha256:5e3af6466ae810e8e94df4da7c7b77596b5a4456361812a77412f7b19a61c460"
+locus = "Collect at printed p. 46, no. 317; artifact PDF p. 127; Secret at printed p. 47, no. 323; artifact PDF p. 128; Postcommunion at printed p. 47, no. 325; artifact PDF p. 128"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three prayer loci fix the Sunday texts and their abbreviated endings."
+
+[[sources]]
+id = "benziger-ocr"
+binding_index = 3
+binding_sha256 = "53ea366164391985e8a4793fe0c3915cacc803c67d8606f601dda90c16297ed4"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr-7ae97416"
+source_fingerprint = "sha256:af35a71dcd3090754e6846d2921bb409ce2e99831452fe09d9a9a6be867f10ea"
+locus = "DjVu text, physical lines 21143–21277"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR serves only to locate the formulary."
+
+[[sources]]
+id = "pustet"
+binding_index = 4
+binding_sha256 = "35f37ad6c51f83eeba21645156c4f3af4f61e0551ad73b7cd7071cf9280327e5"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2 (PDF 87–88), pp. 41–42 (PDF 127–128), pp. 251–252 (PDF 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1862 page images establish earlier publication of the Latin words."
+
+[[sources]]
+id = "lasance-walsh"
+binding_index = 5
+binding_sha256 = "14d88926d3dfab80ce752c2dddc7b6162824c7a58d4c932b89476d1cee6282e6"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "p. 103 (PDF 104), Fourth Sunday after the Epiphany, pp. 193–195 (PDF 193–195), pp. 772–774 (PDF 770, 772–773), p. 819 (PDF 818)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The hand missal supplies historical study translations and common formulas."
+
+[[sources]]
+id = "supplementary-collect"
+binding_index = 6
+binding_sha256 = "6dfc92e542c761099e2912321f28c59f9884780c4efd435d8ded9ada299fc38f"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.publish-phase5-en14-supplementary3-collect"
+source_fingerprint = "sha256:e2e77ea65582fad143d4dc1ed178ca80e671f1181d09a43d5bd06a6ac4d76a1a"
+locus = "Supplementary Mass No. 3, Prayer; printed p. 747; PDF 745"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The supplementary wording identifies the variant in the translation inventory."
+
+[[sources]]
+id = "lasance-secret"
+binding_index = 7
+binding_sha256 = "a0dfb31f61e916323ad4563f14e0cb0bca84a12bbbee257435940819429f8982"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-epiphany-4--main--secret--all--1"
+source_fingerprint = "sha256:a65eab6865bd3d6ed924ae82b16e2a52c1e1185f6a3248fab8858613e4c996e1"
+locus = "Lasance/Walsh revised-1945: Fourth Sunday after the Epiphany, Secret. Above the Fifth Sunday heading; running head anticipates Fifth Sunday.; printed p. 195; PDF p. 195"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The registered English agrees with the prayer printed on p. 195."
+
+[[sources]]
+id = "lasance-postcommunion"
+binding_index = 8
+binding_sha256 = "e3c0e9dc1088bb09743e9714c549d3696971611556f75be242dadd3d2b39afe5"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-publish-epiphany-4--main--postcommunion--all--1"
+source_fingerprint = "sha256:6f397ba50b4ace38ced066d166bfe672cf7c900b43386ca1f4acc555fb3b9135"
+locus = "Lasance/Walsh revised-1945: Fourth Sunday after the Epiphany, Postcommunion. Above the Fifth Sunday heading; running head anticipates Fifth Sunday.; printed p. 195; PDF p. 195"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The registered English agrees with the prayer printed on p. 195."
+
+[[sources]]
+id = "lasance-conclusion"
+binding_index = 9
+binding_sha256 = "8940f72373eea0e30d640150cb2056a7a3b1ca5a97380f51f7a0554c658a159a"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-conclusion-table-2026-10-23-transcription"
+source_fingerprint = "sha256:2b1d13c57a9ad7f5524694d7da91fad82062655ed5e45d40d11846c53f70c5b5"
+locus = "Prayer Conclusions; printed p. 819; PDF p. 818"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The table gives the historical English prayer ending."
+
+[[sources]]
+id = "douay-ps"
+binding_index = 10
+binding_sha256 = "7f02064ae2c7e3cad3f5ef47dee4f501d64a514adb4338444a3587c73015ff73"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.96.1-12, Ps.101.1-29, Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the English wording and context."
+
+[[sources]]
+id = "clementine-ps"
+binding_index = 11
+binding_sha256 = "f910132ccddb82d0d171463f29fc6e62dd87c9372795841c7c2754d0ea705566"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.96.1, Ps.96.7-8, Ps.101.16-17, Ps.117.16-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the Latin comparison for the Missal."
+
+[[sources]]
+id = "douay-rom"
+binding_index = 12
+binding_sha256 = "a105ad22b72f2c6384b17fb65441c9ff31e4358d6ec083f3f86bcfcb8be60ca9"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom.13.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the English wording and context."
+
+[[sources]]
+id = "clementine-rom"
+binding_index = 13
+binding_sha256 = "f8b7e234e6df40ca14dcd79727d83dbbef66cc54f44106f5d552fd393d1ba26c"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.13.8-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the Latin comparison for the Missal."
+
+[[sources]]
+id = "douay-matt"
+binding_index = 14
+binding_sha256 = "1b7529aa1fc6d5a1cb57e5626c6979194670bc716e549db8b192767479918121"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.8.1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the English wording and context."
+
+[[sources]]
+id = "clementine-matt"
+binding_index = 15
+binding_sha256 = "763e5b36f97576b182818338e33611b6e5cc712842ede6c194e3b5cd83358239"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.8.23-27"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the Latin comparison for the Missal."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 16
+binding_sha256 = "5ae280587330b9e2b2b6b10f1fe6e10a54455e332bbfeb5743c2c12dd9fe893d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.4.1-44"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the English wording and context."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 17
+binding_sha256 = "1172ac7d3721035b58e93f948a812e096a81fa6ae01da3393cfa4087132e5575"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The biblical text supplies the Latin comparison for the Missal."
+
+[[sources]]
+id = "chrysostom-matthew"
+binding_index = 18
+binding_sha256 = "b7e2467617d7d27daaf08479a8993bdf4c0676c6307b75aae27f1c911e16ee73"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-10.ccel-web-2026-09-17.ccel-text-adb8f1c9"
+source_fingerprint = "sha256:0209917237dc0599614ab5b3a70d1563de63045007c4a8d4eb7776dd6ec37992"
+locus = "Homily XXVIII.1–2 on Matthew, lines 17912–18031"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The two parts of the homily move from one Gospel scene to the next."
+missing_criteria = ["Separate the exposition of the storm from the following testimony of the demons and verify both selections within the collected volume."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 29 }]
+
+[[sources]]
+id = "augustine-islands"
+binding_index = 19
+binding_sha256 = "5da0289401aaf96d6e07ef67f39d56bb0f56ee969a38e554c45674cc4106c6a5"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm XCVII §§2–3, lines 48319–48341"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The title and verse share a reference in the Vulgate."
+missing_criteria = ["Check the boundary between the restored land in the title and the figure of the islands in the abridged translation."]
+scripture_extents = [{ token = "Ps", first_chapter = 96, first_verse = 1, last_chapter = 96, last_verse = 1 }]
+
+[[sources]]
+id = "augustine-angels"
+binding_index = 19
+binding_sha256 = "5da0289401aaf96d6e07ef67f39d56bb0f56ee969a38e554c45674cc4106c6a5"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm XCVII §§10–11, lines 48554–48589"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Augustine links two verses through his account of Cornelius."
+missing_criteria = ["Verify the selection across the transition from angelic worship to the reception of Cornelius."]
+scripture_extents = [{ token = "Ps", first_chapter = 96, first_verse = 7, last_chapter = 96, last_verse = 8 }]
+
+[[sources]]
+id = "augustine-martyrs"
+binding_index = 19
+binding_sha256 = "5da0289401aaf96d6e07ef67f39d56bb0f56ee969a38e554c45674cc4106c6a5"
+source_id = "artifact.augustine.enarrationes-in-psalmos.english-npnf8-ccel-web-2026-09-05.ccel-npnf108-text-d6841950"
+source_fingerprint = "sha256:0a8fd6a45c963c52d5c8d09497820cfb88e5bf59d3a86a8a573856782e822f37"
+locus = "Psalm CXVIII §§10–11, lines 56534–56551"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The exposition of the martyrs follows the repeated acclamation."
+missing_criteria = ["Verify the separate bounds for the repeated right hand and the testimony of the martyrs in the abridgment."]
+scripture_extents = [{ token = "Ps", first_chapter = 117, first_verse = 16, last_chapter = 117, last_verse = 17 }]
+
+[[sources]]
+id = "bellarmine-fear"
+binding_index = 20
+binding_sha256 = "a6e934402e0fd71f7f692b24bdf71d2faf7ce30bdc5436cb34c28772f3817dc0"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-15"
+source_fingerprint = "sha256:db61b2e63b76055086d044af985f4d9747272337dc2bbd4afe000e0ae889f84f"
+locus = "Psalm 101, explanation 15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The verified passage already has a Vulgate reference in the shared commentary."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-15"]
+
+[[sources]]
+id = "bellarmine-glory"
+binding_index = 21
+binding_sha256 = "28eb003759fa9dcc84813ec33b8a9f06ae4d609322352d213084324e83677dbb"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"
+source_fingerprint = "sha256:36f5f0dd4890f1b4911e750cad736970b6b91710ce7ea5bb4a261d32536ae248"
+locus = "Psalm 101, explanation 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The verified passage already has a Vulgate reference in the shared commentary."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"]
+
+[[sources]]
+id = "lapide-wonder"
+binding_index = 22
+binding_sha256 = "006ac933722b4bc0c76303268937cce22743ed949fc1b16e35a4d6102613fb6d"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-4-verse-22"
+source_fingerprint = "sha256:5e3adee334a064ac124d962eedd91b20451d16e22f88646040a78dd48e592da9"
+locus = "Luke 4:22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The verified passage already has a Vulgate reference in the shared commentary."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-4-verse-22"]
+
+[[sources]]
+id = "augustine-sermon"
+binding_index = 23
+binding_sha256 = "34eec349cf31968bf740e6b119a662fa476ffb9c40d282ccb056d50c4d892753"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XIII (Benedictine 63) §§1–3, lines 29032–29083"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The volume gives this sermon two numbers and includes other sermons on Matthew."
+missing_criteria = ["Verify the three numbered sections as bounded passages of this sermon within the collected volume."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+
+[[sources]]
+id = "chrysostom-romans"
+binding_index = 24
+binding_sha256 = "23e2f34e963056de468b38cd8d4a81549ba23db60124f241c1b7c851e20035d6"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-11.ccel-web-2026-09-17.ccel-text-8bdb50c6"
+source_fingerprint = "sha256:7d98baa780dd6a78202b5e9f7bd92f641eae103c1a9e2deb89f324578bc47cab"
+locus = "Homily XXIII on Romans, lines 46442–46503"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The printed exposition moves into verse 8 within a paragraph on tribute."
+missing_criteria = ["Check the division at the quotation of verse 8 and verify the passage through the exposition of verse 10."]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 8, last_chapter = 13, last_verse = 10 }]
+
+[[sources]]
+id = "gueranger-law"
+binding_index = 25
+binding_sha256 = "b05a6e0ac233c1929133e062b08a7bcb6b1b7bb452a77ef1755f05d64ae4e1ce"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Fourth Sunday after the Epiphany, after the Epistle, p. 580"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The paragraph belongs to a specific seasonal Mass in the Duffy edition."
+missing_criteria = ["The paragraph on the Lawgiver needs a separate checked page transcription with its Mass locus."]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 8, last_chapter = 13, last_verse = 10 }]
+
+[[sources]]
+id = "gueranger-sleep"
+binding_index = 25
+binding_sha256 = "b05a6e0ac233c1929133e062b08a7bcb6b1b7bb452a77ef1755f05d64ae4e1ce"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Fourth Sunday after the Epiphany, after the Gospel, pp. 581–582"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The argument passes from the history of the Church to personal temptation."
+missing_criteria = ["The commentary crosses a page break and needs a checked continuous transcription with its Mass locus."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
