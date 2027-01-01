@@ -703,13 +703,22 @@ id = "work.migne.patrologia-latina-16"
 manifest_sha256 = "5c9e94c5ac8167a68c622e9e6d1876566dfa79e62d798c0acd4f2e84f0cf2d91"
 status = "partial"
 basis = "Work description: 'carrying the works of Ambrose of Milan, among them the six books De sacramentis with the Maurist preface and apparatus.'"
-unresolved = "Only De sacramentis is named among the works of Ambrose the volume carries."
+unresolved = "Only De sacramentis is named in the work description among the works of Ambrose the volume carries. Of the letters, only Letter 63 has been read, on leaf 625."
 
 [[containers.constituents]]
 author = "Ambrose of Milan"
 title = "De sacramentis"
 whole = true
 basis = "Container description: 'the six books De sacramentis'."
+
+[[containers.constituents]]
+author = "Ambrose of Milan"
+title = "Letter 63"
+work_id = "work.ambrose.letter-63"
+scripture = ["John 1:26"]
+locator = "among the letters, Epistolarum classis I; from the end of section 2 to the opening of section 10, cols. 1241-1242, leaf 625"
+extent_unresolved = "The leaf shows only a part of the letter. The columns of its beginning and end were not read, and the other letters of the volume were not enumerated."
+basis = "artifact.migne.patrologia-latina-16.paris-1880.leaf-625-image-c36b7473, read on the image: running head EPISTOLARUM CLASSIS I. Section 4 applies John 1:26, and section 6 follows on it."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-graeca-volume-29"
@@ -844,8 +853,8 @@ author = "Thomas Aquinas"
 title = "Super Epistolam B. Pauli ad Philippenses lectura"
 work_id = "work.thomas-aquinas.super-philippenses"
 scripture = ["Philippians"]
-locator = "printed pp. 397-399 hold the exposition of 4:4-7; OCR physical lines 38407-42832"
-basis = "The retained volume OCR (book-ocr-2b7b11dc) prints the title, the prologue and chapters 1-4, ending at the Colossians title. Segment segment.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7-checked-text bounds the part that was read."
+locator = "Dessain 1857, printed pp. 397-399 hold the exposition of 4:4-7; OCR physical lines 38407-42832. Marietti 1929, volume II, printed pp. 107-109 (PDF pp. 115-117) hold the same exposition"
+basis = "The retained volume OCR (book-ocr-2b7b11dc) prints the title, the prologue and chapters 1-4, ending at the Colossians title. Segment segment.thomas-aquinas.super-philippenses.dessain-volume-2-1857.philippians-4-4-7-checked-text bounds the part that was read there, and segment.thomas-aquinas.super-philippenses.1929-marietti.philippians-4-4-7-checked-text the same part in the Turin printing."
 
 [[containers.constituents]]
 author = "Thomas Aquinas"
@@ -900,7 +909,7 @@ id = "work.bonaventure.opera-omnia-quaracchi"
 manifest_sha256 = "62ca04e422222a4c4a6cc436b8a0f9fb3d3ce70a4de9adf107d6a515500008b2"
 status = "partial"
 basis = "Edition notes: 'Volume 6 contains the Commentarius in Ecclesiasten, Commentarius in librum Sapientiae, and works on the Gospel of John.' Volume 7, whose list of contents was read on the page image (leaf n11) on 2026-12-30: the Commentarius in Evangelium S. Lucae from p. 1, with an appendix from p. 605."
-unresolved = "The 'works on the Gospel of John' are not named; only the index's Commentarius in Evangelium S. Ioannis is listed, with its extent unresolved. The two works in the appendix of volume 7, Expositio in Lamentationes Ieremiae (p. 605) and Expositio Orationis Dominicae (p. 652), are not joined to an index title; the volume's Prolegomena call the second doubtful or rather illegitimate."
+unresolved = "The start of the Commentarius in Evangelium S. Ioannis in volume 6 was read only in the optical text. The two works in the appendix of volume 7, Expositio in Lamentationes Ieremiae (p. 605) and Expositio Orationis Dominicae (p. 652), are not joined to an index title; the volume's Prolegomena call the second doubtful or rather illegitimate."
 
 [[containers.constituents]]
 author = "Bonaventure"
@@ -919,16 +928,26 @@ basis = "Quaracchi, Prolegomena II §4, and Horowski, Collectanea Franciscana 86
 [[containers.constituents]]
 author = "Bonaventure"
 title = "Commentarius in Evangelium S. Ioannis"
-extent_unresolved = "The edition notes say only 'works on the Gospel of John', without naming them or saying how much of each is printed."
-basis = "Edition notes."
+work_id = "work.bonaventure.commentarius-in-evangelium-ioannis"
+whole = true
+locator = "Quaracchi VI, after the commentary on Wisdom (which ends at p. 236) and before p. 535; c. 1 nn. 51-56, on John 1:21-27, at pp. 257-258"
+basis = "The volume's index and Prolegomena, read in the optical text on 2026-12-31; edition.bonaventure.commentarius-in-evangelium-ioannis.1893-quaracchi, whose pages 257 and 258 (leaves n300 and n301) were read on the images. Only c. 1 nn. 51-56 have been read."
+
+[[containers.constituents]]
+author = "Bonaventure"
+title = "Collationes in Ioannem"
+work_id = "work.bonaventure.collationes-in-ioannem"
+whole = true
+locator = "Quaracchi VI, pp. 535-632; Collatio IV nn. 1-4, on John 1:26, at pp. 540-541"
+basis = "The volume's index and Prolegomena, read in the optical text on 2026-12-31; edition.bonaventure.collationes-in-ioannem.1893-quaracchi, whose pages 540 and 541 (leaves n583 and n584) were read on the images. The Prolegomena part them from the Collationes of the Vatican edition. Only Collatio IV nn. 1-4 have been read."
 
 [[containers.constituents]]
 author = "Bonaventure"
 title = "Commentarius in Evangelium S. Lucae"
 work_id = "work.bonaventure.commentarius-in-evangelium-lucae"
 whole = true
-locator = "Quaracchi VII, pp. 1-604; c. 2 nn. 45-49, on Luke 2:21, at pp. 54-56"
-basis = "The volume's title page and list of contents (leaves n10 and n11, read on the page images on 2026-12-30); edition.bonaventure.opera-omnia-quaracchi.1895-volume-7 notes. Only c. 2 nn. 45-49 have been read."
+locator = "Quaracchi VII, pp. 1-604; c. 2 nn. 45-49, on Luke 2:21, at pp. 54-56; c. 4 n. 42, on Luke 4:19, at pp. 98-99"
+basis = "The volume's title page and list of contents (leaves n10 and n11, read on the page images on 2026-12-30); edition.bonaventure.opera-omnia-quaracchi.1895-volume-7 notes. Only c. 2 nn. 45-49 and c. 4 n. 42 have been read."
 
 # ---------------------------------------------------------------------------
 # Containers: Nicene and Post-Nicene Fathers
@@ -25663,14 +25682,15 @@ id = "work.jacques-paul-migne.patrologia-latina-volume-114"
 manifest_sha256 = "736993c999748706392755c807d405d40508a44716b6625b9d755a09e839ccc3"
 status = "partial"
 basis = "Work description, which transcribes the volume's own Elenchus (leaf n9, read on the page image on 2026-12-30)."
-unresolved = "The Elenchus names many other works: on the first twenty psalms (col. 751), the epitome of Rabanus on Leviticus (795), a homily on the opening of Matthew (849), an exposition of the four Gospels (861), De ecclesiasticarum rerum exordiis et incrementis (919), De subversione Jerusalem (965), lives of saints and poems. They are not joined to index titles, and nothing in the volume but cols. 249-250 has been read."
+unresolved = "The Elenchus names many other works: on the first twenty psalms (col. 751), the epitome of Rabanus on Leviticus (795), a homily on the opening of Matthew (849), an exposition of the four Gospels (861), De ecclesiasticarum rerum exordiis et incrementis (919), De subversione Jerusalem (965), lives of saints and poems. They are not joined to index titles, and nothing in the volume but cols. 249-250, and the comments on John 1:21 (cols. 358-359) and 1 Thessalonians 5:17-21 (col. 620), has been read."
 
 [[containers.constituents]]
 author = "Walafrid Strabo"
 title = "Glossa ordinaria"
-locator = "from col. 9, continued from an earlier volume, with Jeremiah first; Luke 2 at cols. 249-250"
+work_id = "work.anonymous.glossa-ordinaria"
+locator = "from col. 9, continued from an earlier volume, with Jeremiah first; Luke 2 at cols. 249-250; John 1:21 at cols. 358-359; 1 Thessalonians 5:17-21 at col. 620"
 extent_unresolved = "The Elenchus gives only the opening column, and the books glossed here were not enumerated."
-basis = "Work description, from the Elenchus; artifact.jacques-paul-migne.patrologia-latina-volume-114.1879-paris-garnier.ia-leaf-n130-1a1a3a11, read on the image, which has no gloss on Luke 2:21. The author named is the printing's and the index's; it does not establish who made the Glossa."
+basis = "Work description, from the Elenchus; artifact.jacques-paul-migne.patrologia-latina-volume-114.1879-paris-garnier.ia-leaf-n130-1a1a3a11, read on the image, which has no gloss on Luke 2:21; edition.anonymous.glossa-ordinaria.1879-garnier-migne-pl-114, leaves n184, n185 and n315, read on the images on 2026-12-31. The author named is the printing's and the index's; it does not establish who made the Glossa."
 
 [[containers]]
 id = "work.jacques-paul-migne.patrologia-latina-volume-183"
