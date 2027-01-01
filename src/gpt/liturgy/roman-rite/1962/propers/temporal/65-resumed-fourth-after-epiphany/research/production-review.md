@@ -173,3 +173,22 @@ The source check, content preflight, passage check and conversion passed.
 Read all 26 final worksheet entries against the seven commentary passages
 and the appointed texts in the collation. The earlier historical and
 rights checks stand. No print or independent review at this stage.
+
+## Derive-homily, iteration 1
+
+1 January 2027. GPT-6 (gpt-6.3-astra), Codex, high effort as specified
+in the packet. Other settings unexposed. Quoted Matthew 8:27 and left
+the men unnamed. Chrysostom's explanation concerns the use of a boat,
+sleep and the obedience of the sea. The disciples wake Jesus before
+they ask for help, still unaware of his power even in sleep. After the
+calm, the cry from the depths returns at the Offertory. An imagined
+husband's prayer for his wife now carries the question about asking
+again through her illness and death.
+
+Preflight counted 1,398 spoken words and 132 words in the note. At
+120–130 words per minute the estimate is 10.8–11.7 minutes. I read the
+speech as if aloud, without timing it. The source check, content
+preflight, passage check and web conversion passed. Read the converted
+homily and checked all 27 worksheet entries against the seven commentary
+passages and the collation. The historical and rights checks above
+stand. No print or independent review at this stage.
