@@ -33,3 +33,27 @@ y la forma final del Evangelio. Las dos citas breves pertenecen a la
 unidad de Jn 1, 9-14. Las fechas y lugares de las cartas corresponden
 a las propuestas sobre su redacción. Se mantuvieron las cuestiones
 abiertas.
+
+## Registro de fuentes, iteración 0
+
+GPT-6, Codex, esfuerzo alto según la tarea, demás parámetros no
+expuestos. 1 de enero de 2027. Vinculé las 38 entradas y los 16
+registros de citas a sus testigos. Comprobé las huellas de las ocho
+imágenes de Torres Amat. Dos ya figuraban con esos mismos datos.
+Registré las otras seis y distinguí el comienzo del v. 16 de Eclo 24
+en una hoja y su final en la siguiente.
+
+Conservé la parte XV de las exposiciones de Agustín y comprobé los
+apartados 22 y 28 del Salmo 147 en el original digital y la página de
+Wikisource. Siguen pendientes de cotejo con el impreso para la colección
+común. A los vv. 15 y 20 del comentario corresponden los vv. 4 y 9 de la
+Clementina. Los otros once pasajes de comentario ya están en la colección.
+
+Cotejé los nn. 80 y 95 de la introducción con el latín. La ficha de Buena
+Prensa acredita el tomo I y la página de la USCCB para el 3 de enero
+identifica la Epifanía. Quedan sin comprobar la numeración y el texto del
+impreso mexicano y la p. 46 del Misal en español. Las nuevas solicitudes
+de las páginas archivadas de la USCCB recibieron la respuesta 429.
+Para los derechos se conservan los datos que el registro del español
+documentó el 12 de diciembre de 2026. El color se cotejó en la IGMR
+latina, n.º 346a.

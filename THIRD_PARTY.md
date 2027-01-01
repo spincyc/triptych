@@ -582,6 +582,10 @@ Ph. Roelli, 2013) and Latin Wikisource contributors.
   · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/13?action=history)
   · `enarrationes-part-13.wiki` (284,122 bytes, `wikisource-part-13-raw-9e2543df`,
   revision 230402).
+* [Part 15, Psalms CXLI–CL](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/15)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/15?action=history)
+  · `enarrationes-part-15.wiki` (386,083 bytes, `wikisource-part-15-raw-6383c71c`,
+  revision 169512).
 
 Augustine's ancient Latin and Migne's 1841 printing are public domain in the
 United States. The digital transcriptions and the derived text remain outside Triptych's
@@ -589,14 +593,16 @@ CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
 International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
 must preserve attribution, the license link and ShareAlike terms where required.
 
-The unaltered Latin excerpts from parts 1, 3, 5 and 13 in the passage records
+The Latin excerpts from parts 1, 3, 5, 13 and 15 in the passage records
 also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
 to Latin Wikisource. See the contributor histories above.
 The same attribution and ShareAlike obligations apply to these excerpts.
 
-The Spanish studies of the resumed Fifth and Sixth Sundays after Epiphany
+The Spanish studies of the resumed Third through Sixth Sundays after Epiphany
 quote parts 5 and 13 on Psalms 43 and 129 and supply Spanish translations.
+The Spanish study of the Second Sunday after the Nativity does the same for
+part 15, Psalm 147, §§22 and 28.
 The Latin extracts and their translations retain the attribution above
 and the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
 
