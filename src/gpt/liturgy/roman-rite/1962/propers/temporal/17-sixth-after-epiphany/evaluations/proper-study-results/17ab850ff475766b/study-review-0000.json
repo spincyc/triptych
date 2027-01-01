@@ -1,0 +1,59 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:85",
+      "problem": "\u201cWe can bring the gifts to the altar ourselves\u201d tells a parish assembly it can perform a liturgical action for which this Mass gives it no such direction. The 1962 Ritus servandus VII.2\u20134 and 9, pp. LVIII\u2013LIX, describes the celebrant taking the paten and receiving the wine from a minister, and the subdeacon, deacon and acolyte handling the gifts at solemn Mass.",
+      "repair_target": "study",
+      "required_result": "Remove the claim about carrying the gifts. The last application can proceed directly from the people making the offering to their need to ask God for what it can do in them.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:83",
+      "problem": "\u201cWe occur just once in the Latin\u201d counts only nos. The worshippers are also the subject of quaesumus, \u201cwe beseech thee.\u201d The striking grammatical fact concerns the one object shared by four verbs.",
+      "repair_target": "study",
+      "required_result": "Distinguish the speakers from the recipients of the four actions. For example, \u201cWe ask God for four things. The Latin says \u2018us\u2019 just once, between \u2018this\u2019 and \u2018oblation.\u2019 That one word serves all four verbs.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-witnesses.tex:58 and sections/40-love.tex:57",
+      "problem": "On the converted page the four senses fall under \u201cCan a martyr sing the Offertory?\u201d and \u201cThe time between eating and being satisfied,\u201d respectively. Each set interprets the entire argument, and the first even begins with the Epistle instead of the Offertory.",
+      "repair_target": "study",
+      "required_result": "Give each set of four senses its own sibling subsection at the same level as the preceding subsection. Verify on the converted page that neither set appears inside the final discussion.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-witnesses.tex:4 and sections/20-commentary.tex:66",
+      "problem": "The retellings of the weeds change the timing. Matthew 13:25 says the enemy came while men slept, without naming the time of day. In 13:30 the owner tells the servants what he will say to the reapers at harvest. \u201cThe reapers have orders\u201d makes him sound as if he has already given the orders.",
+      "repair_target": "study",
+      "required_result": "Keep the two moments as Matthew gives them. \u201cIn the next parable an enemy sows weeds among the wheat while the men are asleep.\u201d \u201cThe owner tells his servants that at harvest he will have the reapers tie the weeds in bundles for burning.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-commentary.tex:7,10 and sections/30-witnesses.tex:36",
+      "problem": "The phrases about the angel sending Cornelius to Peter reproduce Augustine\u2019s shorthand faithfully. Without his next clause a reader could take Cornelius to be the traveler. Augustine immediately adds in \u00a711 that Peter came to Cornelius, in agreement with Acts 10:5\u20138, 22\u201325.",
+      "required_result": "Keep the angel\u2019s role and clarify the direction at the first telling. \u201cThe angel directed Cornelius to send for Peter.\u201d Later, \u201cCornelius has already seen and heard the angel when he is told to send for a man.\u201d",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/20-commentary.tex:93",
+      "problem": "The Isaiah reference stops with the prophet volunteering in verse 8. The commission itself follows in verse 9.",
+      "required_result": "Extend the reference to Isaiah 6:3\u20139 or end the account with Isaiah offering to go.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/17ab850ff475766b/seals/study-review-0000.json",
+    "sha256": "c75041f49f2385d726253eb3aeaa66f3cc3f3b215507ae417287ea3a3a42b2bc"
+  },
+  "stage": "study-review",
+  "summary": "I read the whole converted study, compared its eleven texts with scope and verified.md, checked the 1962 Missal pp. 48\u201349 and 293 and Cummiskey\u2019s prayers and Preface on the scans, and checked the biblical passages in the registered Challoner and Clementine texts. I compared the 26 worksheet notes with all 18 passages and read their contexts, including Schuster pp. 416\u2013417. The translations and appointments agree. I did not independently collate the Pustet antecedents, rederive the generated dates or test remote links. The first interpretation asks how a handful of disciples can reach a multitude after so much seed has been lost. Christ empowers those who receive the word to pass it on in turn, even among enemies. Chrysostom, Homilies on Matthew XLVI.2, explains why the twelve need not fear being lost among so many, since what is buried in the meal changes it and what has been leavened becomes leaven. The study teaches that inference and uses Schuster\u2019s explanation of God\u2019s choice of unlikely witnesses to show why the credit belongs to God. The second interpretation asks how people can marvel at Christ and still despise him. Wisdom must stir love in the whole person, including the desires that acknowledgment of the truth can leave unchanged. Bede on Luke 4:22, II, col. 375A\u2013C, reads acknowledgment of need beside contempt born of familiarity. The study follows both halves and uses the first of Augustine\u2019s three possibilities in Questions on the Gospels I.12 to explain what love still has to change. The two arguments and the comparison stand. The account of the Secret, some narrative details and the placement of the four senses need repair. The earlier authors\u2019 note about bindings 23 and 33 is resolved at source-bindings.toml lines 185 and 265."
+}

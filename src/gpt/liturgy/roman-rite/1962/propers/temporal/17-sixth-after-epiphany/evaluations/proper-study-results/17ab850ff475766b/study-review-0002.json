@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-007",
+      "location": "research/interpretations.md:13,15",
+      "out_of_scope_reason": "The earlier study review passed the same assumption in the study and did not distinguish the audience from the order of speakers in the plan. The revised opening and comparison now leave the audience open. The new author-study note identified the two statements in the unchanged plan that now contradict the corrected study. I checked both against the homily and the Epistle.",
+      "problem": "The plan says that people who never saw the deeds \u2018tell the eyewitnesses about them first\u2019 and that they tell the missionaries \u2018their own news.\u2019 Chrysostom, Homilies on First Thessalonians II on 1:8\u20139, NPNF I.13, lines 29547\u201329561, says that those who know the deeds by report speak before the eyewitnesses can. He leaves their listeners unnamed. In 1 Thessalonians 1:9 they \u2018relate of us.\u2019 Both passages in the plan still treat an imagined audience as a fact.",
+      "repair_target": "research",
+      "required_result": "Bring both sentences into agreement with chrys-report and the revised study. At line 13 say that those who never saw the deeds tell the story before the eyewitnesses can. At line 15 explain that the people who know the news only by report become witnesses to others in turn. Leave the audience open or expressly mark a conversation with the missionaries as imagined.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 2,
+  "observations": [
+    {
+      "location": "sections/concise/04-themes.tex:17, sections/concise/10-commentary.tex:6,40",
+      "note": "The concise reviewer should check all three places against the corrected account. The first two name Paul as the listener and the third says \u2018They tell it to the eyewitnesses\u2019 in the account of Chrysostom. The concise study belongs to a later stage."
+    }
+  ],
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/17ab850ff475766b/seals/study-review-0002.json",
+    "sha256": "4e83121bd34417bfb8d9e5ca15c0578ef4fc5eaa41a804048b14648579e4f55f"
+  },
+  "stage": "study-review",
+  "summary": "The revised expansive study resolves HOM-002. One error remains in its research plan. I read the converted page in full, checked the five revised sections and all 26 worksheet entries against the 18 passages, and opened the surrounding texts, including Schuster I, pp. 416\u2013417, in the scan. I compared the eleven appointments with the collation and scope, the biblical passages with Challoner and the Latin comparisons with the Clementine Vulgate. Each appointment has a full explanation, and the English witnesses and limits are clear. I did not repeat the Missal image collation, rights inquiry or chronology calculations. How can so few disciples reach a multitude when so much seed is lost? Christ gives those who receive the word power to pass it on even among enemies. In Homilies on Matthew XLVI.2 Chrysostom reasons from \u2018hid\u2019 to actual mixing and from the leavened meal to new leaven for the rest. The study follows him and uses Schuster\u2019s reason for the choice of unlikely instruments to explain why the missionaries cannot take the credit. Why ask for hunger after receiving Christ\u2019s gifts? A person may recognize Christ and still resist him until love reaches the whole heart, soul and mind. The study follows Bede, Exposition of Luke II on 4:22, from acknowledgment of need to contempt for Joseph\u2019s son, then shows why the first of Augustine\u2019s three possibilities in Questions on the Gospels I.12 answers that difficulty. The four senses and the comparison keep the two answers distinct. I checked the latest author notes and confirmed the discrepancy in the plan."
+}

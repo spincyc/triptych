@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-bindings.toml:185",
+      "out_of_scope_reason": "RES-001 named this binding in the first review. The research revision corrected the source pack, and the unchanged binding belongs to registration.",
+      "problem": "Binding 23 still says that distant hearers can recount the deeds \u2018before the eyewitnesses arrive\u2019. In Homily II on 1 Thess 1:8\u20139, NPNF I.13, lines 29547\u201329561, Chrysostom says the people who never saw the deeds speak before those who saw them can tell the story. He gives no arrival time. The corrected account in research/source-pack.toml:73 has yet to reach this direct witness record.",
+      "repair_target": "registration",
+      "required_result": "Use the corrected chrys-report summary from research/source-pack.toml:73 for the first sentence of binding 23. Keep the second sentence about judgment and refresh the binding digest in research/source-dispositions.toml.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "research/source-bindings.toml:265",
+      "note": "Binding 33 summarizes the two lessons together. The research author\u2019s note gives a more precise account. Schuster sees the hundredfold crop in the Epistle on p. 416 and God\u2019s use of apparently unsuitable instruments in the Gospel on p. 417. The study makes the connection."
+    }
+  ],
+  "review_inputs": {
+    "files": 149,
+    "path": "build/tpt-runs/17ab850ff475766b/seals/research-review-0001.json",
+    "sha256": "101def52cd5a4ca5f7739b9ec19db38babe0a6c84cf1253892848664df79c214"
+  },
+  "stage": "research-review",
+  "summary": "I checked both revised records, the earlier findings and the authors\u2019 notes. I compared the 18 passages with their registered texts or Schuster\u2019s page images, both arguments with the Missal and Challoner, and the 17 chronology rows with their verses and recorded evidence. I did not reopen the restricted Psalms extract or the print sources behind the unchanged chronology records. On the fear that few witnesses will survive the losses of the sowing, Chrysostom, Matthew XLVI.2, takes \u2018hid\u2019 to mean that Christ\u2019s few disciples stay mixed even with enemies and become leaven for others. Schuster, The Sacramentary I, pp. 416\u2013417, treats growth in the Epistle and God\u2019s choice of instruments in the Gospel separately. The plan and production record now own the comparison, resolving RES-002. On the danger of admiring Christ while despising him, Bede on Luke 4:22, PL 92, col. 375A\u2013C, finds both recognition and contempt in clauses omitted by the Communion. Augustine, Questions I.12, offers heart, soul and mind as one of three readings of the measures. The source pack now gives the right order of speaking in Homily II on 1 Thessalonians, but the corresponding binding still misreports it."
+}

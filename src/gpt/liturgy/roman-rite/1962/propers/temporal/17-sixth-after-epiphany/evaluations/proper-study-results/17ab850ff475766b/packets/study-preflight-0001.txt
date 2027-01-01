@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 17ab850ff475766b
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/20-commentary.tex:7,10 and sections/30-witnesses.tex:36","problem":"The phrases about the angel sending Cornelius to Peter reproduce Augustine\u2019s shorthand faithfully. Without his next clause a reader could take Cornelius to be the traveler. Augustine immediately adds in \u00a711 that Peter came to Cornelius, in agreement with Acts 10:5\u20138, 22\u201325.","required_result":"Keep the angel\u2019s role and clarify the direction at the first telling. \u201cThe angel directed Cornelius to send for Peter.\u201d Later, \u201cCornelius has already seen and heard the angel when he is told to send for a man.\u201d","severity":"advisory"},{"id":"STU-006","location":"sections/20-commentary.tex:93","problem":"The Isaiah reference stops with the prophet volunteering in verse 8. The commission itself follows in verse 9.","required_result":"Extend the reference to Isaiah 6:3\u20139 or end the account with Isaiah offering to go.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

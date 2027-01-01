@@ -49,25 +49,25 @@ provider = "gpt"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 2
-disposition = "CHANGES_REQUIRED"
-standing = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 3
+observation_count = 2
 
 [[stages]]
 stage = "homily-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
@@ -95,38 +95,15 @@ observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 2
-disposition = "CHANGES_REQUIRED"
+iteration = 3
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-002"
-severity = "blocking"
-location = "sections/00-opening.tex:3, sections/20-commentary.tex:36, sections/30-witnesses.tex:51, sections/50-comparison.tex:6"
-problem = "The study opens by crediting Chrysostom with saying that people who never saw the deeds ‘tell the story to the eyewitnesses first.’ His Homily II on 1 Thessalonians 1:8–9 (NPNF I.13, lines 29549–29563) says they ‘anticipate’ the eyewitnesses. He specifies who speaks first and leaves the audience open. In 1 Thessalonians 1:9 they ‘relate of us’ what happened. The commentary, the martyr comparison and the visiting messenger’s description take for granted that the missionaries heard the report directly."
-required_result = "Keep the order of speakers clear throughout the study. At the opening, ‘As St John Chrysostom observes, people who never saw what the Thessalonians did tell the story before the eyewitnesses can.’ In the commentary, ‘We get both facts from the people already telling the story of the missionaries’ visit.’ At the martyr comparison refer to those spreading the news, and in the closing supposition imagine one of those who heard about the Thessalonians. A conversation with Paul may be explicitly imagined, as the repaired homily now does."
-repair_target = "study"
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-002"
-severity = "blocking"
-location = "sections/concise/10-commentary.tex:40, also line 6 and sections/concise/04-themes.tex:17"
-problem = "“They tell it to the eyewitnesses” gives Chrysostom a claim about who listened. In Homilies on First Thessalonians II on 1:8–9, people who had not seen the deeds speak before the eyewitnesses can. Paul says they report about the missionaries (1:9, de nobis). Neither passage identifies the audience. The opening of the comparison assumes the visitor was one of the men who told Paul, and the essay has already singled Paul out as the listener."
-required_result = "Keep the order of speaking without assigning an audience. The essay could say, “By now other Christians can describe the welcome Paul received.” Introduce the visitor with “Suppose a man who had heard about the Thessalonians came to your house.” At line 40 let the hearers by report tell the story before the eyewitnesses can, and move straight to the question of envy."
-repair_target = "synthesis"
-
-[[observations]]
-stage = "homily-review"
-location = "sections/concise/10-commentary.tex:6,40"
-note = "The concise study repeats the opening’s attribution in the account of Chrysostom (‘They tell it to the eyewitnesses’) and presupposes it in the visitor’s description. The concise reviewer should check these places when the study changes. The present stage has no concise repair target."
 
 [[observations]]
 stage = "research-review"

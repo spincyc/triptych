@@ -335,3 +335,44 @@ The second review found all three corrected.
 
 The homily passed on first reading. Its reviewer assessed the
 pace from the text without a timed delivery.
+
+## Sixth Sunday after the Epiphany, English
+
+1962, 17 · [Research](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany/evaluations/proper-study-results/17ab850ff475766b/record.md) · accepted
+
+Research needed two returns. The first corrected who speaks first in
+Chrysostom and separated Schuster’s treatment of the lessons from the
+comparison made here. The next carried those distinctions into the
+source records. The study review corrected the explanation of the
+Secret and the sequence in the parable of the weeds. The revision
+clarified the accounts of Cornelius and Isaiah and gave both sets
+of four senses their own headings. It passed on rereading.
+
+The first concise review found an unsupported claim about what Paul
+could see. The revision follows Jason from his welcome to his summons
+before the city rulers, keeping to the account in Acts 17.
+The second review accepted the correction. The homily author was
+told that five neighboring guides already use an example of siblings
+caring for their mother, a repetition invisible in a single guide.
+
+The first homily review distinguished Chrysostom’s account of who
+brought the news first from the preacher’s imagined conversation
+with Paul.
+The second review confirmed the correction to the homily. It also
+found that the study and concise study named the eyewitnesses as
+the audience for the report. Chrysostom identifies who gets to tell
+the story first. The review returned the attribution to the study.
+
+The third study review accepted that correction in the expansive
+study and found the same mistaken inference in the research plan.
+It also flagged three places in the concise study for review.
+The revised plan explains how the hearers become witnesses in
+turn. The next research review accepted it.
+The study passed. The concise review asked for the same distinction
+in three places, including the opening of the comparison.
+The next review confirmed that the three passages keep the
+listener in the proposed encounter distinct from the people
+named in the sources.
+The third homily review accepted the correction. It assessed the
+speech for one hearing without timing a live delivery.

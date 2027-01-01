@@ -1,0 +1,29 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-pack.toml:73",
+      "problem": "The account of chrys-report, repeated in research/source-bindings.toml:185, says the distant hearers recount the deeds before the eyewitnesses arrive. In Homily II on 1 Thess 1:8\u20139, NPNF I.13, lines 29547\u201329561, Chrysostom says that people who never witnessed the deeds speak first. They anticipate the missionaries\u2019 account. He gives no arrival time or itinerary.",
+      "repair_target": "research",
+      "required_result": "Keep the distinction between those who saw the deeds and those who heard of them. Say that the latter tell the story before the eyewitnesses can speak, as in research/interpretations.md:13. Carry this correction into the corresponding binding context when registration runs again.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/interpretations.md:5",
+      "problem": "The assertion that Schuster expressly reads the lessons together, echoed as his comparison in research/production-review.md:9, overstates The Sacramentary I, pp. 416\u2013417. He describes a hundredfold crop in the Epistle and then explains God's choice of apparently unsuitable means in the Gospel. His explicit reference to a continuation concerns the previous Sunday\u2019s parable. He does not explicitly compare these lessons.",
+      "repair_target": "research",
+      "required_result": "Credit Schuster with each observation at its own place and identify their connection as the study\u2019s synthesis. Retain the distinction already made at line 13 between the sower's hundredfold yield and the study's application of the leaven. Keep the production record consistent.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 149,
+    "path": "build/tpt-runs/17ab850ff475766b/seals/research-review-0000.json",
+    "sha256": "635ffc71a280ce2a768bb69b4311e943f5ab573cb0ea02fc0f74065ddd444ff9"
+  },
+  "stage": "research-review",
+  "summary": "The undated winter formulary is sound. I checked all eleven units and their boundaries on the 1962 images, pp. 48\u201349 and 293, with RG 9\u201318 and 91, RGMR 298 and the start of Septuagesima. I compared Pustet and Cummiskey, the repository\u2019s publication basis, Challoner and Clementine verses, all 18 excerpts in context, the two study translations, the five authors\u2019 standing, the registered loci and the 17 chronology rows. I checked the psalm composition limit and Luke responsa VI\u2013VII on the USCCB and Vatican sites without reopening the archived USCCB delivery or 1912 AAS scan. I did not repeat the discovery searches or the whole-library checks. For the first interpretation, Chrysostom, Matthew XLVI.2, meets the fear of too few witnesses after the losses of the sowing. The leaven acts by mixing with the meal, and what it changes becomes leaven in turn. Schuster, I, pp. 416\u2013417, supplies complementary observations. For the second, Bede, Luke II, PL 92, 375A\u2013C, finds both recognition and contempt in the full Nazareth verse. The Communion selects the wonder alone. Augustine, Questions I.12, permits the heart, soul and mind as one of three readings of the measures. Both arguments are viable once the two attributions below are narrowed."
+}

@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-002",
+      "location": "sections/00-opening.tex:3, sections/20-commentary.tex:36, sections/30-witnesses.tex:51, sections/50-comparison.tex:6",
+      "out_of_scope_reason": "HOM-001 dealt with the speech. The earlier review took the conversation to be the study\u2019s own illustration, as the argument at sections/30-witnesses.tex:29\u201332 leaves the audience open. The new derive-homily author note identified the direct attribution in the study\u2019s opening. Checking it against the source after the repair shows the same error already stood in the study from which the speech drew it.",
+      "problem": "The study opens by crediting Chrysostom with saying that people who never saw the deeds \u2018tell the story to the eyewitnesses first.\u2019 His Homily II on 1 Thessalonians 1:8\u20139 (NPNF I.13, lines 29549\u201329563) says they \u2018anticipate\u2019 the eyewitnesses. He specifies who speaks first and leaves the audience open. In 1 Thessalonians 1:9 they \u2018relate of us\u2019 what happened. The commentary, the martyr comparison and the visiting messenger\u2019s description take for granted that the missionaries heard the report directly.",
+      "repair_target": "study",
+      "required_result": "Keep the order of speakers clear throughout the study. At the opening, \u2018As St John Chrysostom observes, people who never saw what the Thessalonians did tell the story before the eyewitnesses can.\u2019 In the commentary, \u2018We get both facts from the people already telling the story of the missionaries\u2019 visit.\u2019 At the martyr comparison refer to those spreading the news, and in the closing supposition imagine one of those who heard about the Thessalonians. A conversation with Paul may be explicitly imagined, as the repaired homily now does.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "sections/concise/10-commentary.tex:6,40",
+      "note": "The concise study repeats the opening\u2019s attribution in the account of Chrysostom (\u2018They tell it to the eyewitnesses\u2019) and presupposes it in the visitor\u2019s description. The concise reviewer should check these places when the study changes. The present stage has no concise repair target."
+    }
+  ],
+  "review_inputs": {
+    "files": 11,
+    "path": "build/tpt-runs/17ab850ff475766b/seals/homily-review-0001.json",
+    "sha256": "5e349b30d14f704f578cb61b44f8f84a2a2501aa2edfe9012c620a1aa4988332"
+  },
+  "stage": "homily-review",
+  "summary": "The revised homily resolves HOM-001. When the starter jar is empty, where can a neighbor find leaven for another loaf? Jesus says the woman hid it \u2018until the whole was leavened.\u2019 Paul says \u2018we need not to speak any thing\u2019 because others already tell the story. The Offertory\u2019s \u2018I shall declare the works of the Lord\u2019 gives the child who saw his father kneeling in the kitchen something to do as an adult. He can tell a younger person this week how another person\u2019s example helped him turn to God in prayer. The speech makes this one act clear without the note. I read the converted speech before its note, compared the TeX and all 24 worksheet entries with the study, the collated Missal texts, Challoner\u2019s verses and the surrounding passages in Chrysostom, and checked the translation credits and the 139-word note. I did not time a delivery or recollate the Missal images. The revised speech and note distinguish Chrysostom\u2019s observation from the imagined conversation with Paul. The expansive study still attributes that conversation to Chrysostom and requires correction."
+}
