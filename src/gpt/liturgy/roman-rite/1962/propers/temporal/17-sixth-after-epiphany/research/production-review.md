@@ -49,3 +49,11 @@ GPT-6, Codex, high effort per packet. Other settings unexposed.
 Removed the claim about carrying gifts to the altar. Distinguished the speakers in *quaesumus* from the single *nos* shared by the four verbs of the Secret. Restored the timing in Matthew 13:25, 30 and extended the reference to Isaiah 6:9. Checked the direction of Peter’s journey in Augustine on Psalm 96 (97), §§10–11, and Acts 10:3–8, 22–25. The sentence “Peter came to Cornelius” falls within the ellipsis in the excerpt from §11.
 
 The exposition has 6,926 words. Read all 26 worksheet entries against the 18 passages. The document refresh, source check, content preflight, passage check and conversion passed. On the converted page each set of four senses now has its own heading at the same level as the preceding discussion. Independent review and any print assessment remain separate.
+
+## Derive-synthesis, iteration 0 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings unexposed.
+
+Wrote the concise study and its manifest entries. The comparison follows a visitor who brings news of the Thessalonians. Chrysostom takes the three measures as a multitude. The account of a single person's love draws on one of Augustine's three suggestions. The question about Joseph comes from the full verse in Luke. The Preface appears in the inventory and essay only.
+
+Preflight counted 3,611 words, with 79 in the overview, 853 in the essay and 2,679 in the commentary. Overlap with the expansive study was 0.5 percent. Read the 25 worksheet entries against 17 passages and the appointed texts. All 23 notes are marked. The refresh, source check, content preflight, passage check and conversion passed. Inspected the converted tables and commentary. Independent review and any assessment of print layout remain separate.
