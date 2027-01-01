@@ -13,3 +13,9 @@ GPT-6 en Codex, esfuerzo alto según el encargo. Los demás parámetros no está
 Registré la imagen de la hoja 0201 de AI159 que contiene Rom 12, 16–21. Su huella difiere de la de diciembre aunque la dirección coincida. Comprobé también la huella de la hoja 0203, que no se utilizó. Identifiqué cuatro extractos de Agustín en tres pasajes latinos nuevos, Sal 78, § 14, Sal 43, § 10 y Sal 129, §§ 1–3. El cotejo se limita a las transcripciones digitales. Estos pasajes y la hoja de PL 24 quedan pendientes para el comentario común. Para las fechas basadas en imágenes ya registradas consulté los registros de los pasajes, sin repetir la inspección de esas imágenes.
 
 Pasaron los controles de los 65 vínculos y sus 65 decisiones. Doce remiten a pasajes que ya figuran en el comentario común, cuatro quedan pendientes y los demás documentan los textos, la cronología o los derechos. La comprobación automática cotejó los dieciséis extractos con textos de la biblioteca.
+
+## Research, iteration 1
+
+GPT-6 en Codex, esfuerzo alto según el encargo. Los demás ajustes no están expuestos. Cotejé con el latín de Agustín la pregunta del Sal 43 (44), § 9. «¿Por qué nos gloriaremos?» recoge el mismo verbo que las dos citas del versículo. Conservé también la segunda pregunta y las dos razones que da Agustín en el extracto. En los comentarios al Sal 84 (85), § 4, y al Sal 78 (79), § 14, quité del latín y del español dos marcas de omisión entre frases contiguas. Comprobé que los demás cortes sí omiten palabras.
+
+El control cotejó los dieciséis extractos con los textos registrados. Revisé las quince filas de la cronología y comprobé que la regeneración no produjo cambios. Esta revisión se limita a los pasajes y a la cronología. No repetí el cotejo de las imágenes de los misales y de Torres Amat.
