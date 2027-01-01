@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.irenaeus.adversus-haereses.migne-pg-7-paris.3-19-1-checked-text-db2fe4a9"
+edition_id = "edition.irenaeus.adversus-haereses.migne-pg-7-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces one section of the ancient Latin version of Irenaeus as printed in Migne’s Patrologia Graeca volume 7, a nineteenth-century Paris printing in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 by Claude Opus 5.6 from artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0499-887ef37c (sha256 887ef37cbfa6d633500ae7e53bec8e7ec52471812ce48ae3292c26a62f06c07e) and artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0500-3be164a0 (sha256 3be164a041cf47fd4dd0cfcbc8bc12decd71e83bf5d42ec3aa6ba1d187f52a20), read on the images themselves, columns 938 C to 940 A."
+retrieved = "2026-12-31"
+sha256 = "db2fe4a95ba9cee1df9a8e17456f2917d51e983b6f60f4a1e429dbae62b42f2a"
+byte_size = 1437
+path = "src/sources/works/irenaeus/adversus-haereses/editions/migne-pg-7-paris/artifacts/3-19-1-checked-text-db2fe4a9/3-19-1.txt"
+derived_from = "artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0499-887ef37c"
+transformation = "Read the named columns on the page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extent with one sense unit per LF-terminated UTF-8 line; preserve the printing’s wording, spelling, capitalization, quotation marks and punctuation; join line-end hyphenation; close up the space the printing sets before colons, semicolons and question marks; the ancient Latin alone is transcribed, and not the Greek of Theodoret set beside part of it; the section number is omitted; omit the superscript numbers of the notes and the marginal column letters; italics are not marked; expand nothing."
+indexable = true
+encoding = "utf-8"
