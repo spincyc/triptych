@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "b8487ed616850f70"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
 accepted_count = 0
-advisory_count = 1
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -69,6 +69,63 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "b8487ed616850f70"
+workflow = "proper-study"
+workflow_version = 27
+standing = 5
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/10-texts.tex:124, sections/20-texts-explained.tex:110–112 and sections/30-inheritance.tex:69"
+problem = "Twice the priest is said to ask for life in the Kingdom. On p. 184 of the U.S. Missal the petition concerns sanctifying the offerings. Life in the Kingdom is God's promise, given as grounds for the petition. The Latin also has promittitur. The explanation says only that the priest speaks of life and misses the connection. The shared record correctly calls it a promise."
+required_result = "Keep the petition and its reason distinct in all three places. For example, ‘The priest asks God to sanctify the gifts. He recalls what God has promised us in the birth of his Son.’ In the interpretation, ‘When we hear of God's promise of life in the Kingdom, we can have in mind a very large company.’"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/10-texts.tex:20"
+problem = "‘The Latin numbering includes more lines at the opening’ suggests the U.S. reading lacks part of the introduction. The publisher's p. 141 includes the praise among the chosen and the blessing among the blessed, just as Challoner does in verse 4. The difference here is how the lines are numbered."
+required_result = "Say that the opening numbered Sirach 24:1–2 in the U.S. Lectionary corresponds to Ecclesiasticus 24:1–4 in Challoner. Keep the separate, real difference about the tent."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/20-texts-explained.tex:63"
+problem = "The heading adds ‘by name’ to Paul's remembrance of the faithful. Ephesians 1:15–16 addresses them together. Chrysostom, Homilies on Ephesians III, begins with whole cities and peoples and marvels at how many Paul remembers. Neither says he names individuals."
+required_result = "Use a heading that follows the change in the letter, such as ‘Ephesians. From blessing God to praying for the faithful’."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/20-texts-explained.tex:20–24, 106–108, 122–125 and 136–138"
+problem = "Several explanations give an illustration or a topic where the reader needs the substance of the withheld text. The Collect never explains the request concerning God's glory in the world. The Christmas intentions could be any Sunday's, though Appendix V, example 4 applies the Nativity to distress and the reception of Christ to families and the poor. Preface II omits the unity of creation and the return of straying humanity to the Kingdom. Preface III leaves the reader guessing what we receive in the exchange. The Prayer after Communion names two desired effects but passes over what is to bring them about. These omissions matter especially because the guide cannot print the prayers."
+required_result = "Explain the distinctive requests and reasons once, in study prose, keeping the options clear and avoiding substitute translations. For example, ‘For a family that has welcomed Christ, the Christmas intercessions raise a further question. Would the family recognize him in a poor visitor?’ And ‘Preface III gives us the other side of the exchange. By joining our mortal nature to himself, the Word gives us a share in eternal life.’ Bring out the Collect's appeal for God's glory to fill the world, the two aims of restoration in Preface II and the dependence of both petitions after Communion on the sacrament just received. Where the latter is cited to the English p. 184, sins or offenses convey its wording, with vice as a possible application."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-005"
+severity = "blocking"
+location = "sections/30-inheritance.tex:73 and sections/40-sight.tex:72"
+problem = "On the converted page both sets of four senses fall inside the final subsection, ‘The person ahead of me at Communion’ and ‘Why believers still need light’. They actually interpret each argument as a whole."
+required_result = "Give the four senses their own sibling subsection in each interpretation, for example ‘The four senses of our inheritance’ and ‘The four senses of the healing of sight’. Keep the distinct content of the two lists."
+repair_target = "study"
+
 [[advisories]]
 stage = "research-review"
 id = "RES-003"
@@ -76,3 +133,11 @@ severity = "advisory"
 location = "research/source-bindings.toml:351"
 problem = "The older context for II.13 still says “a divided human estate.” In the example the one son inherits everything. Division is the prospect the father is glad to avoid. The revised source pack and interpretation distinguish these correctly."
 required_result = "When the binding is next updated, describe the father's joy that his son will inherit the whole estate and the Son's willingness to share his inheritance."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-006"
+severity = "advisory"
+location = "sections/40-sight.tex:55"
+problem = "‘What Paul still wants them to understand has two parts’ leaves the count sounding like Paul's. Chrysostom groups the subjects in two, then immediately considers why Paul enumerates three in the longer stretch through verse 19. The two subjects described here are accurate."
+required_result = "Make the grouping explicitly Chrysostom's, for example ‘Chrysostom gathers what Paul wants them to understand under two heads.’"

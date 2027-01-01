@@ -86,3 +86,23 @@ ends after Sirach. The remaining structural evidence is the Latin
 order. There is no U.S. occurrence or parish chant selection. The
 limits on print comparison recorded above remain. No print edition
 was requested.
+
+## Author-study, iteration 1
+
+GPT-6 via Codex, high effort per packet, other settings unexposed.
+On January 1, 2027 I distinguished the petition over the offerings
+from the promise on which it rests. I checked the orations, the
+optional Christmas intentions and the three alternative Prefaces
+against the U.S. Missal, pp. 184, 538, 540, 542 and 1465–1466.
+I clarified what the Church asks for the world, for those in
+distress and for communicants, and what the Incarnation restores
+and gives. I compared the opening of Sirach on p. 141 of the U.S.
+Lectionary sample with Challoner. I revised the heading for
+Ephesians and credited the twofold explanation to Chrysostom.
+
+The study has 8,075 words of exposition. The source checks and
+content preflight passed. I read the worksheet against its passages
+and the records for protected texts (64 marks, 28 passages and 58
+notes, none unmarked). I checked on the converted page that each
+interpretation's four senses have their own subsection. The earlier
+limits on the U.S. sample and print comparison remain.
