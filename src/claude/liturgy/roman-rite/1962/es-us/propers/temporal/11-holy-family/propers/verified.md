@@ -5,6 +5,9 @@ Research stage, iteration 0, of `proper-study` run `3cb161bc0882970d`, 31 Decemb
 Latin below is the form the three Spanish documents quote. The raw machine pulls
 are in `propers/retrieved.txt`; they control nothing.
 
+The research stage of `proper-study` v27 kept this file on 1 January 2027. It changed this
+note and the reference in the last section, and did not open the page images again.
+
 ## Controlling edition
 
 | | |
@@ -228,4 +231,4 @@ arrangement is used.
 None between the page images and the text printed above. The differences between the
 Missal and the Bible (*Rex* at Is 45,15; *Iesum* and *parentes eius* at Lc 2,22;
 *Iesus* at Lc 2,51; *Fratres*; *in domo tua, Domine* and the rest) are in
-`research/scope.md`, section 3.
+`research/scope.md`, under "The Missal's words and the Bible's".

@@ -1,29 +1,15 @@
-# Records outside this leaf that its research relies on and that
-# research/source-bindings.toml does not already seal. Declared on 31 December
-# 2026 by the research stage (iterations 0 to 3) of proper-study run
-# 3cb161bc0882970d; read again by source registration (iteration 2).
+# Files under src/ that this research relies on and that research/source-bindings.toml
+# does not seal. Reviewed on 1 January 2027 by the research stage of proper-study v27.
 #
-# - Rights and provenance behind propers/verified.md, the Spanish rights record
-#   that settles why no Spanish of the orations is printed, and the es-US names
-#   of the Mass parts and books.
-# - Titles, calendar and rubric inputs for the occurrence and the appointed loci,
-#   the Spanish title of the feast, and the expected-target rows of this formulary.
-# - Author standing (research/scope.md 6) and the records behind
-#   commentary-work-index: loci, passages, and what each collected volume holds
-#   (research/scope.md 1 and 13).
+# - Rights and provenance of the Latin; the es-US rights record that settles why no
+#   Spanish of the prayers is printed; the es-US names of the Mass parts.
+# - Calendar, rubric and title inputs for the date, the appointed places and the
+#   Spanish title.
+# - Author standing, and the records behind commentary-work-index, on which every
+#   statement in research/scope.md rests that no witness was found for a verse.
 #
-# Not declared: the research records of the English counterpart. They were read as
-# leads only. Every lead kept was read again at its source (research/scope.md 10).
-# They belong to another edition and language, and no file may be declared as an
-# input across that boundary.
-#
-# - The passage-locus index of the six biblical books that the Mass uses. It
-#   supports the counts of entries in research/scope.md 4.2 and 13, and through
-#   them every statement there that no witness was found for a verse. It grows with
-#   each passage registered for any guide; then those statements are to be tested
-#   again.
-#
-# The chronology engine seals the corpus files it reads, so they are not listed.
+# The English counterpart's records are leads only and are not inputs. The chronology
+# engine seals the corpus files that it reads.
 paths = [
   "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
   "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
