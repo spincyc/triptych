@@ -339,6 +339,7 @@ class Result:
     seconds: float = 0.0
     actual: tuple[str, ...] = ()
     exit_status: int = 0
+    finished: bool = True
 
 
 def tool_paths() -> list[Path]:
@@ -691,7 +692,9 @@ def replay_one(capture: Capture) -> Result:
     try:
         actual, exit_status = run(capture.command)
     except subprocess.TimeoutExpired:
-        return Result(capture, "diverged", problems=("the run did not finish in 900s",))
+        return Result(
+            capture, "diverged", problems=("the run did not finish in 900s",), finished=False
+        )
     elapsed = time.monotonic() - started
     problems = compare(capture, actual)
     known = STALE.get(capture.command)
@@ -823,6 +826,14 @@ def recapture(names: list[str] | None = None, *, accept_failing: bool = False) -
                        if result.status == "diverged"]
             for position, result in pending:
                 capture = captures_of(path)[position]
+                # A run that was stopped printed nothing to record. Writing that
+                # would erase the transcript and make silence the expectation.
+                if not result.finished:
+                    print(
+                        f"  refused    {capture.label}\n"
+                        f"             {result.problems[0]}, so there is no transcript to record."
+                    )
+                    continue
                 fresh = recaptured(capture, list(result.actual))
                 if list(capture.output) == fresh:
                     print(f"  unfixable  {capture.label}")

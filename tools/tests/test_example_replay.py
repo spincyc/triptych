@@ -337,6 +337,25 @@ class MachineryTests(unittest.TestCase):
             self.assertEqual(replay.captures_of(tool)[0].output, ("created",))
             self.assertEqual(state["calls"], 2, "one actual invocation per pass")
 
+    def test_recapture_never_writes_a_run_that_was_stopped(self) -> None:
+        """Until 2026-12-31 a command past the time limit had its sample erased."""
+        scratch = ROOT / ".scratch/example-recapture-tests"
+        scratch.mkdir(parents=True, exist_ok=True)
+        with tempfile.TemporaryDirectory(dir=scratch) as directory:
+            tool = Path(directory) / "example"
+            tool.write_text('EXAMPLES = {\n    "": (\n        Example(\n            "fixture-slow",\n            (\n                "wrote 3 files",\n            ),\n        ),\n    ),\n}\n')
+            before = tool.read_text()
+            shown = io.StringIO()
+            with mock.patch.object(replay, "TOOLS", Path(directory)), \
+                    mock.patch.object(replay, "tool_paths", return_value=[tool]), \
+                    mock.patch.object(replay, "prepare"), \
+                    mock.patch.object(replay, "run", side_effect=subprocess.TimeoutExpired("fixture-slow", 900)), \
+                    mock.patch("sys.stdout", new=shown):
+                for accept_failing in (False, True):
+                    self.assertEqual(replay.recapture(["example"], accept_failing=accept_failing), 0)
+            self.assertEqual(tool.read_text(), before)
+            self.assertIn("did not finish in 900s", shown.getvalue())
+
     def test_recapture_keeps_the_elisions_it_was_given(self) -> None:
         one = capture("tools/example", ("kept", "cut a... [+1 chars]", "... 2 more lines"))
         self.assertEqual(
