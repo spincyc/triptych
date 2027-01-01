@@ -1,0 +1,508 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany"
+
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La edición típica fija la clase del domingo y distingue su celebración después de Epifanía de la reanudación. Contiene los cinco cantos, las dos lecturas y las tres oraciones. La indicación bajo la Secreta remite al Prefacio de la Santísima Trinidad."
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+loci = ["Rubricae generales 12, 14, 16–18", "Rubricae generales Missalis romani 427–428, 474–475, 480–482, 485 b, 494 b", "Proprium de tempore, pp. 1–2, 44, 47–48, nn. 1, 8, 326–335", "Praefatio de sanctissima Trinitate, p. 293, n. 1082"]
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-5-orations"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La Colecta y la Poscomunión llegan hasta in unitate, la Secreta hasta Per Dominum."
+source_fingerprint = "sha256:6d8d3c20921967a2f37cb36a4dc4713ae2ce5746d7c75d9f065fe7826d771df1"
+loci = ["Collect at printed p. 47, no. 327; artifact PDF p. 128; Secret at printed p. 48, no. 333; artifact PDF p. 129; Postcommunion at printed p. 48, no. 335; artifact PDF p. 129"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El impreso de Ratisbona documenta la doxología, las conclusiones, el propio y el Prefacio anteriores a 1962. La guía conserva la ortografía vaticana y omite las oraciones adicionales de 1862."
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+loci = ["pp. 1–2 (PDF 87–88)", "pp. 42–44 (PDF 128–130)", "pp. 251–252 (PDF 337–338)"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El archivo retrieved.txt conserva estas líneas sin enmienda. La lectura sigue la página impresa."
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+loci = ["Dominica quinta post Epiphaniam, líneas 17994–18207"]
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-5--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Colecta en el Devocionario completo de Remigio Vilariño, S. J., Bilbao, 1923, 5.ª edición. Conserva la conclusión completa."
+source_fingerprint = "sha256:da01f007cff1f253e7c062949e5bbaa6626cb5cf28eb7b31ff915a39f08bad99"
+loci = ["epiphany-5/collect"]
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-5--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Secreta en el Devocionario completo de Remigio Vilariño, S. J., Bilbao, 1923, 5.ª edición. Conserva los puntos suspensivos después de Jesucristo."
+source_fingerprint = "sha256:d57ad63c1f59929b309d4f998e9861871ee504e456ba55c20b954ba2ed943455"
+loci = ["epiphany-5/secret"]
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-5--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Poscomunión en el Devocionario completo de Remigio Vilariño, S. J., Bilbao, 1923, 5.ª edición. Llama prenda a los sacramentos y abrevia la conclusión."
+source_fingerprint = "sha256:b31c99bd9b7430082306330eac563b96e1e4321df532c7dfbae1a13f221b6d24"
+loci = ["epiphany-5/postcommunion"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Los tres salmos sitúan el júbilo de Sion, el temor de los reyes y la acción de gracias por la vida en el contexto de cada canto."
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+loci = ["Ps.96.1-12", "Ps.101.1-29", "Ps.117.1-29"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El Introito nombra a Dios, el Gradual cambia gloria por maiestate y el Ofertorio suprime la repetición del primer miembro."
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-58-colosenses-c6b18194"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El saludo nombra a los destinatarios. La exhortación al perdón y al canto sigue al despojo del hombre viejo. En 3,15 se lee «triunfe»."
+source_fingerprint = "sha256:15bdd7b988acb85803a2e838a0848d5e53be8c3ff5f600247565fa906ae52e51"
+loci = ["Col.1.2", "Col.3.1-25"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La Epístola añade Fratres, omite ergo y nombra a Jesucristo al final donde el versículo dice per ipsum."
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+loci = ["Col.3.12-17"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La parábola junto al mar termina en el granero. La explicación a los discípulos se da después, en casa, en los vv. 36–43."
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+loci = ["Matt.13.1-58"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El Evangelio sustituye las palabras iniciales del v. 24."
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+loci = ["Matt.13.24-30"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "En Nazaret el asombro da paso a la pregunta por José y luego al rechazo."
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+loci = ["Luke.4.1-44"]
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La Comunión retiene el asombro y dice de ore Dei donde el versículo dice de ore ipsius."
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+loci = ["Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-bible-pages-3eac55e2"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "El índice de Emendatio señala las hojas de los tomos III y IV para el cotejo de los versículos."
+source_fingerprint = "sha256:d00880c9ea97de15da4cd56eabbc922b9322bdb045e78921389d2a511c4d3093"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-aliases-9faa4ed4"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Ninguna de estas referencias exige cambiar de número de versículo en Torres Amat."
+source_fingerprint = "sha256:ffe440c780962fc45a6c73900651976830b7b3bf94f458e5a1dabbc8cbfabf78"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La tabla se consultó para distinguir las lecturas ya cotejadas del examen de las imágenes de este domingo."
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Las enmiendas de esta tabla no modifican los versículos del propio."
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-a4eb54a7"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "En el título de Sal 96,1 las palabras «Salmo de» van en cursiva."
+source_fingerprint = "sha256:6129f2bc97b3381805b16478c9d88b53f0d5938be60f93e9f069b384722710f8"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-57092d6f"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "Las enmiendas de esta tabla no modifican los versículos del propio."
+source_fingerprint = "sha256:7936e5e64863fa95c31442cbdd22bccb02bc66da1ed1e8bb3240de058c7762da"
+loci = ["Ps.96.7-8", "Ps.96.1", "Ps.101.16-17", "Ps.117.16-17", "Col.3.12-17", "Matt.13.24-30", "Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-ced63b69"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "En el título de Sal 96,1 se distinguen las cursivas de «Salmo de»."
+source_fingerprint = "sha256:3aafbf588814c7f4c0e8bf21b704829051d2a8bf821e901b6602489fd5ec2756"
+loci = ["Ps.96.7-8", "Ps.96.1"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0056-2740a4f1"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja permite cotejar las palabras y las cursivas del traductor en Ps.101.16-17."
+source_fingerprint = "sha256:5bff63088f463febd78bf5516b287eef20bdb2a1aaeee47a3cc500f04fe835c1"
+loci = ["Ps.101.16-17"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0064-ce8287a6"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja permite cotejar las palabras y las cursivas del traductor en Ps.117.16-17."
+source_fingerprint = "sha256:43365e3fdd33854917d44bd462d168a24c22ea4155482f21ea01921d49a161ef"
+loci = ["Ps.117.16-17"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0077-d120f0af"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja permite cotejar las palabras y las cursivas del traductor en Luke.4.22."
+source_fingerprint = "sha256:ce36fa7eef4351251cc038ac2abb5cf7d273d88e48f0114ec074cf472f52eb64"
+loci = ["Luke.4.22"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0276-dff364ce"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja termina después de «perdonándoos» en Col 3,13."
+source_fingerprint = "sha256:b542280f13d5e3b9f00abf045cd983e1faf4799d8ecf3f7dd5083744696c0012"
+loci = ["Col.3.12-13"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0277-745523cb"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja reanuda Col 3,13 con «mútuamente»."
+source_fingerprint = "sha256:be2cd002a96e7128b25a7168c6f964a4b5d999baaae5ffcdd61cb0636d33d66c"
+loci = ["Col.3.13-17"]
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0027-e9bed21f"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La hoja permite cotejar las palabras y las cursivas del traductor en Matt.13.24-30."
+source_fingerprint = "sha256:be272f266bd1a934793d1607cfe9f8c97383480322263f7909ca6a6358bbc91f"
+loci = ["Matt.13.24-30"]
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-46"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "El texto griego compara el parecido de la cizaña con el engaño del error. La segunda unidad distingue entre matar y otras formas de coacción. Las erratas aconsejan la exposición indirecta."
+source_fingerprint = "sha256:44844448abd68455ea5abc0f000bd85d9b47f4ed8dc266edb885929b5f3b393e"
+loci = ["46"]
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-08"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "En las secciones 2 y 3 el perdón alcanza las faltas graves, la caridad mantiene unidas las virtudes y la paz de Dios arbitra entre la paciencia y la venganza."
+source_fingerprint = "sha256:424a60871311be4469cf97a7e40568565c097cb3e3b3a408a855e174d9f4da7f"
+loci = ["8"]
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-colossians.migne-pg62-paris-1860.homily-09"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "La lectura de la Escritura en casa y el canto interior en la plaza ilustran la enseñanza mutua y la atención a Dios."
+source_fingerprint = "sha256:e7913c7f19c04f5fe75e5dfd7db3a8a9941b5318f45016eb75cbac4e349486f0"
+loci = ["9"]
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.96.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "A las islas adonde llegó el Evangelio siguen las Iglesias que resisten las olas de la persecución."
+source_fingerprint = "sha256:75edb115d1dadfb16320f2f32192b588fb45a92b749aaa7d192e605184fdea96"
+loci = ["96.4"]
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-marietti-1929-latin.3.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Tomás relaciona exultet con el gozo que sigue a la paz de Cristo. La amonestación exhorta a obrar bien. La edición latina del Institute for Colossians Studies exige el crédito indicado en el alcance."
+source_fingerprint = "sha256:f948cefe3ef098f4603c24570e3f6bc3dc8a6c1e5b9349a0036ed20f287b62a3"
+loci = ["3.3"]
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "El testimonio a favor de Jesús contrasta con el desprecio por conocer a su familia. La Comunión omite la pregunta acerca de José."
+source_fingerprint = "sha256:77ef2191f1e8001a08ab919059a4e2f685451968d860a5e4598cdbb0a13e79f2"
+loci = ["Lc.4.22"]
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-73.2027-01-01-latin-augustinus-it.discorso-095-454e1f08"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "El campo abarca todo el mundo. Los cristianos malos y buenos comparten el campo hasta la siega. Solo exposición indirecta."
+source_fingerprint = "sha256:9441c94c8fb0f08c209ccac68957b1c76a9c789bef626d93df436738ea369505"
+loci = ["73.1"]
+
+[[bindings]]
+source_id = "artifact.augustine.sermo-73.1845-migne-pl38.ia-leaf-n242-ff808a8c"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Agustín exhorta a la penitencia antes de la siega. Los siervos pueden equivocarse y la cizaña se encuentra también en los ábsides."
+source_fingerprint = "sha256:00e03ca6b800b8a71b5f160e0ed3f5e934a0d04550c070d82e76d311a8178572"
+loci = ["73.3-4"]
+
+[[bindings]]
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+context = "La versión de Prevost permite comprobar el alcance de la negación en la segunda unidad griega y las dos razones para excluir la matanza. La exposición española parte del griego."
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+loci = ["46.1"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "El ángel que adora al Señor dirige a Cornelio a Pedro. La Iglesia de Judea se alegra al saber que los gentiles recibieron la palabra."
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+loci = ["96.12-13"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Dos paredes se unen en la piedra angular. El texto de Agustín lee aedificabit y distingue la edificación presente de la aparición del juez."
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+loci = ["101.16-17"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-latin-augustinus-it.psalm-117-441470b4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "La Iglesia proclama la victoria de Cristo en los mártires. Los dos apartados se exponen sin reproducir la página electrónica."
+source_fingerprint = "sha256:406f65e6bd840dfad2cadfe95999c0349ff03a4731dec19418021caf9ab5d9b9"
+loci = ["117.11-12"]
+
+[[bindings]]
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "El comentario al v. 16 explica el temor de los reyes. El del v. 17 distingue la edificación de la Iglesia en la humildad de Cristo y su manifestación futura en gloria."
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+loci = ["Psalmus 101, 16–17, II, p. 182 (PDF 185)"]
+
+[[bindings]]
+source_id = "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "El registro de la reserva de reproducción de Augustinus.it alcanza los textos electrónicos y limita los enlaces públicos a la página de inicio."
+source_fingerprint = "sha256:81a92547b1394d4a02a8c40bd1a3860ac6f83c5cb1f95378f0f678cae6997cb3"
+loci = ["Aviso de derechos de autor y normas sobre enlaces"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-117-testo-e42be417"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Miguel Fuertes Lanero no acredita permiso para reproducirla."
+source_fingerprint = "sha256:d89a070b2256720e602b3a90dd553849a61a8daa0ccd8f2c486d54796fa19b5e"
+loci = ["96.4", "96.12-13"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-122-testo-236f3cc8"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Miguel Fuertes Lanero no acredita permiso para reproducirla."
+source_fingerprint = "sha256:2766c04cc9c57c507c74be6c5f86c77aad91754e011e2429a9f95a329d7c2276"
+loci = ["101.16-17"]
+
+[[bindings]]
+source_id = "artifact.augustine.enarrationes-in-psalmos.2026-12-16-spanish-bac-augustinus-it.esposizione-salmo-143-testo-d006302b"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Balbino Martínez Pérez no acredita permiso para reproducirla."
+source_fingerprint = "sha256:dc78c8eeaa2922082c078d320badcb078cc4acfbf076255d9c5186ce1b9856b9"
+loci = ["117.11-12"]
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-ramirez-torres-clerus.part-27-598c2e04"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Ramírez Torres no acredita permiso para reproducirla."
+source_fingerprint = "sha256:b7f130559cf7b4e25261d87337814d99d9e64670ad045083cd47c9295e9e37a5"
+loci = ["46"]
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homiliae-in-matthaeum.2026-ruiz-bueno-web.msc-peru-78d64f7c"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Ruiz Bueno no acredita permiso para reproducirla."
+source_fingerprint = "sha256:99cf7f110a64699f46aaf9f2c897ceaba1559a7154003d30b7fa12634157e5ad"
+loci = ["46"]
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-colossenses.1978-biblia-clerus-es.part-04-c8baa4c8"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Editorial Tradición no acredita permiso para reproducirla."
+source_fingerprint = "sha256:853892301db3b13b98b2b7df7b719972284ae5670430e503e336451c6411970f"
+loci = ["3.3"]
+
+[[bindings]]
+source_id = "artifact.thomas-aquinas.super-colossenses.2008-verbo-encarnado-es.bilingual-84444ca6"
+role = "rights-control"
+states = ["cataloged", "acquired"]
+context = "La ficha de la versión de Ediciones del Verbo Encarnado no acredita permiso para reproducirla."
+source_fingerprint = "sha256:be9543ba354d4fbb6d79c9974dda20d7d7fcb602fca0bb9def879cf3a756be68"
+loci = ["3.3"]
+
+[[bindings]]
+source_id = "artifact.john-chrysostom.homilies-on-colossians.2023-merino-ciudad-nueva.bpa-125-preview-6e874712"
+role = "bibliographic"
+states = ["cataloged", "acquired"]
+context = "La ficha de la muestra de Ciudad Nueva de la traducción de Marcelo Merino documenta el índice, sin acreditar los pasajes comentados."
+source_fingerprint = "sha256:8f3c8b974ad71e17a03063ce3e461820569614552d83501c3e80e36c4c305a01"
+loci = ["8", "9"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Jacquier recoge varias propuestas para la redacción del Evangelio en lengua semítica."
+source_fingerprint = "sha256:a480e2a9f2c43852006e36dbc35e9f5002542e4c25ec662cbfb854e10e8f34ed"
+loci = ["Gospel of St. Matthew, fecha de composición"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Prat asocia la carta a los Colosenses con la cautividad romana en el año 61."
+source_fingerprint = "sha256:8cfc6ed92e4e3a2b5adfde15bf732276a529799b74311cdd8aaef65ea407f469"
+loci = ["St. Paul, cronología de la cautividad romana"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Durand propone fechas aproximadas para la primera redacción de Mateo y para Lucas."
+source_fingerprint = "sha256:72ff1c7fff77b396328a616ee182353295403d927a4943dea9aae7de2863a792"
+loci = ["The New Testament, Mateo y Lucas"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "La propuesta de Howlett sobre el nacimiento de Jesús atañe a la lectura cristiana del Sal 96."
+source_fingerprint = "sha256:4d444ac7564a34d005acd9b706860ed17ac52132276c595aa3d17702102f1774"
+loci = ["Biblical Chronology, Natividad"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Gerard recoge otra propuesta para la Natividad. Ninguna de las dos fecha la composición del salmo."
+source_fingerprint = "sha256:6c8cf0125e7d429f61dfd59c957c5435e5e2239d6bfbb314c1f9964f139288a7"
+loci = ["General Chronology, era cristiana"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04131b-08367306"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Aherne sitúa la carta entre los años 61 y 63."
+source_fingerprint = "sha256:502714477da0758d87440ec7c18cb55f9e7ce2bcebdf64df3131f8dba269ccec"
+loci = ["Epistle to the Colossians, circunstancias de la redacción"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "El reinado de David se considera únicamente en relación con la atribución tradicional del Sal 96."
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+loci = ["King David, línea 3"]
+
+[[bindings]]
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Maas coloca la enseñanza junto al lago en el tercer viaje."
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+loci = ["Chronology of the Life of Jesus Christ, Third Journey, líneas 101–102"]
+
+[[bindings]]
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Los extractos acotan la fecha de composición sin fijar la de cada salmo."
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+loci = ["Introducción a los Salmos, extractos registrados"]
+
+[[bindings]]
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "Corbett recoge la cronología habitual del reinado de David y otras propuestas."
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+loci = ["article 'David, King,' printed p. 642, opening paragraph"]
+
+[[bindings]]
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "La equivalencia cronológica de Maas permite situar la enseñanza del lago en el año 27."
+source_fingerprint = "sha256:8e714d5f9db2e08f54da02b78a55723bf92afcbc30370a1d564e5a055158c41b"
+loci = ["article 'Jesus Christ,' III.B.3, printed pp. 378 and 380: chronological calibration and Third and Fifth Journeys"]
+
+[[bindings]]
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "La Comisión Bíblica sitúa el Evangelio de Lucas antes de los Hechos y del final de la primera cautividad romana de Pablo."
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+loci = ["responsa-i-ix"]
+
+[[bindings]]
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+role = "context"
+states = ["cataloged", "acquired"]
+context = "La introducción al Salterio excluye una composición tan tardía como el período macabeo."
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+loci = ["Psalms introduction"]

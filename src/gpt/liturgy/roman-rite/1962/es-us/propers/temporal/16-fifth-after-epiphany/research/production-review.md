@@ -9,3 +9,11 @@ Preparé el contexto (360 palabras), el alcance (2078), el cotejo de los propios
 El campo `english` contiene aquí traducciones propias al español. El sermón 73, §§ 3–4, y el comentario de Belarmino se cotejaron en imagen. Para el § 1 del sermón y las dos secciones de Agustín sobre el Salmo 117 se permite solo exposición indirecta. También conviene exponer sin cita los dos pasajes de Crisóstomo sobre Mateo por defectos de la transcripción griega. El alcance precisa el crédito que requiere el texto latino de Tomás. Quedan para la etapa siguiente las vinculaciones y disposiciones de las fuentes.
 
 El cotejo automático de los trece pasajes con texto local comparable y el examen de los veinticuatro registros de traducción no señalaron discrepancias.
+
+## source-registration · iteración 0
+
+GPT-6 en Codex. Esfuerzo alto (`high`) según el encargo. Los demás parámetros no están expuestos.
+
+Vinculé 63 fuentes y registré su uso en el comentario compartido. Las siete hojas de Torres Amat y las dos páginas latinas de Augustinus.it coinciden en tamaño y suma SHA-256 con sus fichas. Comparé los veintiún versículos distintos de los propios con el texto de Emendatio y comprobé los dos fragmentos de la edición de Migne del sermón 73 en las columnas 471–472. Verifiqué los identificadores de las veinticuatro versiones y precisé el de Agustín sobre el Salmo 96, apartado 4. La ficha de traducción conserva el archivo del que procede ese pasaje. Restituí la referencia de Belarmino a Isaías 53 en el latín y en la traducción tras comprobarla en la imagen de la página 182.
+
+Seis pasajes ya figuran en el comentario compartido. Quedan pendientes siete selecciones que requieren cotejo, delimitación o una edición reproducible. El control de Prevost solo aclara la negación del griego de Crisóstomo. Para las traducciones españolas excluidas y las fuentes de la cronología se documenta el alcance de los registros consultados, sin atribuirles un nuevo examen de los originales.
