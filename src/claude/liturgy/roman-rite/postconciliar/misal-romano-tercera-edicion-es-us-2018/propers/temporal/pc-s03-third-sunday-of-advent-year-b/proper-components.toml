@@ -4,6 +4,7 @@ authority_contract = "authority-standing-v1"
 appointed_text_completeness = "rights-limited"
 presentation_contract = "interpretive-pagination-v1"
 chronology_presentation = "orientation-v4"
+coverage_contract = "argued-elements-v1"
 # The twelve keys of propers/verified.md, in liturgical order, as the
 # counterpart's architecture declares them. The solemn blessing is optional.
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
@@ -47,7 +48,7 @@ path = "sections/10-cada-texto.tex"
 modes = ["research"]
 depends_on = ["appointed-texts"]
 element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/source-pack.toml", "research/renderings.toml"]
 
 [[components]]
 key = "one-voice"
@@ -55,8 +56,8 @@ kind = "interpretive-lane"
 path = "sections/20-una-sola-voz.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["first-reading", "responsorial-psalm", "acclamation", "gospel"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/renderings.toml"]
 
 [[components]]
 key = "unknown-in-your-midst"
@@ -64,8 +65,8 @@ kind = "interpretive-lane"
 path = "sections/30-en-medio-de-ustedes.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["entrance-antiphon", "second-reading", "gospel"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/renderings.toml"]
 
 [[components]]
 key = "before-the-judge"
@@ -73,8 +74,8 @@ kind = "interpretive-lane"
 path = "sections/40-antes-del-juez.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["entrance-antiphon", "first-reading", "second-reading", "gospel", "preface", "communion-antiphon"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/renderings.toml"]
 
 [[components]]
 key = "comparison"
@@ -82,7 +83,7 @@ kind = "front-matter"
 path = "sections/50-comparacion.tex"
 modes = ["research"]
 depends_on = ["one-voice", "unknown-in-your-midst", "before-the-judge"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["entrance-antiphon", "first-reading", "responsorial-psalm", "second-reading", "gospel", "communion-antiphon"]
 references = ["format.tex", "research/interpretations.md"]
 
 # The study's terminal historical appendix, generated from the chronology
@@ -159,8 +160,8 @@ kind = "integrated-commentary"
 path = "sections/sintesis/10-comentario.tex"
 modes = ["synthesis"]
 depends_on = ["concise-themes"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["entrance-antiphon", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "preface", "communion-antiphon"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/renderings.toml"]
 
 [[components]]
 key = "concise-apparatus"
@@ -193,40 +194,35 @@ references = ["format.tex", "propers/verified.md", "research/context.md", "resea
 
 # --- Interpretations of the whole Mass ----------------------------------------
 #
-# Lane keys are those of research/interpretations.md and of the counterpart's
-# architecture. `authors` names every Father, Doctor or saint whose own
-# exegesis the lane's section develops, as
-# src/sources/inventories/author-standing-v1.toml names them;
-# `carrying_authors` names those whose checked reasoning carries the
-# interpretation (the table of weights in research/scope.md section 3). In
-# before-the-judge Jerome is named for his own construction of Isaiah 61:2 and
-# 35:4, both read of the first coming, and carries nothing. Albert, Durandus,
-# Rupert, Theodoret, Eusebius and Lapide support or differ without carrying and
-# are not listed as authors.
+# The keys are those of research/interpretations.md. `authors` names every
+# Father, Doctor or saint whose own exegesis the section reports;
+# `carrying_authors`, those whose reasoning the claim needs. In before-the-judge
+# Jerome speaks of the first coming only, and Aquinas and he differ on the day
+# of Is 61:2: neither carries it. Durandus and Rupert support and are not listed.
 
 [[lanes]]
 key = "one-voice"
-authors = ["Irenaeus of Lyons", "Jerome", "Cyril of Alexandria", "Cyril of Jerusalem", "Ambrose of Milan", "Augustine of Hippo", "Gregory the Great", "John Chrysostom", "Bernard of Clairvaux"]
-carrying_authors = ["Irenaeus of Lyons", "Jerome", "Cyril of Alexandria", "Cyril of Jerusalem", "Ambrose of Milan", "Augustine of Hippo", "Gregory the Great"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Jerome", "Cyril of Alexandria", "Irenaeus of Lyons", "Cyril of Jerusalem", "Augustine of Hippo", "Ambrose of Milan", "Gregory the Great", "Thomas Aquinas"]
+carrying_authors = ["Jerome", "Cyril of Alexandria", "Cyril of Jerusalem", "Augustine of Hippo", "Ambrose of Milan"]
+sources = ["research/interpretations.md", "research/source-pack.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["first-reading", "responsorial-psalm", "acclamation", "gospel"]
 component_keys = ["one-voice"]
 
 [[lanes]]
 key = "unknown-in-your-midst"
-authors = ["Augustine of Hippo", "Gregory the Great", "John Chrysostom", "Cyril of Alexandria", "Irenaeus of Lyons", "Hilary of Poitiers", "Jerome", "Ambrose of Milan", "Bede", "Bernard of Clairvaux", "Thomas Aquinas"]
-carrying_authors = ["Augustine of Hippo", "Gregory the Great", "John Chrysostom", "Cyril of Alexandria", "Irenaeus of Lyons", "Hilary of Poitiers", "Jerome"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Gregory the Great", "Cyril of Alexandria", "John Chrysostom", "Augustine of Hippo", "Jerome", "Bernard of Clairvaux"]
+carrying_authors = ["Augustine of Hippo", "Gregory the Great", "Cyril of Alexandria", "John Chrysostom"]
+sources = ["research/interpretations.md", "research/source-pack.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["entrance-antiphon", "second-reading", "gospel"]
 component_keys = ["unknown-in-your-midst"]
 
 [[lanes]]
 key = "before-the-judge"
-authors = ["Irenaeus of Lyons", "Augustine of Hippo", "Gregory the Great", "Cyril of Alexandria", "John Chrysostom", "Cyril of Jerusalem", "Bernard of Clairvaux", "Peter Chrysologus", "Bede", "Jerome", "Ambrose of Milan", "Thomas Aquinas"]
-carrying_authors = ["Irenaeus of Lyons", "Augustine of Hippo", "Gregory the Great", "Cyril of Alexandria", "John Chrysostom", "Cyril of Jerusalem", "Bernard of Clairvaux", "Peter Chrysologus"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Gregory the Great", "Augustine of Hippo", "Irenaeus of Lyons", "Bede", "Peter Chrysologus", "Jerome", "Thomas Aquinas", "John Chrysostom", "Cyril of Jerusalem"]
+carrying_authors = ["Augustine of Hippo", "Gregory the Great", "Irenaeus of Lyons", "John Chrysostom", "Cyril of Jerusalem"]
+sources = ["research/interpretations.md", "research/source-pack.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["entrance-antiphon", "collect", "first-reading", "responsorial-psalm", "second-reading", "acclamation", "gospel", "prayer-over-offerings", "preface", "communion-antiphon", "prayer-after-communion", "solemn-blessing"]
+element_keys = ["entrance-antiphon", "first-reading", "second-reading", "gospel", "preface", "communion-antiphon"]
 component_keys = ["before-the-judge"]

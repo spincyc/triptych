@@ -302,3 +302,40 @@ rewritten.
 **For the next stages.** `source-bindings.toml` still describes Sabbatismus on Eph
 5:20 as the rendering's witness; that text is now only the reason for not quoting
 it. The present sections were written before this record and quote it.
+
+## Author-study, iteration 0, run `7ff544146f4176e5` (1 January 2027)
+
+Workflow `proper-study` v27. Model `claude-opus-5-6`, dispatched reasoning effort
+high, in a Claude Code subagent, continued once across an automatic context summary.
+No finding was forwarded to the stage.
+
+**Written.** All the files in `sections/` were written anew from `interpretations.md`
+and `source-pack.toml`, and replace the study of run `fee263a21c9e312f`. The blocks of
+Torres Amat were kept and matched again to the registered verse text. The component
+manifest now counts only the texts each section argues from
+(`argued-elements-v1`). `publication.toml`, `generation-metadata.tex` and
+`web-edition.toml` follow.
+
+**Length.** 8,506 words of exposition, by the preflight count.
+
+**Read beyond the excerpts of the pack.** These details were read in the registered
+text of a packed passage and are not in its excerpt: Gregory VII.1 (the question of
+the two sayings, and the angel's words to Zechariah) and VII.3 (the custom of the
+sandal); Jerome on Is 61:1 (the same speaker as before; the Jordan); Irenaeus III.9.3
+(captives of sin) and II.22.2 (the year of twelve months); Augustine, Tractates 2.8
+(the wounded heart) and 4.7 (the herald's cry), Sermons 171.1-3 (the Samaritan; the
+guilt not taken) and 21.2 (the publican), and 293.3 (whoever said he was the Christ would be believed); Cyril of Alexandria on Lk 4:18 (the Spirit
+his by nature); Cyril of Jerusalem, Catechesis 22.8 (not always in white); Chrysostom
+on 1 Thess 5:19 (water, dust and earthly cares) and on Phil 4:5 (gentleness to
+enemies); Bernard, Vigil IV.1 and IV.10.
+
+**Limits.** The Spanish *Misal* and the printed *Leccionario* were not seen. The
+Spanish proclaimed is known from an earlier run's reading of the USCCB page. Cyril of
+Alexandria on Lk 4:19 is in the pack and was not used. The contribution line of run
+`fee263a21c9e312f` stays in `generation-metadata.tex` as the record of the earlier
+text.
+
+**Open, in a file of another stage.** `source-bindings.toml` gives eight restricted
+artifacts the role `translation-control`: six pages of the BAC's Augustine, Chrysostom
+on John by Ramírez Torres, and Aquinas on Philippians of 1978. The preflight check
+`restricted-not-reproduced` refuses that role. The study prints nothing from them.
