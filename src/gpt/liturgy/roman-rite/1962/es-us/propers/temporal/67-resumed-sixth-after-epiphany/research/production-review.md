@@ -1,0 +1,9 @@
+# Revisión de producción
+
+## research · iteración 0 · 1 de enero de 2027
+
+Codex, GPT-6, esfuerzo alto según el encargo. Reservé el documento y preparé el contexto, alcance, extracción, cotejo, testimonios españoles, dependencias, 33 pasajes y dos interpretaciones. Contexto de 458 palabras, alcance de 1609 e interpretaciones de 1578 según `wc -w`. Revisé los once elementos contra el Misal y sus antecedentes, la errata de la Epístola en su otro lugar y los 23 versículos distintos de Torres Amat en ocho hojas. Se mantiene el alcance sin fecha civil. Las notas bibliográficas del expediente sirvieron para localizar testimonios.
+
+Generé el registro cronológico y las anotaciones con tabla de orientación v4. Contrasté las quince filas con los pasajes y las atribuciones del corpus. Jr 29,1-3 distingue el envío desde Jerusalén a Babilonia de la redacción del libro. En los salmos 43 y 84 el margen de la colección de los hijos de Coré no fecha cada liberación. En los dos usos del Sal 129 sigue siendo conjetural la composición después del pecado de David. Las fechas propuestas para la carta desde Corinto corresponden a su escritura, no a la conversión. La predicación junto al lago en Mt 13 y el camino de Betania a Jerusalén en Mc 11,20-26 corresponden a los episodios que sitúa Maas. La higuera ya se ha secado cuando Pedro habla. Se conservan las fechas de composición de cada Evangelio aparte. No se halló motivo para cambiar el corpus. Se dejaron intactos los rótulos ingleses generados.
+
+El control de pasajes aceptó el archivo. Comprobé además las cadenas griegas y latinas transcritas de los archivos locales contra esos textos. Para Jerónimo sobre Jeremías y para Schuster se usaron las imágenes. Las tres entradas de Tomás reservan la redacción de Corpus Thomisticum. Solo se prevén como bloques españoles los siete paralelos bíblicos. La etapa siguiente registra y vincula las fuentes. Al terminar esta etapa no existía archivo de metadatos de generación.
