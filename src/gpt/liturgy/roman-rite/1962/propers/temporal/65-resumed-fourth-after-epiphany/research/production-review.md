@@ -154,3 +154,22 @@ content preflight, passage check and web conversion passed. Inspected
 the converted tables, headings, argument and references. The historical
 text and rights determinations follow the research above. No print
 or independent review at this stage.
+
+## Derive-homily, iteration 0
+
+1 January 2027. GPT-6 (gpt-6.3-astra), Codex, high effort as specified
+in the packet. Other settings unexposed. Wrote the speech and source
+note for an adult parish, declared the homily and narrowed its coverage
+to the six texts it uses. The disciples wake Jesus before asking him to
+save them. Chrysostom finds in that act their failure to grasp his power
+even in sleep. The cry from the depths returns after the rescue and
+opens the Offertory. The family at the hospital and the friend calling
+down the well are the homily's illustrations.
+
+Preflight counted 1,355 spoken words and 132 words in the note. At
+115–125 words per minute the estimate is 10.8–11.8 minutes. I read the
+speech as if aloud, without timing it, and inspected the web conversion.
+The source check, content preflight, passage check and conversion passed.
+Read all 26 final worksheet entries against the seven commentary passages
+and the appointed texts in the collation. The earlier historical and
+rights checks stand. No print or independent review at this stage.
