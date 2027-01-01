@@ -1,26 +1,19 @@
-# Every quotation the documents may print, by key. Written on 31 December 2026
-# by the research stage (iteration 0) of proper-study run cff531388314c3e3.
+# The witness behind every quotation the documents may print, by key.
+# Written by the research stage (iteration 0) of proper-study v27 run
+# b354b6f6c72a0887, 1 January 2027. The Torres Amat entries are those of run
+# cff531388314c3e3 (31 December 2026), kept.
 #
 # Scripture is Torres Amat in the printing of 1883-1884, collated with its page
-# scans. It is a study text and never the text proclaimed at Mass. A published
-# translation is used where a lawful one was found; the Sabbatismus texts are
-# (c) Inversiones San Juan Diego, CC BY-SA 4.0, and a quotation names the
-# licence. Every other quotation is the study's own rendering from the Latin or
-# the Greek, labelled as such. Nothing is rendered from English. The words in
-# the notes are the extent to be rendered or printed; a script found each of
-# them in its source. No Spanish of the Misal or of the Leccionario is here.
+# scans. It is a study text and never the text proclaimed at Mass. Every other
+# key is that of the same passage in source-pack.toml, where the words stand,
+# with the Spanish to be printed. A published translation is (c) Inversiones San
+# Juan Diego, CC BY-SA 4.0, and a quotation names the licence. The rest is the
+# study's own rendering from the Latin or the Greek, labelled as such; nothing
+# is rendered from English. Passages the pack withholds have no entry: they may
+# not be set as block quotations. No Spanish of the Misal or Leccionario is here.
 #
-# Revised the same day by source registration: entries that pointed to a whole
-# file now point to a passage, and two places in Greek were read on the printed
-# page, which corrects the electronic text as their notes say.
-#
-# Revised again the same day by the research stage (iteration 1), answering its
-# review: eleven entries were added at the end, and the notes of
-# leon-36-1-visible, crisostomo-hb-2-hoy and beda-hch-13-hoy were completed.
-# Three more entries follow them, on the first sense of the prophecies.
-#
-# The study's own renderings speak to several hearers as «ustedes», never as
-# «vosotros». A published translation keeps its own form.
+# The study's own renderings speak to several hearers as "ustedes". A published
+# translation keeps its own form.
 
 schema = 1
 record_type = "proper-study-renderings"
@@ -209,674 +202,682 @@ voice = "scripture-study-text"
 language = "es"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
 locus = "Is 9, 6 (NV 9, 5)"
-notes = "Italic additions of the print, flattened in the transcription (page scan read 2026-12-31): «ó la divisa del rey». Omit or mark them when quoting. Source of the Entrance antiphon, never the antiphon. The leaf was not read again on 2026-12-31; the italics are those read for the Mass at dawn (leaf 0176, 2026-12-30)."
+notes = "Italic additions of the print, flattened in the transcription (page scan read 2026-12-31): «ó la divisa del rey». Omit or mark them when quoting. Source of the Entrance antiphon, never the antiphon. Compared with the page scan (leaf 0176) in the registered collation scan-collation-a4eb54a7, dated 2026-12-31."
 
 [[renderings]]
-key = "agustin-sal-97-2-salvacion"
+key = "agustin-sal-97-2"
 voice = "own-rendering"
 language = "es"
-locus = "Enarratio in psalmum 97, 2"
+locus = "Enarrationes in Psalmos, on Ps 97(98), 2"
 original_source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.2"
 original_language = "la"
-original_locus = "Enarratio in psalmum 97, 2"
-notes = "«Ipsa dextera, ipsum brachium, ipsum salutare Dominus noster Jesus Christus» He goes on to Simeon, whose eyes have seen the salvation. A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "on Ps 97(98), 2"
 
 [[renderings]]
-key = "agustin-sal-97-3-ver-por-fe"
+key = "agustin-sal-97-3-fe"
 voice = "own-rendering"
 language = "es"
-locus = "Enarratio in psalmum 97, 3"
+locus = "Enarrationes in Psalmos, on Ps 97(98), 3"
 original_source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
 original_language = "la"
-original_locus = "Enarratio in psalmum 97, 3"
-notes = "«Videbimus per speciem, si nunc videamus per fidem» … «credamus in eum quem non videmus, et gaudentes videbimus» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "on Ps 97(98), 3"
 
 [[renderings]]
-key = "agustin-sal-97-3-precio"
+key = "agustin-sal-97-3-confines"
 voice = "own-rendering"
 language = "es"
-locus = "Enarratio in psalmum 97, 3"
+locus = "Enarrationes in Psalmos, on Ps 97(98), 3"
 original_source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
 original_language = "la"
-original_locus = "Enarratio in psalmum 97, 3"
-notes = "«Totum emit, qui tantum pretium dedit» On the ends of the earth. A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "on Ps 97(98), 3"
 
 [[renderings]]
-key = "agustin-sal-2-hoy"
+key = "agustin-jn-2-16"
 voice = "own-rendering"
 language = "es"
-locus = "Enarratio in psalmum 2, 6"
-original_source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.6"
-original_language = "la"
-original_locus = "Enarratio in psalmum 2, 6"
-notes = "«Quanquam etiam possit ille dies in prophetia dictus videri, quo Jesus Christus secundum hominem natus est» … «quidquid aeternum est, semper est» The first half must not be left out when the second is quoted. A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
-
-[[renderings]]
-key = "agustin-sal-2-pide"
-voice = "own-rendering"
-language = "es"
-locus = "Enarratio in psalmum 2, 7"
-original_source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.7"
-original_language = "la"
-original_locus = "Enarratio in psalmum 2, 7"
-notes = "«ut scilicet gentes nomini christiano copulentur, atque ita a morte redimantur, et possideantur a Deo» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
-
-[[renderings]]
-key = "agustin-jn-2-unico"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 2, 13"
+locus = "In Ioannis Evangelium tractatus, 2, 16, on Jn 1, 14"
 original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
 original_language = "la"
-original_locus = "In Ioannem 2, 13"
-notes = "«Unicus natus est, et noluit manere unus» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "2, 16, on Jn 1, 14"
 
 [[renderings]]
-key = "agustin-jn-2-adoptados"
+key = "agustin-jn-3-17-18"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem 2, 13"
-original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
-original_language = "la"
-original_locus = "In Ioannem 2, 13"
-notes = "«Non enim nos nati sumus de Deo, quomodo ille Unigenitus, sed adoptati per gratiam ipsius» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
-
-[[renderings]]
-key = "agustin-jn-2-dios-nacido"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 2, 15"
-original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
-original_language = "la"
-original_locus = "In Ioannem 2, 15"
-notes = "«Ut autem homines nascerentur ex Deo, primo ex ipsis natus est Deus» … «Quid ergo miraris quia homines ex Deo nascuntur? Attende ipsum Deum natum ex hominibus» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
-
-[[renderings]]
-key = "agustin-jn-2-colirio"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 2, 16"
-original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
-original_language = "la"
-original_locus = "In Ioannem 2, 16"
-notes = "«ipsa nativitate collyrium fecit, unde tergerentur oculi cordis nostri, et possemus videre majestatem ejus per ejus humilitatem» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
-
-[[renderings]]
-key = "agustin-jn-3-verguenza"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 3, 6"
+locus = "In Ioannis Evangelium tractatus, 3, 17-18, on Jn 1, 17-18"
 original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
 original_language = "la"
-original_locus = "In Ioannem 3, 6"
-notes = "«Si Verbum non erubuit nasci de homine, erubescunt homines nasci de Deo?» A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "3, 17-18, on Jn 1, 17-18"
 
 [[renderings]]
-key = "agustin-s-293-dios-oculto"
+key = "agustin-jn-3-20"
 voice = "own-rendering"
 language = "es"
-locus = "Sermo 293, 5"
-original_source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"
+locus = "In Ioannis Evangelium tractatus, 3, 20, on Jn 1, 16-17"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
 original_language = "la"
-original_locus = "Sermo 293, 5"
-notes = "«homo apparuit inter homines, latens Deus»"
-
-[[renderings]]
-key = "agustin-s-191-artifice"
-voice = "own-rendering"
-language = "es"
-locus = "Sermo 191, 1"
-original_source_id = "passage.augustine.sermo-191.1845-migne-pl38.191.1"
-original_language = "la"
-original_locus = "Sermo 191, 1"
-notes = "«Homo factus, hominis factor» A sermon on the birthday of the Lord."
-
-[[renderings]]
-key = "crisostomo-jn-11-hijo-del-hombre"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem hom. 11, 1"
-original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11"
-original_language = "grc"
-original_locus = "In Ioannem hom. 11, 1"
-notes = "«Ἐγένετο γὰρ Υἱὸς ἀνθρώπου, Θεοῦ γνήσιος ὢν Υἱὸς» … «ἵνα τοὺς τῶν ἀνθρώπων υἱοὺς τέκνα ποιήσῃ Θεοῦ» So the printed column has it (PG 59, 79, read on the page image); the electronic text has ὧν for the participle ὢν. Two published Spanish translations are registered (Garzón and García-Jalón; Ramírez Torres), both restricted; the study renders the Greek and does not follow them."
+original_locus = "3, 20, on Jn 1, 16-17"
 
 [[renderings]]
 key = "crisostomo-jn-12-cuerpo"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem hom. 12, 1"
+locus = "In Ioannem homiliae, hom. 12, 1, on Jn 1, 14 (PG 59)"
 original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"
 original_language = "grc"
-original_locus = "In Ioannem hom. 12, 1"
-notes = "«οὐκ ἂν θεασάμενοι, εἰ μὴ διὰ τοῦ συντρόφου σώματος ἡμῖν ὥφθη» Two published Spanish translations are registered (Garzón and García-Jalón; Ramírez Torres), both restricted; the study renders the Greek and does not follow them."
+original_locus = "hom. 12, 1, on Jn 1, 14 (PG 59)"
 
 [[renderings]]
-key = "crisostomo-jn-10-todos"
+key = "crisostomo-jn-12-pasion"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem hom. 10, 2"
-original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
+locus = "In Ioannem homiliae, hom. 12, 3, on Jn 1, 14 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"
 original_language = "grc"
-original_locus = "In Ioannem hom. 10, 2"
-notes = "«Κἂν δοῦλοι, κἂν ἐλεύθεροι, κἂν Ἕλληνες, κἂν βάρβαροι» The list goes on through wise and unwise, women and men, children and old, poor and rich, to «πάντες τῆς αὐτῆς», all of the same honour. Two published Spanish translations are registered (Garzón and García-Jalón; Ramírez Torres), both restricted; the study renders the Greek and does not follow them."
+original_locus = "hom. 12, 3, on Jn 1, 14 (PG 59)"
+
+[[renderings]]
+key = "crisostomo-jn-15-vision"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannem homiliae, hom. 15, on Jn 1, 18 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
+original_language = "grc"
+original_locus = "hom. 15, on Jn 1, 18 (PG 59)"
+
+[[renderings]]
+key = "crisostomo-jn-15-limpios"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannem homiliae, hom. 15, on Jn 1, 18 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
+original_language = "grc"
+original_locus = "hom. 15, on Jn 1, 18 (PG 59)"
+
+[[renderings]]
+key = "crisostomo-hb-1-vio"
+voice = "own-rendering"
+language = "es"
+locus = "In epistulam ad Hebraeos homiliae, hom. 1, 1, on Heb 1, 1-2 (PG 63)"
+original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
+original_language = "grc"
+original_locus = "hom. 1, 1, on Heb 1, 1-2 (PG 63)"
+
+[[renderings]]
+key = "cirilo-is-52-8"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarius in Isaiam, V, 1, on Is 52, 8 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-7"
+original_language = "grc"
+original_locus = "V, 1, on Is 52, 8 (PG 70)"
+
+[[renderings]]
+key = "cirilo-is-52-10"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarius in Isaiam, V, 1, on Is 52, 10 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-8"
+original_language = "grc"
+original_locus = "V, 1, on Is 52, 10 (PG 70)"
+
+[[renderings]]
+key = "cirilo-jn-1-14-carne"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarii in Ioannem, I, on Jn 1, 14 (PG 73)"
+original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
+original_language = "grc"
+original_locus = "I, on Jn 1, 14 (PG 73)"
+
+[[renderings]]
+key = "cirilo-jn-1-18"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarii in Ioannem, I, on Jn 1, 18 (PG 73)"
+original_source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
+original_language = "grc"
+original_locus = "I, on Jn 1, 18 (PG 73)"
+
+[[renderings]]
+key = "beda-1-7-luz"
+voice = "own-rendering"
+language = "es"
+locus = "Homiliae Evangelii, I, 7 (In die Natalis Domini), on Jn 1, 5 (PL 94)"
+original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.5"
+original_language = "la"
+original_locus = "I, 7 (In die Natalis Domini), on Jn 1, 5 (PL 94)"
+
+[[renderings]]
+key = "beda-1-7-gloria"
+voice = "own-rendering"
+language = "es"
+locus = "Homiliae Evangelii, I, 7, on Jn 1, 14 (PL 94)"
+original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.14-glory"
+original_language = "la"
+original_locus = "I, 7, on Jn 1, 14 (PL 94)"
+
+[[renderings]]
+key = "bernardo-vig-6-6"
+voice = "published-translation"
+language = "es"
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-6-6"
+locus = "In vigilia Nativitatis Domini sermones, 6, 6 (PL 183)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+notes = "The Latin is in the source pack."
+
+[[renderings]]
+key = "leon-22-2"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
+locus = "Sermones, 22, 2 (2 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-27-2"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.27.2"
+locus = "Sermones, 27, 2 (7 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-36-1"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"
+locus = "Sermones, 36, 1 (6 on the Epiphany)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "jeronimo-is-52-8"
+voice = "published-translation"
+language = "es"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"
+locus = "Commentarii in Isaiam, XIV, on Is 52, 8"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "jeronimo-is-52-9"
+voice = "published-translation"
+language = "es"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
+locus = "Commentarii in Isaiam, XIV, on Is 52, 9"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "jeronimo-is-52-10"
+voice = "published-translation"
+language = "es"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
+locus = "Commentarii in Isaiam, XIV, on Is 52, 10"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "casiodoro-sal-97-3"
+voice = "own-rendering"
+language = "es"
+locus = "Expositio Psalmorum, on Ps 97(98), 3"
+original_source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
+original_language = "la"
+original_locus = "on Ps 97(98), 3"
+
+[[renderings]]
+key = "agustin-sal-2-7"
+voice = "own-rendering"
+language = "es"
+locus = "Enarrationes in Psalmos, on Ps 2, 7 (n. 6)"
+original_source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.6"
+original_language = "la"
+original_locus = "on Ps 2, 7 (n. 6)"
+
+[[renderings]]
+key = "agustin-sal-2-8"
+voice = "own-rendering"
+language = "es"
+locus = "Enarrationes in Psalmos, on Ps 2, 8 (n. 7)"
+original_source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.7"
+original_language = "la"
+original_locus = "on Ps 2, 8 (n. 7)"
+
+[[renderings]]
+key = "agustin-jn-2-13-herencia"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannis Evangelium tractatus, 2, 13, on Jn 1, 12"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+original_language = "la"
+original_locus = "2, 13, on Jn 1, 12"
+
+[[renderings]]
+key = "crisostomo-hb-1-heredero"
+voice = "own-rendering"
+language = "es"
+locus = "In epistulam ad Hebraeos homiliae, hom. 1, 1, on Heb 1, 2 (PG 63)"
+original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
+original_language = "grc"
+original_locus = "hom. 1, 1, on Heb 1, 2 (PG 63)"
+
+[[renderings]]
+key = "crisostomo-hb-1-mayor"
+voice = "own-rendering"
+language = "es"
+locus = "In epistulam ad Hebraeos homiliae, hom. 1, 2, on Heb 1, 4 (PG 63)"
+original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
+original_language = "grc"
+original_locus = "hom. 1, 2, on Heb 1, 4 (PG 63)"
 
 [[renderings]]
 key = "crisostomo-hb-2-hoy"
 voice = "own-rendering"
 language = "es"
-locus = "In Hebraeos hom. 2"
+locus = "In epistulam ad Hebraeos homiliae, hom. 2, 3, on Heb 1, 5 (PG 63)"
 original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-2"
 original_language = "grc"
-original_locus = "In Hebraeos hom. 2"
-notes = "«τὸ, Σήμερον, ἐνταῦθά μοι δοκεῖ εἰς τὴν σάρκα εἰρῆσθαι» «It seems to me»: keep his caution. He divides the verse: «You are my Son» shows only that he is from the Father, «I will be to him a Father» points to the incarnation, and «today» is said of the flesh. Never print the last without the first."
+original_locus = "hom. 2, 3, on Heb 1, 5 (PG 63)"
 
 [[renderings]]
-key = "crisostomo-hb-3-adquirio"
+key = "crisostomo-hb-3-entra"
 voice = "own-rendering"
 language = "es"
-locus = "In Hebraeos hom. 3"
+locus = "In epistulam ad Hebraeos homiliae, hom. 3, 1, on Heb 1, 6 (PG 63)"
 original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
 original_language = "grc"
-original_locus = "In Hebraeos hom. 3"
-notes = "«ὅταν ἐγχειρίσῃ αὐτῷ τὴν οἰκουμένην· τότε γὰρ αὐτὴν ἐκτήσατο πᾶσαν, ὅτε καὶ ἐγνώσθη» He adds at once that this is said not of God the Word but of Christ according to the flesh."
+original_locus = "hom. 3, 1, on Heb 1, 6 (PG 63)"
 
 [[renderings]]
-key = "cirilo-jn-1-14-hombre"
+key = "crisostomo-hb-3-sale"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem I, on Jn 1, 14"
-original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
+locus = "In epistulam ad Hebraeos homiliae, hom. 3, 1, on Heb 1, 6 (PG 63)"
+original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
 original_language = "grc"
-original_locus = "In Ioannem I, on Jn 1, 14"
-notes = "«ὅμοιον γὰρ, ὡς εἰ καὶ γυμνότερον ἔφασκεν, Ὁ Λόγος ἄνθρωπος ἐγένετο» The clearest witness that the page's «hombre» gives the sense of the Greek. The registered Spanish pieces of this commentary are Office readings, and their rights are not settled; the study renders the Greek."
-
-[[renderings]]
-key = "cirilo-jn-1-14-herida"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem I, on Jn 1, 14"
-original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
-original_language = "grc"
-original_locus = "In Ioannem I, on Jn 1, 14"
-notes = "«ἵνα θεωρῇ τις ὁμοῦ τὸ τραῦμα καὶ τὸ φάρμακον, τὸ νοσοῦν καὶ τὸν ἰατρὸν» Why the Evangelist says flesh. The registered Spanish pieces of this commentary are Office readings, and their rights are not settled; the study renders the Greek."
+original_locus = "hom. 3, 1, on Heb 1, 6 (PG 63)"
 
 [[renderings]]
 key = "cirilo-jn-7-hoy"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem V, on Jn 7, 39"
+locus = "Commentarii in Ioannem, V, on Jn 7, 39 (PG 73)"
 original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-07-39-42"
 original_language = "grc"
-original_locus = "In Ioannem V, on Jn 7, 39"
-notes = "«Τὸν γὰρ πρὸ αἰώνων ὄντα Θεὸν, ἐξ αὐτοῦ γεγεννημένον, σήμερον γεγεννῆσθαί φησιν· ἵν᾿ ἡμᾶς ἐν αὐτῷ καταδέξηται πρὸς υἱοθεσίαν» The registered Spanish pieces of this commentary are Office readings, and their rights are not settled; the study renders the Greek."
+original_locus = "V, on Jn 7, 39 (PG 73)"
 
 [[renderings]]
-key = "cirilo-is-52-verbo-encarnado"
+key = "cirilo-is-9-hombro"
 voice = "own-rendering"
 language = "es"
-locus = "In Isaiam V, 1, on Is 52, 8"
-original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-7"
+locus = "Commentarius in Isaiam, I, 5, on Is 9, 6 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
 original_language = "grc"
-original_locus = "In Isaiam V, 1, on Is 52, 8"
-notes = "«Τίνα δὲ ὄψονται» … «Χριστόν; Σαρκωθεὶς γὰρ ἦν ὁ» The next word is Λόγος. So the printed column has it (PG 70, 1157 D, read on the page image); the electronic text has «Δόγος», a wrong first letter."
+original_locus = "I, 5, on Is 9, 6 (PG 70)"
 
 [[renderings]]
-key = "ambrosio-fe-5-ayer-y-hoy"
+key = "cirilo-is-9-nosotros"
 voice = "own-rendering"
 language = "es"
-locus = "De fide V, 1, 25"
+locus = "Commentarius in Isaiam, I, 5, on Is 9, 6 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
+original_language = "grc"
+original_locus = "I, 5, on Is 9, 6 (PG 70)"
+
+[[renderings]]
+key = "cirilo-is-52-7"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarius in Isaiam, V, 1, on Is 52, 7 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-6"
+original_language = "grc"
+original_locus = "V, 1, on Is 52, 7 (PG 70)"
+
+[[renderings]]
+key = "cirilo-is-52-6"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarius in Isaiam, V, 1, on Is 52, 6 (PG 70)"
+original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-5"
+original_language = "grc"
+original_locus = "V, 1, on Is 52, 6 (PG 70)"
+
+[[renderings]]
+key = "niseno-ecl-2"
+voice = "own-rendering"
+language = "es"
+locus = "In Ecclesiasten homiliae, hom. 2 (PG 44)"
+original_source_id = "passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.2"
+original_language = "grc"
+original_locus = "hom. 2 (PG 44)"
+
+[[renderings]]
+key = "ambrosio-fe-5-1"
+voice = "own-rendering"
+language = "es"
+locus = "De fide, V, 1, 25 (PL 16)"
 original_source_id = "passage.ambrose.de-fide.1880-garnier-pl16.5.1.24-25"
 original_language = "la"
-original_locus = "De fide V, 1, 25"
-notes = "«heri propter æternitatem; hodie, propter corporis susceptionem» On Heb 13:8, which he sets beside Ps 2:7."
+original_locus = "V, 1, 25 (PL 16)"
 
 [[renderings]]
-key = "ambrosio-lc-2-nino"
-voice = "own-rendering"
-language = "es"
-locus = "In Lucam II, 41"
-original_source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-40"
-original_language = "la"
-original_locus = "In Lucam II, 41"
-notes = "«uir possis esse perfectus» Extent: from «ille» to «perfectus», that he was a little child so that you might be a perfect man. Two Spanish translations are known (BAC; Ciudad Nueva); no text is held."
-
-[[renderings]]
-key = "beda-hch-13-hoy"
-voice = "own-rendering"
-language = "es"
-locus = "In Acta 13, 33"
-original_source_id = "passage.bede.expositio-actuum-apostolorum.2026-12-23-migne-pl92-wikisource.13-33"
-original_language = "la"
-original_locus = "In Acta 13, 33"
-notes = "«Qui ergo, inquit, aeternus es, ante saecula Filius, nunc in tempore natus apparebis» Not to be printed alone: in his later Retractatio, on the same verse, he quotes Hilary at length for the Resurrection and adds nothing of his own. Do not say that he withdrew the first."
-
-[[renderings]]
-key = "beda-hom-1-7-hermanos"
-voice = "own-rendering"
-language = "es"
-locus = "Homiliae I, 7, on Jn 1, 12"
-original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"
-original_language = "la"
-original_locus = "Homiliae I, 7, on Jn 1, 12"
-notes = "«Unicus ex Patre natus est, et noluit remanere unus; descendit ad terram, ubi fratres sibi, quibus regnum Patris sui dare posset, acquireret» His homily for this Mass. The first words are Augustine's (In Ioannem 2, 13)."
-
-[[renderings]]
-key = "beda-hom-1-7-gloria"
-voice = "own-rendering"
-language = "es"
-locus = "Homiliae I, 7, on Jn 1, 14"
-original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.14-glory"
-original_language = "la"
-original_locus = "Homiliae I, 7, on Jn 1, 14"
-notes = "«aspicientes humanitatem miraculis refulgentem, et intelligentes divinitatem intus latitantem»"
-
-[[renderings]]
-key = "nacianceno-38-invisible"
-voice = "own-rendering"
-language = "es"
-locus = "Oratio 38, 2"
-original_source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
-original_language = "grc"
-original_locus = "Oratio 38, 2"
-notes = "«ὁ ἀόρατος ὁρᾶται» … «ὁ ἄχρονος ἄρχεται, ὁ Υἱὸς τοῦ Θεοῦ Υἱὸς ἀνθρώπου γίνεται» For the feast of the Birth."
-
-[[renderings]]
-key = "casiodoro-sal-97-ojos-de-la-mente"
-voice = "own-rendering"
-language = "es"
-locus = "Expositio in psalmum 97, 3"
-original_source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
-original_language = "la"
-original_locus = "Expositio in psalmum 97, 3"
-notes = "«mente conspexerunt» … «dubium non est ad fidem esse referendum» Supports only."
-
-[[renderings]]
-key = "teofilacto-hb-1-2-senorio"
-voice = "own-rendering"
-language = "es"
-locus = "In Hebraeos, on Hb 1, 2"
-original_source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-hebraeos.1864-paris-pg125.hebrews-1.2-heir"
-original_language = "grc"
-original_locus = "In Hebraeos, on Hb 1, 2"
-notes = "«Αὕτη γὰρ ἐδόθη τῷ Υἱῷ ὡς ἀνθρώπῳ, ἐπιγνόντων αὐτὸν πάντων» «This» is the lordship over those who submit of their own will. Supports only."
-
-[[renderings]]
-key = "teodoreto-hb-1-5-heredero"
-voice = "own-rendering"
-language = "es"
-locus = "In Hebraeos, on Hb 1, 5"
-original_source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-5"
-original_language = "grc"
-original_locus = "In Hebraeos, on Hb 1, 5"
-notes = "«ποιητὴς πάντων ὡς Θεὸς, καὶ κληρονόμος πάντων ὡς ἄνθρωπος» … «λαμβάνει τοῦτο πάλιν ὡς ἄνθρωπος ὅπερ εἶχεν ὡς Θεός» Supports only."
-
-[[renderings]]
-key = "tomas-sal-2-pedir"
-voice = "own-rendering"
-language = "es"
-locus = "Super Psalmos 2, n. 6"
-original_source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6"
-original_language = "la"
-original_locus = "Super Psalmos 2, n. 6"
-notes = "«voluit quod peteret, quod sibi jure hereditario competebat»"
-
-[[renderings]]
-key = "tomas-suma-3-83-tercera-misa"
-voice = "own-rendering"
-language = "es"
-locus = "Summa theologiae III, q. 83, a. 2 ad 2"
-original_source_id = "passage.thomas-aquinas.summa-theologiae.1854-parma-volume-4.iii-83-2-reply-2-christmas"
-original_language = "la"
-original_locus = "Summa theologiae III, q. 83, a. 2 ad 2"
-notes = "«Tertia est Christi nativitas temporalis et corporalis, secundum quam visibilis nobis processit ex utero virginali, carne indutus» He adds that the order can be turned round, so that the Gospel of this Mass speaks of the eternal birth."
-
-[[renderings]]
-key = "tomas-jn-1-carne"
-voice = "own-rendering"
-language = "es"
-locus = "Super Ioannem 1, lect. 7"
-original_source_id = "passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.7-why-flesh"
-original_language = "la"
-original_locus = "Super Ioannem 1, lect. 7"
-notes = "«ut ostenderet quod caro infirma, per carnem Verbi reparata fuit» The fourth of four reasons. As printed at Venice in 1745, checked on the page image."
-
-[[renderings]]
-key = "ruperto-3-22-brazo"
-voice = "own-rendering"
-language = "es"
-locus = "De divinis officiis III, 22"
-original_source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants"
-original_language = "la"
-original_locus = "De divinis officiis III, 22"
-notes = "«Hoc illud est brachium» … «paravit Dominus in oculis omnium gentium» … «Hoc salutare Dei nostri, quod omnes fines terræ viderunt» On the older form of this Mass. The arm goes with the eyes of all the nations, and the ends of the earth with the salvation; do not join the first words to the last. Checked on the page image. Supports only."
-
-[[renderings]]
-key = "honorio-4-106-promesa"
-voice = "own-rendering"
-language = "es"
-locus = "Gemma animae IV, 106"
-original_source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.106"
-original_language = "la"
-original_locus = "Gemma animae IV, 106"
-notes = "«In Communione omnibus adhuc videnda repromittitur» On the Communion antiphon. The subject is the height of his godhead («sublimitas divinitatis ejus»), of which the Gospel tells: it is still promised to all, to be seen. Checked on the page image. Supports only."
-
-[[renderings]]
-key = "leon-22-2-visible"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
-locus = "Sermo 22, 2"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«invisible en lo suyo, se hizo visible en lo nuestro» The words are close to Preface II of the Nativity. A likeness; no source read says that one comes from the other."
-
-[[renderings]]
-key = "leon-22-5-renazcas"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.5"
-locus = "Sermo 22, 5"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«para que, nacido de carne corruptible, renazcas del Espíritu de Dios, y obtengas por la gracia lo que no tenías por naturaleza»"
-
-[[renderings]]
-key = "leon-24-2-descender"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.2"
-locus = "Sermo 24, 2"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«es menos admirable que el hombre progrese hacia lo divino que el que Dios descienda a lo humano»"
-
-[[renderings]]
-key = "leon-25-5-participes"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.5"
-locus = "Sermo 25, 5"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Se hizo hombre de nuestro linaje, para que nosotros pudiéramos ser partícipes de la naturaleza divina»"
-
-[[renderings]]
-key = "leon-26-1-a-la-vista"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.1"
-locus = "Sermo 26, 1"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Pues no solo a la memoria, sino en cierto modo a la vista» What comes back to sight is Gabriel's words with Mary and the conception; do not give the birth as the subject. Quote «en cierto modo»."
-
-[[renderings]]
-key = "leon-26-2-natalicio"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"
-locus = "Sermo 26, 2"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«la generación de Cristo es el origen del pueblo cristiano, y el natalicio de la cabeza es el natalicio del cuerpo»"
-
-[[renderings]]
-key = "leon-26-4-padre"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"
-locus = "Sermo 26, 4"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«que Dios llame hijo al hombre, y el hombre llame padre a Dios»"
-
-[[renderings]]
-key = "leon-27-2-hombre-entero"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.27.2"
-locus = "Sermo 27, 2"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Pues que el Verbo se hizo carne no significa que la naturaleza de Dios se haya cambiado en carne, sino que la carne fue asumida por el Verbo en la unidad de la persona; y con este nombre se entiende sin duda el hombre entero» «Este nombre» is «carne». The best witness in Spanish for reading «hombre» and «carne» together."
-
-[[renderings]]
-key = "leon-29-3-herencia"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"
-locus = "Sermo 29, 3"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«asumidos por el Nuevo Testamento a la comunión de aquel a quien el Padre dice por el profeta: Tú eres mi Hijo, yo te he engendrado hoy» … «gloriémonos en la misericordia del que nos adopta» A Christmas sermon that quotes Ps 97:2 and Ps 2:7-8 together. The psalm numbers in the edition follow the Hebrew. The sentence before contrasts the Church with the Synagogue; the documents do not print it, and if it is told, Catechism 839-840 goes with it."
-
-[[renderings]]
-key = "leon-36-1-visible"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"
-locus = "Sermo 36, 1"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«adoraron, visible ante sus ojos, al Rey del cielo y de la tierra en quien habían creído como prometido» … «esto mismo sucede ahora de modo más manifiesto y más abundante en la iluminación de todos los llamados» … «se cumple la profecía de Isaías» … «Vieron todas las naciones de la tierra la salvación que viene del Señor nuestro Dios» On the Epiphany. The last words are Is 52:10 as Leo quotes it, in the past tense: the first reading, fulfilled in all who are now called. The direct answer to how the whole earth has seen."
-
-[[renderings]]
-key = "leon-59-4-hombros"
-voice = "published-translation"
-language = "es"
-source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"
-locus = "Sermo 59, 4"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«cuyo imperio está sobre sus hombros» … «era ciertamente a los ojos de los impíos un gran escarnio, pero se manifestaba a los fieles un gran misterio» On the Passion. Leo's Latin has cujus imperium, as the chant."
-
-[[renderings]]
-key = "bernardo-vig-1-hijos"
-voice = "published-translation"
-language = "es"
-source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-1-2"
-locus = "In vigilia Nativitatis 1, 2"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«¿Por qué el Hijo de Dios se hizo hombre, sino para hacer de los hombres hijos de Dios?»"
-
-[[renderings]]
-key = "bernardo-vig-6-majestad"
-voice = "published-translation"
-language = "es"
-source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-6-6"
-locus = "In vigilia Nativitatis 6, 6"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Mañana, pues, veremos la majestad de Dios, pero, por cierto, en nosotros, no en sí misma: la majestad en la humildad, el poder en la debilidad, a Dios en el hombre» Preached on the eve; «mañana» is Christmas Day."
-
-[[renderings]]
-key = "ireneo-3-19-adopcion"
-voice = "published-translation"
-language = "es"
-source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-19-1"
-locus = "Adversus haereses III, 19, 1"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Pues para esto el Verbo de Dios se hizo hombre, y el que es Hijo de Dios, Hijo del hombre» The end of the sentence has the brackets of the edition, «[el hombre], mezclado con el Verbo de Dios y recibiendo la adopción, llegue a ser hijo de Dios»; «mezclado» needs a note, since the natures are not confused (Chalcedon), so quote up to «Hijo del hombre» and tell the rest. Compared with the ancient Latin on the page (PG 7, 939): «Propter hoc enim Verbum Dei homo; et qui Filius Dei est, filius hominis factus est, commistus Verbo Dei, ut adoptionem percipiens fiat Filius Dei». They agree; the Latin does not name man, and the Greek in Theodoret does."
-
-[[renderings]]
-key = "hilario-sal-2-resurreccion"
+key = "hilario-sal-2-hoy"
 voice = "published-translation"
 language = "es"
 source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-2"
-locus = "Tractatus in psalmum 2"
+locus = "Tractatus super Psalmos, on Ps 2, 7"
 translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«no al parto de la virgen, ni a la generación del baño, sino al primogénito de entre los muertos» The dissenting voice on «hoy». «Baño» is the baptism in the Jordan."
 
 [[renderings]]
-key = "jeronimo-is-52-verbo-y-ruinas"
-voice = "published-translation"
-language = "es"
-source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
-locus = "In Isaiam XIV, on Is 52, 9"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«Dios el Verbo habitó en nosotros y se hizo carne, fueron instaurados los desiertos de Jerusalén» He brings the Prologue of John into the first reading's verse himself. Do not print what he says next of the Jews; if it is told, Catechism 839-840 and 597 go with it."
-
-[[renderings]]
-key = "jeronimo-is-52-brazo"
-voice = "published-translation"
-language = "es"
-source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
-locus = "In Isaiam XIV, on Is 52, 10"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«o el Padre revela su brazo a todas las gentes, o el Hijo revela su fortaleza» He goes on to call the Son the Father's right hand and arm, and quotes Ps 97."
-
-[[renderings]]
-key = "beda-hom-1-7-ejemplo"
+key = "belarmino-sal-2-7"
 voice = "own-rendering"
 language = "es"
-locus = "Homiliae I, 7, on Jn 1, 13-14"
-original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-14"
+locus = "Explanatio in Psalmos, on Ps 2, 7"
+original_source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-2-explanation-7"
 original_language = "la"
-original_locus = "Homiliae I, 7, on Jn 1, 13-14"
-notes = "«ut humanæ particeps existendo fragilitatis, homines divinæ virtutis suæ donaret esse participes» His homily for this Mass, joining v. 13 to v. 14. The sharing words are near those of the Collect; no source read says that he drew on it."
+original_locus = "on Ps 2, 7"
 
 [[renderings]]
-key = "crisostomo-hb-3-rey-sale"
+key = "aquino-sal-2-7"
 voice = "own-rendering"
 language = "es"
-locus = "In Hebraeos hom. 3"
-original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
-original_language = "grc"
-original_locus = "In Hebraeos hom. 3"
-notes = "«ὁ δὲ βουλόμενος αὐτοὺς καταλλάξαι, οὐκ ἔνδον τούτους εἰσάγων, ἀλλ' αὐτὸς ἐξιὼν ἔξω τούτοις διαλέγεται» The one who would reconcile the king's prisoners goes out to them himself: said of Christ, who took flesh and came out to us."
-
-[[renderings]]
-key = "agustin-jn-3-corona"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 3, 10"
-original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+locus = "Super Psalmos, on Ps 2, n. 5"
+original_source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"
 original_language = "la"
-original_locus = "In Ioannem 3, 10"
-notes = "«Quod ergo præmium immortalitatis postea tribuit, dona sua coronat, non merita tua» On grace for grace (Jn 1, 16, longer form only). He does not deny merit; he says that what merits was itself given. A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "on Ps 2, n. 5"
 
 [[renderings]]
-key = "cirilo-jn-1-18-solo-el-hijo"
+key = "aquino-sal-2-8"
 voice = "own-rendering"
 language = "es"
-locus = "In Ioannem I, on Jn 1, 18"
-original_source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
-original_language = "grc"
-original_locus = "In Ioannem I, 10, on Jn 1, 18 (PG 73, 177)"
-notes = "«μόνῳ γὰρ Υἱῷ τῷ κατὰ φύσιν ὁρατὸς ὁ Πατήρ» … «ἑτέρῳ δὲ τῶν ὄντων οὐδενί» The Father can be seen by the Son alone. The Greek is the transcription checked on the printed column (PG 73, Paris 1859, col. 177). Longer form of the Gospel only."
-
-[[renderings]]
-key = "cirilo-jn-1-18-profetas"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem I, on Jn 1, 18"
-original_source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
-original_language = "grc"
-original_locus = "In Ioannem I, 10, on Jn 1, 18 (PG 73, 177)"
-notes = "«οὐ γὰρ αὐτὸ κατ' οὐσίαν τοῦθ' ὅπερ ἐστὶν ἡ τοῦ Θεοῦ φύσις τεθεᾶσθαι διισχυρίζονται» The subject is the holy prophets, whose word is not false: they do not claim to have seen what the nature of God is, and one of them says that he saw the likeness of the glory of the Lord. The Greek is the transcription checked on the printed column (PG 73, Paris 1859, col. 177). Longer form of the Gospel only."
-
-[[renderings]]
-key = "cirilo-jn-1-18-belleza"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem I, on Jn 1, 18"
-original_source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
-original_language = "grc"
-original_locus = "In Ioannem I, 10, on Jn 1, 18 (PG 73, 177)"
-notes = "«ἀπὸ καλλονῆς κτισμάτων ἀναλόγως ἡ τοῦ πάντων γενεσιουργοῦ θεωρεῖται δύναμις» So too, he goes on, the Only-begotten is known as God by what surpasses creation. How the glory of v. 14 was seen. The Greek is the transcription checked on the printed column (PG 73, Paris 1859, col. 177). Longer form of the Gospel only."
-
-[[renderings]]
-key = "crisostomo-jn-15-condescendencia"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem hom. 15, 1"
-original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
-original_language = "grc"
-original_locus = "In Ioannem hom. 15, 1"
-notes = "«πάντα ἐκεῖνα συγκαταβάσεως ἦν, οὐκ αὐτῆς τῆς οὐσίας γυμνῆς ὄψις» Of what the prophets saw. … «ἡ φανέρωσις διὰ τῆς σαρκὸς, οὐ μὴν κατὰ τὴν οὐσίαν γέγονεν» Of the Son, on 1 Tim 3:16. Two published Spanish translations are registered (Garzón and García-Jalón; Ramírez Torres), both restricted; the study renders the Greek and does not follow them. Longer form of the Gospel only."
-
-[[renderings]]
-key = "cirilo-is-52-10-por-la-fe"
-voice = "own-rendering"
-language = "es"
-locus = "In Isaiam V, 1, on Is 52, 10"
-original_source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-8"
-original_language = "grc"
-original_locus = "In Isaiam V, 1, on Is 52, 10"
-notes = "«πεθέανται τὰ ἄκρα τῆς γῆς» … «σωτηρίαν, τὴν διὰ πίστεως δὲ δηλονότι» The ends of the earth have beheld the salvation that is from him, the one through faith. Keep «through faith»."
-
-[[renderings]]
-key = "crisostomo-hb-3-en-la-carne"
-voice = "own-rendering"
-language = "es"
-locus = "In Hebraeos hom. 3"
-original_source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
-original_language = "grc"
-original_locus = "In Hebraeos hom. 3"
-notes = "«Εἰ γὰρ ἐν τῷ κόσμῳ ἦν, κατὰ τὸν Ἰωάννην» … «πῶς ἑτέρως ἂν εἰσήχθη, ἀλλ' ἢ ἐν σαρκί» He explains Heb 1:6 by Jn 1:10: he was in the world already, so he could be brought into it only in the flesh."
-
-[[renderings]]
-key = "agustin-jn-2-herencia"
-voice = "own-rendering"
-language = "es"
-locus = "In Ioannem 2, 13"
-original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+locus = "Super Psalmos, on Ps 2, n. 6"
+original_source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6"
 original_language = "la"
-original_locus = "In Ioannem 2, 13"
-notes = "«Non timuit ille habere cohæredes; quia hæreditas ejus non fit angusta, si multi possederint» … «fiunt hæreditas ipsius, et ipse vicissim fit hæreditas ipsorum» He proves the second from Ps 2:7-8, which he quotes at Jn 1:12. A published Spanish translation (BAC, augustinus.it) is registered as restricted; the study renders the Latin."
+original_locus = "on Ps 2, n. 6"
 
 [[renderings]]
-key = "niseno-ecl-2-hoy"
+key = "aquino-hb-1-2"
 voice = "own-rendering"
 language = "es"
-locus = "In Ecclesiasten hom. 2"
-original_source_id = "passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.2"
-original_language = "grc"
-original_locus = "In Ecclesiasten hom. 2"
-notes = "«μὴ τὴν προαιώνιον ὕπαρξιν, ἀλλὰ τὴν ἐν χρόνῳ ἐπὶ σωτηρίᾳ τῶν ἀνθρώπων διὰ σαρκὸς γέννησιν παραστήσῃ» On Ps 2:7: what the word «today» is meant to show. The clause before has a misprint in the electronic text and is not quoted."
+locus = "Super epistolam ad Hebraeos, c. 1, lect. 1, on Heb 1, 2"
+original_source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l1-heir"
+original_language = "la"
+original_locus = "c. 1, lect. 1, on Heb 1, 2"
 
 [[renderings]]
-key = "jeronimo-ga-4-heredero"
-voice = "published-translation"
+key = "aquino-hb-1-5"
+voice = "own-rendering"
 language = "es"
-source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.liber-2-4-7"
-locus = "In Galatas II, on Ga 4, 7"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«seáis herederos con el heredero del Padre, Cristo Jesús, quien habla desde la persona del hombre asumido en el salmo» He quotes Ps 2:7-8 next. «Hombre asumido» is the human nature that the Word took, not another person; say so if it is printed."
+locus = "Super epistolam ad Hebraeos, c. 1, lect. 3, on Heb 1, 5"
+original_source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-today"
+original_language = "la"
+original_locus = "c. 1, lect. 3, on Heb 1, 5"
 
 [[renderings]]
-key = "jeronimo-is-9-hombro"
-voice = "published-translation"
+key = "aquino-hb-1-6"
+voice = "own-rendering"
 language = "es"
-source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"
-locus = "In Isaiam III, on Is 9, 6"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«o porque él mismo llevó su cruz: o mostrando por el hombro la fortaleza del brazo» The shoulder of the Entrance antiphon's verse. For the second sense he quotes Is 52:10, the first reading."
+locus = "Super epistolam ad Hebraeos, c. 1, lect. 3, on Heb 1, 6"
+original_source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-first-born-into-the-world"
+original_language = "la"
+original_locus = "c. 1, lect. 3, on Heb 1, 6"
 
 [[renderings]]
-key = "jeronimo-is-52-paz"
-voice = "published-translation"
+key = "aquino-is-9-luz"
+voice = "own-rendering"
 language = "es"
-source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"
-locus = "In Isaiam XIV, on Is 52, 7"
-translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
-notes = "«sobre el niño que ha nacido y sobre el hijo que nos ha sido dado» … «Y de su paz no habrá término» He quotes the verse of the Entrance antiphon, and the one after it, for the peace that the messenger brings. The number «Supra, 9, 7» is the edition's."
+locus = "Expositio super Isaiam ad litteram, c. 9, on Is 9, 1-5"
+original_source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"
+original_language = "la"
+original_locus = "c. 9, on Is 9, 1-5"
 
 [[renderings]]
 key = "aquino-is-9-ezequias"
 voice = "own-rendering"
 language = "es"
-locus = "Super Isaiam 9, on Is 9, 6-7"
+locus = "Expositio super Isaiam ad litteram, c. 9, on Is 9, 6-7"
 original_source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-7"
 original_language = "la"
-original_locus = "Super Isaiam 9, on Is 9, 6-7"
-notes = "«Sed patet quod regnum ejus non fuit corroboratum in aeternum, nec nomina conveniunt sibi, quae significant divinam eminentiam» Of king Hezekiah. The sentence before, «Judaei exponunt hoc de Ezechia», reports the other reading; tell it fairly, as an old and serious one, and never as the error of a people today."
+original_locus = "c. 9, on Is 9, 6-7"
 
 [[renderings]]
-key = "aquino-sal-2-david"
-voice = "own-rendering"
+key = "jeronimo-is-9-6"
+voice = "published-translation"
 language = "es"
-locus = "Super Psalmos 2, n. 5"
-original_source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"
-original_language = "la"
-original_locus = "Super Psalmos 2, n. 5"
-notes = "«Hoc non usquequaque completur de David; et ideo intelligitur de Christo» Why Psalm 2 is understood of Christ."
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"
+locus = "Commentarii in Isaiam, III, on Is 9, 6-7"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
 
 [[renderings]]
-key = "agustin-sal-97-9"
+key = "jeronimo-is-52-7"
+voice = "published-translation"
+language = "es"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"
+locus = "Commentarii in Isaiam, XIV, on Is 52, 7"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-29-3"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"
+locus = "Sermones, 29, 3 (9 on the Nativity; PL 54)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+notes = "The Latin is in the source pack."
+
+[[renderings]]
+key = "leon-59-4"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"
+locus = "Sermones, 59, 4 (8 on the Passion; PL 54)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+notes = "The Latin is in the source pack."
+
+[[renderings]]
+key = "nacianceno-38-2"
 voice = "own-rendering"
 language = "es"
-locus = "Enarratio 97, 9"
-original_source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.9"
+locus = "Orationes, 38, 2 (On the Theophany; PG 36)"
+original_source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
+original_language = "grc"
+original_locus = "38, 2 (On the Theophany; PG 36)"
+
+[[renderings]]
+key = "agustin-jn-2-13-hermanos"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannis Evangelium tractatus, 2, 13, on Jn 1, 12"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
 original_language = "la"
-original_locus = "Enarratio 97, 9"
-notes = "«Ideo differt venire, ut cum venerit non te damnet» … «ille differt adventum, tu noli differre consilium» On the last verses of the psalm, which are not sung at this Mass; say so if it is printed."
+original_locus = "2, 13, on Jn 1, 12"
+
+[[renderings]]
+key = "agustin-jn-2-15"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannis Evangelium tractatus, 2, 15, on Jn 1, 13-14"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+original_language = "la"
+original_locus = "2, 15, on Jn 1, 13-14"
+
+[[renderings]]
+key = "agustin-jn-3-6"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannis Evangelium tractatus, 3, 6, on Jn 1, 13-14"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+original_language = "la"
+original_locus = "3, 6, on Jn 1, 13-14"
+
+[[renderings]]
+key = "agustin-jn-3-10"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannis Evangelium tractatus, 3, 10, on Jn 1, 16"
+original_source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+original_language = "la"
+original_locus = "3, 10, on Jn 1, 16"
+
+[[renderings]]
+key = "beda-1-7-hermanos"
+voice = "own-rendering"
+language = "es"
+locus = "Homiliae Evangelii, I, 7, on Jn 1, 12 (PL 94)"
+original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"
+original_language = "la"
+original_locus = "I, 7, on Jn 1, 12 (PL 94)"
+
+[[renderings]]
+key = "beda-1-7-ejemplo"
+voice = "own-rendering"
+language = "es"
+locus = "Homiliae Evangelii, I, 7, on Jn 1, 13-14 (PL 94)"
+original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-14"
+original_language = "la"
+original_locus = "I, 7, on Jn 1, 13-14 (PL 94)"
+
+[[renderings]]
+key = "crisostomo-jn-10-todos"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannem homiliae, hom. 10, on Jn 1, 12 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
+original_language = "grc"
+original_locus = "hom. 10, on Jn 1, 12 (PG 59)"
+
+[[renderings]]
+key = "crisostomo-jn-10-poder"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannem homiliae, hom. 10, on Jn 1, 12 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
+original_language = "grc"
+original_locus = "hom. 10, on Jn 1, 12 (PG 59)"
+
+[[renderings]]
+key = "crisostomo-jn-11"
+voice = "own-rendering"
+language = "es"
+locus = "In Ioannem homiliae, hom. 11, on Jn 1, 14 (PG 59)"
+original_source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11"
+original_language = "grc"
+original_locus = "hom. 11, on Jn 1, 14 (PG 59)"
+
+[[renderings]]
+key = "cirilo-jn-1-12"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarii in Ioannem, I, on Jn 1, 12-13 (PG 73)"
+original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-12-13"
+original_language = "grc"
+original_locus = "I, on Jn 1, 12-13 (PG 73)"
+
+[[renderings]]
+key = "cirilo-jn-1-14-todos"
+voice = "own-rendering"
+language = "es"
+locus = "Commentarii in Ioannem, I, on Jn 1, 14 (PG 73)"
+original_source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
+original_language = "grc"
+original_locus = "I, on Jn 1, 14 (PG 73)"
+
+[[renderings]]
+key = "leon-22-5"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.5"
+locus = "Sermones, 22, 5 (2 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-24-2"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.2"
+locus = "Sermones, 24, 2 (4 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-25-5"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.5"
+locus = "Sermones, 25, 5 (5 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-26-2"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"
+locus = "Sermones, 26, 2 (6 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "leon-26-4"
+voice = "published-translation"
+language = "es"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"
+locus = "Sermones, 26, 4 (6 on the Nativity)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "ireneo-3-19-1"
+voice = "published-translation"
+language = "es"
+source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-19-1"
+locus = "Adversus haereses, III, 19, 1 (PG 7)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+notes = "The Latin is in the source pack."
+
+[[renderings]]
+key = "bernardo-vig-1-2"
+voice = "published-translation"
+language = "es"
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-1-2"
+locus = "In vigilia Nativitatis Domini sermones, 1, 2"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+
+[[renderings]]
+key = "jeronimo-ga-4-7"
+voice = "published-translation"
+language = "es"
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.liber-2-4-7"
+locus = "Commentarii in epistulam ad Galatas, II, on Gal 4, 7 (PL 26)"
+translator = "Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0"
+notes = "The Latin is in the source pack."
+
+[[renderings]]
+key = "aquino-suma-3-83-2"
+voice = "own-rendering"
+language = "es"
+locus = "Summa theologiae, III, q. 83, a. 2, ad 2"
+original_source_id = "passage.thomas-aquinas.summa-theologiae.1854-parma-volume-4.iii-83-2-reply-2-christmas"
+original_language = "la"
+original_locus = "III, q. 83, a. 2, ad 2"
+
+[[renderings]]
+key = "ruperto-3-22"
+voice = "own-rendering"
+language = "es"
+locus = "De divinis officiis, III, 22 (PL 170)"
+original_source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants"
+original_language = "la"
+original_locus = "III, 22 (PL 170)"
+
+[[renderings]]
+key = "honorio-4-106"
+voice = "own-rendering"
+language = "es"
+locus = "Gemma animae, IV, 106 (PL 172)"
+original_source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.106"
+original_language = "la"
+original_locus = "IV, 106 (PL 172)"
+
+[[renderings]]
+key = "ambrosio-lc-2-41"
+voice = "own-rendering"
+language = "es"
+locus = "Expositio Evangelii secundum Lucam, II, 41"
+original_source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-40"
+original_language = "la"
+original_locus = "II, 41"

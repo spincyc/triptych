@@ -1,59 +1,24 @@
-# Evidence this guide's research read outside its own directory and outside the
-# ancestry of its registered source bindings. Written on 31 December 2026 by the
-# research stage (iteration 0) of proper-study run cff531388314c3e3. Iteration 1
-# added seven files of the passage index, by book, and source registration
-# (iteration 1) two more.
+# Files under src/ that settled a date, a choice or a right of this leaf and are
+# not registered sources. Research stage, iteration 0, of proper-study v27 run
+# b354b6f6c72a0887, 1 January 2027.
 #
-# - The Nativity directory is this edition-locale's shared Missal owner. Findings
-#   2, 5, 6 and 7 and Y1-Y10 bear on this Mass.
-# - The registry holds the index and the formula dispositions.
-# - The two calendar files are the finding aids of research/context.md.
-# - The Spanish rights record settles why no Spanish of the Misal or of the
-#   Leccionario is printed; the Latin rights record, why the Latin is quoted only
-#   in short phrases; the terms record, the Spanish names of the Mass parts.
-# - The author-standing record decides who can carry an interpretation. The
-#   formulary-loci file and the passage index are the finding aids of
-#   research/scope.md, sections 7, 8 and 12.
-# - The seven fragment-loci files are the passage index for the books whose verses
-#   were looked up: Isaiah, the Psalms, Hebrews, John, Acts and, for what Heb
-#   1:5-6 quotes, 2 Kings (2 Samuel) and Deuteronomy. The counts of
-#   research/scope.md, section 12, rest on them. The script read the files of the
-#   other books too, for entries filed there that quote one of these verses; no
-#   statement rests on those files alone, and they are not in paths. 1 John and
-#   Galatians are, since source registration linked Augustine on 1 John 2 and
-#   Jerome on Gal 4:7 to Psalm 2 there, as section 12 says.
-# - Three guidance files that research/context.md cites are declared here and not
-#   in paths, which takes only owners under src/:
-#   guidance/liturgy/postconciliar-propers-registry.md (the key of this Mass),
-#   guidance/liturgy/propers-production-plan.md (the authorization) and
-#   guidance/liturgical-text-publication-policy.md (what may be printed).
-# - The six Scripture-chronology files answer for the generated chronology. This
-#   stage changed nothing in them.
-# - The Clementine book index and chapters are what the chronology opens for the
-#   two numberings of the psalm.
+# - The Nativity directory is this edition's shared Missal owner.
+# - The registry holds the formula's key and its occurrence.
+# - The two rights records decide what Spanish and what Latin may be printed; the
+#   terms record, the Spanish names of the Mass parts and books.
+# - The author-standing record decides who can carry an interpretation.
+# - The chronology files, with the Clementine index and chapters they open, answer
+#   for the generated dates.
 #
-# The English guide's research was a list of leads, each read again at its
-# source. It is not evidence here and is not listed.
+# The passage index and the calendar files were finding aids of the run of 31
+# December 2026. They settled nothing and are not listed.
 paths = [
   "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord",
   "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry",
-  "src/sources/calendars/postconciliar/propers.yaml",
-  "src/sources/calendars/postconciliar/rubrics.yaml",
   "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
   "src/sources/inventories/liturgical-terms-es-us-v1.toml",
   "src/sources/inventories/postconciliar-latin-rights-v1.toml",
   "src/sources/inventories/author-standing-v1.toml",
-  "src/sources/commentary/formulary-loci.yaml",
-  "src/sources/commentary/passage-commentary-index.yaml",
-  "src/sources/commentary/fragment-loci/Is.yaml",
-  "src/sources/commentary/fragment-loci/Ps.yaml",
-  "src/sources/commentary/fragment-loci/Heb.yaml",
-  "src/sources/commentary/fragment-loci/John.yaml",
-  "src/sources/commentary/fragment-loci/Acts.yaml",
-  "src/sources/commentary/fragment-loci/2Kings.yaml",
-  "src/sources/commentary/fragment-loci/Deut.yaml",
-  "src/sources/commentary/fragment-loci/1John.yaml",
-  "src/sources/commentary/fragment-loci/Gal.yaml",
   "src/sources/chronology/profiles.yaml",
   "src/sources/chronology/events.yaml",
   "src/sources/chronology/composition.yaml",

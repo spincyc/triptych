@@ -3,10 +3,10 @@
 **Full publication slug:** `pc-s05-nativity-of-the-lord-abc-day`
 **Provider:** Anthropic Claude (Claude Opus 5.6)
 **Language:** es-US
-**As of:** 2026-12-31 (research stage of the `proper-study` v26 production, run `cff531388314c3e3`)
+**As of:** 2027-01-01 (research stage of `proper-study` v27 run `b354b6f6c72a0887`)
 
 This is the identity and resolution record of the leaf. The witnesses behind each
-resolution, with their hashes and page locators, are in
+resolution are in
 [`research/context.md`](../research/context.md). The collation of the readings and
 of the antiphons' sources is in [`propers/verified.md`](../propers/verified.md) and
 [`research/scope.md`](../research/scope.md). The Missal formulary's evidence is in

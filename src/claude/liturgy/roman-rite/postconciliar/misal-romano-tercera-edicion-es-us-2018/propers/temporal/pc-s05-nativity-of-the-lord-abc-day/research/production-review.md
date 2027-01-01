@@ -610,3 +610,28 @@ log says "undefined" nowhere. It is not a print proof.
 Exit 0: the twenty checks of the study gate (`document-types refresh --check`, the research-edition component
 check in source mode, the seventeen content preflights and the trial web conversion),
 `check-generation-metadata`, `document-schema check` for this guide and `git diff --check`.
+
+## Research stage, iteration 0, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027
+
+`claude-opus-5-6`, dispatched reasoning effort high, in a Claude Code harness subagent.
+
+**Written.** `research/source-pack.toml`, new: 89 passages, of which 77 have their words and a Spanish
+text, and 12 are withheld for rights. The originals were cut by script from the registered texts, and
+each passage was read in its setting. `research/context.md`, `scope.md` and `interpretations.md` were
+written anew, within the limits of the research guidance, from the same evidence.
+`research/renderings.toml` keeps its 23 Torres Amat entries and has one entry for each passage of
+the pack that may be printed, under the pack's key. So the keys of the author entries have changed:
+64 old keys are gone, and the earlier run's prose still names 29 of them until author-study replaces it. `research/review-dependencies.toml` was cut to what settled something.
+
+**Corrected.** `propers/verified.md` and the records now place Cyril's quotation of Heb 1:1-2 at Is 52:6.
+The other errors that the last entry above lists as owed are mended in the new records. The manifest's
+date and run were brought up to date. The chronology was generated again: only the hashes of the files it
+reads changed. Its rows were read against their verses and none was found wrong.
+
+**Word counts** (`wc -w`): context 823, limit 1,000; scope 2,361, limit 2,500; interpretations 2,315,
+limit 2,500.
+
+**Limits.** The texts were not collated again with the page scans, and the passage index was not searched
+again; both rest on run `cff531388314c3e3`. The bishops' Spanish page was not fetched again. The
+chronology table is in English and joins two Spanish names with *and*, which is the generator's doing.
+The prose of the three documents is still that of the earlier run.

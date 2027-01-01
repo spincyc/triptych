@@ -3,27 +3,27 @@
 **Formula:** `PC-S05-ABC-DAY`, Natividad del Señor, Misa del día
 **Canonical Missal owner:** [Nativity of the Lord (es-US)](../../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md)
 **Identity record:** [`instance/manifest.md`](../instance/manifest.md)
-**Collated:** 2026-12-31, research stage (iteration 0) of the `proper-study` v26 production, run `cff531388314c3e3`; repaired the same day by iteration 1, after the research review
+**Collated:** 2026-12-31, research stage of the `proper-study` v26 production, run `cff531388314c3e3`. Reviewed against its sources and corrected where marked on 2027-01-01 by the research stage (iteration 0) of v27 run `b354b6f6c72a0887`, which did not collate the texts again
 **Provider:** Anthropic Claude (Claude Opus 5.6)
 
 This record verifies the composition of the target: which units make up this
 Mass, in what order, with what boundaries, branches and rights dispositions. The
 Missal formulary's witnesses, locators, incipits and variation check belong to
-the owner and are not restated. The official witnesses, with their hashes, are in
+the owner and are not restated. The official witnesses are in
 [`research/context.md`](../research/context.md). This record states what the
-research stage checked and found.
+research stage of 31 December 2026 checked and found; "this stage" below is that one.
 
 ## What this stage checked, and what it relied on
 
 | Matter | Basis |
 | --- | --- |
-| Day, occurrence, Lectionary no. 16, reading boundaries, the Spanish page of readings | `research/context.md`; not fetched again. The page's words are taken from that record |
+| Day, occurrence, Lectionary no. 16, reading boundaries, the Spanish page of readings | `research/context.md`. The page's words are those of the registered state `7cfdbc53` |
 | Missal elements | The owner. The 2002 Latin was fetched again (`0b458944…`, matched), and physical pp. 106–107, 312–315, 349 and 370–371 were read in the text layer for the word count below |
 | Lectionary Latin | The *Nova Vulgata* pages of Isaiah, Psalms, Hebrews and John, fetched on 31 December 2026, each byte-identical to its registered state |
 | Older Latin | The tracked Clementine at every appointed verse and at Is 9:6 and Ps 2:7–8 |
 | Hebrew | The tracked Westminster Leningrad text of Is 52:7–10, Ps 98:1–6 and Ps 2:7 |
 | Greek | Swete's Septuagint of Is 52:7–10 and Ps 97:1–6 (tracked); the SBL text and the Byzantine text of John 1:1–18 and Hebrews 1:1–6 (tracked) |
-| Spanish study text | Torres Amat's verse files, read against six leaves of the 1883–1884 printing (`research/scope.md`, section 3) |
+| Spanish study text | Torres Amat's verse files, read against six leaves of the 1883–1884 printing (registered as `scan-collation-31bc07df`; Is 9:6 in `scan-collation-a4eb54a7`) |
 
 ## Ordered textual units
 
@@ -129,7 +129,7 @@ No Spanish of the *Misal* or the *Leccionario* is reproduced anywhere in this le
    today's words. The Collect and the Prayer over the Offerings were not those of
    the third Mass of Christmas in the Roman Missal of 1922. So the medieval
    commentators, and Guéranger and Schuster, explain another Collect and another
-   Secret (`research/scope.md`, section 8).
+   Secret (`research/scope.md`, section 3).
 8. **Study-text additions.** The words that Torres Amat prints in italic are listed
    by verse in `research/renderings.toml`. A quotation omits or marks them.
 
@@ -142,14 +142,14 @@ No Spanish of the *Misal* or the *Leccionario* is reproduced anywhere in this le
 | Acclamation to Gospel | acclamatory | GI 62. Both have the light; Rupert, *De divinis officiis* III.22, joins the acclamation to Jn 1:9 |
 | Isaiah, the psalm and the Communion antiphon | textual observation; documented reception | Finding 3. Jerome (*In Isaiam* XIV) and Cyril (*In Isaiam* V.1) quote Ps 97:1 at Is 52:10, for the arm; Rupert III.22 sets Is 52:10 beside the gradual. That Is 52:10 promises what Ps 97:3 sings as done is editorial. Cassiodorus on Ps 97:3 names a promise of Isaiah, but quotes Is 40:5 (Lk 3:6) |
 | Entrance antiphon and the first reading | documented reception | Jerome quotes Is 9:6-7 at Is 52:7 and Is 52:10 at Is 9:6 (*In Isaiam* XIV and III) |
-| Isaiah and Hebrews with the Prologue | documented reception | Jerome on Is 52:9 (*In Isaiam* XIV); Cyril on Is 52:7–8 (*In Isaiam* V.1), who quotes Heb 1:1–2; Rupert III.22 |
+| Isaiah and Hebrews with the Prologue | documented reception | Jerome on Is 52:9 (*In Isaiam* XIV); Cyril (*In Isaiam* V.1), who quotes Heb 1:1–2 at Is 52:6 and names the Word made flesh at 52:8 (corrected 2027-01-01); Rupert III.22 |
 | Hebrews with the Prologue | documented reception | Chrysostom, *In Hebraeos* 2 (Heb 1:2–3 with Jn 1:1 and 3) and 3 (Heb 1:6 with Jn 1:10); Bernard, *In Nativitate* 2, 4; Augustine, *In Ioannem* 2, 13 (Jn 1:12 with Ps 2:7–8) |
 | Entrance antiphon to the birth in time, Gospel to the eternal birth | documented reception | Aquinas, *Summa* III.83.2 ad 2; Beleth 69 |
 | Ps 2:7 (in Hb 1, 5) and Ps 97 with our adoption | documented reception | Leo, *Sermo* 29, 3; Cyril, *In Ioannem* V, on 7:39; Jerome, *In Galatas* II, on 4:7 |
 | Jn 1, 13 to 14 | documented reception | Augustine, *In Ioannem* 2, 15; Bede, *Homiliae* I, 7; Chrysostom, *In Ioannem* 11 |
 | Jn 1, 14 to 18 | documented reception | Cyril, *In Ioannem* I, on 1:18. Longer form only |
 | The Collect to the exchange | textual observation; seen by an official aid | Directorio homilético 117 |
-| Other joins between the elements | documented reception, source-grounded synthesis, or editorial or AI proposal | `research/interpretations.md` labels each, and says how far its list of the authors' own joins was checked |
+| Other joins between the elements | documented reception, source-grounded synthesis, or editorial or AI proposal | `research/interpretations.md`, last section, says which are the authors' and which the study's |
 
 ## Branches
 
@@ -160,8 +160,8 @@ says of each what it loses with the shorter.
 ## Chronology
 
 `research/chronology-inputs.toml` gives the fourteen keys in order with the es-US
-owner as `shared_owner`. The generated rows were read at this stage; see
-`research/scope.md`, section 9.
+owner as `shared_owner`. The generated rows were read again on 1 January 2027; see
+`research/scope.md`, section 8.
 
 ## Outstanding
 
