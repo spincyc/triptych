@@ -181,7 +181,50 @@ class ComparisonTests(unittest.TestCase):
             ),
             [],
         )
+        self.assertEqual(
+            replay.compare(
+                one,
+                [
+                    "pdf-review: host-available=55.06 GiB, cgroup-headroom=8.87 GiB, "
+                    "effective=8.87 GiB, reserve=1.00 GiB, per-worker=1.00 GiB, "
+                    "cpu-cap=1, jobs=1"
+                ],
+            ),
+            [],
+        )
+        self.assertTrue(
+            replay.compare(
+                one,
+                [
+                    "pdf-review: host-available=55.06 GiB, cgroup-headroom=bogus, "
+                    "effective=8.87 GiB, reserve=1.00 GiB, per-worker=1.00 GiB, "
+                    "cpu-cap=1, jobs=1"
+                ],
+            )
+        )
         self.assertTrue(replay.compare(one, ["pdf-review: something else entirely"]))
+
+    def test_texfile_requirement_checks_host_kpsewhich_without_user_trees(self) -> None:
+        observed_env: dict[str, str] = {}
+
+        def fake_run(argv, *, env, stdout, stderr, text):
+            observed_env.clear()
+            observed_env.update(env)
+            return subprocess.CompletedProcess(argv, 0, stdout="/usr/share/texmf/latin.ldf\n")
+
+        with mock.patch.dict("os.environ", {"TEXMFHOME": "/tmp/user-texmf", "TEXINPUTS": "/tmp/in"}, clear=False), \
+                mock.patch.object(replay.shutil, "which", return_value="/usr/bin/kpsewhich"), \
+                mock.patch.object(replay.subprocess, "run", side_effect=fake_run):
+            self.assertIsNone(replay.unmet("texfile:latin.ldf"))
+        self.assertNotIn("TEXMFHOME", observed_env)
+        self.assertNotIn("TEXINPUTS", observed_env)
+
+        with mock.patch.object(replay.shutil, "which", return_value="/usr/bin/kpsewhich"), \
+                mock.patch.object(
+                    replay.subprocess, "run",
+                    return_value=subprocess.CompletedProcess(["kpsewhich", "latin.ldf"], 1, stdout=""),
+                ):
+            self.assertEqual(replay.unmet("texfile:latin.ldf"), "texfile:latin.ldf")
 
     def test_the_harvest_dry_run_date_is_volatile_but_iso_shaped(self) -> None:
         command = "tools/harvest ask --passage 'Psalms 24' --runs 1 --top 5 --dry-run"

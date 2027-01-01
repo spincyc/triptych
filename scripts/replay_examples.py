@@ -242,8 +242,8 @@ REQUIRES: dict[str, tuple[str, str]] = {
         "host pdfTeX and poppler; the Pages gate runs them in the pinned TeX Live image",
     ),
     "tools/native-print-compile compile --out .scratch/example-native-print-compile/papal": (
-        ("program:xelatex", "program:xdvipdfmx", "program:pdfinfo"),
-        "host XeTeX and poppler; the Pages gate runs them in the pinned TeX Live image",
+        ("program:xelatex", "program:xdvipdfmx", "program:pdfinfo", "texfile:latin.ldf"),
+        "host XeTeX, babel-latin, and poppler; the Pages gate runs them in the pinned TeX Live image",
     ),
     "tools/lectern snapshot --surface day --date 2026-10-22 --size 120x36": (
         "pins:requirements-tui.txt",
@@ -252,6 +252,10 @@ REQUIRES: dict[str, tuple[str, str]] = {
     "tools/lectern snapshot --surface catena --ref 'Gen 1' --size 120x36": (
         "pins:requirements-tui.txt",
         "the reader's drawing library, which only the terminal reader needs",
+    ),
+    "tools/public-alpha prepare": (
+        ("pins:requirements-public-alpha.txt", "path:.scratch/native-tex-runtime/objects"),
+        "the locked renderer and hydrated native TeX runtime",
     ),
     "tools/public-alpha check --preview": (
         "path:pdf/claude",
@@ -278,7 +282,7 @@ REQUIRES: dict[str, tuple[str, str]] = {
 # that is not a property of this host.
 HOST_PLAN = (
     re.compile(
-        r"^pdf-review: host-available=[\d.]+ GiB, cgroup-headroom=\S+, "
+        r"^pdf-review: host-available=[\d.]+ GiB, cgroup-headroom=(?:unknown|[\d.]+ GiB), "
         r"effective=[\d.]+ GiB, reserve=1\.00 GiB, per-worker=1\.00 GiB, "
         r"cpu-cap=\d+, jobs=\d+(, workers=\d+)?$"
     ),
@@ -509,9 +513,28 @@ def unmet(requirement: str | tuple[str, ...]) -> str | None:
         elif kind == "program":
             if not shutil.which(value):
                 return entry
+        elif kind == "texfile":
+            if not texfile_installed(value):
+                return entry
         else:
             raise AssertionError(f"unknown requirement kind: {entry}")
     return None
+
+
+def texfile_installed(name: str) -> bool:
+    """Whether host TeX resolves `name` without user search-path overrides."""
+    if not shutil.which("kpsewhich"):
+        return False
+    stripped = {"TEXINPUTS", "TEXMFHOME", "TEXMFAUXTREES", "TEXMFDOTDIR"}
+    env = {key: value for key, value in os.environ.items() if key not in stripped}
+    completed = subprocess.run(
+        ["kpsewhich", name],
+        env=env,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        text=True,
+    )
+    return completed.returncode == 0 and bool(completed.stdout.strip())
 
 
 def pins_installed(requirements: Path) -> bool:
