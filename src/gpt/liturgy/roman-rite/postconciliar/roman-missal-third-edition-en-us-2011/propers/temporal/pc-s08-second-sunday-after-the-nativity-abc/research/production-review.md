@@ -160,3 +160,24 @@ against the passages, the biblical text and the records for protected
 texts. The U.S. Lectionary sample ends with Sirach. The remaining
 verse divisions follow the Latin order. No parish chant choice is
 assumed. I did not test a print layout.
+
+## Derive-homily, iteration 1
+
+On January 1, 2027, gpt-6.3-astra via OpenAI Codex CLI 0.180.0,
+high effort per packet, other settings and server revision unexposed.
+For HOM-001 I replaced the hospital visit and the preacher's personal
+admissions with an imagined parish supper. The listener envies Anne
+and later stands behind her at Communion. I revised the note to match.
+In both Gospel forms John tells of the birth of God's children just
+before he speaks of the glory of the only Son (John 1:12–14).
+Augustine's explanation of the inheritance and the single invitation
+to give thanks at Communion remain.
+
+Preflight counted 1,321 spoken words and 149 words in the note.
+I read the converted homily as if aloud. At 120 words per minute
+it would take about 11 minutes, an estimate without a timed delivery.
+The source and content checks passed. I compared the 25 worksheet
+entries with the passages, the biblical text and the records for the
+protected texts. The U.S. Lectionary sample ends with Sirach. The
+Latin order supplies the remaining verse divisions. I did not test
+print layout.
