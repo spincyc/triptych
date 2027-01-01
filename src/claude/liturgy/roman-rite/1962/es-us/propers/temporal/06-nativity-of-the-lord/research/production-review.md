@@ -241,3 +241,38 @@ digests, and the numbers cited are on them.
   Missals and of the printed books were not opened again.
 - The sections of the v26 study cite sources that are no longer bound. Author-study
   writes them again; whatever it takes back needs its binding.
+
+## Research, run `7a02d1df8763eba4`, iteration 1 (1 January 2027)
+
+Workflow `proper-study` v27. Model Claude Opus 5.6 (`claude-opus-5-6`), a Claude
+Code harness subagent, dispatched effort high. It repairs the first research review.
+
+**Changed, each against the held text.**
+
+- `research/source-pack.toml`, now 136 passages.
+  - Hilary on Ps 2:7 begins after the heading of the Spanish edition. The other passages
+    from that edition were searched for the same fault, and none has it.
+  - Bernard, vigil sermon 6, 3, is quoted without the cut, and `says` gives his own reasons.
+  - Lapide on Lk 2:2 is quoted to the end of his two answers; `says` and `limits` give his
+    view as his own.
+  - Schuster on the day Postcommunion has his sentence on the prayer. Nine passages of his
+    are new: the night Collect and Postcommunion, the Preface with the *Communicantes*, the
+    dawn Collect, Secret and Postcommunion, the day Collect, Alleluia and Secret. Three are
+    new from Guéranger: the night Postcommunion and the dawn and day Collects.
+  - New also: Bellarmine's preference on the two comings (explanation 9), and Chrysostom
+    on Heb 1:9.
+  - Honorius keeps only the sentence on the Collect. Marks or wording were corrected in Leo
+    28.1, Cyril 15.1 and Augustine 185.3.
+- `research/renderings.toml`: 161 rows; five loci now agree with the pack.
+- `research/scope.md` (2,258 words): what was found for the prayers, the Preface and the day
+  Alleluia; Lapide on the census; Chrysostom in place of Lapide on Heb 1:9.
+- `research/interpretations.md` (2,496 words): Bernard's reasons, Schuster on the two
+  prayers, Bede on the angels, Augustine and Bellarmine on the comings. A few sentences were
+  cut for room.
+
+**Limits for a later worker.**
+
+- The new passages rest on sources already bound. The contexts in
+  `research/source-bindings.toml` do not name their keys yet, and the one for Lapide on
+  Lk 2:2 still speaks of answers that he reports. They belong to source registration.
+- Guéranger's English of 1868 was read only in its machine text, and is not bound.

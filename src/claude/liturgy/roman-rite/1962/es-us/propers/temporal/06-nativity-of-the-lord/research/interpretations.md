@@ -1,15 +1,14 @@
 # Interpretations: the Nativity of the Lord, 1962 (es-US)
 
 Names in `code` are keys of `research/source-pack.toml`, which holds the words, the
-Spanish and the limits of each passage. Each interpretation is argued from the texts it
-needs; the last part lists passages for the others.
+Spanish and the limits of each passage.
 
 ## What the four share
 
 All four confess one Son, begotten of the Father and not made, of the same substance as
 the Father, who was truly born of the Virgin without ceasing to be God
 (`catecismo-465-nicea`). They do not contradict one another: they start from different
-words of the three Masses and answer different questions.
+words and answer different questions.
 
 Their answers differ on the use of the birth. In the first (`two-births`) it makes known
 an eternal birth, in the second (`light-seen`) it heals sight, in the third (`exchange`)
@@ -30,15 +29,14 @@ of God.
 
 1. Augustine. He notices that «hoy» means the present and that in eternity nothing is
    past or future. So the verse speaks of the eternal birth, although he grants that it
-   can also be heard of the birth as man (`agustin-sal-2-6-hoy`). At Ps 109:3 the
-   womb is what is hidden, the Father's own substance, and
-   the morning star stands for the times (`agustin-sal-109-16-sustancia`). He then says
-   «quizá»: if David is the speaker, the womb is the Virgin's and the hour is the night
-   of the birth (`agustin-sal-109-16-virgen`). The «quizá» belongs to David as speaker.
-   On Ps 92:2 he divides the same verse: the womb is the human birth, and «antes del
-   lucero» the eternal one (`agustin-sal-92-6-luz`). Of the two
-   births, this feast keeps the human one (`agustin-s-190-2-nacimientos`). We cannot yet
-   behold the other, so we celebrate this (`agustin-s-194-4-lucero`).
+   can also be heard of the birth as man (`agustin-sal-2-6-hoy`). At Ps 109:3 the womb
+   is what is hidden, the Father's own substance, and the morning star stands for the
+   times (`agustin-sal-109-16-sustancia`). He then says «quizá»: if David is the
+   speaker, the womb is the Virgin's and the hour is the night of the birth
+   (`agustin-sal-109-16-virgen`). On Ps 92:2 he divides the same verse: the womb is the
+   human birth, and «antes del lucero» the eternal one (`agustin-sal-92-6-luz`). Of the
+   two births, this feast keeps the human one (`agustin-s-190-2-nacimientos`). We cannot
+   yet behold the other, so we celebrate this (`agustin-s-194-4-lucero`).
 2. Ambrose. He notices two verbs in Is 9:6. The child is «nacido», and that is the body
    from Mary. The Son is «dado», because he already was (`ambrosio-fe-3-8-nacido`). For
    the heavenly birth he sends the reader from Luke to John
@@ -46,8 +44,9 @@ of God.
 3. Jerome. The shepherds say *videamus hoc verbum quod factum est* (Lk 2:15). He hears
    the Word of Jn 1, who always was and was made flesh for us, and whom we can see
    because he is flesh (`jeronimo-hom-nav-verbo`). So does Bede (`beda-hom-1-6-verbo`).
-4. Bernard. The eternal birth was hidden with the Father, and he was born in time to be
-   known. This is why the Church says each year that he is born
+4. Bernard. The eternal birth was hidden in the Father, and he was born in time to make
+   it known. Nor is it strange that the Church still says «nace»: the prophet said it
+   long before, and Jesus Christ is yesterday, today and for ever, Heb 13:8
    (`bernardo-vig-6-3-hoy`). He was born for us, not for himself
    (`bernardo-missus-3-13-nosotros`).
 5. Augustine again, for the end. God was born of men so that men might believe they can
@@ -105,7 +104,7 @@ took flesh so that its lowliness might heal the eyes that could not bear its glo
    lowliness of the flesh healed him (`agustin-jn-2-16-colirio`).
 3. Bede. The unseen light clothed itself in flesh and led hearts, purified by faith,
    little by little to know its divinity (`beda-hom-1-7-luz`). At Lk 2:9 he notices that
-   no earlier angel in the Old Testament had come with such light: the Sun of justice
+   no angel in the Old Testament is said to have appeared with light: the Sun of justice
    has been born (`beda-hom-1-6-luz`).
 4. Aquinas. «Apareció» (Tit 2:11) means that the mercy was always in God and was hidden.
    Once seen it teaches, and here he cites Is 9:2 (`tomas-tt-2-aparecio`). On John he
@@ -118,14 +117,13 @@ took flesh so that its lowliness might heal the eyes that could not bear its glo
 (`nacianceno-38-2-luz`). Honorius explains the dawn Collect, where light passes from
 faith to works (`honorio-aurora`).
 
-**Difficulty.** First, Matthew sees Is 9:2 fulfilled when Jesus preaches in Galilee, as
-Chrysostom's homily explains. Nazianzen applies it to the feast, and Ambrose to the
-birth, because Is 9:6 gives the child as the reason for the light; the dawn Introit
-joins the two verses. Name both. Secondly, John says that he enlightens
-every man, yet many stay in darkness. Chrysostom answers that he enlightens as far as
-depends on him, and that grace is poured out on all (`crisostomo-jn-8-ilumina`). Leo
-adds that grace did not begin at Christmas: the ancients believed in him who was to come
-(`leon-23-4-gracia`).
+**Difficulty.** First, Matthew sees Is 9:2 fulfilled when Jesus preaches in Galilee.
+Nazianzen applies it to the feast, and Ambrose to the birth, because Is 9:6 gives the
+child as the reason for the light; the dawn Introit joins the two verses. Secondly, John
+says that he enlightens every man, yet many stay in darkness. Chrysostom answers that he
+enlightens as far as depends on him, and that grace is poured out on all
+(`crisostomo-jn-8-ilumina`). Leo adds that grace did not begin at Christmas: the
+ancients believed in him who was to come (`leon-23-4-gracia`).
 
 **If this is right,** *apparuit* in both Epistles is a word about sight. The child in
 the manger is what eyes like ours can bear, and the dawn Collect asks that what shines
@@ -139,8 +137,7 @@ by faith should shine in deeds.
   called enlightenment (`catecismo-1216-iluminacion`).
 - *Moral:* let the eye be cleansed, and let the light received appear in works.
 - *Anagógico:* there are two appearings (`crisostomo-tt-5-manifestaciones`). We hope to
-  see reigning him whom the shepherds saw in the manger
-  (`beda-hom-1-6-pesebre`).
+  see reigning him whom the shepherds saw in the manger (`beda-hom-1-6-pesebre`).
 
 **The study's own.** Reading *apparuit* of both Epistles beside Jn 1:5 and 1:14 is
 editorial synthesis.
@@ -174,18 +171,19 @@ we might have what he has by nature.
    (`leon-28-6-diestra`).
 
 **In support.** Chrysostom reads Jn 1:14 as the cause of Jn 1:12
-(`crisostomo-jn-11-hijo`). Schuster finds the same request in the night Secret and the
-day Postcommunion (`schuster-noche-secreta`, `schuster-dia-poscomunion`). The Catechism
-uses the name «admirable intercambio» (`catecismo-460-526-intercambio`).
+(`crisostomo-jn-11-hijo`). Schuster finds the same exchange behind two prayers that ask
+different things: the night Secret, likeness to Christ by grace
+(`schuster-noche-secreta`); the day Postcommunion, immortality from the author of our
+divine birth (`schuster-dia-poscomunion`). The Catechism uses the name «admirable
+intercambio» (`catecismo-460-526-intercambio`).
 
 **Difficulty.** An exchange can sound like a swap of natures or a matched payment. He
 descends without lessening his nature (Chrysostom), and our sonship is by adoption
-(Augustine); give Augustine's «hacer dioses» with that beside it.
-Bernard explains Paul's «se anonadó» (Phil 2:7): he emptied himself of majesty and
-power, not of goodness and mercy (`bernardo-nav-1-2-humanidad`). Cite Paul's verse with
-him, or the Son seems to lose his divinity. *Humanitas* in Tit 3:4 means love of
-mankind, not human nature (`lapide-tt-3-4-filantropia`), so the dawn Epistle supports
-the grace and the washing, not the exchange itself.
+(Augustine); give Augustine's «hacer dioses» with that beside it. Bernard explains
+Paul's «se anonadó» (Phil 2:7): he emptied himself of majesty and power, not of goodness
+and mercy (`bernardo-nav-1-2-humanidad`). Cite Paul's verse with him. *Humanitas* in Tit
+3:4 means love of mankind, not human nature (`lapide-tt-3-4-filantropia`), so the dawn
+Epistle supports the grace and the washing, not the exchange itself.
 
 **If this is right,** the poverty of Lk 2:7 is the means of the gift. The washing of Tit
 3:5 is where it reaches us, and the one received in Communion is he who lay in the
@@ -225,11 +223,12 @@ belongs, and he comes first without weapons to save those whom he will judge.
    (`ireneo-3-10-4-rey`).
 3. Bernard. Why fear? He has not come to judge the world, but to save it. He is a child
    without arms or voice, and fights our enemies (`bernardo-nav-1-3-salvar`).
-4. Augustine. He notices that Ps 95 says «viene» twice. He came first, and he will come
-   again; let us not resist the first coming, so as not to dread the second
-   (`agustin-sal-95-14-primera`). He will judge the whole world because he paid for the
-   whole world (`agustin-sal-95-15-precio`). On the day Offertory, mercy goes before the
-   throne (`agustin-sal-88-15-misericordia`).
+4. Augustine. He notices that Ps 95 says «viene» twice. He came first in the apostles
+   who preach, not the birth in particular, and will come again; let us not resist the
+   first coming, so as not to dread the second (`agustin-sal-95-14-primera`). He will
+   judge the whole world because he paid for the whole world
+   (`agustin-sal-95-15-precio`). On the day Offertory, mercy goes before the throne
+   (`agustin-sal-88-15-misericordia`).
 5. Gregory Nazianzen. The government on the child's shoulder (Is 9:6) is lifted up with
    the cross (`nacianceno-38-2-cruz`). Jerome gives the cross or the strength of the arm
    (`jeronimo-is-9-6-hombro`).
@@ -242,13 +241,15 @@ justice and not by conquest (`beda-lc-1-32-reino`).
 **Difficulty.** Which coming Ps 95 sings is disputed. Cassiodorus says that the whole
 sentence can mean only the coming we await; had it stopped at the first «porque viene»,
 it might be understood of the one that is past (`casiodoro-95-18-inciso`). Bellarmine
-prefers to divide it, and grants that the judgement alone is perhaps more literal
-(`belarmino-95-13-venidas`). The antiphon stops at *venit*; neither author mentions it. Zech 9:9 was fulfilled on Palm Sunday (`jeronimo-zac-9-9-pobre`), and Schuster
-explains its use at Bethlehem by the same humility (`schuster-aurora-humildad`). Bernard
-gives the beauty of Ps 92:1 to the Resurrection (`bernardo-nav-1-4-hermosura`).
+thinks both comings more probable (`belarmino-95-9-venidas`), and grants that the
+judgement alone is perhaps more literal (`belarmino-95-13-venidas`). The antiphon stops
+at *venit*. Zech 9:9 was fulfilled on Palm Sunday (`jeronimo-zac-9-9-pobre`), and
+Schuster explains its use at Bethlehem by the same humility
+(`schuster-aurora-humildad`). Bernard gives the beauty of Ps 92:1 to the Resurrection
+(`bernardo-nav-1-4-hermosura`).
 
-**If this is right,** *in iustitia et iudicio* of the day Offertory becomes a hope. Jn 1:11 warns every hearer; never turn it against the
-Jewish people.
+**If this is right,** *in iustitia et iudicio* of the day Offertory becomes a hope. Jn
+1:11 warns every hearer; never turn it against the Jewish people.
 
 **Four senses.**
 
@@ -272,6 +273,7 @@ synthesis, with Cassiodorus's remark as its ground.
   `lapide-lc-2-2-censo`.
 - Day Introit, names of the child: `tomas-is-9-6-nombres`. New song:
   `casiodoro-97-cantico`, `agustin-sal-97-1-paz`. Night Collect and *nova nativitas*:
-  `leon-22-2-nuevo`. Heb 1:6: `crisostomo-heb-1-6-entrada`.
+  `leon-22-2-nuevo`. Heb 1:6, 9: `crisostomo-heb-1-6-entrada`,
+  `crisostomo-heb-1-9-ungido`.
 - The beauty of Ps 92: `agustin-sal-92-2-vestidos`, `ambrosio-patr-45-hermosura`. For
   the prayers and the day Alleluia see `research/scope.md`, section 2.
