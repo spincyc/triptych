@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.nativity-headings-chants-es-bd4f566e"
+edition_id = "edition.remigio-vilarino.devocionario-completo.1923-bilbao-quinta"
+artifact_type = "normalized-text"
+media_type = "text/tab-separated-values; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1923 Spanish wording is public domain in the United States by expiration of the publication term, even allowing restoration under 17 USC §§ 104A(a)(1)(B), 304–305. See https://www.copyright.gov/circs/circ38b.pdf and https://guides.library.cornell.edu/copyright/publicdomain. Only the historical wording is transcribed. No rights are asserted in the scan or OCR."
+rights_jurisdiction = "United States"
+provenance = "Remigio Vilariño, Devocionario completo, Bilbao, fifth edition, 1923. Read by Claude Opus 5.6 on 2026-12-31 on images of PDF pages 156–162 (printed pp. 154–160). The page images control wording."
+retrieved = "2026-12-31"
+sha256 = "bd4f566ed7afcd48e92e8c28b656c6092a4c237d8492d47574892420d6a6557c"
+byte_size = 1333
+path = "src/sources/works/remigio-vilarino/devocionario-completo/editions/1923-bilbao-quinta/artifacts/nativity-headings-chants-es-bd4f566e/text.tsv"
+derived_from = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.amadores-pdf-6b430b6f"
+transformation = "Correct the embedded text against the images. Join print wraps and divided words. Preserve spelling including Angel without an accent. Omit Scripture references, the psalm verses of the introits and running matter. The row partes gathers the names that stand before the parts of the first Mass and is not a continuous text. The first column identifies the element."
+indexable = true
+encoding = "utf-8"
+notes = "These rows give the historical Spanish wording that the study compares. They have no place in an inventory of texts admitted for publication."

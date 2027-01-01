@@ -1951,8 +1951,8 @@ basis = "edition.origen.de-principiis.crombie-anf4-ccel-web-2026-07-25 and cromb
 id = "work.ante-nicene-fathers.volume-5"
 manifest_sha256 = "feff194d5606cb3316254fa1714147cb69fcda78549d1e3370e27b65fefe67fa"
 status = "partial"
-basis = "Description: 'Hippolytus, the works and letters of Cyprian of Carthage, the fragments of Caius, and Novatian'. Edition notes: 'The volume prints one recension of De ecclesiae catholicae unitate 4'. The complete CCEL witness acquired 2026-10-13 carries registered Ad Demetrianum and De mortalitate segments."
-unresolved = "Hippolytus, Caius and Novatian are named by author only, and Cyprian's works beyond De unitate, Ad Demetrianum and De mortalitate are not enumerated here. The CCEL electronic witness is retained; no exact Buffalo printing is asserted for it."
+basis = "Description: 'Hippolytus, the works and letters of Cyprian of Carthage, the fragments of Caius, and Novatian'. Edition notes: 'The volume prints one recension of De ecclesiae catholicae unitate 4'. The complete CCEL witness acquired 2026-10-13 carries registered Ad Demetrianum, De mortalitate and Ad Quirinum segments."
+unresolved = "Hippolytus, Caius and Novatian are named by author only, and Cyprian's works beyond De unitate, Ad Demetrianum, De mortalitate and Ad Quirinum are not enumerated here. The CCEL electronic witness is retained; no exact Buffalo printing is asserted for it."
 
 [[containers.constituents]]
 author = "Cyprian of Carthage"
@@ -1969,6 +1969,14 @@ work_id = "work.cyprian.ad-demetrianum"
 whole = true
 locator = "CCEL ANF V acquired 2026-10-13, physical lines 45594–46340"
 basis = "Segment segment.cyprian.ad-demetrianum.ccel-web-2026-10-13.complete-treatise bounds the complete treatise and its supplied notes in the exact whole-volume download."
+
+[[containers.constituents]]
+author = "Cyprian of Carthage"
+title = "Ad Quirinum, Testimoniorum libri tres"
+work_id = "work.cyprian.ad-quirinum-testimonia"
+whole = true
+locator = "CCEL ANF V acquired 2026-10-13, physical lines 50548–57215"
+basis = "Segment segment.cyprian.ad-quirinum-testimonia.ccel-web-2026-10-13.complete-treatise bounds the three books, with their argument, headings and supplied notes, in the exact whole-volume download."
 
 [[containers.constituents]]
 author = "Cyprian of Carthage"

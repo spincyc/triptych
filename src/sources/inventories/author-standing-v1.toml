@@ -1636,6 +1636,68 @@ standing_basis = "The title page of Sacrae liturgiae praxis, juxta ritum Romanum
 basis_sources = ["https://cdn.restorethe54.com/media/pdf/sacrae-liturgiae-praxis-juxta-ritum-romanum-vol3-1903.pdf#page=8"]
 confession = "Catholic"
 
+[[persons]]
+# Added 2026-12-31 from full curl-retrieved Catholic Encyclopedia articles and
+# general audiences of Benedict XVI on vatican.va.
+[[persons]]
+id = "cyprian"
+namespaces = ["cyprian"]
+name = "Cyprian of Carthage"
+names = ["Cyprian of Carthage", "Cyprian", "St Cyprian", "Saint Cyprian", "St Cyprian of Carthage", "Thascius Caecilius Cyprianus"]
+died = "September 258, by the sword (the Catholic Encyclopedia's account of his trial; it cites the Acta Sanctorum under 14 September)"
+standing = "father"
+standing_basis = "Bishop of Carthage from about 248 and martyr. The Catholic Encyclopedia ('St. Cyprian of Carthage') ranks his writing with that of 'the Latin Fathers' and calls him 'the first Bishop of Carthage to obtain the crown of martyrdom'; its article 'Fathers of the Church' reports Augustine naming him with Ambrose, Hilary and Gregory Nazianzen as a witness to the faith against the Pelagians. Benedict XVI, audience of 6 June 2007, receives him as Saint, 'an excellent African Bishop of the third century', among the great figures of the ancient Church. Father has precedence over saint here."
+basis_sources = [
+  "https://www.newadvent.org/cathen/04583b.htm",
+  "https://www.newadvent.org/cathen/06001a.htm",
+  "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070606.html",
+]
+confession = "Catholic"
+notes = "Sources fetched whole with curl on 2026-12-31. The Catholic Encyclopedia reports that the question of rebaptism was dropped at Rome after Stephen's death, and that Sixtus II communicated with Cyprian."
+
+[[persons.censures]]
+body = "Pope Stephen I, by letter to the African bishops"
+year = "256"
+point = "His practice of baptizing anew those baptized by heretics. The letter, as the Catholic Encyclopedia reports it, required the Roman custom everywhere on pain of excommunication and contained severe censures on Cyprian himself."
+source = "https://www.newadvent.org/cathen/04583b.htm"
+
+[[persons]]
+id = "tertullian"
+namespaces = ["tertullian"]
+name = "Tertullian"
+names = ["Tertullian", "Tertullian of Carthage", "Quintus Septimius Florens Tertullianus", "Tertullianus"]
+died = "After 218; the year is unknown. The Catholic Encyclopedia reports Jerome's statement that he lived to extreme old age"
+standing = "ecclesiastical-writer"
+standing_basis = "Convert not later than 197 and, by the Catholic Encyclopedia's account ('Tertullian'), a priest. Its article 'Fathers of the Church' names him first among the priest-teachers who 'are not yet called Fathers' and who 'happen to be tinged with heresy', and cites Hilary's judgment, as Vincent of Lérins quotes it, that his later error took authority from his writings. Benedict XVI, audience of 30 May 2007, treats him among the personalities of the ancient Church and says that he was led away from communion with the Church to the Montanist sect. This is an early author short of the standard of a Father. His communion is recorded apart, in the confession."
+basis_sources = [
+  "https://www.newadvent.org/cathen/14520c.htm",
+  "https://www.newadvent.org/cathen/06001a.htm",
+  "https://www.vatican.va/content/benedict-xvi/en/audiences/2007/documents/hf_ben-xvi_aud_20070530.html",
+]
+confession = "Catholic until about 211 or 213, then Montanist, then of a sect of his own"
+notes = "Sources fetched whole with curl on 2026-12-31. EVIDENCE FOR non-catholic, RECORDED FOR THE MAINTAINER: he joined the Montanists after 206, separated definitively from the Church about 211 (Harnack) or 213 (Monceaux), and wrote against it; no return is reported. Because his writings fall on both sides of that date, the confession here does not read Catholic, and the Catena therefore asks for a review of each work. Adversus Marcionem is dated from 207, its last book perhaps a few years later, and the Catholic Encyclopedia places it in the period of Montanist opinions before the open break."
+
+[[persons.censures]]
+body = "The Church of Carthage, as the Catholic Encyclopedia judges likely"
+year = "about 211-213"
+point = "Adherence to the Montanist prophecies. The article thinks that Carthage excommunicated at least the more violent adherents after Rome disapproved the prophecies; it names no act against him."
+source = "https://www.newadvent.org/cathen/14520c.htm"
+
+[[persons]]
+id = "john-of-the-cross"
+namespaces = ["john-of-the-cross"]
+name = "John of the Cross"
+names = ["John of the Cross", "St John of the Cross", "Saint John of the Cross", "Juan de la Cruz", "San Juan de la Cruz", "Juan de Yepes"]
+died = "14 December 1591"
+standing = "doctor"
+standing_basis = "Carmelite, born in 1542 at Fontiveros, died at Úbeda. Beatified by Clement X on 25 January 1675 and canonized by Benedict XIII on 27 December 1726 (Catholic Encyclopedia, 'St. John of the Cross'). Benedict XVI, audience of 16 February 2011, records that Pius XI proclaimed him a Doctor of the Church in 1926."
+basis_sources = [
+  "https://www.newadvent.org/cathen/08480a.htm",
+  "https://www.vatican.va/content/benedict-xvi/en/audiences/2011/documents/hf_ben-xvi_aud_20110216.html",
+]
+confession = "Catholic"
+notes = "Both sources fetched whole with curl on 2026-12-31. Pius XI's own act was not read. The Catholic Encyclopedia gives 14 December as the day of his death, and the audience the night between 13 and 14 December."
+
 # Corporate attribution, 2026-12-17. The conference's page names no
 # individual writer. This entry covers only the identified commentary.
 [[corporate_authors]]

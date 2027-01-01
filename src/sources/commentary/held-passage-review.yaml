@@ -47,7 +47,10 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   the definition of the Immaculate Conception in Ineffabilis Deus, which expounds no verse,
   and a passage of Alphonsus on Isaiah 45:8, which awaits a translator''s name in its edition record.
   A 2026-12-31 review for a Spanish study of the Holy Family adds the body of Summa Theologiae III q. 36 a. 1
-  and one Latin sentence of Bernard, In tempore Resurrectionis I.12, which expound no verse.'
+  and one Latin sentence of Bernard, In tempore Resurrectionis I.12, which expound no verse.
+  Alphonsus on Titus 3:4 and Schuster on that Mass, which await a correction of their edition or work
+  record. A 2026-12-31 review adds the passages registered for the three Masses of the Nativity (1962, es-US) that
+  take no fragment edge.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -48167,3 +48170,68 @@ reviews:
     prophecy of the Virgin and Emmanuel for it. The extents would be Isaiah 7:14 and Matthew 1:23. The words are those
     of the TEI edition of CSEL 40, whose licence does not let the Catena publish them. The same words read on the page
     of the Vienna print would admit it.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.6
+  passage_sha256: dbfefa7e133ca7235de4f3d857023574021cccc83bb6fd7895b0ead5d00f50a9
+  disposition: no-scripture-commentary
+  basis: Sermon 22.6 warns the faithful against honouring the rising sun on the feast and exhorts them to worship its Maker.
+    It quotes and explains no verse.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.23.4
+  passage_sha256: 2a2c9248ff4c25f3e3ec39365fe0c8f84136813db55a7d4f3b5f6690bf302435
+  disposition: incidental-citation
+  basis: Sermon 23.4 argues that grace did not begin with the birth of Christ. It borrows the words great mystery of piety
+    from 1 Timothy 3:16 as a name for the Incarnation and does not explain the verse.
+- passage_id: passage.honorius-augustodunensis.speculum-ecclesiae.1895-garnier-migne-pl-172.de-nativitate-domini-three-masses
+  passage_sha256: 0991a85a48d38079499b1a607029889ce0c730e9155c4cb864cedbc5abe33d82
+  disposition: no-scripture-commentary
+  basis: Honorius gives the three Masses the three ages of the world and draws a lesson from the lengthening days. He expounds
+    no verse of Scripture here.
+- passage_id: passage.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.vol-ii-p-258
+  passage_sha256: 6c1463ad7540d761e83bbddd59f0f2f1a6383d8f7bb5231963dfec85497dd412
+  disposition: needs-admission
+  basis: 'L’Année liturgique, Le Temps de Noël I (1911), pp. 258–267, reviewed on 31 December 2026. Guéranger explains the
+    older Mass at Dawn: Isaiah 9:2, 6 and Psalm 92:1 in its Introit, Titus 3:4-7 as its Epistle, Luke 2:15-20 as its Gospel
+    and Psalm 92:1-2 in its Offertory. Those would be the extents. The volume is his own. But the one work record names
+    Prosper Guéranger and continuators as responsible, because it also holds the volumes written after his death, and the
+    author register knows Guéranger alone, so the Catena refuses the edge. A record that parts his volumes from the later
+    ones would let it in.'
+- passage_id: passage.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.vol-ii-p-281
+  passage_sha256: ed8d6bca382f057909f32b0202b8f6d5157bd3c0173409db531c91842d69db76
+  disposition: needs-admission
+  basis: 'L’Année liturgique, Le Temps de Noël I (1911), pp. 281–287, reviewed on 31 December 2026. Guéranger explains the
+    older Mass during the Day: Isaiah 9:6 in its Introit, Hebrews 1:1-12 as its Epistle, John 1:1-14 as its Gospel and Psalm
+    88:12, 15 in its Offertory. Those would be the extents. The volume is his own. But the one work record names Prosper
+    Guéranger and continuators as responsible, because it also holds the volumes written after his death, and the author
+    register knows Guéranger alone, so the Catena refuses the edge. A record that parts his volumes from the later ones
+    would let it in.'
+- passage_id: passage.tertullian.adversus-marcionem.2026-sophia-scriptura-csel47-latin.5.9-psalm-109-3
+  passage_sha256: a7498e62fe541ffdc762eb884f64c3b55fda26cf3d658b672eacce338eb6e141
+  disposition: needs-admission
+  basis: Adversus Marcionem V.9, reviewed on 31 December 2026. Tertullian reads Psalm 109:3 of the birth of Christ from
+    the Virgin’s womb by night, before the daystar, and joins to it the shepherds of Luke 2:7-11; those would be the extents.
+    His standing row records that he left the communion of the Church for the Montanists about 211 or 213, so the Catena
+    requires a review of the work itself before it admits the edge. That review is the maintainer’s.
+- passage_id: passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.hijo-cinco-nacimientos-p34
+  passage_sha256: a5755753895712ee924ab1d350f0fa06377213699fb218d12bb4210415044257
+  disposition: no-scripture-commentary
+  basis: Luis de León counts five births of the Son. The paragraph expounds no verse of Scripture.
+- passage_id: passage.john-of-the-cross.romances-in-principio-erat-verbum.1914-gerardo-toledo-tomo-3.romance-9
+  passage_sha256: 9130f25f55106493cae4a101efc88820dc173d82526b3c06975b45c66fe33a52
+  disposition: no-scripture-commentary
+  basis: John of the Cross, ninth romance, reviewed on 31 December 2026, when his author-standing row made the passage eligible.
+    It tells the birth in verse, with the manger, the angels’ music and an image of the bridegroom who comes out of his
+    chamber. It names no text of Scripture and expounds none. The record carries no explicit text.
+- passage_id: passage.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.11.5
+  passage_sha256: 770c8f0cbaf2e32922ad4e29237ad6cf71a14e34e7c4c5e910cc17df210f4c88
+  disposition: needs-admission
+  basis: Catechesis 11.5, PG 33, columns 696–697, reviewed on 31 December 2026. Cyril says that today in Psalm 2:7 is eternal
+    and without time, and sets Psalm 109:3 beside it. The extents would be Psalm 2:7, Psalm 109:3, Matthew 1:1 and Isaiah
+    53:8. The Catena refuses the edge for the reason given for Catechesis 15.1-2, the authors named in the work record.
+    The edition also reports a contrary reading of two manuscripts, in which today is said of the birth below.
+- passage_id: passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-5.1
+  passage_sha256: cdbe47ab35e8cc1c80224abcdb1bbaded6a1e87ca016d03cf1bf2dcc9a6bfdcc
+  disposition: no-scripture-commentary
+  basis: "In vigilia Nativitatis Domini V.1, PL 183, column 106, three sentences reviewed on 31 December 2026. Bernard names the night of the world before the birth of Christ and the night of each soul before its conversion. He quotes no text of Scripture and expounds none; that no one could do these works at night only recalls John 9:4."
+- passage_id: passage.jerome.homilia-de-nativitate-domini.1897-morin-anecdota-maredsolana-3-2.396-397
+  passage_sha256: 22a39df980ff397e81f8d666b3f696947fd3989f67b0782f1543ba8011036173
+  disposition: no-scripture-commentary
+  basis: "Jerome’s homily on the Nativity, Morin, pp. 396–397, reviewed on 31 December 2026. The passage defends 25 December as the date of the feast against those who keep it at Epiphany, from the tradition of the West, the growing days and the six months after John. Romans 14:5, Philippians 3:15 and Acts 8:1 are used in passing and none is expounded."

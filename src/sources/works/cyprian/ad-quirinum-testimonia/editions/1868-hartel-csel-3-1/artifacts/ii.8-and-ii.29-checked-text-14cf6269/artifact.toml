@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ii.8-and-ii.29-checked-text-14cf6269"
+edition_id = "edition.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces the Latin as Hartel’s edition of 1868 gives it, which is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 2026-12-31 from artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n82-04bdeae4 (p. 73) and, for II.29, from artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n105-f49f9fa5, artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n106-c2ddd1b1, artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n107-8de213ee, artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n108-63d0ad47 (pp. 96-99); derived_from names the first. The machine text of the item helped to find the places and to draft the words; every line was then compared with the page, which governs."
+retrieved = "2026-12-31"
+sha256 = "14cf6269b380423b62587088a975ca9601d435f6f7d663d80ae606f0ae3da661"
+byte_size = 4432
+path = "src/sources/works/cyprian/ad-quirinum-testimonia/editions/1868-hartel-csel-3-1/artifacts/ii.8-and-ii.29-checked-text-14cf6269/cyprian-ad-quirinum-ii.8-ii.29.txt"
+derived_from = "artifact.cyprian.ad-quirinum-testimonia.1868-hartel-csel-3-1.ia-leaf-n82-04bdeae4"
+transformation = "Read the pages in enlarged crops of the unmodified fetched bytes, and transcribe the headings II.8 and II.29 with all their texts, one heading or one cited text per LF-terminated UTF-8 line, each prefixed by a braced locator naming the page and the heading; preserve the printed wording, spelling, capitalization and punctuation; set the headings, printed in small capitals with a large first letter, in lower case after that letter and keep their v for u; join line-end hyphenation; omit running heads, marginal numbers of lines and headings, letter-spacing and the apparatus."
+indexable = true
+encoding = "utf-8"
+notes = "On p. 96 ink fills the second c of ecce."

@@ -1,0 +1,18 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.sermo-194.1845-migne-pl38.194.2-checked-text-e4a25cf7"
+edition_id = "edition.augustine.sermo-194.1845-migne-pl38"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces Augustine's Latin as Migne prints it in Patrologia Latina volume 38, in a printing that is dated 1845 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 2026-12-31 from artifact.augustine.sermo-193.1845-migne-pl38.ia-leaf-n514-f9304c44; each page has its record under another sermon of the volume, so derived_from is absent. The tracked optical text of the volume, artifact.augustine.sermo-185.1845-migne-pl38.ia-djvu-text-de2c5a46, was used to find the place and to draft the words; every line was then compared with the page, which governs."
+retrieved = "2026-12-31"
+sha256 = "e4a25cf73989ed6c68944880f0970a740e956319b81e1f96d2d50a990f13b12b"
+byte_size = 1338
+path = "src/sources/works/augustine/sermo-194/editions/1845-migne-pl38/artifacts/194.2-checked-text-e4a25cf7/augustine-sermo-194.2.txt"
+indexable = true
+encoding = "utf-8"
+notes = "How it was made: Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the section with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the column and the section; preserve the printed wording, spelling, ligatures, capitalization, punctuation and inline references; close the printer’s spaces before commas and full stops; join line-end hyphenation; omit italics, running heads, the chapter summary, footnote markers and footnotes."
