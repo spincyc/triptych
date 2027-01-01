@@ -61,3 +61,11 @@ gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y
 Cotejé la Comunión y la Poscomunión con el Misal, p. 420, nn. 1747–1748, según el texto de la investigación. Suprimí la frase que hacía entender que la Poscomunión se dirige a Jesús, quien habla en la antífona. En los tres enlaces a los Comentarios a los salmos de san Agustín distinguí los números de los apartados de los versículos bíblicos.
 
 El recuento da 3677 palabras, 117 en la introducción, 827 en el ensayo y 2733 en la comparación. Leí las 28 entradas de la hoja de cotejo frente a los 18 pasajes citados. Pasaron los controles de estructura, contenido y fuentes y la conversión para la web. Comprobé en ella el párrafo y las referencias corregidas. Queda pendiente la revisión independiente.
+
+## derive-homily · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Escribí la homilía y la nota para una parroquia de habla hispana de Estados Unidos. En Mt 8, 25-26 los discípulos despiertan a Jesús y él les pregunta por su miedo antes de calmar el mar. Según san Juan Crisóstomo, ignoraban que podía mandar al mar aun dormido. El Ofertorio vuelve al mismo clamor del Aleluya y repite el comienzo del salmo. La invitación es pedir entonces la curación de un enfermo conocido. La escena del niño que llama a su padre y la de la familia que pide oraciones son ejemplos propuestos por el predicador.
+
+El recuento da 1418 palabras para la predicación y 164 para la nota. A 130–140 palabras por minuto se estiman de 10,1 a 10,9 minutos. Leí la homilía como para pronunciarla, sin cronometrarla. Cotejé las 17 entradas de la hoja con sus siete pasajes y revisé los textos del Misal en la investigación. Los componentes ya declaraban los seis textos utilizados. Pasaron la actualización, los controles de estructura, contenido y fuentes y la conversión para la web. Leí la versión convertida con su nota y referencias. Queda pendiente la revisión independiente.
