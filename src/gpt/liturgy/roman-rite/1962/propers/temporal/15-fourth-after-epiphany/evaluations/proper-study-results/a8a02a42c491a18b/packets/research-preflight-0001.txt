@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: a8a02a42c491a18b
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/scope.md:10","problem":"\u2018His regard for the destitute\u2019 resembles the wording in the Oxford Augustine listed as unused. The witnesses named for this context have \u2018orationem humilium\u2019 and \u2018the prayer of the humble\u2019 in Psalm 101:18.","required_result":"Keep the object of God's regard explicit, for example, \u2018The next verse says he has heard the prayer of the humble.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

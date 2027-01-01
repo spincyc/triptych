@@ -1,0 +1,326 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "opening",
+        "kind": "front-matter",
+        "path": "sections/00-opening.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "appointed-texts",
+        "kind": "appointed-text",
+        "path": "sections/10-appointed-texts.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "propers/verified.md"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "each-element",
+        "kind": "proper-treatment",
+        "path": "sections/20-each-element.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeper",
+        "kind": "interpretive-lane",
+        "path": "sections/30-sleeper.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "obedience",
+        "kind": "interpretive-lane",
+        "path": "sections/40-obedience.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gospel",
+          "preface"
+        ],
+        "key": "comparison",
+        "kind": "front-matter",
+        "path": "sections/50-comparison.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "historical-appendix",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "study-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/90-apparatus.tex",
+        "references": [
+          "research/context.md",
+          "research/scope.md",
+          "research/source-bindings.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Robert Bellarmine",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "sleeper"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeper",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "obedience"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "obedience",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/generated/scriptural-date-location.tex": "178a0ed8a7862375d2d12a327f5f0c59755db08badb8cbecaf1aa8c75c278e3d",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/main.tex": "ab5c432de991aaa596a10b1ad66a68e8d7881ea0b0676fb0065451d5915604d4",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/propers/verified.md": "93635b35d849c3913326ecdae72eb6015c17f5a147321fc6be085b4f0cdfb0b1",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology-annotations.tex": "0bc2ebccca619fd9603c7c698f3a56e2f0b0a3f712511945643164c143259538",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology-table.tex": "e36aae6c2299286b795add670f695f51872971ea46940b0afcbda4495d5e0a8e",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology.toml": "910a718ba33dbd914bd21b13dc6c28633a278c95c8c8d63e8aa722c07e3c9254",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/context.md": "4b9a745ea01b141b18ea18eed24572616175964ed9ca8122da2e63f5e95a81d0",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/interpretations.md": "c97d0c09f87ec534bad3f8877451abd09122c17546769d55d30777abe9e2a41f",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/scope.md": "d4f5584d213b2d29aa59b635f1d9c5208bebf75963824989ee631cf3a34f133d",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/source-bindings.toml": "362e6e63802aa60676d80bad8fceba161d30161001820680b219e5069104071a",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/source-pack.toml": "32b92f9e28c8fd8766e454500b33e2f67a4f287c682a52c97b74d8c234f8b9bc",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/00-opening.tex": "941cdc9afd50c837b478282f88eb68014110e259734bf7c031d08a50057d9947",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/10-appointed-texts.tex": "f2d8435c04d82495a0d65cce4251a8fed5c707b1b0478d6754ac1d797c62bad8",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/20-each-element.tex": "4f2f0e62454c1a2b0667537ecc0559c7fc6a85e2a2271bc8d5759c37bc0b7340",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/30-sleeper.tex": "61501aa3b86bebec45e3311fad4c026b12d248882fe2ece896b5a6cfa8936220",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/40-obedience.tex": "74c3d5f24d34eab04912cc4678f25537fb792334e82ff01b46c2d9da4163af7c",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/50-comparison.tex": "35d5c3f10bfe173c28761622702a0acf274e53be1521b1ea3f3a5427230c38bd",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/90-apparatus.tex": "69814307c46aaf2cbc9e8fb02752df948bf86ded72a0824fcb28e06b5d8f0d99"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "a8a02a42c491a18b",
+          "7283c92667591d92d540b14714fe1b92b324aba0",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "pages": {
+    "build/tpt-runs/a8a02a42c491a18b/web/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany.md": "a66790a02db093c2e951666edd219c8b192b3084c95deae7258486f66aeff7ff"
+  },
+  "provider": "gpt",
+  "review": "study",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

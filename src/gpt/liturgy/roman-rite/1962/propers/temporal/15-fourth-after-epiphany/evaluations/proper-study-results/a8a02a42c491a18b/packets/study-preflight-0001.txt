@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: a8a02a42c491a18b
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-007","location":"sections/40-obedience.tex:9","problem":"\u201cHe begins with a saying of the Apostle\u201d is imprecise about the order of Sermon 63 \u00a71. In the opening Augustine first asks whether sleep could have overcome the Almighty against his will and connects Christ awake in us with faith awake. He then quotes Paul.","required_result":"A small change would clarify the sequence and identify the quotation. For example, \u201cAugustine explains what it means for faith to be awake by recalling St Paul\u2019s words to the Ephesians, \u2018that Christ may dwell in your hearts by faith.\u2019\u201d The sermon\u2019s note gives Ephesians 3:17.","severity":"advisory"},{"id":"STU-008","location":"sections/20-each-element.tex:19, 103, 110 and sections/90-apparatus.tex:13","problem":"The notes put Vatican numbers 317, 324 and 325 next to Lasance and Walsh as if readers could look up those numbers in the hand missal. The references name the Sunday but omit its printed pages.","required_result":"Distinguish the Vatican numbers from the hand missal\u2019s places. For example, \u201cRoman Missal, no. 317. English in Lasance and Walsh, p. 193\u201d and \u201cRoman Missal, no. 325. English in Lasance and Walsh, p. 195.\u201d The Communion is also on p. 195. The references can give pp. 193\u2013195, 772\u2013774 and 819.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

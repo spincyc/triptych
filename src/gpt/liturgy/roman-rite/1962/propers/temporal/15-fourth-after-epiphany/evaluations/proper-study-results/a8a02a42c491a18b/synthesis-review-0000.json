@@ -1,0 +1,21 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/04-themes.tex:25",
+      "problem": "\u201cThe next thing we do at Mass is profess our faith in the Creed\u201d turns the printed direction after no. 321 into an assertion of immediate sequence. The 1962 Missal, p. XXXIII, rubric 471, gives the response Laus tibi, Christe at the end of the Gospel. Rubrics 474\u2013475 provide for a homily and place the Creed after the Gospel or homily. The expansive study only says the Creed follows.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the connection between the men's question and the Creed without saying the Creed is the very next action. For example, \u201cWhen we profess our faith in the Creed, we answer their question.\u201d",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 18,
+    "path": "build/tpt-runs/a8a02a42c491a18b/seals/synthesis-review-0000.json",
+    "sha256": "290b4977719fb14fee86f60549f8fdaf99b6d311d4366453c28cfdc2123e87b8"
+  },
+  "stage": "synthesis-review",
+  "summary": "Read alone, the first interpretation asks who the sleeper is. The calm shows that even asleep he rules his creation and deserves our trust and worship before relief comes. The second asks why we obey less readily than the sea. Christ sleeps in the offended heart when we forget him. Recalling his prayer for his enemies checks revenge, and the continuing debt of love calls for positive good. In Chrysostom the disciples suppose Christ must wake to command. In Augustine the injured man needs waking to heed a command already given. The five comparisons preserve that distinction. The essay carries the reader from prayer in danger through the storm to the need for continual renewal. All eleven appointments appear in order, with no alternatives, and the four senses are specific to this Sunday. The Romans 13:8\u201310 row dates the composition of Romans to about AD 57\u201358, probably at Corinth or nearby Cenchreae. I read the converted concise study first, compared it with the expansive study, checked all 38 worksheet entries against the passages and their contexts, and checked the map, prayers, quotations and ritual sequence against the Missal, Challoner and Lasance and Walsh. I did not reconstruct the chronology or inspect print layout. One statement about the Creed needs correction."
+}

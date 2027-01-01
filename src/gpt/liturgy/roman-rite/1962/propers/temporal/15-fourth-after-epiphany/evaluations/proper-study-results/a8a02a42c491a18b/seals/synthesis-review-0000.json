@@ -1,0 +1,290 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-inventory",
+        "kind": "front-matter",
+        "path": "sections/concise/01-inventory.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-overview",
+        "kind": "front-matter",
+        "path": "sections/concise/02-overview.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-chronology",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location-page.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-themes",
+        "kind": "front-matter",
+        "path": "sections/concise/04-themes.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "concise-commentary",
+        "kind": "integrated-commentary",
+        "path": "sections/concise/10-commentary.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "concise-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/concise/90-apparatus.tex",
+        "references": [
+          "research/context.md",
+          "research/scope.md",
+          "research/source-bindings.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Robert Bellarmine",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "sleeper"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeper",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "obedience"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "obedience",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation": {
+      "chronology": "concise-chronology",
+      "commentary": "concise-commentary",
+      "inventory": "concise-inventory",
+      "overview": "concise-overview",
+      "themes": "concise-themes"
+    },
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/generated/scriptural-date-location-page.tex": "369237d932e4f8a06c68251781bd9bf6850332278aa84f3549ad04abb2076a73",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology-annotations.tex": "0bc2ebccca619fd9603c7c698f3a56e2f0b0a3f712511945643164c143259538",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology-table.tex": "e36aae6c2299286b795add670f695f51872971ea46940b0afcbda4495d5e0a8e",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/chronology.toml": "910a718ba33dbd914bd21b13dc6c28633a278c95c8c8d63e8aa722c07e3c9254",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/context.md": "4b9a745ea01b141b18ea18eed24572616175964ed9ca8122da2e63f5e95a81d0",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/interpretations.md": "c97d0c09f87ec534bad3f8877451abd09122c17546769d55d30777abe9e2a41f",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/scope.md": "d4f5584d213b2d29aa59b635f1d9c5208bebf75963824989ee631cf3a34f133d",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/source-bindings.toml": "362e6e63802aa60676d80bad8fceba161d30161001820680b219e5069104071a",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/source-pack.toml": "32b92f9e28c8fd8766e454500b33e2f67a4f287c682a52c97b74d8c234f8b9bc",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/concise/01-inventory.tex": "7c68d86985af30239e2e9152e1fc901d7499515d39874bae903b4b660d8a4506",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/concise/02-overview.tex": "d6809f6ea073613ad7269ecbb9d9ea50cf21aa31792f5e5dc164c0ae235db315",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/concise/04-themes.tex": "7d8f3a051b7139dc30eb54c05f07fb74e7814a16b1178cc828320e03e3a3b81f",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/concise/10-commentary.tex": "7e9b3e650ac6f1a147d65fcbf3ca84f7f74f97029248b1be6031427d6aab2b62",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/sections/concise/90-apparatus.tex": "7abce5768620ee1e76b50a29bb4ac7258183a40cc859a36c1c1836e1d4bb4c6d",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/synthesis.tex": "3e23d1ecaf5ce90f2921afbaa6d7e8f3365af4c51505d4d7355c85e667796921"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "a8a02a42c491a18b",
+          "7283c92667591d92d540b14714fe1b92b324aba0",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "pages": {
+    "build/tpt-runs/a8a02a42c491a18b/web/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany-synthesis.md": "591ded084bbb36dec0b016c0e0ca6a7d5e5d31fa67f4ec481e1c4a3d468d81f3"
+  },
+  "provider": "gpt",
+  "review": "synthesis",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

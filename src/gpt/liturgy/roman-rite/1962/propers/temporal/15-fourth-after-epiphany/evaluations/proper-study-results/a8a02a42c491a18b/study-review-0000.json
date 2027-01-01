@@ -1,0 +1,75 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/90-apparatus.tex:3",
+      "problem": "The only Rubrics of the Mass paragraph cited for the Sunday appointment is 485b. On printed p. XXXIV this assigns the Epiphany Preface on January 7\u201313. The Trinity Preface for Sundays of the second class outside Christmastide and Eastertide is at 494b. The research record includes both references and the study prints the right Preface.",
+      "repair_target": "study",
+      "required_result": "Cite Rubrics of the Mass 494b for this Sunday. The direct instruction under no. 323 and the text at no. 1082 already agree with it.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-each-element.tex:50\u201352 and sections/30-sleeper.tex:50",
+      "problem": "\u201cNow kings have been told of the Lord\u2019s glory\u201d changes the addressee. The Gradual addresses the Lord and predicts that kings will fear his glory. \u201cThe two scenes belong together in the psalm itself\u201d then leaves the reader looking for those kings in Psalm 96:1\u20132. Later the Gradual is credited with counting fear among the signs of the Lord\u2019s reign. Hearing that fear in light of the reign proclaimed in the Alleluia is the study\u2019s inference across two psalms.",
+      "repair_target": "study",
+      "required_result": "Keep the speaker and each chant\u2019s contribution clear. For example, \u201cIn the Gradual we have just told the Lord that kings will fear his glory. Now we call on the whole earth to rejoice in his reign.\u201d Introduce the next verse as the continuation of Psalm 96. In the interpretation, \u201cThe Gradual says that nations will fear the Lord\u2019s name. Why should they fear the King whose reign we have just welcomed with joy?\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-each-element.tex:81",
+      "problem": "The sentence about semper makes the Latin specify how long we shall need help. In no. 323 semper qualifies the requested action of the offered gift, purget semper et muniat. Our continuing need is a reasonable inference, but the prayer asks for continuing help.",
+      "repair_target": "study",
+      "required_result": "Put the adverb with the petition and let the study draw the inference separately. For example, \u201cThe Latin adds semper, \u2018always.\u2019 We ask that the offering always cleanse and strengthen us. Lasance and Walsh leave that word implicit.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-sleeper.tex:60 and sections/40-obedience.tex:70",
+      "problem": "On the converted page the first list of senses is still under \u201cThe fear of kings\u201d and the second under \u201cWhat the right hand of the Lord can do.\u201d Both lists interpret the whole argument. Neither has a heading to end the preceding subsection.",
+      "repair_target": "study",
+      "required_result": "Give each list its own sibling subsection before the fourSenses environment, for example \u201cThe four senses of the sleeping Lord\u2019s dominion\u201d and \u201cThe four senses of obedience.\u201d Verify the resulting heading levels on the converted page.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/90-apparatus.tex:5",
+      "problem": "The scope statement assigns public-domain status to \u201cthe English texts cited here\u201d without delimiting them. The immediately preceding evidence for the dates quotes the New American Bible, Revised Edition introduction to Psalms. The two sources identified for that introduction in research/chronology.toml:67 are registered as restricted. The research grounds the statement for the historical English of the Mass.",
+      "repair_target": "study",
+      "required_result": "Limit the assertion to the inherited Latin and the named historical English witnesses for the appointed texts, for example \u201cThe inherited Latin of these Mass texts and the English taken from Challoner and from Lasance and Walsh are in the public domain in the United States.\u201d Retain the license distinction. The generated appendix needs no change.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/20-each-element.tex:10",
+      "problem": "\u201cHe sent Cornelius on to Peter\u201d makes it sound as if Cornelius went to Peter in person. Augustine\u2019s shorthand in Expositions XCVII \u00a710 is clarified in \u00a711, where Peter comes to Cornelius. Acts 10:5\u20138, 22\u201325 has Cornelius send messengers and wait at home. The phrase \u201con to\u201d invites the wrong picture.",
+      "repair_target": "study",
+      "required_result": "Use the sense of referral already given in the source pack, for example \u201cThe angel directed Cornelius to Peter.\u201d The argument needs only that the angel and Peter serve the same Lord.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-007",
+      "location": "sections/40-obedience.tex:9",
+      "problem": "\u201cHe begins with a saying of the Apostle\u201d is imprecise about the order of Sermon 63 \u00a71. In the opening Augustine first asks whether sleep could have overcome the Almighty against his will and connects Christ awake in us with faith awake. He then quotes Paul.",
+      "required_result": "A small change would clarify the sequence and identify the quotation. For example, \u201cAugustine explains what it means for faith to be awake by recalling St Paul\u2019s words to the Ephesians, \u2018that Christ may dwell in your hearts by faith.\u2019\u201d The sermon\u2019s note gives Ephesians 3:17.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-008",
+      "location": "sections/20-each-element.tex:19, 103, 110 and sections/90-apparatus.tex:13",
+      "problem": "The notes put Vatican numbers 317, 324 and 325 next to Lasance and Walsh as if readers could look up those numbers in the hand missal. The references name the Sunday but omit its printed pages.",
+      "required_result": "Distinguish the Vatican numbers from the hand missal\u2019s places. For example, \u201cRoman Missal, no. 317. English in Lasance and Walsh, p. 193\u201d and \u201cRoman Missal, no. 325. English in Lasance and Walsh, p. 195.\u201d The Communion is also on p. 195. The references can give pp. 193\u2013195, 772\u2013774 and 819.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 21,
+    "path": "build/tpt-runs/a8a02a42c491a18b/seals/study-review-0000.json",
+    "sha256": "463650b17570625bfd20f20c12ae3640c47915a028faad57a368a3558228ba14"
+  },
+  "stage": "study-review",
+  "summary": "I read the converted study through the notes, checked the 54 worksheet entries and surrounding prose, and read the 16 passages in context in the cited editions, including Gu\u00e9ranger, Christmas II, pp. 579\u2013582. I compared all eleven appointments with the collation, the Vatican, Pustet and Lasance and Walsh pages, Challoner and the Clementine text. The English witnesses are identified and the appointed wording and limits agree with scope. I checked the cited rubrics and the references. I did not independently reconstruct the generated chronology, recheck every external URL or inspect print layout. Why does waking Jesus for rescue disclose little faith? The disciples trust the power of a man awake but have yet to adore the maker who already rules the sea while asleep. In Chrysostom, Homilies on Matthew XXVIII.1, the defense of the appeal really is an objection, and the study teaches his reply from the power to rebuke even asleep and the order of the two rebukes. Augustine, Expositions XCVII \u00a7\u00a72\u20133 and CXVIII \u00a7\u00a710\u201311, supplies the necessary test of that power while persecution continues and martyrs die. What must wake in us when the sea obeys and we would rather retaliate? Remembering the crucified Lord turns the injured person from revenge to the good still owed the offender. In Augustine, Sermon 63 \u00a7\u00a72\u20133, the injured man could die still desiring revenge even if he never acts, and the study follows that thought through the promise of forgiveness to the restored calm. Chrysostom, Homilies on Romans XXIII on 13:8\u201310, explains why abstaining from harm still leaves a positive debt. These are distinct arguments with distinct senses, and their final comparison earns its place. The study needs local corrections to the reports of texts, the headings and the apparatus."
+}

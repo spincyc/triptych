@@ -30,6 +30,10 @@ order of readings. The U.S. Spanish altar book index confirms the title
 and page. The full Spanish proper and the Mexican Lectionary remain
 unverified.
 
+The [review history](workflows/reviews/gpt-epiphany-formularies-2027/CYCLES.md)
+links each completed guide to its evidence and decisions. The
+[delivery register](promised-deliverables.toml) tracks the three
+reader pages per edition. All sixteen research drafts are in place.
 The seven English studies and the Spanish studies of 66–67 have
 passed independent review of both the research and the expansive
 study. The remaining seven Spanish editions now have
