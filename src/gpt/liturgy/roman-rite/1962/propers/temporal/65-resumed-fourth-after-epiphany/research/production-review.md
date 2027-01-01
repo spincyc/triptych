@@ -134,3 +134,23 @@ passed. Preflight counted 7,133 words of exposition. Read all 32
 worksheet entries against the sixteen passages and the recorded Missal
 rule. There were no unmarked notes. The collation and registration
 above stand. No print or independent review at this stage.
+
+## Derive-synthesis, iteration 0
+
+1 January 2027. GPT-6 (gpt-6.3-astra), Codex, high effort as specified
+in the packet. Other settings unexposed. Wrote the concise study and
+declared it in the publication record. The commentary uses all eleven
+texts already named for it. The two petitions of the man at the sickbed
+bring the interpretations together. The explanation of pardon follows
+Bede on the verse after Communion. The disagreement over propitiation
+concerns the fourth verse of the psalm, beyond both chants.
+
+Preflight counted 3,559 words, including 894 in the essay on the Mass
+and 2,586 in the comparison. Read the 23 worksheet entries against
+the sixteen passages and rechecked the revised reports, including
+Chrysostom's objection and the distinction between Guéranger's example
+and its application. All 21 notes carried marks. The source check,
+content preflight, passage check and web conversion passed. Inspected
+the converted tables, headings, argument and references. The historical
+text and rights determinations follow the research above. No print
+or independent review at this stage.
