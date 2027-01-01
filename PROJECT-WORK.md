@@ -11,9 +11,13 @@ Last reconciled: 2027-01-01.
 
 <!-- promised-deliverable: landing-pages-2027-01-01 -->
 
-The maintainer pushed `f6eef5fe4c` to `main`. Verification of
+The maintainer pushed `f6eef5fe4c` to `main`.
 [Pages run 53191944761](https://github.com/spincyc/triptych/actions/runs/53191944761)
-and the two live lists is pending.
+succeeded. Both live home pages led to the five published entries in
+[Recent changes](https://mystago.gy/changes.html) and
+[Novedades](https://mystago.gy/es/changes.html). Chromium switched between
+the lists in both directions at 390 × 844. All ten links reached their
+six distinct destinations, including the named catalog sections.
 
 The three landing recommendations below are addressed locally. The ten
 two-column tables on Home, Formation, History and Liturgy keep words whole
@@ -31,10 +35,11 @@ Chromium checked all 34 landing pages at twelve widths from 320 to 1440
 pixels without horizontal scrolling and the header at 761 pixels with
 doubled text.
 
-The local lists now include a sixth entry pointing to the rite choices
-in `913d177f46`. The mirror check passed. From the two lists, Chromium
-followed all twelve links to eight distinct destinations and opened both
-rites from each Liturgy page without JavaScript.
+The landing improvements (`913d177f46`, `557de36c64`) and the sixth entry
+about the rite choices (`805723868d`) remain local. The mirror check
+passed. From the two local lists, Chromium followed all twelve links to
+eight distinct destinations and opened both rites from each Liturgy page
+without JavaScript.
 
 ## Recent changes for readers, 1 January 2027
 

@@ -4,12 +4,12 @@ schema_version = 1
 id = "landing-pages-2027-01-01"
 owner = "PROJECT-WORK.md"
 promise = "Verify the published recent changes pages and address the three findings from the bilingual landing review locally."
-state = "in_progress"
+state = "complete"
 
   [[deliverables.requirements]]
   id = "deployment"
   criterion = "Verify the Pages run for f6eef5fe4c and both live home links, lists and language switches."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["PROJECT-WORK.md", "CHANGES.md", "es/CHANGES.md"]
 
