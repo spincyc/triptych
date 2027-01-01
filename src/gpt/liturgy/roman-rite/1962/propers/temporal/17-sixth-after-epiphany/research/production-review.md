@@ -41,3 +41,11 @@ GPT-6, Codex, high effort per packet. Other settings unexposed.
 Wrote the expansive study, the manifests and the web and generation records. The exposition has 6,933 words. The first interpretation joins Chrysostom on the power Christ gives the leaven to Schuster’s separate observations about the seed at Thessalonica and the means God chooses in the parables. The second uses one of Augustine’s three explanations of the measures and Bede’s account of the whole verse in Luke. The application to a parishioner’s reputation is the study’s own.
 
 Compared all eleven Latin and English texts and cues with the collation in propers/verified.md. Read the source worksheet and rechecked the revised attributions. The final worksheet has 26 marked notes over 18 passages. The document refresh, source and content checks, provenance preflight, passage check and web conversion passed. The web text has all eleven anchors. The concise and homily components are reserved for their authors. Independent review and any print assessment remain separate.
+
+## Author-study, iteration 1 · 2027-01-01
+
+GPT-6, Codex, high effort per packet. Other settings unexposed.
+
+Removed the claim about carrying gifts to the altar. Distinguished the speakers in *quaesumus* from the single *nos* shared by the four verbs of the Secret. Restored the timing in Matthew 13:25, 30 and extended the reference to Isaiah 6:9. Checked the direction of Peter’s journey in Augustine on Psalm 96 (97), §§10–11, and Acts 10:3–8, 22–25. The sentence “Peter came to Cornelius” falls within the ellipsis in the excerpt from §11.
+
+The exposition has 6,926 words. Read all 26 worksheet entries against the 18 passages. The document refresh, source check, content preflight, passage check and conversion passed. On the converted page each set of four senses now has its own heading at the same level as the preceding discussion. Independent review and any print assessment remain separate.
