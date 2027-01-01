@@ -30,15 +30,23 @@ order of readings. The U.S. Spanish altar book index confirms the title
 and page. The full Spanish proper and the Mexican Lectionary remain
 unverified.
 
-The first independent research reviews have passed after correction
-for the seven English editions and the two Spanish editions of 66–67.
-The winter and resumed formularies have separate collations. The
-remaining Spanish research will use the corresponding English records
-as leads once the section order is settled. Review of a full study can
-reopen a source question, as it has for Bellarmine on Psalm 129 in
-the resumed Fourth Sunday. The temporary link in row 16 of each
-catalog is to give way to the winter guide when it is ready. Row 66
-retains the resumed guide.
+The seven English studies and the Spanish studies of 66–67 have
+passed independent review of both the research and the expansive
+study. The remaining seven Spanish editions now have
+[research dossiers](workflows/handoffs/gpt-epiphany-formularies-2027).
+The catalogs distinguish the four possible resumptions and cite
+the rubrics. The winter guide belongs in row 16. The resumed guide
+remains in row 66.
+
+**Author instructions.** Version 27 of the proper-study workflow asks
+for the harness and visible settings but omits the qualifier syntax
+and the client or revision requirement. The first Fifth Sunday source
+check rejected the contribution declarations after all four reviews
+had passed. The driver can supply the inherited model identifier and
+client version. The other runtime settings and server revision remain
+unavailable. In the next workflow revision, give authors this syntax
+in both languages and run `tools/check-generation-metadata` as soon as
+the declarations exist. The workflow must stay fixed during these runs.
 
 **Shared chronology follow-up.** The English Fifth Sunday review
 identified an unexplained “A.U.C. 780” in the generated Gospel evidence
