@@ -59,6 +59,7 @@ class SiteChromeParityTest(unittest.TestCase):
         }
         records = {("claude", es_leaf): ({"kind": "proper-postconciliar"}, {"role": "canonical"})}
         with (
+            mock.patch.object(self.tool, "browser_products_declared", return_value=False),
             mock.patch.object(self.tool, "native_tex_declared", return_value=True),
             mock.patch.object(self.tool, "native_tex_context", return_value=ctx),
             mock.patch.object(self.tool, "load_manifest", return_value={}),
