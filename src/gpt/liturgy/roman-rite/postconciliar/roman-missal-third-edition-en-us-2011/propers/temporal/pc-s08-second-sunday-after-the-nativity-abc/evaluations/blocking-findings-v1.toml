@@ -50,21 +50,21 @@ run_id = "b8487ed616850f70"
 workflow = "proper-study"
 workflow_version = 27
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "b8487ed616850f70"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -104,15 +104,6 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "blocking"
-location = "sections/homily/10-spoken.tex:34, 54, 66"
-problem = "The hospital visit is clearly imagined, but the preacher then makes personal admissions to the congregation. In particular, “There are things I’ve done that I’d be ashamed to tell you” asserts a past the writer cannot supply for a priest or deacon. “I find it harder to want to share it with one particular person” sounds like another disclosure. The shift from “you” to “my sister” and back at the bedside leaves the listener to decide whose family is in view."
-required_result = "Keep the difficulty within the imagined scene or make the first person clearly hypothetical. For example, “When you catch yourself resenting a good word about someone you love, you may wonder why God would want you in his family.” Later, “It can be harder to want to share that Kingdom with one particular person.” Keep the same sister in view with “You can wish someone had thanked you. Envy begins when you wish they’d had less reason to praise your sister.” Preserve Augustine’s answer and the single invitation at Communion."
-repair_target = "homily"
 
 [[advisories]]
 stage = "research-review"

@@ -1,0 +1,60 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/10-texts.tex:124, sections/20-texts-explained.tex:110\u2013112 and sections/30-inheritance.tex:69",
+      "problem": "Twice the priest is said to ask for life in the Kingdom. On p. 184 of the U.S. Missal the petition concerns sanctifying the offerings. Life in the Kingdom is God's promise, given as grounds for the petition. The Latin also has promittitur. The explanation says only that the priest speaks of life and misses the connection. The shared record correctly calls it a promise.",
+      "repair_target": "study",
+      "required_result": "Keep the petition and its reason distinct in all three places. For example, \u2018The priest asks God to sanctify the gifts. He recalls what God has promised us in the birth of his Son.\u2019 In the interpretation, \u2018When we hear of God's promise of life in the Kingdom, we can have in mind a very large company.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/10-texts.tex:20",
+      "problem": "\u2018The Latin numbering includes more lines at the opening\u2019 suggests the U.S. reading lacks part of the introduction. The publisher's p. 141 includes the praise among the chosen and the blessing among the blessed, just as Challoner does in verse 4. The difference here is how the lines are numbered.",
+      "repair_target": "study",
+      "required_result": "Say that the opening numbered Sirach 24:1\u20132 in the U.S. Lectionary corresponds to Ecclesiasticus 24:1\u20134 in Challoner. Keep the separate, real difference about the tent.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-texts-explained.tex:63",
+      "problem": "The heading adds \u2018by name\u2019 to Paul's remembrance of the faithful. Ephesians 1:15\u201316 addresses them together. Chrysostom, Homilies on Ephesians III, begins with whole cities and peoples and marvels at how many Paul remembers. Neither says he names individuals.",
+      "repair_target": "study",
+      "required_result": "Use a heading that follows the change in the letter, such as \u2018Ephesians. From blessing God to praying for the faithful\u2019.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-texts-explained.tex:20\u201324, 106\u2013108, 122\u2013125 and 136\u2013138",
+      "problem": "Several explanations give an illustration or a topic where the reader needs the substance of the withheld text. The Collect never explains the request concerning God's glory in the world. The Christmas intentions could be any Sunday's, though Appendix V, example 4 applies the Nativity to distress and the reception of Christ to families and the poor. Preface II omits the unity of creation and the return of straying humanity to the Kingdom. Preface III leaves the reader guessing what we receive in the exchange. The Prayer after Communion names two desired effects but passes over what is to bring them about. These omissions matter especially because the guide cannot print the prayers.",
+      "repair_target": "study",
+      "required_result": "Explain the distinctive requests and reasons once, in study prose, keeping the options clear and avoiding substitute translations. For example, \u2018For a family that has welcomed Christ, the Christmas intercessions raise a further question. Would the family recognize him in a poor visitor?\u2019 And \u2018Preface III gives us the other side of the exchange. By joining our mortal nature to himself, the Word gives us a share in eternal life.\u2019 Bring out the Collect's appeal for God's glory to fill the world, the two aims of restoration in Preface II and the dependence of both petitions after Communion on the sacrament just received. Where the latter is cited to the English p. 184, sins or offenses convey its wording, with vice as a possible application.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-inheritance.tex:73 and sections/40-sight.tex:72",
+      "problem": "On the converted page both sets of four senses fall inside the final subsection, \u2018The person ahead of me at Communion\u2019 and \u2018Why believers still need light\u2019. They actually interpret each argument as a whole.",
+      "repair_target": "study",
+      "required_result": "Give the four senses their own sibling subsection in each interpretation, for example \u2018The four senses of our inheritance\u2019 and \u2018The four senses of the healing of sight\u2019. Keep the distinct content of the two lists.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/40-sight.tex:55",
+      "problem": "\u2018What Paul still wants them to understand has two parts\u2019 leaves the count sounding like Paul's. Chrysostom groups the subjects in two, then immediately considers why Paul enumerates three in the longer stretch through verse 19. The two subjects described here are accurate.",
+      "required_result": "Make the grouping explicitly Chrysostom's, for example \u2018Chrysostom gathers what Paul wants them to understand under two heads.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/b8487ed616850f70/seals/study-review-0000.json",
+    "sha256": "13e4c7c9262b8aedfcdabe287e050206f97a4a2fe53f497a49503c27bd927fd6"
+  },
+  "stage": "study-review",
+  "summary": "I read the converted study through its notes, checked the 63 worksheet entries against their passages and compared the unmarked claims with the biblical chapters, the U.S. Missal, the Latin Missal, the U.S. Lectionary sample, the Latin order and the Introduction. The study prints both notices and the liturgical appendix. I did not collate the U.S. Lectionary beyond its sample, the full 2008 reprint, the separate chant books or the sources behind the generated chronology. Inheritance asks how the only Son can have fellow heirs without any of them losing a share. His human birth makes us children by grace, and the Son himself is the inheritance each can possess in full. In Tractates on John II.13 and 15 Augustine contrasts two fathers and joins Psalms 2 and 15 to explain reciprocal possession, all accurately taught here. Chrysostom on Ephesians I supplies the part the adopted child must take in living a holy life. Sight asks how a world that failed to know its Maker can contain witnesses to his glory. The Son assumes our humanity and heals the heart by his humility so that it can see his majesty. I verified in Rabanus on Ecclesiasticus 24:16 that a visible appearance alone would leave our nature unfreed and in Augustine on John II.16 that the flesh heals the eye wounded by consent. The study teaches both steps and distinguishes the cure from the glory seen. Both arguments stand. The prayer over the gifts, the account of the verse divisions, an unsupported heading, several incomplete explanations and the placement of the four senses need repair."
+}

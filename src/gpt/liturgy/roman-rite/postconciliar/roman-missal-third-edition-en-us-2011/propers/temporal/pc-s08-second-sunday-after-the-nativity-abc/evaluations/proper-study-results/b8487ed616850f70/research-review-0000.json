@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/interpretations.md:20\u201325",
+      "problem": "In Augustine\u2019s household example the plan makes the only child welcome the prospect of having no one with whom to divide the estate. In Tractates on John II.13 (aug-heirs), it is the father who rejoices that his only child will inherit everything. The contrast begins with God sending his only Son to have adopted brothers. Augustine then speaks of the Son\u2019s own willingness to have coheirs.",
+      "repair_target": "research",
+      "required_result": "Restore the two steps in the comparison. A father may rejoice that his one son will inherit the estate undivided. God sends his only Son to gain adopted brothers, and the Son has no reason to fear that many heirs will diminish his inheritance.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:90\u2013100",
+      "problem": "The cut in rabanus-root skips the strongest evidence for the distinction about visibility in research/interpretations.md:104\u2013107. Between the quotation of John and the words about a true man, Rabanus describes people unable to see truth with the mind and explains that an ethereal body could have made an appearance visible. The surviving lines give the conclusion.",
+      "required_result": "Consider retaining the short intervening argument and its translation from the same registered passage, at line 1235. Keep Rabanus\u2019s application to Sirach distinct from any claim of independent origin. The wording here closely follows Augustine, De vera religione 16.30 (https://la.wikisource.org/wiki/De_Vera_Religione), as the earlier distinction in rabanus-created follows De Trinitate VII.3.4 (https://la.wikisource.org/wiki/De_Trinitate_(Augustinus)_(Migne)).",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 156,
+    "path": "build/tpt-runs/b8487ed616850f70/seals/research-review-0000.json",
+    "sha256": "bcf4e6d05e33a90e1d11d9dd494612b093394b1891c93bef32b4ee7f571288a6"
+  },
+  "stage": "research-review",
+  "summary": "I checked the undated ABC identity, U.S. observance of Epiphany, appointments and alternatives against the registries, Universal Norms 7, 36\u201337 and 59, the 2027 USCCB calendar, the U.S. Missal and GIRM, the Latin Missal and variations, the 2021 correction, the Antiphonary, the U.S. sample at p. 141, OLM 19 and Introduction 80 and 95. I checked the study verses, rights limits, dependencies, bindings, dispositions, searches and author standing. No whole-Mass commentator is claimed. I compared all 22 excerpts in context with the registered Latin and CCEL texts, including the five English renderings, and checked the six withheld references at their loci. For the inheritance question, Augustine, Tractates on John II.12\u201313 and Psalm 147 \u00a729, answers apparent exclusion by distinguishing those who receive Christ and describing the nations grafted into Jacob. The plan reverses the human example in II.13. For the healing question, Rabanus on Ecclesiasticus 24:14 and 16, PL 109, 927D and 928C\u2013929A, refers priority to the foreknown Incarnation and requires actual assumption of human nature. Augustine II.16 explains how the humility of that flesh heals the eye of the heart. I checked all 28 table rows against their verses, the Catholic Encyclopedia and the USCCB introductions to Psalms and John, including the Psalm 147 restart and the distinction between events, composition and final editing. I did not inspect the rest of U.S. no. 19 in print, the complete 2008 Latin reprint, separate Gradual settings or print originals of the transcribed commentaries. The record states its witness limits. I read both author stages\u2019 notes. One source attribution in the plan needs correction before drafting."
+}

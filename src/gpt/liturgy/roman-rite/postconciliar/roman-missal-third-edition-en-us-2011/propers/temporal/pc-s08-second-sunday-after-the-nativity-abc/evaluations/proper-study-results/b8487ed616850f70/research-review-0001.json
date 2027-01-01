@@ -1,0 +1,20 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "RES-003",
+      "location": "research/source-bindings.toml:351",
+      "problem": "The older context for II.13 still says \u201ca divided human estate.\u201d In the example the one son inherits everything. Division is the prospect the father is glad to avoid. The revised source pack and interpretation distinguish these correctly.",
+      "required_result": "When the binding is next updated, describe the father's joy that his son will inherit the whole estate and the Son's willingness to share his inheritance.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "files": 156,
+    "path": "build/tpt-runs/b8487ed616850f70/seals/research-review-0001.json",
+    "sha256": "e5d8815a7433c1c5efd90da519bad50724cf9c1dd727d6b52f50b5cc327b781d"
+  },
+  "stage": "research-review",
+  "summary": "I checked the three revised records against the texts behind all 28 entries, including the five Latin renderings, the Missal and GIRM, the U.S. sample and OLM 19 and its Introduction. I compared the branches, calendar, rights limits, author standing and chronology rows with their witnesses. No commentator is invoked for the whole Mass. The U.S. calendar precludes a national date. The U.S. sample confirms ABC and Sirach only. For the rest I verified the order and boundaries in the Latin edition, without collating the missing U.S. pages, the full 2008 Latin reprint or a parish music selection. RES-001 is resolved. In Augustine, Tractates on John II.12\u201315, the father rejoices in an undivided estate. The only Son welcomes coheirs because he and they are each other's inheritance. The refusal in John 1:11 leaves room for the recipients of 1:12. Augustine on Psalm 147 \u00a729 explains how the nations can share Jacob's gift through grafting. For the second interpretation, Rabanus on Ecclesiasticus 24:16, PL 109, 928C\u2013929A, distinguishes a visible appearance from the assumption of the very nature to be freed. Augustine on John II.16 explains how the humility of the flesh heals sight wounded by consent to sin. The restored text resolves RES-002. The Augustinian parallels do not establish a line of transmission. Both arguments can proceed."
+}

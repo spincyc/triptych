@@ -176,3 +176,39 @@ hypothetical. I told the author that four other homilies use the
 example of siblings caring for their mother.
 The revised scene follows a husband praying for his wife.
 The second homily review accepted both corrections.
+
+## Second Sunday after the Nativity, English
+
+PC-S08-ABC · [Research](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/evaluations/proper-study-results/b8487ed616850f70/record.md) · accepted
+
+In Augustine’s comparison the father rejoices. The first review
+corrected the attribution to the only son and restored the context of
+Rabanus’s argument about visibility. The next review accepted both.
+
+The study review distinguished the request to sanctify the gifts
+from the reference to the Kingdom, and differences in verse numbering
+from omissions in Sirach. It removed a claim that Paul remembered
+each recipient by name. The revision explains the withheld texts in
+more detail and gives each account of the four senses a heading.
+It passed the second review.
+
+The concise review found an application of Nativity Preface I in
+place of its argument. The revised account starts with recognizing
+God in Jesus and proceeds to the love of things unseen.
+The second review accepted the revision. The U.S. Lectionary sample
+ends in the first reading. The Latin order supplies the full list.
+
+Rabanus’s comments on Sirach 24:12 and 16 contain passages close to
+Augustine’s *De Trinitate* VII.3.4 and *De vera religione* 16.30.
+The [scope note](../../../src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/scope.md)
+identifies both parallels. The study cites Rabanus for the
+application to Sirach. No claim about the route of transmission or
+about the origin of these arguments rests on the two passages.
+
+The homily review asked that the difficulty of envy be kept in the
+imagined family instead of attributing it to the preacher. I alerted
+the author to the use of a similar family setting in other guides.
+The revision follows two friends at a parish supper and retains
+the single invitation at Communion.
+The second homily review accepted the revision.

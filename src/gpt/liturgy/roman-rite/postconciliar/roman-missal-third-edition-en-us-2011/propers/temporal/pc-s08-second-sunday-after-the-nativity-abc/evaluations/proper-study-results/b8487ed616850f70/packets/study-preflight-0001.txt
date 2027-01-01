@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: b8487ed616850f70
+COMMIT: bddd08c297c178808d13e3697ad1edd4fca874e8
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc","provider":"gpt","research_handoff":".scratch/epiphany/postconciliar.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-006","location":"sections/40-sight.tex:55","problem":"\u2018What Paul still wants them to understand has two parts\u2019 leaves the count sounding like Paul's. Chrysostom groups the subjects in two, then immediately considers why Paul enumerates three in the longer stretch through verse 19. The two subjects described here are accurate.","required_result":"Make the grouping explicitly Chrysostom's, for example \u2018Chrysostom gathers what Paul wants them to understand under two heads.\u2019","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)
