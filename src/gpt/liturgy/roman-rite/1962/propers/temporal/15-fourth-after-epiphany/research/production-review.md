@@ -41,3 +41,9 @@ I read the 54 worksheet entries against the passages, the appointed texts and th
 GPT-6 via Codex, high effort as assigned. Other settings unexposed. I wrote the concise study, declared its publication order and refreshed the entrypoint and chronology page. Preflight counted 3,683 words, with 91 in the overview, 902 in the essay and 2,690 in the comparison. Overlap with the expansive study was 0.1 percent. The commentary uses all eleven texts already listed for it.
 
 I read the 38 worksheet entries against the 16 passages and the Mass texts in the expansive study, including the alternative about the testimony at Nazareth as reported by Lapide. The two responses to the insult and the example of credit for work are applications. The content, preflight and passage checks passed, with 30 marked footnotes. I inspected the converted web text. This edition relies on the earlier collation. Independent review remains ahead.
+
+## Derive-synthesis, iteration 1 — 2027-01-01
+
+GPT-6 via Codex, high effort as assigned. Other settings unexposed. I revised the end of the Gospel paragraph so that our profession of faith answers the men's question without implying that the Creed is the next action at Mass. The collation for no. 321 and the expansive study identify the Creed after the Gospel. The connection to the men's question is the study's own.
+
+Preflight counted 3,681 words, with 91 in the overview, 900 in the essay and 2,690 in the comparison. Overlap was 0.1 percent. I checked all 38 worksheet entries against the 16 passages and the Mass texts and biblical contexts in the expansive study. The content, preflight and passage checks passed, with all 30 footnotes marked. I checked the corrected paragraph in the web conversion. Independent review remains ahead.

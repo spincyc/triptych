@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "a8a02a42c491a18b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -80,3 +80,24 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "a8a02a42c491a18b"
+workflow = "proper-study"
+workflow_version = 27
+standing = 1
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/concise/04-themes.tex:25"
+problem = "“The next thing we do at Mass is profess our faith in the Creed” turns the printed direction after no. 321 into an assertion of immediate sequence. The 1962 Missal, p. XXXIII, rubric 471, gives the response Laus tibi, Christe at the end of the Gospel. Rubrics 474–475 provide for a homily and place the Creed after the Gospel or homily. The expansive study only says the Creed follows."
+required_result = "Keep the connection between the men's question and the Creed without saying the Creed is the very next action. For example, “When we profess our faith in the Creed, we answer their question.”"
+repair_target = "synthesis"
