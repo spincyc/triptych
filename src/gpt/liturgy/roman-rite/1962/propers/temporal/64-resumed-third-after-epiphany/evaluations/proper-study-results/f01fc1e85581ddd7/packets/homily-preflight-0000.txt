@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: f01fc1e85581ddd7
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: homily-preflight
+ITERATION: 0
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

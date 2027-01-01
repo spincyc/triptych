@@ -170,7 +170,7 @@ para los domingos de Adviento.
 
 | ID | Domingo | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
-| 64 | **Tercer Domingo después de Epifanía, reanudado** ‡ | Previsto | Previsto | Previsto |
+| 64 | **Tercer Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany.html) | Previsto | Previsto |
 | 65 | **Cuarto Domingo después de Epifanía, reanudado** ‡ | Previsto | Previsto | Previsto |
 | 66 | **Quinto Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto |
 | 67 | **Sexto Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) | Previsto |

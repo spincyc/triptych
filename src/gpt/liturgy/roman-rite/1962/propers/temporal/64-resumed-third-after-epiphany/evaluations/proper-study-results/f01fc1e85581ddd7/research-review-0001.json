@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-003",
+      "location": "research/source-dispositions.toml:253\u2013262 (aug-coals) and research/source-bindings.toml:182\u2013187 (binding 23)",
+      "out_of_scope_reason": "The earlier source pack selected 39321\u201339340, which the registration accurately located then. The repair to research/source-pack.toml:69\u201374 and research/interpretations.md:32 now relies explicitly on words before and after that span. Registration has not changed since the expansion.",
+      "problem": "The disposition\u2019s locus and the binding\u2019s context still locate the direct evidence for aug-coals at lines 39321\u201339340. That span supports the test of malice but excludes the very words on which the revised reading of the psalm depends. The distinction between prophecy and wish occurs at 39313 and 39341\u201339342, and the saints\u2019 desire for their enemies\u2019 good at 39343\u201339345. The registered \u00a714 itself and research/source-pack.toml:69\u201374 have the correct extent.",
+      "repair_target": "registration",
+      "required_result": "Give the full NPNF I.8, Psalm LXXIX \u00a714 range 39313\u201339349 in the local binding context and disposition locus. Include the distinction between prophecy and wish in the account of its use and refresh the affected binding digest. Keep the existing passage identifier.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "observations": [
+    {
+      "location": "research/source-bindings.toml:177",
+      "note": "Binding 22 still describes only the giver\u2019s change. Its place remains correct. When refreshing the local summaries, include the recipient\u2019s change from the same line of Homily 22 and refresh the digest for any revised binding."
+    }
+  ],
+  "review_inputs": {
+    "files": 133,
+    "path": "build/tpt-runs/f01fc1e85581ddd7/seals/research-review-0001.json",
+    "sha256": "1431548b3bc045fc82f1666b29c09c2493f5767d56d8cf3b0a701366d261d6ec"
+  },
+  "stage": "research-review",
+  "summary": "I checked both changed files against the sealed inputs, opened all fifteen excerpts in their registered texts, compared the plan with the appointed words and the four authors\u2019 standing, and read the latest author notes. In the first interpretation, Jerome on Matthew 8:2\u20133 (lines 113\u2013114) separates certainty about power from a question of will. Chrysostom on Matthew, Homily 26 (129, 132), takes the absent servant as evidence of trust in a command and adds the kingdom to the actual cure. This supports intercession without a promise of every cure. In the second interpretation, Homily 22 on Romans (115\u2013116) expects feeding to change both parties. Augustine on Psalm LXXIX \u00a714 (39313\u201339349) recognizes prophecy behind apparent petition and exposes the giver who still wants punishment. The revised plan preserves their different accounts, their common rejection of malice and the study\u2019s own caution about safety. Bede at Mark 11:25 (339) specifically assures pardon to one who forgives. RES-001 and RES-002 are repaired. The revised argument now needs the full Augustine locus in its local registration. This scoped review did not repeat the unchanged book collations, rights and chronology checks, commentary searches or library validation."
+}

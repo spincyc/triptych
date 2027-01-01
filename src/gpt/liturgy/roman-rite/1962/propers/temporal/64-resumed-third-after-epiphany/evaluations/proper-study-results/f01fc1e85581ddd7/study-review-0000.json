@@ -1,0 +1,37 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-commentary.tex:60,66,97",
+      "problem": "The commentary supplies details as though the Gospels narrated them. \u2018On the way down\u2019 places the scene during the descent, whereas Matthew 8:1 opens with \u2018when he was come down\u2019 (cum descendisset). \u2018The men carry out the orders elsewhere\u2019 gives both soldiers a location Matthew 8:9 does not supply, and the second man comes at the officer's call. \u2018In verse 25 the disciples stand to pray with something against another person\u2019 makes Mark 11:25 an event. Jesus is giving directions for when they pray, conditional on their having a grievance.",
+      "repair_target": "study",
+      "required_result": "Keep the setting and the examples as precise as their texts. \u2018Jesus has come down from the mountain, and great crowds follow him.\u2019 \u2018At the officer\u2019s word one soldier goes and another comes.\u2019 \u2018Jesus tells the disciples that when they stand to pray, they must forgive anyone against whom they have a grievance.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:39,83",
+      "problem": "The comparisons overstate what changes or repeats in the Latin. The words of Psalm 43:8 do not first \u2018become a direct address\u2019 in the Gradual. The psalm already addresses God in the second person, \u2018salvasti enim nos\u2019, and the chant makes the address explicit with \u2018Domine\u2019. The Secret and Romans 12:1\u20132 share the themes of body and mind, but \u2018the same two words\u2019 suggests a verbal identity the Latin lacks. The Clementine text has \u2018corpora vestra\u2019 and \u2018in novitate sensus vestri\u2019, the Secret \u2018corpora mentesque\u2019.",
+      "repair_target": "study",
+      "required_result": "Describe the actual changes and keep the sound comparison. For instance, \u2018The singers address God directly in the psalm. The Gradual adds \u201cDomine,\u201d \u201cLord.\u201d\u2019 \u2018Paul speaks of offering our bodies and being renewed in mind. In the Secret we ask that the offering sanctify our bodies and minds.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-word.tex:66 and sections/40-enemy.tex:71",
+      "problem": "On the converted page each four-senses list belongs to the last subsection, respectively \u2018What the centurion took home\u2019 and \u2018A petition we can make with confidence\u2019. The first list starts with the leper and the second with Paul's charge to feed an enemy. Both close the entire interpretation and reach beyond the heading that currently governs them.",
+      "repair_target": "study",
+      "required_result": "Give each fourSenses block a subsection heading at the same level as the preceding subsection, for example \u2018The four senses of the two cures\u2019 and \u2018The four senses of mercy for an enemy\u2019. Check that both appear as siblings of the final discussions in the converted page.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/f01fc1e85581ddd7/seals/study-review-0000.json",
+    "sha256": "430c322c1f4cbfe185cce1c8c7e07fb5659fe428a739ba1feacd0b444466b914"
+  },
+  "stage": "study-review",
+  "summary": "I read the sealed converted study, checked all 29 worksheet entries against the 15 passages, opened the surrounding passages of Jerome, Chrysostom, Augustine and Bede, and checked the unmarked scriptural claims against Challoner and the Clementine Vulgate. All eleven appointments are treated in order and the named English witnesses and Latin agree with the scope, collation and page images of the 1962 Missal and Lasance and Walsh. I checked the rubrics and the chronology's use of Maas, without repeating the rights investigation, testing live external links, reexamining all proposed dates or judging print layout. How can the centurion decline a visit and the leper say \u2018if\u2019 while trusting the promise at Communion? Faith entrusts the sick person to Christ's effective word without claiming advance knowledge of his will in every case. Jerome on Matthew 8:2\u20133 distinguishes consent from command, and Chrysostom, Homily 26 on Matthew 8:5\u20138, shows why the uninvited offer makes the centurion's confidence and humility visible. Both inferences come through, including the limit on what we can tell a bereaved parent. Can I ask for mercy while hoping that feeding my enemy will bring him punishment? I must surrender my pleasure in his suffering and be willing to welcome his reform even as I seek justice. Chrysostom, Homily 22 on Romans 12:20\u201321, explains why Paul dares to appeal to a weak man's motive, expecting the meal to change both men. Augustine on Psalm LXXIX \u00a714 tests the giver who would regret his enemy's reform. The study preserves their difference and gives each a necessary part. The arguments and their four senses are distinct. A few statements about the biblical texts and the placement of both closing lists require revision."
+}

@@ -1,0 +1,29 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/interpretations.md:32 and research/source-pack.toml:69\u201373 (aug-coals)",
+      "problem": "The plan calls the psalm a plea for vengeance and the limits call it an appeal. Augustine explicitly distinguishes the psalmist\u2019s apparent petition from a wish. In NPNF I.8, Psalm LXXIX \u00a714, he opens with \u201ca prophecy, not a wish\u201d (39313), introduces the widow and the martyrs before asking about love of enemies (39314\u201339322), and returns to the appearance of asking and the saints\u2019 desire for their enemies\u2019 good (39341\u201339347). The excerpt cuts both explanations. The distinction matters in an argument about what a person may want when praying.",
+      "repair_target": "research",
+      "required_result": "Give the plan and pack Augustine\u2019s distinction between the apparent prayer and the prophecy, retaining his test of delight in another\u2019s punishment. Include the relevant words from the same registered \u00a714 if the plan keeps the psalm\u2019s role in the argument, or confine the claim to the test supported by the existing excerpt.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:59\u201363 (chrys-feed) and research/interpretations.md:30\u201338",
+      "problem": "The cut just before \u03c8\u03c9\u03bc\u03af\u03b6\u03c9\u03bd removes the first half of Chrysostom\u2019s paired inference in Homily 22 on Romans, normalized line 116. He says even a beastlike enemy who receives food does not remain an enemy (\u03bf\u1f50 \u03bc\u03ad\u03bd\u03b5\u03b9 \u03c8\u03c9\u03bc\u03b9\u03b6\u03cc\u03bc\u03b5\u03bd\u03bf\u03c2 \u1f10\u03c7\u03b8\u03c1\u03cc\u03c2), then says even a very small-minded giver will stop desiring punishment. The plan reduces his expectation to what might happen and leaves the warning against promising reconciliation indistinct from his own reasoning. Augustine\u2019s warning that the act can conceal malice makes the difference consequential.",
+      "repair_target": "research",
+      "required_result": "Preserve the paired inference in the excerpt and English, and state Chrysostom\u2019s confidence in what giving does to both people. Retain the practical caution about safety and reconciliation as the study\u2019s judgment. Distinguish his expectation from Augustine\u2019s test of the giver\u2019s remaining motive and show where they agree on the end Paul commands.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 133,
+    "path": "build/tpt-runs/f01fc1e85581ddd7/seals/research-review-0000.json",
+    "sha256": "db2c5b68cc5faeb6666bd539a38e66c0ff473478694df15e23b7100dbe246fbf"
+  },
+  "stage": "research-review",
+  "summary": "I checked the undated assignment under RG 18(d) and 127(b), RGMR 298 and 427, and all eleven elements and their boundaries on the 1962 Missal images, pp. 417\u2013419 and 293. I compared the earlier Latin in Pustet, the historical English in Lasance and Walsh, the two registered Bible texts, the rights and standing records, the declared dependencies, the bindings and dispositions, all fifteen excerpts in context, and the fifteen chronology rows. No liturgical commentator carries a link between these elements. For the first interpretation, Jerome on Matt 8:2\u20133 (lines 113\u2013114) distinguishes the leper\u2019s certainty of power from his question of will. Chrysostom in Homily 26 on Matthew (lines 129, 132) finds confidence in leaving the servant at home and a kingdom in addition to the bodily cure. This supports intercession without inferring deficient faith from a continuing illness. For the second, Chrysostom in Homily 22 on Romans (line 116) and Augustine on Psalm LXXIX \u00a714 (lines 39313\u201339349) both exclude using food to seek revenge, but the planned account loses two distinctions about the effects of giving and the voice of the psalm. Bede\u2019s assured petition is for pardon at Mark 11:25. I checked chronology against the tracked articles, the Haydock and a Lapide witnesses, and the historical text of AAS 4, p. 464. I did not recollate remote article HTML or the AAS scan, repeat the commentary searches or rerun the library checks. I read the two author-stage notes. The second interpretation needs repair before drafting."
+}

@@ -1,0 +1,160 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "alleluia",
+          "gospel",
+          "offertory",
+          "communion"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "Jerome",
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "carrying_authors": [
+          "Jerome",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "word"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "alleluia",
+          "gospel",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "word",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Bede"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "enemy"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion"
+        ],
+        "key": "enemy",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/homily.tex": "2a89806ce4e4ca1efff12bcede5a8ccec512b5ccf91ba7a5a675c3f0e1459a86",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/interpretations.md": "5bebbd221dbcc7ad1d3354dcce55c2f5eb9a8bb41d0fdad7f70dcfaffce56f78",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/scope.md": "c309684df79772c718111256f7e7715b9e63d60f3c760f50368dfa3b353175c2",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/source-bindings.toml": "408594287c66f8a1a4020de3c3c03adedb9a38f6362619fc96141ad9561a8784",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/source-pack.toml": "a1b9e9c5378cbb519202f063d1c82d01e5c83daa1ad995ad456210bc7cdaf2b0",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/sections/homily/10-body.tex": "95068df87a3d87228dd1fa937ba40cf7926eff3e733888947508796d53433c29",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/sections/homily/90-apparatus.tex": "a6395485dcc0b9325b710981505b713375bbfa5d55e3e36ee13e89aa6b0d51a1"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "f01fc1e85581ddd7",
+          "7283c92667591d92d540b14714fe1b92b324aba0",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "pages": {
+    "build/tpt-runs/f01fc1e85581ddd7/web/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany-homily.md": "dfc31ef4d43c587afd951ab6693ffedb33c1bac884814c510db9350a773c43db"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

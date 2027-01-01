@@ -64,3 +64,25 @@ The first source check found no client version or revision status
 in the contribution records. The study author corrected the declarations.
 I supplied the model and client details visible to the driver and
 left the duplicate source check to the program. The pages are unchanged.
+
+## Resumed Third Sunday after the Epiphany, English
+
+1962, 64 · [Research](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/evaluations/proper-study-results/f01fc1e85581ddd7/record.md) · accepted
+
+Two returns to the evidence restored Augustine’s distinction between
+prophecy and an apparent wish for vengeance, supplied the full reason
+Chrysostom gives for feeding an enemy and corrected the lines cited
+for the coals. The study review distinguished the words of the Gospel
+from details supplied by the reader. The revision checked the changes
+of person in the Latin chants and gave each account of the four
+senses its own heading. It passed on rereading.
+
+The concise study passed with one note on Jerome’s two commentaries.
+In the combined reference the ShareAlike notice concerns the
+*Commentary on Matthew*. The source records and the expansive study
+distinguish it from Reiter’s text of the *Commentary on Jeremiah*.
+Name the Matthew commentary again when next revising the short reference.
+
+The homily passed on first reading. The reviewer assessed the
+written speech without timing a live delivery.
