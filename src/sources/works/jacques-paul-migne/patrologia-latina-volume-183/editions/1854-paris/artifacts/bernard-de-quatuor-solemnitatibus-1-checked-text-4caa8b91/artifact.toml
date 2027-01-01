@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-de-quatuor-solemnitatibus-1-checked-text-4caa8b91"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences of Bernard's Latin printed at Paris in 1854, in the public domain in the United States by date of publication. It adds no authorship."
+rights_jurisdiction = "United States"
+provenance = "Transcription by Claude Opus 5.6 on 2026-12-31, read on the page image artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n70-c03fdcb7; the volume's machine text was used only to find the place. Cols. 129-130."
+retrieved = "2026-12-31"
+sha256 = "4caa8b914222cb8e6b533e41e39e396ed5ae339eea11c05af7c09c2690967380"
+byte_size = 869
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-de-quatuor-solemnitatibus-1-checked-text-4caa8b91/bernard-de-quatuor-solemnitatibus-1.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n70-c03fdcb7"
+transformation = "Transcribe the named sentences from the page image, one or more sentences to each LF-terminated UTF-8 line, each prefixed by a braced locator. Keep the printed wording, spelling, ligatures, capitals and punctuation; join words divided at line ends and close the printer's spaces before punctuation; leave out italics, note marks, column letters, the bracketed variant and the parenthesized Scripture references of the editors."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.63.1-3-checked-text-ed18d5aa"
+edition_id = "edition.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces Justin's Greek as Archambault printed it at Paris in 1909, in a printing that is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 2026-12-31 from artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol1-leaf-n407-908b99ea, artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol1-leaf-n409-bb38feff; derived_from names the first. The words were typed from the pages, which govern. Afterwards they were compared by script with the digital text of the same edition (artifact.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek.complete-greek-json-65c836be): no word differs."
+retrieved = "2026-12-31"
+sha256 = "ed18d5aa41923ace9450b8e5d53b39a1bd1e38ba6d060ebf12ce73ca7a89575b"
+byte_size = 2632
+path = "src/sources/works/justin-martyr/dialogus-cum-tryphone/editions/1909-archambault-paris/artifacts/63.1-3-checked-text-ed18d5aa/justin-dialogus-63.1-3.txt"
+derived_from = "artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol1-leaf-n407-908b99ea"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the sections with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume, the page, the chapter and the section; preserve the printed wording, accents, punctuation and bracketed Scripture references; write the printer’s variant kappa and beta as the ordinary letters; close his spaces before semicolons and raised points; join line-end hyphenation; omit running heads, section numbers, the folio marks of the manuscript, the apparatus and the notes."
+indexable = true
+encoding = "utf-8"

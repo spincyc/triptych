@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.83.1-4-checked-text-15cc8312"
+edition_id = "edition.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces Justin's Greek as Archambault printed it at Paris in 1909, in a printing that is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 2026-12-31 from artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol2-leaf-n59-3af08a59, artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol2-leaf-n61-b69ba5e4, artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol2-leaf-n63-38625bc8; derived_from names the first. The words were typed from the pages, which govern. Afterwards they were compared by script with the digital text of the same edition (artifact.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek.complete-greek-json-65c836be): it differs only in the diaeresis of two words, for which see the passage."
+retrieved = "2026-12-31"
+sha256 = "15cc83122fe5417e47e6f4d26c80fab832ded979e7d492e47bf9a81e70d7e357"
+byte_size = 3881
+path = "src/sources/works/justin-martyr/dialogus-cum-tryphone/editions/1909-archambault-paris/artifacts/83.1-4-checked-text-15cc8312/justin-dialogus-83.1-4.txt"
+derived_from = "artifact.justin-martyr.dialogus-cum-tryphone.1909-archambault-paris.ia-vol2-leaf-n59-3af08a59"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the sections with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume, the page, the chapter and the section; preserve the printed wording, accents, punctuation and bracketed Scripture references; write the printer’s variant kappa and beta as the ordinary letters; close his spaces before semicolons and raised points; join line-end hyphenation; omit running heads, section numbers, the folio marks of the manuscript, the apparatus and the notes."
+indexable = true
+encoding = "utf-8"
