@@ -45,3 +45,11 @@ gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y
 Di a los cuatro sentidos de cada interpretación una subsección propia. En la página convertida comprobé que los dos títulos están al mismo nivel que la subsección anterior y que tras cada uno aparecen, en orden, Literal, Alegórico, Moral y Anagógico. Revisé el ejemplo de la comida en primera persona del plural. En la escena del agravio, el ofendido devuelve el insulto antes del naufragio, en consonancia con la distinción del Sermón 63, 2 entre peligro y venganza consumada. Precisé también dónde acaba el Evangelio y hasta dónde se canta el Sal 129 (130), 2.
 
 El estudio tiene 7180 palabras de exposición. Leí las 41 entradas de la hoja de cotejo frente a los 19 pasajes y comprobé los cambios con los textos del Misal y las fuentes de la investigación. Pasaron los controles de estructura, contenido y fuentes y la conversión para la web. Queda pendiente la revisión independiente.
+
+## derive-synthesis · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Escribí la síntesis en español a partir del estudio extenso. Conservé las claves y el orden del expediente paralelo, sin abrir la prosa ni los documentos de entrada en inglés. La comparación sigue a la madre del hijo enfermo y distingue lo que pide para él de lo que desea al vecino. Mantuve el contraste entre las explicaciones de san Agustín y san Roberto Belarmino sobre el v. 4 del Sal 129 (130), fuera de los cantos. La cita breve de Belarmino procede de la traducción propia del latín y la de Beda conserva el texto de Sabbatismus con los cortes indicados.
+
+El recuento da 3685 palabras, 117 en la introducción, 835 en el ensayo y 2733 en la comparación. La coincidencia con el estudio es del 2,0 %. Leí las 28 entradas de la hoja de cotejo frente a sus 18 pasajes y revisé los cambios. Las 18 notas tienen clave. Pasaron la actualización del documento, los controles de contenido, estructura y fuentes y la conversión para la web. Comprobé en ella los cuadros iniciales, las citas, los créditos y las notas. No se hizo edición impresa. Queda la revisión independiente.
