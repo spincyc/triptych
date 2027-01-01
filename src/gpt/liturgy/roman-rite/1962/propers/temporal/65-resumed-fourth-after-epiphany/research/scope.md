@@ -63,8 +63,11 @@ use of the depths twice or of its Communion promise.
    and seek the city's peace (29:4–9) during the long wait (10). The
    antiphon takes up peace, calling, hearing and gathering. The chapter
    adds seeking with the whole heart (13) and warning against false
-   prophets. In the psalm Israel answers a future promise with past
-   blessing, then asks for conversion and peace. Searches for Jer
+   prophets. In the Introit, Israel answers the promise in Jeremiah
+   by recalling how God blessed the land and freed Jacob (Ps 84:2).
+   Beyond the sung verse, Israel asks for conversion, mercy and
+   salvation (vv. 5, 8). The psalmist listens for the peace the Lord
+   will speak to his people (v. 9). Searches for Jer
    29:11–12 and 14 separately found Jerome and Theodoret, with Lyra,
    Aquinas and Lapide as later leads. No secure direct gloss on the
    chant's compression was found. For the psalm, the index returned

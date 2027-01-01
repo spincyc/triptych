@@ -48,3 +48,21 @@ Read the chronology articles at the cited lines. For Haydock, a Lapide
 and the Biblical Commission the dates rest on the shared library’s
 verified passage records. The remote scans were not reopened here.
 No new library record or download was necessary.
+
+## Research, iteration 1
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Restored Augustine's qualification about God
+hearing Jonah in the heart (NPNF I.8, lines 62174–62184) and removed
+the inference about audible sound. Checked the Introit against Jer 29
+and Douay–Rheims Ps 84:2, 5, 8–9. The scope now distinguishes Israel's
+petitions from the peace the Lord will speak. Extended the Matthew
+extract through Chrysostom's explanation of what the disciples learned
+by admitting their danger and receiving help themselves (NPNF I.10,
+lines 17955–17970).
+
+The research check accepted all fifteen passages and compared fourteen
+with held texts. The earlier visual check of Guéranger stands. Both
+chronology commands found the records current. Reviewed the rows against
+their passages and rechecked Maas on the fig tree and his era conversion.
+No appointments, dates or source identities changed.
