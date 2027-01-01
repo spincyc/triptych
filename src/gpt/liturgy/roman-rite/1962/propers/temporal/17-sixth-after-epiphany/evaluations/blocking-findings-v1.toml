@@ -50,9 +50,9 @@ run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -83,21 +83,12 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "synthesis-review"
-id = "SYN-001"
-severity = "blocking"
-location = "sections/concise/10-commentary.tex:72"
-problem = "The paragraph says that Paul himself cannot see what his friend is going through for him. Acts 17:5–10 and Chrysostom, Homilies on First Thessalonians I on 1:3, say the men failed to find Paul and dragged Jason before the authorities. Neither says where Paul was or what he could see. The expansive study illustrates the point with a visitor and a host at a table. Naming Paul in the conclusion here turns that imagined detail into a fact about the biblical scene."
-required_result = "Keep the comparison grounded in what happens to Jason, for example, “The men fail to find Paul, yet Jason still has to answer for having welcomed him. We see what Paul means to his host in the danger Jason runs for him.”"
-repair_target = "synthesis"

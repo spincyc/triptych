@@ -65,3 +65,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Rechecked Acts 17:5–10 and Chrysostom’s first homily on 1 Thessalonians 1:3. Neither says what Paul could see. The comparison now follows Jason from his house to the city rulers, where his accusers charge him with receiving the missionaries.
 
 Preflight counted 3,585 words, with 79 in the overview, 853 in the essay and 2,653 in the commentary. Overlap with the expansive study was 0.5 percent. The refresh, source check, content preflight, passage check and conversion passed. Read all 26 worksheet entries against the 17 passages and the appointed texts and checked the revised paragraph in the web conversion. All 23 notes are marked. Independent review and print layout remain separate.
+
+## Derive-homily, iteration 0 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Wrote “Leaven for another loaf” for an adult parish assembly, its source note, references and manifest entries. In Matthew 13:33 the woman hides the leaven until the whole batch is leavened. Chrysostom sees how what was leavened can now leaven the rest. The preacher connects that change to the people who tell Paul about his own visit to Thessalonica and the promise in the Offertory to tell what God has done. The family at prayer is an imagined example.
+
+Preflight counted 1,375 spoken words and 136 words in the note. Delivery at 120–130 words per minute would take about 10.6–11.5 minutes. Read the homily as if aloud, without timing it. The refresh, source check, content preflight, passage check and web conversion passed. Compared all 24 worksheet entries with the three passages of Chrysostom and the appointed texts and inspected the converted homily, note and references. Independent review and print layout remain separate.
