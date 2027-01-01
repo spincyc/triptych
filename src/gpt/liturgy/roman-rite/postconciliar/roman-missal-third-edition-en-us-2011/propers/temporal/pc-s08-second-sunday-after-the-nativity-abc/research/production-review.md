@@ -67,3 +67,22 @@ held texts. I checked the 28 chronology rows against the appointed
 verses and the date labels in the annotations. The previous limits
 on print collation remain. Context has 512 words, scope 1,457 and
 the plan 1,671.
+
+## Author-study, iteration 0
+
+GPT-6 via Codex, high effort per packet, other settings unexposed.
+On January 1, 2027 I wrote the expansive study of the undated Second
+Sunday after the Nativity, its map, study texts, commentary on the
+18 units, two interpretations, comparison, liturgical resolution and
+references. I prepared the three documents' components, the study
+manifest, web declaration and generation record, and refreshed the
+study and chronology. Preflight counts 7,950 words of exposition.
+
+I read the worksheet against the 28 passages, including the limits
+and the shared Missal descriptions for protected texts, and checked
+the revised accounts of Augustine against Gibb and Coxe. The final
+worksheet has 63 marks and 58 notes, none unmarked. The U.S. sample
+ends after Sirach. The remaining structural evidence is the Latin
+order. There is no U.S. occurrence or parish chant selection. The
+limits on print comparison recorded above remain. No print edition
+was requested.
