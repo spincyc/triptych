@@ -51,3 +51,15 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revi
 Redacté la homilía, la nota y las referencias. En Mt 13, 33 la mujer esconde la levadura hasta que fermenta toda la masa. Según Crisóstomo, lo que ya fermentó puede servir de levadura para el resto. Relacioné ese detalle con quienes se adelantan a contarle a Pablo lo ocurrido en Tesalónica y con la promesa del Ofertorio. La historia de la abuela es un ejemplo imaginado.
 
 La homilía tiene 1432 palabras y la nota 166. A 130–140 palabras por minuto estimo una duración de 10,2 a 11 minutos. Leí el texto como si se fuera a pronunciar, sin cronometrar una predicación. Contrasté las 19 entradas de la hoja de citas con sus ocho pasajes y revisé la conversión web. Pasaron los controles de contenido y fuentes. No se preparó una edición impresa.
+
+## research · iteración 0 · nueva revisión del 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Cotejé 1 Tes 1, 8-9 en el Misal, Torres Amat y las columnas griega y latina de la homilía II de san Juan Crisóstomo (PG 62, cols. 399–400). La frase «le contaron a Pablo» que se daba por cierta en la revisión anterior de la homilía atribuye a Pablo un papel que las fuentes dejan abierto. Los ausentes se adelantan a contar lo ocurrido. Crisóstomo distingue a los narradores de los testigos presenciales y no identifica al público de ese relato. Corregí el alcance y el resumen del pasaje, amplié el extracto griego y añadí el paralelo latino. Falta vincular el facsímil de Migne en la etapa de registro.
+
+Conservé las dos interpretaciones. Precisé qué compara Jesús en cada parábola y en qué consiste, para Crisóstomo, la fuerza de la levadura. El contexto conserva 340 palabras. El alcance tiene 2102 y el plan de interpretaciones, 1506.
+
+Revisé los once elementos en el facsímil de 1962 a 200 y 400 ppp y sus antecedentes en Pustet y Cummiskey. Comprobé las divisiones de los versículos y las cursivas de los ocho pasajes de Torres Amat en las siete hojas y consulté las seis tablas de cotejos y correcciones. Comparé 25 de los 27 pasajes con los textos registrados y los otros dos con las imágenes de Schuster y Migne. Reutilicé los resultados de las búsquedas por pasaje y formulario.
+
+El registro y las anotaciones cronológicas estaban al día. Revisé las diecisiete filas, las fuentes electrónicas de la Enciclopedia Católica y las fichas del corpus para los límites relativos a Lucas y el Salterio. No volví a los impresos de la Enciclopedia. Las fechas propuestas para la carta corresponden a su composición. Sigue sin determinarse la ocasión de cada salmo.
