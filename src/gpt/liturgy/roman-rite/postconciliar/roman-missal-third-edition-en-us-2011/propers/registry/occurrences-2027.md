@@ -1,5 +1,9 @@
 # U.S. national calendar in 2027
 
+The [Second Sunday after the Nativity](../temporal/shared/formularies/pc-s08-second-sunday-after-the-nativity/propers/verified.md)
+has no U.S. date. On 3 January the [national calendar](https://www.usccb.org/resources/2027cal.pdf#page=16)
+appoints Epiphany, no. 20. No weekday takes the place of no. 19.
+
 The [U.S. calendar for 2027](https://www.usccb.org/resources/2027cal.pdf#page=7),
 printed pp. 5–6, 14–18, 27 and 45, places these Sundays in Year B. The Epiphany falls on
 3 January in the United States. The Baptism of the Lord therefore remains on

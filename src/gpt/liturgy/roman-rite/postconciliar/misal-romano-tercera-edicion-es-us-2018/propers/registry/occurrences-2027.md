@@ -1,5 +1,10 @@
 # Domingos y solemnidades de 2027
 
+El [II Domingo después de Navidad](../temporal/shared/formularies/pc-s08-second-sunday-after-the-nativity/propers/verified.md)
+carece de fecha en el calendario de los Estados Unidos. El 3 de enero
+corresponde a la Epifanía, n.º 20. La serie del n.º 19 no se traslada
+a un día entre semana.
+
 El [calendario nacional de la USCCB](https://www.usccb.org/resources/2027cal.pdf#page=16),
 pp. 14-15 y 54, sitúa la Epifanía en el domingo 3 de enero y el Bautismo
 del Señor en el siguiente. El lunes 11 comienza la primera semana del

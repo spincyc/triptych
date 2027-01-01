@@ -21,9 +21,14 @@ and a homily. The existing English editions of 66 and 67 stand.
 
 The work is local. The [production plan](guidance/liturgy/propers-production-plan.md)
 records all sixteen authorizations. Study the formularies without
-assigning them to a 2027 Sunday. Establish the territorial limits of
-the postconciliar books and verify the different chants in the winter
-and resumed Masses. Research and independent review remain open.
+assigning them to a 2027 Sunday. The two U.S. registries now distinguish
+the Second Sunday after the Nativity in the books from the Epiphany
+appointed on the national calendar. Both resolve to their own source
+records. The U.S. Lectionary sample confirms no. 19 for all three cycles
+through the first reading. The complete series was checked in the Latin
+order of readings. The U.S. Spanish altar book index confirms the title
+and page. The full Spanish proper and the Mexican Lectionary remain
+unverified. Research and independent review of the guides are in progress.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 

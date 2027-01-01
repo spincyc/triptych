@@ -7,6 +7,9 @@ abarcan los domingos de Adviento, las cuatro Misas de Navidad, la Sagrada
 Familia, Santa María, Madre de Dios, las Misas de la vigilia y del día de la
 Epifanía, el Bautismo del Señor, los domingos II a V del Tiempo Ordinario,
 los domingos I a V de Cuaresma y el Domingo de Ramos de la Pasión del Señor.
+El 1 de enero de 2027 se añadió el II Domingo después de Navidad
+para estudiar la Misa que figura en el Misal. En los Estados Unidos
+se celebra la Epifanía el domingo que cae entre el 2 y el 8 de enero.
 Cada [formulario](formula-dispositions.md) tiene un solo titular para los
 tres ciclos. Las fechas y lecturas se registran por año civil en
 [2026](occurrences-2026.md) y [2027](occurrences-2027.md).
@@ -15,8 +18,9 @@ Rige el *Misal Romano*, tercera edición para las diócesis de los Estados
 Unidos, confirmado por la Congregación para el Culto Divino y la Disciplina de
 los Sacramentos el 1 de julio de 2016 (*Prot. n. 170/14*) y de uso obligatorio
 desde el 2 de diciembre de 2018. Para las lecturas se sigue el *Leccionario*
-mexicano tal como lo presenta la USCCB en español. Los números corresponden a
-las páginas de la USCCB. No se han cotejado con los volúmenes impresos de
+mexicano tal como lo presenta la USCCB en español. Salvo el n.º 19 del
+*Ordo lectionum Missae*, los números corresponden a las páginas de la
+USCCB. No se han cotejado con los volúmenes impresos de
 México. Debido a los permisos de impresión en línea, la USCCB publica el salterio
 responsorial del *Leccionario* mexicano; el salmo que canta una parroquia en los
 Estados Unidos puede diferir en su traducción o antífona del que figura en esa

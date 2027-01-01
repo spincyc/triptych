@@ -5,6 +5,8 @@ Adviento, la Sagrada Familia, el Bautismo del Señor, los domingos I a V de
 Cuaresma, el Domingo de Ramos y los domingos II a V del Tiempo Ordinario. En cada una de las cuatro
 Misas de Navidad, en la solemnidad de Santa María, Madre de Dios, y en
 las dos Misas de la Epifanía, las lecturas se repiten en los tres ciclos.
+El II Domingo después de Navidad tiene también una sola serie de
+lecturas, la del n.º 19 de la edición típica del *Ordo lectionum Missae*.
 En la Epifanía, el n.º 20 sirve tanto para la vigilia como para el día.
 Cuando se celebra la elección de catecúmenos el I Domingo de Cuaresma,
 se mantiene la Misa dominical.
@@ -13,7 +15,7 @@ El [registro de la edición](README.md) explica el alcance del cotejo.
 La columna «Full publication slug» identifica cada estudio en el registro
 común de las ediciones.
 
-| Clave | Full publication slug | N.º USCCB | Formulario común |
+| Clave | Full publication slug | N.º | Formulario común |
 | --- | --- | ---: | --- |
 | `PC-S01-B` | `pc-s01-first-sunday-of-advent-year-b` | 2 | [I Domingo de Adviento](../temporal/shared/formularies/pc-s01-first-sunday-of-advent/propers/verified.md) |
 | `PC-S02-B` | `pc-s02-second-sunday-of-advent-year-b` | 5 | [II Domingo de Adviento](../temporal/shared/formularies/pc-s02-second-sunday-of-advent/propers/verified.md) |
@@ -25,6 +27,7 @@ común de las ediciones.
 | `PC-S05-ABC-DAY` | `pc-s05-nativity-of-the-lord-abc-day` | 16 | [Natividad del Señor, Misa del día](../temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md) |
 | `PC-S06-B` | `pc-s06-holy-family-of-jesus-mary-and-joseph-year-b` | 17 | [Sagrada Familia de Jesús, María y José](../temporal/shared/formularies/pc-s06-holy-family-of-jesus-mary-and-joseph/propers/verified.md) |
 | `PC-S07-ABC` | `pc-s07-mary-holy-mother-of-god-abc` | 18 | [Santa María, Madre de Dios](../temporal/shared/formularies/pc-s07-mary-holy-mother-of-god/propers/verified.md) |
+| `PC-S08-ABC` | `pc-s08-second-sunday-after-the-nativity-abc` | 19 (OLM) | [II Domingo después de Navidad](../temporal/shared/formularies/pc-s08-second-sunday-after-the-nativity/propers/verified.md) |
 | `PC-S09-ABC-VIGIL` | `pc-s09-epiphany-of-the-lord-abc-vigil` | 20 | [Epifanía del Señor](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md), [Misa de la vigilia](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/vigil.md) |
 | `PC-S09-ABC-DAY` | `pc-s09-epiphany-of-the-lord-abc-day` | 20 | [Epifanía del Señor, Misa del día](../temporal/shared/formularies/pc-s09-epiphany-of-the-lord/propers/verified.md) |
 | `PC-S10-B` | `pc-s10-baptism-of-the-lord-year-b` | 21 | [Bautismo del Señor](../temporal/shared/formularies/pc-s10-baptism-of-the-lord/propers/verified.md) |
