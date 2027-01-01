@@ -562,7 +562,7 @@ is public domain in the United States. The scans remain with the host.
 The commentary retains its own status outside Triptych's CC BY 4.0 grant.
 
 **Saint Augustine of Hippo, *Enarrationes in Psalmos*, Latin Wikisource.**
-Triptych retains three unmodified raw wikitext files from the transcription
+Triptych retains the following unmodified raw wikitext files from the transcription
 of J.-P. Migne's 1841 printing by Corpus Corporum (University of Zurich,
 Ph. Roelli, 2013) and Latin Wikisource contributors.
 
@@ -578,6 +578,10 @@ Ph. Roelli, 2013) and Latin Wikisource contributors.
   · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history)
   · `enarrationes-part-5.wiki` (393,520 bytes, `wikisource-part-5-raw`).
   The text file `enarrationes-part-5.txt` derives from this wikitext.
+* [Part 13, Psalms CXXI–CXXX](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/13)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/13?action=history)
+  · `enarrationes-part-13.wiki` (284,122 bytes, `wikisource-part-13-raw-9e2543df`,
+  revision 230402).
 
 Augustine's ancient Latin and Migne's 1841 printing are public domain in the
 United States. The digital transcriptions and the derived text remain outside Triptych's
@@ -590,7 +594,11 @@ also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
 to Latin Wikisource. See the contributor histories above.
 The same attribution and ShareAlike obligations apply to these excerpts.
-· [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+The Spanish studies of the resumed Fifth and Sixth Sundays after Epiphany
+quote parts 5 and 13 on Psalms 43 and 129 and supply Spanish translations.
+The Latin extracts and their translations retain the attribution above
+and the [CC BY-SA 4.0 license](https://creativecommons.org/licenses/by-sa/4.0/).
 
 **Saint Augustine of Hippo, *Expositions on the Psalms*, Oxford translation.**
 A. Cleveland Coxe abridged the Oxford translation for *Nicene and
