@@ -1,0 +1,113 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany"
+provider = "gpt"
+run_id = "87ff12e30701dc11"
+workflow = "proper-study"
+workflow_version = 27
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 3
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "87ff12e30701dc11"
+workflow = "proper-study"
+workflow_version = 27
+standing = 3
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/context.md:26"
+problem = "El Gloria corresponde a este domingo, pero el n. 298 de la p. XXII solo distribuye los cantos, las oraciones y las lecturas de los domingos reanudados. No se refiere al Gloria."
+required_result = "Aplicar el n. 298 a la distribución del párrafo anterior. Si se conserva la indicación del Gloria, documentar que la Misa sigue al Oficio del día (Rubricae generales Missalis romani 431 a, p. XXXI, PDF 29) y que en este domingo de II clase se dice el Te Deum en Maitines (Rubricae generales Breviarii romani 237 b, [Breviarium Romanum, 1961](https://unavocesevilla.com/LIBROSLITURGICOS/BREVIARIUM%20ROMANUM.1961.pdf#page=79))."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-pack.toml:360–362 (sch-epifania), research/interpretations.md:17"
+problem = "La elipsis une dos comentarios y el resumen cambia lo que Schuster afirma de Tesalónica. En I, p. 416, comenta la propagación de la fe pese a las persecuciones. En la p. 417 atribuye a las parábolas de Mt 13,31-35 la enseñanza sobre los instrumentos en apariencia ineptos. No identifica a los tesalonicenses con esos instrumentos."
+required_result = "Conservar en el recorte y el resumen la transición al Evangelio. Por ejemplo, «Al explicar la Epístola, Schuster destaca que la fe se difundió desde Tesalónica pese a la persecución. En las parábolas ve que Dios elige medios que parecen inadecuados». Si se aplica la segunda afirmación a Tesalónica, señalar esa relación como propuesta del estudio."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/source-bindings.toml:9–11,257, research/source-dispositions.toml:11"
+problem = "Los contextos de dos vinculaciones afirman más de lo que sostienen los lugares señalados. Ningún lugar vinculado al Misal establece el Gloria. La ficha de Schuster I también pone en boca del autor el enlace entre los dos comentarios separados por el cambio de lectura."
+required_result = "Ajustar las dos vinculaciones a las fuentes de las que dependa la investigación corregida y actualizar sus decisiones. Para el Gloria, si se mantiene, registrar RGMR 431 a y el testimonio de RGBR 237 b. El extracto navideño del n. 237 solo conserva el inicio y los incisos c, d, e y g. Para Schuster I, distinguir la difusión de la fe en la p. 416 y la enseñanza de las parábolas en la p. 417."
+repair_target = "registration"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-004"
+severity = "advisory"
+location = "research/source-pack.toml:393 (sch-ofrenda)"
+problem = "«El verso repetido del Aleluya pide humildad» puede hacer pensar que el canto pide ese don. La petición del salmo es que Dios escuche. La humildad acompaña a los dones en la explicación de Schuster III, p. 188."
+required_result = "Aclarar el sujeto, por ejemplo, «Al comentar el Ofertorio, Schuster exhorta a presentar con humildad los dones que hemos recibido de Dios»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-005"
+severity = "advisory"
+location = "research/scope.md:15"
+problem = "La identificación abreviada «Flp 3 y Mt 9» deja fuera el final de la lectura de Schuster III, p. 186, que continúa en Flp 4."
+required_result = "Precisar los límites de esas lecturas distintas según las pp. 186–187, «Flp 3,17–4,3 y Mt 9,18-26»."
