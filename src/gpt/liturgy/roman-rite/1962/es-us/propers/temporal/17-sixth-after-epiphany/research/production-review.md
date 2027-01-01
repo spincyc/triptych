@@ -79,3 +79,9 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor
 Revisé el comienzo, la explicación de la Epístola y del Evangelio, la interpretación del testimonio y las referencias. En 1 Tes 1, 9 se habla de Pablo y sus compañeros. Ante la pregunta de quién se adelanta a contar la noticia, la homilía II de Crisóstomo señala a quienes no presenciaron los hechos. Ni el texto griego ni la versión latina nombran a los oyentes del relato. Precisar que se lo contaban a Pablo excedía lo documentado. Distinguí también a los oyentes de Jesús de los de Crisóstomo en el comentario de la mostaza.
 
 El estudio tiene 7076 palabras de exposición. Revisé las 91 entradas de la hoja de citas, los 27 pasajes, las 31 notas y las correcciones finales. Comparé además los versículos de contexto con Torres Amat y los paralelos latinos con la Vulgata clementina. Pasaron las comprobaciones de contenido y fuentes y la conversión web. Leí en la página convertida los pasajes revisados. No se preparó una edición impresa.
+
+## author-study · iteración 1 · cita del Gradual · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Cotejé Sal 101 (102), 16 con el impreso de Torres Amat (AI158, hoja 0056, col. 73). Restituí la cursiva de «*respetarán*» en el comentario y comprobé que la versión web la conserva tanto allí como en el Gradual. Revisé las 91 entradas de la hoja de citas y sus 27 pasajes. Pasaron los controles de contenido y fuentes y la conversión web. El estudio conserva sus 7076 palabras de exposición. No se preparó una edición impresa.
