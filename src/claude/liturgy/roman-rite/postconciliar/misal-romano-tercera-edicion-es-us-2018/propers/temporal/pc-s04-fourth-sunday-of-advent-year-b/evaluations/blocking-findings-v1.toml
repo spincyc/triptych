@@ -46,73 +46,109 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s04-fourth-sunday-of-advent-year-b"
 provider = "claude"
-run_id = "0543817b2a6c3b8f"
+run_id = "a299a6db7a62c312"
 workflow = "proper-study"
-workflow_version = 26
+workflow_version = 27
 stage = "research-review"
-iteration = 3
-disposition = "PASS"
-standing = 0
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
 accepted_count = 0
-advisory_count = 6
-observation_count = 0
+advisory_count = 1
+observation_count = 8
 
 [[stages]]
 stage = "research-review"
-iteration = 3
-disposition = "PASS"
-run_id = "0543817b2a6c3b8f"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "a299a6db7a62c312"
 workflow = "proper-study"
-workflow_version = 26
-standing = 0
+workflow_version = 27
+standing = 4
 accepted_count = 0
-advisory_count = 6
-observation_count = 0
+advisory_count = 1
+observation_count = 8
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/source-pack.toml:1164-1174 (bonaventure-lc-1-35); also research/renderings.toml:869-876 and research/interpretations.md:201-202"
+problem = "The cut changes what Bonaventure says. The pack joins «desursum veniet… descendens a Patre luminum» to «in rore et vellere Gedeonis», and `says` reports that Gideon's dew and fleece prefigured the Spirit's coming from above. In the source (Quaracchi text, Lc 1, 35, the paragraph «Et nota, trium praecedentium triplicem praecessisse figuram») he gives three figures for three things: Aaron's rod for «sine virili semine», the burning bush for «sine libidine», and «quia partus sine dolore designatur in rore et vellere Gedeonis». For him the dew and the fleece are a figure of the birth without pain. The words left out are the ones that say so. Interpretation 3 lists him among its witnesses, and as the pack stands he would be made to read the dew as the Spirit from above."
+required_result = "Choose one. (a) End `original` and `english` at «descendens a Patre luminum» / «desciende del Padre de las luces», take Gideon out of `says`, and keep him in interpretation 3 only for «comes upon, that is, comes from above». (b) Restore the deciding words: «quia partus sine dolore designatur in rore et vellere Gedeonis» / «porque el parto sin dolor se significa en el rocío y el vellón de Gedeón», with `says`: \"The Spirit 'comes upon', that is, comes from above. Separately, Gideon's dew and fleece are a figure of the birth without pain\", and a limit that he does not read the dew as the Spirit's descent. Bring the note in renderings.toml and the use in interpretation 3 into line."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/scope.md:44-46; also research/source-pack.toml:60 (limits of ta-sal-88-2-5) and research/renderings.toml:54"
+problem = "«The response speaks to God («tus misericordias»)» and «the response of the Mass addresses God» are said of the response without a qualification. What was read is the Latin of the Ordo, no. 11: «Misericordias tuas, Domine, in aeternum cantabo». The Spanish response that the assembly sings is in the Leccionario, which was not read, and the bishops' page refused. Nobody here knows whether it speaks to God or about him. context.md (Open) and propers/verified.md finding 8 say that no record describes the proclaimed Spanish from the Latin; these three places do. An author following them would tell the people that they answer God with «tus misericordias», and could be wrong on the day."
+required_result = "Limit the statement to the Latin in all three places, and forbid the inference. For scope.md: \"The response in the Ordo's Latin speaks to God (Misericordias tuas), as the Septuagint and Augustine's Latin do. The Spanish response was not read: do not say how it is worded or whether it addresses God. Torres Amat's v. 2 speaks of God in the third person and is not the response.\" A sentence an author may use: «En el latín del Ordo, la respuesta se dirige a Dios: Misericordias tuas. No hemos podido leer la respuesta en español». renderings.toml:54 can end «it must not be given as the response, whose Spanish is unread»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/source-pack.toml:74-82 (ta-sal-88-39-52); also research/source-pack.toml:229-239 (aug-ps88-2-7-deferred), research/renderings.toml (no entry for these verses) and research/scope.md:36-38"
+problem = "The difficulty of interpretation 1 rests on Sal 88, 39 and 50, and the Spanish of those verses is not ready to print. (1) In v. 39 «Señor» is the translator's italic (scan-collation-4c95808d, row Ps.88.39; I saw it on leaf AI158 0052). Neither the pack nor renderings.toml says so, although scope.md says that his italics are listed there. (2) V. 50 is in no collation table: the rows stop at v. 40. (3) Augustine's argument is on one word of the Latin, «distulisti Christum tuum». Torres Amat's v. 39 has «te has irritado contra él», which does not render it. A reader given this verse and then Augustine on «diferiste» will look for the word and not find it, and no limit warns the author."
+required_result = "Add a renderings.toml entry for Sal 88 (89), 39 and 50 that gives the italic «Señor» in v. 39 and states how v. 50 was compared with the print. My reading of leaf 0052, for the author to confirm: v. 50 agrees with the transcription and has no italics. Add to the limits of both passages that Torres Amat does not carry «distulisti»: quote the Latin for Augustine's point and explain it, for example «El salmo en latín dice distulisti Christum tuum, “diferiste a tu Cristo”; Torres Amat traduce “te has irritado contra él”»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/interpretations.md:173-175; also research/source-pack.toml:1014 and research/renderings.toml:808 (bernard-me-1-1)"
+problem = "«Bernard opens his homilies on Missus est with the antiphon's words» and «these words open his homilies» are not true. Homily I, 1 opens with a preface on his illness and his devotion («Scribere me aliquid et devotio jubet»), then gives the Gospel verse, then asks why Luke names so many persons and places. The words of Is 45, 8 come after that, woven with Joel, Ps 84 and others, to say what happened «in illa die»."
+required_result = "Say where the words stand. For interpretations.md: \"Bernard, early in the first of his homilies on Missus est, tells the day of the Annunciation in the antiphon's words: the heavens dropped dew…\". For the two notes: \"these words stand in the first homily, after the preface and his question about Luke's proper names\". In Spanish: «En la primera de sus homilías sobre el Missus est, san Bernardo cuenta el día de la Anunciación con las palabras de la antífona»."
+repair_target = "research"
 
 [[advisories]]
 stage = "research-review"
-id = "RES-IRENAEUS-IS-7-11"
+id = "RES-005"
 severity = "advisory"
-location = "research/scope.md section 3.10, row Irenaeus III.21.4, III.21.5 and III.21.6 (line 953); research/interpretations.md, Reading 3, Irenaeus bullet (line 803) and Inference (line 899)"
-problem = "Irenaeus III.21.6, a passage that carries Reading 3, opens with his own reading of Is 7, 11: the depth and the height mean that he who descended is the same who ascended (Eph 4, 10) (binding 338: «En lo profundo abajo, o en lo alto arriba (Is 7,11), significaba que el que descendía era el mismo que también ascendía»). Neither record reports it, though scope.md reports the like reading for Eusebius. Reading 3 takes the same two words, depth and height, in Aquinas's sense: from below on the part of the virgin who gives birth, from above on the part of God who is born. The two do not conflict on the sign itself, but a study writer who has only this record could think that Irenaeus shares Aquinas's sense of v. 11."
-required_result = "Add one clause to the scope row, and one to Reading 3 where v. 11 is explained: Irenaeus reads the depth and the height of Christ's descent and ascent (III.21.6, with Eph 4, 10), as Eusebius does; the sense «from below, from above» is Aquinas's."
+location = "research/interpretations.md:134-139 and 65-67; research/source-pack.toml (bede-hom-1-1-how, bernard-me-4-8, lapide-2s7)"
+problem = "Three direct answers to the recorded difficulties stand in sources already bound and are not in the pack. Against the reading that the angel leads Mary to faith by Elizabeth's example: Bede, Homily I.1, «Non quasi incredulam exemplis hortatur ad fidem, sed ut bene jam credenti quæ audierat…»; and Bernard, Missus est IV, 6, «Nunquid forte dubiam adhuc et incredulam… Absit!», with «gaudium gaudio cumuletur». Against Augustine's argument that Solomon reigned while David lived: Lapide on v. 12, «non tamen plene regnavit Davide vivo, sed unctus est ad hoc ut post eum regnaret»."
+required_result = "When the record is opened for the blocking findings, add the Bede or Bernard sentence, and Lapide's on v. 12, so that each difficulty is met by an author on the same words. The interpretations stand without them."
 
-[[advisories]]
+[[observations]]
 stage = "research-review"
-id = "RES-SWEEP-ATHANASIUS-AD-MARCELLINUM"
-severity = "advisory"
-location = "research/scope.md section 1, table of the 521 entries, row Treatises on the whole Psalter (line 498); section 4, items 8 and 9 (lines 1586-1621)"
-problem = "The row sets all 26 entries of Athanasius, Ad Marcellinum, among texts «whose extent covers every psalm» and says that the psalm's number was found «at §14 alone». Both statements are wrong for two sections. Section 18 is linked to Ps 88, 1-53 and names the psalm in its Greek (πηʼ) among those for one who wishes to remember God's benefits to the fathers. Section 6 is not linked to the Psalter but to Lc 1, 28: Athanasius says that Ps 44, 11, «Hear, O daughter», is like Gabriel's Χαῖρε, κεχαριτωμένη, and that Gabriel, a stranger to her by birth, calls Mary by name, while David calls her daughter because she comes of his seed. That is a Father on a verse of this Gospel, and on Mary's descent from David, which item 9 discusses; the record does not have him."
-required_result = "Correct the row (sections 14 and 18 name the psalm; section 6 belongs to Lc 1, 28), read section 6 in the Greek, and either bind it with its row and add Athanasius to items 8 and 9 as a support, or say why it is left out."
+location = "research/interpretations.md:92-93"
+note = "Ambrose says more than «not easy to know, even for the higher powers»: «nec superiores Potestates scire potuerunt», they could not know it. The pack's Spanish is right; follow it."
 
-[[advisories]]
+[[observations]]
 stage = "research-review"
-id = "RES-BOUND-HOMILIES-ON-LC-1-34"
-severity = "advisory"
-location = "research/scope.md section 3.10, row Chrysostom, Hom. in Matth. 4-5 (line 965); section 3.7, row with Bede Hom. I.6 (line 901); section 5, Whether an author says that Mary doubted (line 1682)"
-problem = "Two bound homilies speak of Mary's question, and the record does not report it. (1) Chrysostom, Hom. in Matth. 4 (binding 210): she who was to receive so great a grace «suffers something human» (ἀνθρώπινόν τι πάσχει) and says How shall this be, so Joseph would have doubted much more (πολλῷ μᾶλλον ἐκεῖνος ἀμφέβαλλεν ἄν). It is a second place for the dissent that section 5 gives to Hom. in Gen. 49.2 alone; the word search for ἀμφιβ- does not find the past tense ἀμφεβ-. (2) Bede, Hom. I.6 (binding 268), on Lc 2, 19: «Legerat modum nativitatis ejus, non nisi angelo revelante, potuisse cognosci, dicente Isaia: Generationem autem ejus quis enarrabit». Mary had read in Isaiah that only an angel could make the manner known. This supports Reading 2's distinction of that and how, in an author who already carries it; the scope row says that nothing rests on this homily."
-required_result = "Report both sentences in their rows, add Hom. in Matth. 4 to the account of the dissent in section 5, and, if Reading 2 uses Bede's sentence, give it as Bede's on Lc 2, 19, a verse outside this Mass."
+location = "research/interpretations.md:131"
+note = "«made known by their writings»: «their» reads as the Fathers just named. Paul means the prophets' writings."
 
-[[advisories]]
+[[observations]]
 stage = "research-review"
-id = "RES-STALE-IRENAEUS-STATUS"
-severity = "advisory"
-location = "research/scope.md section 10, item 11 (lines 2577-2584)"
-problem = "The item says that Irenaeus's Latin is transcribed «at III.21.1 and 21.7 only» and lists the keyed sections as 21.6, 21.10, 22.4, 10.2 and 21.5. Since then III.21.9 has been transcribed in Latin (binding 417), admitted in Spanish (binding 416) and keyed (irenaeus-3-21-9-rey-eterno), as sections 6 and 7 of the same file say. The file contradicts itself on which Irenaeus may be quoted."
-required_result = "Bring item 11 up to date: Latin transcribed at III.21.1, 21.7 and 21.9; Spanish keyed at III.10.2, 21.5, 21.6, 21.9, 21.10 and 22.4; admitted and not keyed at 21.1 and 21.7."
+location = "research/interpretations.md:236-237"
+note = "«the sacrament just received»: the Communion antiphon is sung while Communion is being received. «Just received» fits the prayer after Communion."
 
-[[advisories]]
+[[observations]]
 stage = "research-review"
-id = "RES-BERNARD-2-1-NOTE-LATIN"
-severity = "advisory"
-location = "research/renderings.toml, notes of the Bernard 2.1 key (line 913)"
-problem = "The note quotes the Latin as 'cui et virginitatis inspiraverat votum'. The bound passage (binding 224, PL 183, 2.1) reads 'Dedit ergo Virgini partum, qui ei jam ante et virginitatis inspiraverat votum, et humilitatis praerogaverat meritum'. The Spanish rendering follows the true text («el mismo que ya antes le había inspirado el voto de virginidad»); only the note's Latin is wrong."
-required_result = "Quote the Latin of the passage in the note: 'qui ei jam ante et virginitatis inspiraverat votum, et humilitatis praerogaverat meritum. Alioquin quomodo …'."
+location = "research/source-pack.toml:650 (chrysostom-rom-27-1-mystery); research/renderings.toml:215"
+note = "«[es señal]» is in brackets as if supplied, but the Greek has σημεῖόν ἐστι. And the note on «Ὑπακοῆς» says it comes from the sense and the verse, where the pack rightly credits the University of the Aegean's text."
 
-[[advisories]]
+[[observations]]
 stage = "research-review"
-id = "RES-DISPOSITION-IRENAEUS-21-9-CRITERIA"
-severity = "advisory"
-location = "research/source-dispositions.toml, row irenaeus-adv-haer-3-21-9-pg7-0507 (line 1209)"
-problem = "The row is rejected because III.21.9 is now a passage with rows of its own (bindings 416 and 417), and its reason says so. Its missing_criteria still name the passage record, its verification and its link as missing, which is no longer true. The other rows rejected on this ground give duplicate-of-admitted-passage."
-required_result = "Set missing_criteria to duplicate-of-admitted-passage, as in the other rows of this kind."
+location = "research/source-pack.toml:175 (aug-civ-17-12-build)"
+note = "The published Spanish prints «la misma misma», and the pack copies it exactly. End the quotation before it or cut it, so that it does not look like our slip."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-pack.toml:875-876 (jerome-is-7-14)"
+note = "The first clause is given in the study's own words, but the published Sabbatismus has it: «Él mismo descenderá al útero virginal». Either is honest as labelled."
+
+[[observations]]
+stage = "research-review"
+location = "research/scope.md:79-82"
+note = "In Wilson, p. 25, the prayer of 25 March stands under «Ad complendum»: it is that Mass's closing prayer, not its collect. Say so if it is used. Wilson and the Missal's October Collect both read as the record says."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-pack.toml:1011 (bernard-me-1-1) and other Sabbatismus passages"
+note = "Sabbatismus prints Hebrew psalm numbers in brackets («Sal 85,13»), while the study says Ps 84, 13. An author who keeps the bracket should give both numbers."
