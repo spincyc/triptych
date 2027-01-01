@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "af11d1419f135b6b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "af11d1419f135b6b"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:87–89"
+problem = "Al narrar el peligro que corrió Jasón, «en lugar de él» y sobre todo «en manos de quiénes salió el que lo recibió» obligan a reconstruir quién recibió a quién justo cuando importa distinguir al huésped de su anfitrión."
+required_result = "Nombrar a los dos en este pasaje. Por ejemplo, «Crisóstomo ve cuán unido estaba Jasón a Pablo por el peligro que corrió en su lugar». Después de la frase sobre la entrada de Pablo, «Solo cuando se llevan a Jasón ante las autoridades empezamos a entender cuánto le costó abrir aquella puerta»."

@@ -43,3 +43,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revi
 Redacté la síntesis a partir del estudio en español. La hospitalidad de Jasón permite comparar la propagación de la fe con el trabajo de la caridad en quien recibe a otro. El comentario trata los diez textos ya declarados para él. El Prefacio se explica en la exposición inicial. El registro de versiones solo contiene pasajes de Torres Amat, por lo que expuse en estilo indirecto los argumentos de los comentaristas.
 
 Revisé las 51 entradas de la hoja de citas, que remiten a 24 pasajes, y las correcciones finales. Las 19 notas tienen indicación de fuente. Pasaron los controles de contenido y fuentes. Leí la conversión web. El recuento final dio 3634 palabras, 61 en los cuatro sentidos, 858 en la exposición inicial y 2715 en la comparación. La coincidencia con el estudio es del 0,7 %. No se preparó una edición impresa.
+
+## derive-homily · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revisión del servidor y demás parámetros no expuestos.
+
+Redacté la homilía, la nota y las referencias. En Mt 13, 33 la mujer esconde la levadura hasta que fermenta toda la masa. Según Crisóstomo, lo que ya fermentó puede servir de levadura para el resto. Relacioné ese detalle con quienes se adelantan a contarle a Pablo lo ocurrido en Tesalónica y con la promesa del Ofertorio. La historia de la abuela es un ejemplo imaginado.
+
+La homilía tiene 1432 palabras y la nota 166. A 130–140 palabras por minuto estimo una duración de 10,2 a 11 minutos. Leí el texto como si se fuera a pronunciar, sin cronometrar una predicación. Contrasté las 19 entradas de la hoja de citas con sus ocho pasajes y revisé la conversión web. Pasaron los controles de contenido y fuentes. No se preparó una edición impresa.
