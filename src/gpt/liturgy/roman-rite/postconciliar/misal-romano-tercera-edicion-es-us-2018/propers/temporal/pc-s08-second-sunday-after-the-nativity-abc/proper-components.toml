@@ -1,0 +1,179 @@
+schema = 2
+appointed_text_completeness = "rights-limited"
+presentation_contract = "interpretive-pagination-v1"
+format_contract = "propers-format-v1"
+authority_contract = "authority-standing-v1"
+chronology_presentation = "orientation-v4"
+coverage_contract = "argued-elements-v1"
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+
+[presentation]
+inventory = "concise-inventory"
+overview = "concise-overview"
+chronology = "concise-chronology"
+themes = "concise-themes"
+commentary = "concise-commentary"
+
+[[components]]
+key = "opening"
+path = "sections/00-apertura.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/context.md", "research/source-pack.toml"]
+
+[[components]]
+key = "appointed-texts"
+path = "sections/10-textos.tex"
+kind = "appointed-text"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "each-element"
+path = "sections/20-comentario.tex"
+kind = "proper-treatment"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = ["appointed-texts"]
+references = ["research/source-pack.toml", "research/scope.md"]
+
+[[components]]
+key = "inheritance"
+path = "sections/30-herencia.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-iii", "communion"]
+depends_on = ["each-element"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "sight"
+path = "sections/40-mirada.tex"
+kind = "interpretive-lane"
+modes = ["research"]
+element_keys = ["collect", "first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "preface-i", "preface-ii", "after-communion", "nativity-blessing"]
+depends_on = ["each-element"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "comparison"
+path = "sections/50-comparacion.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["second-reading", "gospel-long", "gospel-short", "communion", "after-communion"]
+depends_on = ["inheritance", "sight"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "study-chronology"
+path = "generated/scriptural-date-location.tex"
+kind = "front-matter"
+modes = ["research"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "study-apparatus"
+path = "sections/90-referencias.tex"
+kind = "terminal-apparatus"
+modes = ["research"]
+element_keys = []
+depends_on = []
+references = ["research/context.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+
+[[components]]
+key = "concise-inventory"
+path = "sections/concise/01-inventory.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/context.md"]
+
+[[components]]
+key = "concise-overview"
+path = "sections/concise/02-overview.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "communion", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md"]
+
+[[components]]
+key = "concise-chronology"
+path = "generated/scriptural-date-location-page.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/chronology-annotations.tex", "research/chronology-table.tex"]
+
+[[components]]
+key = "concise-themes"
+path = "sections/concise/04-themes.tex"
+kind = "front-matter"
+modes = ["synthesis"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
+depends_on = []
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-commentary"
+path = "sections/concise/05-commentary.tex"
+kind = "integrated-commentary"
+modes = ["synthesis"]
+element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "preface-iii", "communion", "after-communion"]
+depends_on = []
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "concise-apparatus"
+path = "sections/concise/90-referencias.tex"
+kind = "terminal-apparatus"
+modes = ["synthesis"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md"]
+
+[[components]]
+key = "spoken"
+path = "sections/homily/10-spoken.tex"
+kind = "homily"
+modes = ["homily"]
+element_keys = ["second-reading", "gospel-long", "gospel-short", "offerings", "communion"]
+depends_on = []
+references = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[components]]
+key = "homily-notes"
+path = "sections/homily/90-notes.tex"
+kind = "terminal-apparatus"
+modes = ["homily"]
+element_keys = []
+depends_on = []
+references = ["research/scope.md", "research/source-pack.toml"]
+
+[[lanes]]
+key = "inheritance"
+title = "El Hijo único comparte su herencia sin dividirla"
+authors = ["Augustine of Hippo", "John Chrysostom", "Rabanus Maurus"]
+carrying_authors = ["Augustine of Hippo", "John Chrysostom"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-iii", "communion"]
+component_keys = ["inheritance"]
+sources = ["research/interpretations.md", "research/source-pack.toml"]
+
+[[lanes]]
+key = "sight"
+title = "El Verbo cura los ojos que no lo reconocieron"
+authors = ["Rabanus Maurus", "Augustine of Hippo", "John Chrysostom"]
+carrying_authors = ["Rabanus Maurus", "Augustine of Hippo"]
+senses = ["literal", "allegorical", "moral", "anagogical"]
+element_keys = ["collect", "first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "preface-i", "preface-ii", "after-communion", "nativity-blessing"]
+component_keys = ["sight"]
+sources = ["research/interpretations.md", "research/source-pack.toml"]

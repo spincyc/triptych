@@ -91,3 +91,25 @@ con PL 109, líneas 1229 y 1235. Para la colección común queda por
 cotejarlos con una edición latina que se pueda reproducir. Comprobé
 que en el Salmo 147, 22 ya figura el paso del Verbo a la movilidad
 de la Sabiduría.
+
+## Estudio extenso (author-study), iteración 0
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. Redacté el estudio
+en español (8028 palabras de exposición), el cuadro de las lecturas
+y oraciones, los textos para el estudio, la explicación de las
+dieciocho unidades, las dos interpretaciones, la comparación y los
+apéndices. Preparé la estructura de los tres documentos. Traduje
+los pasajes de Agustín y Rábano del latín y los de Crisóstomo del
+griego. La explicación de la tienda distingue el latín del comentario
+de la versión de Torres Amat.
+
+Regeneré la entrada y la cronología de la edición extensa. Pasaron
+el control de contenido y el de fuentes. Revisé las frases de la
+hoja de cotejo y las modificaciones posteriores con sus pasajes
+(140 marcas, 40 pasajes, 17 notas), convertí el estudio y comprobé
+en la edición web la presentación de las citas y de las opciones.
+No se imprimió un PDF. Se conservan los límites del cotejo de la
+p. 46 del Misal en español y del Leccionario mexicano. El n.º 19
+procede de la serie latina. El 3 de enero de 2027 corresponde a la
+Epifanía.

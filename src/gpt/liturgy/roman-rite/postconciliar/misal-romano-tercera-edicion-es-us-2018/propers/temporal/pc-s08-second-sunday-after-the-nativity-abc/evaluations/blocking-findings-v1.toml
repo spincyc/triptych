@@ -50,38 +50,29 @@ run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/interpretations.md:87-109, 152-153"
-problem = "La interpretación sobre la vista presenta como razonamiento propio de Rábano dos argumentos de Agustín. Cotejé el latín de rab-creada (research/source-pack.toml:203-213) con De Trinitate VII, 3, 4 y el de rab-raiz (241-251, también research/renderings.toml:79, rab-raiz) con De vera religione 16, 30. Desde la distinción entre Sabiduría engendrada y creada hasta la cita de Jn 1, 14 en el primero, y desde la asunción del hombre entero hasta el contraste con un cuerpo etéreo en el segundo, el comentario transmite casi literalmente a Agustín. Cada extracto empieza después de la explicación de Rábano sobre el versículo. El plan contrapone así a Agustín con su propio argumento sin explicar qué aporta Rábano a la curación de la mirada."
-required_result = "Distinguir en el plan, el repertorio y las indicaciones de cita las palabras de Agustín de su aplicación por Rábano a Eclo 24. Documentar los dos paralelos latinos si se conservan esos argumentos. Recuperar el razonamiento que aporta el comentario y mostrar por qué lo necesita esta interpretación. En el mismo testigo de PL 109, líneas 1229 y 1235, antes de los cortes, el comentario entiende la tienda como la humanidad del Hijo, cabeza de la Iglesia, y a los santos como miembros de su cuerpo. Una formulación posible es «Rábano lee la tienda de la Sabiduría como la humanidad del Hijo. Al explicar cómo echa raíces en su pueblo, recoge una pregunta de san Agustín. ¿Para qué hacerse hombre si bastaba con dejarse ver?» Mantener la distinción entre esa lectura y el colirio de In Io. 2, 16."
-repair_target = "research"
-
 [[advisories]]
 stage = "research-review"
-id = "RES-002"
+id = "RES-003"
 severity = "advisory"
-location = "research/source-pack.toml:378-387"
-problem = "En ag-rapidez, la elipsis elimina el paso de la velocidad a la Sabiduría y deja sin antecedente explícito el sujeto de «Si se mueve». La afirmación de la ficha es fiel al párrafo completo de Enarratio in Ps. 147, 22, línea 476."
-required_result = "Conservar también la frase en que Agustín llama al Verbo Sabiduría de Dios y la que introduce su movilidad. Así se podrá explicar por qué el paso de un lugar a otro no limita su presencia."
+location = "research/scope.md:165-171"
+problem = "La instrucción «En cada cita de Agustín» todavía da a elegir solo entre PL 35 y PL 37. Las líneas 152-163 y la ficha rab-raiz sí indican correctamente que los pasajes de los dos tratados transmitidos por Rábano se traducen de PL 109."
+required_result = "Limitar la indicación general a las dos obras que usan esas transcripciones. Por ejemplo, «En las citas de los Tratados sobre Juan y en las referencias, dar crédito a Sophia Scriptura por el latín de PL 35. Para la exposición del Salmo 147, dar crédito a Corpus Corporum y a los colaboradores de Wikisource por el latín de PL 37»."

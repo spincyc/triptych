@@ -1,0 +1,32 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[[structure]]
+role = "chronology-inputs"
+source = "research/chronology-inputs.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+running-head = "II Domingo después de Navidad"
+pdftitle = "II Domingo después de Navidad. Estudio de la Misa según el Misal Romano de 2018"
+pdfsubject = "Dos interpretaciones del prólogo de san Juan explican la herencia de los hijos de Dios y la curación de los ojos del corazón."
+title = "II Domingo después de Navidad"
+subtitle = "Dominica II post Nativitatem"
+source-line = "Misal Romano, tercera edición (Estados Unidos, 2018) · Leccionario, n.º 19 del orden latino · Años A, B y C"
+occasion-line = "La herencia de los hijos de Dios y la luz que aún necesitan"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "inheritance" },
+  { component = "sight" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
