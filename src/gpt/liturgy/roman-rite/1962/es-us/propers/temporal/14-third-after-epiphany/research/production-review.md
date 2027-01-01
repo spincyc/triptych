@@ -25,3 +25,9 @@ gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servido
 Distinguí las peticiones de la Colecta y la Poscomunión de los vínculos que propone el estudio con Mt 8. Volví a los nn. 307, 311 y 315 del Misal y corregí la puntuación del Prefacio según la p. 293, n.º 1082. En Agustín precisé las escenas de Lucas en el *Sermón* 62 y amplié el extracto del Sal 78 (79), §14, con su explicación de las ascuas y la referencia a Ap 6,9–10.
 
 El plan tiene 1774 palabras. El control de los 24 pasajes cotejó 21 con los textos registrados. Para las tres imágenes de Guéranger sigue vigente el cotejo de la etapa anterior. Volví a ejecutar los dos comandos de cronología y repasé las 17 filas, sin cambios. No hubo descargas nuevas.
+
+## source-registration, iteración 1
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Comprobé las catorce sumas del registro de descargas y cotejé de nuevo los once extractos del *Sermón* 62 de Agustín con las imágenes de PL 38, cols. 415–417. En la col. 415, §1, se lee «discubuit et in domo». Restituí *et* en la segunda línea de la transcripción y en `ag-casa`, donde la versión española dice «También se sentó a la mesa».
+
+Registré la transcripción corregida como un testimonio nuevo y conservé la anterior con su propia suma. Actualicé el vínculo y la ficha de uso del sermón y las referencias de `ag-casa`, `ag-poder` y `ag-mesa`. Los extractos siguen siendo discontinuos. Queda pendiente fijar el texto continuo para el comentario común.
