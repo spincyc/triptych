@@ -123,3 +123,19 @@ the records for protected texts. It has 42 entries, 22 passages
 and 41 notes, none unmarked. I checked the converted opening tables,
 headings and notes. The U.S. sample ends after Sirach. The remaining
 verse divisions follow the Latin order. No print layout was tested.
+
+## Derive-synthesis, iteration 1
+
+On January 1, 2027, gpt-6.3-astra via Codex, high effort per packet,
+other settings unexposed. I checked the account of the three Prefaces
+against the U.S. Missal, pp. 538, 540 and 542. I revised the first
+to explain how we recognize God in Jesus and through him come to
+love what we cannot see (SYN-001).
+
+Source and content checks passed. Preflight counted 3,775 words
+(81 in the overview, 905 in the essay and 2,789 in the comparison)
+with 0.4% overlap. I read all 42 worksheet entries against their
+passages and the records for protected texts. The 41 notes were
+marked. I checked the revised paragraph and its note on the converted
+page. The U.S. Lectionary sample still ends with Sirach. I did not
+test the print layout.
