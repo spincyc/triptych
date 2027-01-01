@@ -1,0 +1,9 @@
+# Sixth Sunday after the Epiphany
+
+The *Missale Romanum*, Vatican typical edition of 1962, *Proprium de tempore*, prints **Dominica sexta post Epiphaniam**, II classis, on pp. 48–49, nos. 336–345 (CMAA PDF 129–130). This is the undated winter formulary in the general Roman calendar, registry 17, `epiphany-6`. English is the study language. No territory, local proper, civil year or commemoration has been assumed.
+
+Count the Sundays after Epiphany, including the first, assigned to the Holy Family. This form belongs to the sixth when there is room before Septuagesima and precedence permits. The general rubrics distinguish first and second class Sundays, reserve the place of a second class Sunday against ordinary second class feasts and give the exception for feasts of the Lord of the first or second class (RG 9–17, CMAA PDF 10, and the table in RG 91). A competing local day would have to be judged in its own calendar.
+
+RG 18 gives the special rule when Septuagesima intervenes. In the cases of 25 through 28 Sundays after Pentecost it assigns the Sixth after Epiphany to the penultimate place. The chants then belong to the Twenty-third after Pentecost, with the orations, Epistle and Gospel retained (RGMR 298, printed XXII, PDF 20). That distinct formulary is outside this study.
+
+No. 335 above the heading ends the preceding Sunday. No. 346 opens Septuagesima on the following page (PDF 131), where the seasonal suppression of the Gloria begins. Here the Introit has the *Gloria Patri* cue, the Gradual is followed by Alleluia, and the Gospel by the Credo cue. The direction after the Secret appoints the Trinity Preface, printed at no. 1082 (p. 293, PDF 374), whose heading also specifies its use as a Preface of the season. There is no proper Communicantes, alternative lesson, Tract or Sequence printed for this formulary.
