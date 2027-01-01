@@ -46,16 +46,16 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
 provider = "claude"
-run_id = "cff531388314c3e3"
+run_id = "b354b6f6c72a0887"
 workflow = "proper-study"
-workflow_version = 26
-stage = "homily-review"
-iteration = 2
-disposition = "PASS"
-standing = 0
+workflow_version = 27
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 4
 accepted_count = 0
-advisory_count = 18
-observation_count = 0
+advisory_count = 22
+observation_count = 3
 
 [[stages]]
 stage = "homily-review"
@@ -71,15 +71,15 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "PASS"
-run_id = "cff531388314c3e3"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "b354b6f6c72a0887"
 workflow = "proper-study"
-workflow_version = 26
-standing = 0
+workflow_version = 27
+standing = 4
 accepted_count = 0
-advisory_count = 4
-observation_count = 0
+advisory_count = 8
+observation_count = 3
 
 [[stages]]
 stage = "study-review"
@@ -104,6 +104,42 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/source-pack.toml:165 (cirilo-is-52-8, says); also line 166 (limits); research/interpretations.md:28"
+problem = "The record makes Cyril say that the watchmen will see Christ. His text has other eyes: «Καὶ οἱ ὀφθαλμοί σου πρὸς ὀφθαλμοὺς ὄψονται», 'your eyes', said to Zion, and then «τοῦτο τοῖς σοῖς ὀφθαλμοῖς θεωρήσεις», 'this you will behold with your own eyes' (V, 1, on Is 52:8; both read on the printed page, PG 70). For Cyril Zion is the Church, gathered from two peoples, and the watchmen are the disciples and all who teach (same book, on 52:7, as the leaf's own binding of 5.1.6 says). The watchmen who see face to face are Jerome's. As it stands, an author will credit Cyril with a reading that he does not give, in the first argument of word-seen."
+required_result = "Say in both files that the eyes of Zion, which is the Church, will see Christ. In the documents, for example: «Cirilo pregunta a quién verán los ojos de Sion, que para él es la Iglesia. A Cristo, responde, porque la Palabra se había hecho carne». In limits, say that his Greek has 'your eyes', where the page and Torres Amat have the watchmen see, and leave the watchmen to Jerome."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-pack.toml:555-556 (belarmino-sal-2-7, says and limits); research/interpretations.md:92-94 and 112-118"
+problem = "Bellarmine's three literal senses are senses of the psalm. Of the verse as Hebrews quotes it, which is the text read at this Mass, he says the opposite: «Hic locus Apostoli non potest intelligi de generatione aliqua creata, ut de nativitate, vel resurrectione secundum carnem, quia per generationem creatam sunt etiam Angeli filii Dei ... Necesse igitur est verba psalmi ab Apostolo citata, intelligi ad litteram de generatione æterna». The pack only puts '(Hebrews)' after the first sense, and the interpretation says that he 'keeps all three as literal' while it asks about the 'hoy' that is heard at Hb 1, 5. An author will conclude that he allows the birth in time there. His argument is also the strongest one against Chrysostom's reading of 'today' at that verse, and so against the claim that 'hoy' can name a day; the difficulty does not mention it."
+required_result = "In says or limits: the three senses are of Ps 2:7; in Hb 1:5 he holds that only the eternal birth can be meant, because by a created birth the angels too are sons of God and the Apostle's proof would fail. Say it again where child-king uses him, and put the disagreement with Chrysostom into the strongest difficulty with an answer that the sources bear (Chrysostom too refers «tú eres mi Hijo» to the origin from the Father, and only «hoy» to the flesh; Aquinas on Hb 1:5 prefers eternity and allows the birth in time). For example: «Belarmino admite los tres sentidos en el salmo; pero en la Carta a los Hebreos, dice, solo puede tratarse del nacimiento eterno, porque por creación también los ángeles son hijos de Dios»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/source-pack.toml:629 (aquino-is-9-luz, says); research/scope.md:93"
+problem = "'The darkness of Is 9 is the three Assyrian attacks' is not what Aquinas says. He counts three attacks to explain the verse before (Is 9:1) and then: «Et de ista tertia persecutione loquitur hic propheta dicens, Populus». The darkness is the doubt («in tenebris, dubietatis») of the people of Judea under the third attack, Sennacherib's, and the shadow of death is the weight of that persecution. The leaf's own binding has it right."
+required_result = "says: the prophet speaks here of the third attack, Sennacherib's; the darkness is the perplexity of the people of Judah, the shadow of death the heavy persecution, and the light the day of God's consolation. Correct scope.md:93 in the same sense. For example: «Para Tomás de Aquino, las tinieblas son la incertidumbre de Judá cuando Senaquerib sitiaba Jerusalén»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/scope.md:75-79 (Commentators on the day); research/source-pack.toml:1039 (ruperto-3-22, limits)"
+problem = "The record says that the older third Mass had 'the same Introit, readings, acclamation, Gospel and Communion, and the same last prayer', and names the Missal of Tours, 1922. In the Roman Missal before the reform (read in the repository's collated 1962 text of this Mass) the third Mass has no reading from Isaiah. It has one Epistle, Heb 1:1-12; a gradual from Ps 97:3-4 and 2, not the psalm 97:1-6; the Gospel ends at Jn 1:14; and the last prayer begins Praesta, quaesumus, omnipotens Deus, where today's has misericors. The leaf's binding of the 1922 book covers three prayers and no reading. Rupert and Honorius did have a prophet and an apostle: Rupert speaks of «propheticam hujus diei lectionem» with Is 52, and Honorius says «Duae Lectiones ex propheta et Apostolo recitantur». So two Masses are run together, and an author could write that the Mass before the reform already read Is 52."
+required_result = "Keep the two apart, text by text. The Mass of Rupert and Honorius: the Introit, a reading from Isaiah 52 and one from Hebrews, the gradual Viderunt omnes, the Alleluia Dies sanctificatus, the beginning of John, the Communion Viderunt omnes. The Missal before the reform: the same chants, Heb 1:1-12 alone, Jn 1:1-14. Aquinas names only the Introit and the Gospel. Then say that today's Mass has Isaiah again, with shorter Hebrews, a responsorial psalm in place of the gradual, and a longer Gospel as one of two forms, and that the last prayer differs in its address. Correct limits at ruperto-3-22: the gradual is not kept as such."
+repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
@@ -139,35 +175,67 @@ required_result = "Line 27, for example: «Y pone un ejemplo, el del mismo Hijo 
 
 [[advisories]]
 stage = "research-review"
-id = "RES-CHRYSOSTOM-JN-1-16-UNBOUND"
+id = "RES-005"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md, section 5, numbered paragraph 5 (lines 188-190); section 12, row 'Chrysostom, on John' (line 433); section 13 (lines 457-459)"
-problem = "Section 5 says that at Jn 1:16 Chrysostom takes 'grace for grace' as the new covenant for the old. That is true: it is in Homily 14 on John (\"Ἀντὶ τῆς Παλαιᾶς τὴν Καινήν\"). But Homily 14 has no binding and no disposition row; the bound homilies are 10, 11, 12 and 15. Section 12 lists 13 and 14 among the entries not bound, and section 13 says that no document may say what such entries hold. So the record uses a source that it also calls unused. No interpretation, element row or rendering depends on the clause."
-required_result = "Either bind passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-14 with a disposition row and correct the row in section 12, or remove the clause on Chrysostom at Jn 1:16. Until then no document attributes a reading of Jn 1:16 to him."
+location = "research/interpretations.md:50-51"
+problem = "Three passages of Leo are given for 'Isaiah is being fulfilled in all who are called'. Only leon-36-1 says it. leon-22-2 says that the unseen became visible in what is ours, and leon-27-2 that flesh means the whole man."
+required_result = "Give each key its own statement."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-THREE-PLACES-COMMUNION-ANTIPHON"
+id = "RES-006"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md, word-seen, Limits (lines 229-232); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md, section 1, first row of the table (line 24)"
-problem = "Both places name Isaiah, the psalm and the Communion antiphon and say that on the bishops' page these three have three different words. The readings page does not carry the Communion antiphon. Its three words are salvación (Is 52, 10), Salvador (the response) and victoria (the strophe of Sal 97, 3), as context.md (lines 186-190) says correctly. The next sentence, that at Sal 97, 3 'it is the other way round', is true of the response only: in the strophe the page has victoria. A writer could report a Spanish wording of the Communion antiphon that nobody has read."
-required_result = "Both places name the three places as Is 52, 10, the response and the strophe of Sal 97, 3, and say that the Spanish of the Communion antiphon is not on the page. The exchange of Salvador and salvación is said of Is 52, 10 and the response."
+location = "research/source-pack.toml:533 (ambrosio-fe-5-1); line 592 (aquino-hb-1-2)"
+problem = "Two quotations can mislead if they are printed alone, and limits has no warning. In Ambrose the one who 'noted today, not yesterday' is Arius, whom the excerpt does not name; and the cut leaves out that Ambrose quotes Acts 13:32-33, on the raising of Jesus, in the same sentence. In Aquinas, «inquantum homo, factus est filius Dei» sounds as if Christ were an adopted son, and says does not mention the clause."
+required_result = "Ambrose: put the subject in brackets in the Spanish («[Arrio] anotó…») and note the quotation of Acts 13. Aquinas: warn that the clause speaks of the human birth of the one Son, and that it is not to be quoted without the first half."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-CHRYSOSTOM-PRISONERS-HALF-TOLD"
+id = "RES-007"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md, child-king, Chrysostom on the kingdom (lines 332-334); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/renderings.toml, key crisostomo-hb-3-rey-sale (lines 728-735)"
-problem = "The record says that the one who wants to reconcile the prisoners does not bring them in but goes out to them, and stops there. Chrysostom goes on: he speaks with them outside until he has made them fit for the king's sight and brings them in; so Christ, having taken flesh, brought us in, cleansed and reconciled (\"ἕως ἂν … εἰσαγάγῃ … οὕτως ἡμᾶς εἰσήγαγε, καὶ καθαρίσας τῶν ἁμαρτημάτων, καὶ καταλλάξας\"). Quoted alone, the first half reads as if they stay outside. The key also says that the king goes out ('rey-sale'), while in the text it is the one who reconciles them with the king."
-required_result = "The record adds that he then brings them in, cleansed and reconciled, and the note of the rendering carries that clause of the Greek. A document that uses the image tells both halves and does not call the one who goes out the king."
+location = "research/source-pack.toml:214 (beda-1-7-luz); line 314 (casiodoro-sal-97-3); line 34 (agustin-sal-97-3-fe)"
+problem = "Three of the study's own renderings drift. Bede's «proveheret» depends on «quæ» and states a purpose; «llevaría» makes it a forecast. Cassiodorus has «in Iudaea gente», the Jewish nation, and not the region. Augustine's first «per speciem» is rendered «cara a cara», which are the words he adds later («facie ad faciem»)."
+required_result = "For example: «para llevar poco a poco sus corazones»; «en la nación judía»; «Veremos en la visión, si ahora vemos por la fe»."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-TA-IS-9-6-DATES"
+id = "RES-008"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/renderings.toml, key ta-is-9-6, notes (line 212)"
-problem = "The note says that the page scan was read on 2026-12-31, and two sentences later that the leaf was not read again on 2026-12-31 and that the italics are those read on 2026-12-30. The registered collation of this verse, scan-collation-a4eb54a7, gives 2026-12-31 as the date of its check. The three statements cannot all stand. The words and the italic «ó la divisa del rey» are not in doubt."
-required_result = "The note gives one date for the reading of leaf 0176, the one its registered collation supports, and names that collation."
+location = "research/source-pack.toml:641 (aquino-is-9-ezequias, says); research/interpretations.md:116"
+problem = "'Some Jews' softens the Latin, which has «Judaei exponunt hoc de Ezechia»; the Spanish beside it has «Los judíos»."
+required_result = "Report it as he has it, or say that the limit to some is the study's."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-009"
+severity = "advisory"
+location = "research/interpretations.md:100-101"
+problem = "'The Father brings him in so that he may bring us in' is given as Chrysostom's. In the third homily on Hebrews he explains the bringing-in, and then why Christ calls his coming a going-out; the purpose that joins the two is not stated."
+required_result = "Mark the link as the study's, or report the two thoughts side by side."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-010"
+severity = "advisory"
+location = "research/scope.md:94"
+problem = "Augustine's first answer to 'who are his own?' is «Homines quos fecit»; then he names the Jews, as his own above all («ipsi maxime sui»). The record has only the second."
+required_result = "Give both steps."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-011"
+severity = "advisory"
+location = "research/scope.md:142"
+problem = "The dossier names Athanasius among the authors who carry the third interpretation in the English guide. scope.md names him only for the doubtful Expositiones in Psalmos and does not say what became of that lead."
+required_result = "One line: dropped, and why."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-012"
+severity = "advisory"
+location = "research/source-pack.toml:162 and 166 (cirilo-is-52-8)"
+problem = "The Greek is copied with «ἣ τὸν»; the printed page has «ἢ τὸν», 'but, than'. limits says that the electronic copy misreads one letter, and places it in another clause."
+required_result = "Correct the letter from the print and say so in limits."
 
 [[advisories]]
 stage = "study-review"
@@ -248,3 +316,18 @@ severity = "advisory"
 location = "sections/sintesis/90-aparato.tex:93 (with sections/sintesis/10-comentario.tex:158)"
 problem = "The commentary cites san Bernardo as «In vigilia Nativitatis 6, 6», while the references list the same place as «Sermones del tiempo litúrgico: Vigilia de la Natividad VI, 6». A reader who looks for the Latin title does not find it, and the two numerals differ in style."
 required_result = "Use one name and one style of numeral in both places, or add the Latin title to the entry in the references."
+
+[[observations]]
+stage = "research-review"
+location = "../shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md, finding Y10"
+note = "The shared owner says that the Missal of 1922 has 'only the last prayer' of today's three. The prayer is the same but for its address (quaesumus, omnipotens Deus; today misericors Deus)."
+
+[[observations]]
+stage = "research-review"
+location = "research/renderings.toml (ta-sal-97-1)"
+note = "The verse file opens v. 1 with the psalm's title, «Salmo del mismo David.» scope.md and verified.md say to leave it out; the note at the key does not."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-bindings.toml"
+note = "The source-registration stage reports two gaps in shared library records (no rights_jurisdiction in some Sabbatismus records; the Catena link of Cyril 5.1.5 names Is 52:7 only). They were not examined here, and no document depends on them."
