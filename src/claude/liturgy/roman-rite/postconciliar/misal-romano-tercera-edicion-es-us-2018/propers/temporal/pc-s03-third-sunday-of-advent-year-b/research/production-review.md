@@ -210,3 +210,37 @@ eighteen checks of `tools/check-content-preflight --edition research`,
 web-edition`; `git diff --check`; a trial print with no undefined reference and
 no overfull line. `tools/document-schema check` exits 2 on one point only, that
 `synthesis.tex`, which a later stage writes, does not exist yet.
+
+## Research, iteration 0, run `7ff544146f4176e5` (1 January 2027)
+
+Workflow `proper-study` v27, commit `41a7754ea1c93fd54f5f6c4da3bceaf6a9f3deab`.
+Model `claude-opus-5-6`, dispatched reasoning effort high, in a Claude Code
+subagent, continued once across an automatic context summary. No finding was
+forwarded to the stage.
+
+**Written.** `source-pack.toml` is new: 64 passages, of which 9 are withheld for
+rights. `context.md` (800 words), `interpretations.md` (about 2,250),
+`scope.md` (about 2,100), `propers/verified.md` (833) and `instance/manifest.md`
+(501) replace much longer records. `renderings.toml` goes from 98 entries to 67:
+12 of Torres Amat, 18 of published translations and 37 of the study's own.
+`review-dependencies.toml` keeps 16 paths. Only the opening comment of
+`chronology-inputs.toml` changed, and the generated chronology was made again.
+
+**Decided.** The three interpretations of the handoff hold and keep their keys.
+Seven leads were corrected or narrowed and one was dropped (`scope.md` §3).
+
+**Read.** The Latin Missal, the *Ordo lectionum*, the United States calendar for
+2027, the *Nova Vulgata*, the *Directorio homilético*, the *Catecismo*, Francis's
+*Angelus* of 17 December 2017 and the passages of the source pack, in the
+registered texts. Every row of the table of dates was read against its verses,
+and none needed correction. The witnesses to Jn 1:6-8 give no date for John's
+sending, and the row says so.
+
+**Limits.** The Spanish *Misal* and the printed *Leccionario* are not held. The
+USCCB's page of Spanish readings had refused an earlier run and was not asked
+again. Digital Latin and Greek texts were used with their misprints marked; page
+images were not compared again.
+
+**For the next stages.** `source-bindings.toml` and `source-dispositions.toml`
+still describe the earlier, larger record. The present sections were written
+from it and name some rendering keys that no longer exist.
