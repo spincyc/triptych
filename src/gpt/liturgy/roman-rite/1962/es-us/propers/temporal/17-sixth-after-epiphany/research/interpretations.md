@@ -1,0 +1,41 @@
+# ¿Qué abarca «todo» cuando fermenta la masa?
+
+Jesús dice que la mujer escondió la levadura. Mateo acaba de hablar del reino y enseguida dice que se revelan cosas ocultas desde la creación. Son acciones distintas. En el Sal 77 (78),2, Belarmino (`bell-hidden`) considera primero el éxodo como comienzo posible de la historia narrada, por la ley dada a Israel en el v. 5. Mateo remonta ese comienzo a la creación. Los misterios de Cristo podían estar anunciados en figuras y seguir velados para muchos. Para Crisóstomo (`chrys-inquiry`), Jesús habla esta vez en parábolas con intención de despertar preguntas. Ni siquiera la amenaza de castigo consigue que pregunte la multitud. Los discípulos lo harán después, ya en casa.
+
+Los dos argumentos parten de Mt 13,33. Las relaciones entre las partes de la Misa y la ordenación en cuatro sentidos son propuestas de la guía. Schuster sí comenta juntas las lecturas de este formulario, con una explicación para cada una.
+
+## witnesses · Los que recibieron la palabra se convierten en testigos
+
+Si se malogra tanta semilla, ¿quién va a llevar el Evangelio a otros? Cristo da a los que lo reciben fuerza para comunicar la fe a los demás precisamente en el trato con quienes se les oponen.
+
+**San Juan Crisóstomo.** En `chrys-seed` recuerda las tres porciones perdidas en la parábola del sembrador y el daño que la cizaña causa incluso donde creció el trigo. Imagina que sus oyentes hacen cuentas y temen que queden muy pocos fieles. El grano de mostaza responde con el tamaño del árbol que llega a dar alojamiento a las aves. La flaqueza de los discípulos tampoco impide que su predicación se extienda.
+
+En `chrys-leaven` plantea una dificultad más concreta. ¿Qué podrán hacer doce entre tantos? La mujer esconde la levadura. Para fermentar la harina hay que mezclarse con ella. Ahí ve Crisóstomo el trato estrecho de los discípulos con sus propios adversarios. La levadura queda sepultada y aun así va comunicando su condición a la masa. Las tres medidas representan una multitud. La fuerza la pone Cristo y lo que ya fermentó se vuelve levadura para el resto.
+
+En `chrys-report` compara el efecto de la virtud ajena con un perfume que llega hasta los vecinos. El verbo griego de 1 Tes 1,8 le hace oír una trompeta. Lo comprueba en el v. 9. Quienes se enteraron de oídas se adelantan a contarles lo ocurrido a quienes lo vieron.
+
+**Beato Ildefonso Schuster.** Primero ve en la fe que se extiende desde Tesalónica por Macedonia y Acaya, pese a la persecución, el fruto centuplicado de la semilla. Para Schuster, Pablo da gracias a Dios por un crecimiento que confirma el origen sobrenatural de su mensaje. Después ve en las parábolas la elección de medios al parecer inadecuados. ¿Quién podrá atribuirse entonces el mérito de la obra de Dios? La Iglesia misma le recuerda el árbol que alberga aves (`schuster-instruments`). El ciento por uno procede del sembrador. La guía relaciona los dos comentarios mediante la noticia que se adelanta a Pablo. El testigo puede contar lo que Dios hizo sin reclamar para sí la cosecha.
+
+**Dificultad.** ¿Cómo conciliar «todo» con la muerte de los testigos y con la ira venidera? La extensión del anuncio no asegura el éxito de cada mensajero ni anticipa la sentencia que recae sobre cada oyente. El Ofertorio y el Gradual permiten precisar de quién es la victoria y qué falta todavía.
+
+- **Literal.** La Epístola (`tes-1`) cuenta el paso de imitar a ser modelo, de oír la predicación a que otros hablen de esa conversión. Lo que cuentan incluye la acogida de los enviados, la ruptura con los ídolos, el servicio al Dios vivo y la espera de su Hijo. El Evangelio (`mt-13`) muestra el árbol crecido y la masa entera fermentada.
+- **Alegórico.** Al ángel enviado a Cornelio lo une a Pedro el servicio de Cristo (`aug-angels`). Agustín oye en el gozo de Sion la alegría de la Iglesia de Judea al saber que los gentiles han recibido la palabra. El don del Espíritu despeja la duda sobre el bautismo (`aug-sion`). De las islas donde hay cristianos pasa a las Iglesias que resisten la persecución como islas batidas por el oleaje (`aug-isles`). Después de la noticia de Tesalónica vuelve a oírse en el Aleluya el versículo del Introito. En el Prefacio también nosotros alabamos a Dios con los ángeles.
+- **Moral.** El orante del Ofertorio vive para contar las obras del Señor. En una conversación con alguien hostil a la fe, perseverar en el trato y contar el bien que Dios ha hecho en una persona a quien ambos conocen.
+- **Anagógico.** Agustín descubre en la Iglesia que sigue dando testimonio en sus mártires la victoria que el Señor saca del padecimiento (`aug-survival`). Belarmino entiende el temor del Gradual como veneración. Cristo ha edificado su Iglesia en la oposición y aún ha de manifestarse como juez (`bell-nations`, `bell-building`). La Epístola termina con la liberación de la ira futura.
+
+## love · El amor ha de alcanzar a la persona entera
+
+Si todos se maravillan de las palabras de Jesús, ¿qué puede faltarles? La sabiduría obra por la caridad hasta que quien reconoce a Cristo pueda responderle de corazón, de palabra y de obra.
+
+**San Agustín.** En `aug-leaven` identifica a la mujer con la sabiduría y a la levadura con el amor, porque da calor y despierta. Para las medidas ofrece tres posibilidades. Empieza por el corazón, el alma y la mente, con la insistencia en la totalidad que se oye en Mt 22,37. Sigue con los tres rendimientos del sembrador y termina con los tres tipos humanos representados por Noé, Daniel y Job. La guía sigue la primera posibilidad. La Colecta permite preguntarse qué pasa cuando el pensamiento aún no se traduce en palabras y acciones agradables a Dios.
+
+**San Beda.** En `bede-wonder` empieza por el testimonio de los oyentes de Nazaret. Reconocen al Ungido y se reconocen pobres, ciegos, cautivos, necesitados de sus dones. Pero la pregunta sobre José muestra que conocer su origen familiar puede llevarlos a despreciar a quien reconocen en sus palabras y obras. La Comunión guarda el asombro entre esos dos extremos y nombra la boca de Dios. La guía lleva a la Poscomunión la pregunta que deja abierta el canto. Después de haber recibido el don aún se pide desearlo siempre.
+
+**Dificultad.** Sería injusto tachar de falso el asombro o deducir del escaso fervor sensible que alguien ha rechazado a Cristo. Beda toma en serio el reconocimiento inicial. Agustín ofrece una figura del amor que obra. La prueba que propone la guía es el trato que se da al prójimo cuando amar cuesta trabajo.
+
+- **Literal.** La mujer mezcla la levadura hasta que fermenta toda la masa. En la Colecta se pide pasar de la meditación a las palabras y los hechos. En la Secreta la ofrenda ha de limpiar, renovar, gobernar y proteger. En la Poscomunión quienes ya han comido piden seguir deseando aquello que les da vida.
+- **Alegórico.** Crisóstomo pregunta en qué imitaron al Señor los tesalonicenses. Cristo aceptó libremente padecer por ellos. El Espíritu da alegría en la tribulación, algo que el dolor de suyo no produce (`chrys-joy`). Ahí propone la guía una obra de esa caridad. Las oraciones no identifican la levadura con la Eucaristía.
+- **Moral.** Belarmino, más adelante en el salmo del Introito (`bell-heart`), observa que alguien puede evitar el mal exteriormente y que aborrecerlo exige llegar al corazón. Para Crisóstomo el trabajo de amar consiste en resistir cuanto nos alejaría de la persona amada. Jasón corre peligro por hospedar a Pablo (`chrys-love`). Si uno se ha burlado de un feligrés conocido, deshacer la burla ante quienes la oyeron, aunque cueste quedar mal con ellos.
+- **Anagógico.** En el Hijo resucitado a quien se espera del cielo Crisóstomo reconoce al que vendrá a juzgar. El peligro presente y los bienes aún futuros explican por qué esta esperanza consuela y exhorta a la vez (`chrys-wait`). Pedir que dure el deseo después de comulgar confía a Dios hasta nuestra capacidad de esperar.
+
+**Comparación.** Tres medidas pueden significar los muchos a quienes llegaría el anuncio o la totalidad de quien lo recibe. En el primer caso importa quién llevará la noticia más allá de la ciudad. En el segundo, qué parte del oyente sigue resistiendo al amor. Las respuestas son compatibles. Alguien puede ya ser testigo de Cristo y necesitar todavía que se convierta su modo de tratar al vecino.
