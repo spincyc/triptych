@@ -49,10 +49,22 @@ provider = "gpt"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "synthesis-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "homily-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "17ab850ff475766b"
+workflow = "proper-study"
+workflow_version = 27
+standing = 1
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -92,3 +104,12 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[findings]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "blocking"
+location = "sections/homily/10-body.tex:54–61"
+problem = "The speech credits Chrysostom with saying that the people who heard about the Thessalonians ‘are telling the men who saw it with their own eyes.’ In Homily II on 1 Thessalonians 1:8–9 (NPNF I.13, lines 29549–29561) he says they ‘anticipate’ the eyewitnesses and themselves tell the story first. He does not specify whom they tell. Paul says they report ‘of us’ in verse 9. The study pictures a conversation with Paul in its own voice. The speech puts that inference into Chrysostom’s mouth. The note at line 7 gives the accurate, narrower account."
+required_result = "Give Chrysostom the point about who speaks first and let the preacher imagine who hears the report. For instance, ‘The people Paul might have told are already talking about his visit to Thessalonica. As Chrysostom points out, the people who heard about the Thessalonians’ courage tell the story before the eyewitnesses can.’ Then introduce the scene at line 61 with ‘Suppose one of them is telling Saint Paul himself.’"
+repair_target = "homily"

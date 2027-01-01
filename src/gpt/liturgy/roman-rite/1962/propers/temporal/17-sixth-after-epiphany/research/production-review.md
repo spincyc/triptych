@@ -73,3 +73,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Wrote “Leaven for another loaf” for an adult parish assembly, its source note, references and manifest entries. In Matthew 13:33 the woman hides the leaven until the whole batch is leavened. Chrysostom sees how what was leavened can now leaven the rest. The preacher connects that change to the people who tell Paul about his own visit to Thessalonica and the promise in the Offertory to tell what God has done. The family at prayer is an imagined example.
 
 Preflight counted 1,375 spoken words and 136 words in the note. Delivery at 120–130 words per minute would take about 10.6–11.5 minutes. Read the homily as if aloud, without timing it. The refresh, source check, content preflight, passage check and web conversion passed. Compared all 24 worksheet entries with the three passages of Chrysostom and the appointed texts and inspected the converted homily, note and references. Independent review and print layout remain separate.
+
+## Derive-homily, iteration 1 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Chrysostom observes that people who heard of the Thessalonians’ courage speak before the eyewitnesses can. The preacher now asks the listener to imagine one of them telling Paul himself. The note identifies the scene as imagined. The whole batch in Matthew 13:33 has been leavened, so even the man we might pass by on our way to Paul can be leaven for someone else.
+
+Preflight counted 1,381 spoken words and 140 words in the note. At 120–130 words per minute, delivery would take about 10.6–11.5 minutes. Read the converted homily as if aloud, without timing it, and inspected the note and references. The refresh, source check, content preflight, passage check and conversion passed. Compared all 24 worksheet entries with the three passages from Chrysostom and the appointed texts. Independent review and print layout remain separate.
