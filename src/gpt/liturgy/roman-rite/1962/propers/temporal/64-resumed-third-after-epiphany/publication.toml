@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "The Third Sunday after Epiphany Resumed"
+
+[document.main]
+pdftitle = "The Third Sunday after the Epiphany Resumed after Pentecost · 1962 Roman Missal · Expansive Study"
+pdfsubject = "What Christ promises those who pray for a sick servant or a hungry enemy."
+title = "The Third Sunday after the Epiphany Resumed after Pentecost"
+subtitle = "Dominica tertia quæ superfuit post Epiphaniam"
+source-line = "1962 Roman Missal · Second class · Expansive study"
+occasion-line = "The faith of those who ask"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "commentary" },
+  { component = "word" },
+  { component = "enemy" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

@@ -19,3 +19,9 @@ All fifteen excerpts passed the source-pack check and matched their registered p
 ## Source registration, iteration 1
 
 GPT-6, Codex, high effort per assignment, other settings unexposed. Checked the hashes and read the relevant lines of both tracked texts. Extended Augustine’s local references to all of Psalm LXXIX §14 in the abridged English (39313–39349), including his distinction between prophecy and wish. Recorded both effects of feeding the enemy in Chrysostom’s Homily 22. Refreshed the two binding digests and retained the shared passage identifiers. The Greek transcription and English abridgment retain the limits recorded in the source pack.
+
+## Author-study, iteration 0
+
+GPT-6, Codex, high effort per assignment, remaining settings unexposed. Wrote the expansive study, 6,899 words of exposition by preflight, with all eleven appointments, their individual commentary, the two interpretations of the promise at Communion and their comparison. Added the manifests, provenance and web declaration. The appointments follow the earlier collation and the registered Challoner verses. The historical English gives the biblical passages behind the chants, including their differences from the Latin.
+
+Refreshed the entrypoint and date appendix. The proper-study source check, content preflight with run provenance, source-pack content check and web conversion passed. Read the worksheet against the fifteen passages, including the two accounts of the giver's motive, and compared revised passages again. All twenty-nine notes have marks. Chrysostom and Bede are paraphrased. The safety application and the example of a bereaved parent are the study's own. The concise and homily components await their authors. No print edition was requested or tested.

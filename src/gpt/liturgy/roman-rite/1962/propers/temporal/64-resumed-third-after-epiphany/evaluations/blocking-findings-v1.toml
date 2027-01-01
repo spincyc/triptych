@@ -50,35 +50,21 @@ run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/source-dispositions.toml:253–262 (aug-coals) and research/source-bindings.toml:182–187 (binding 23)"
-problem = "The disposition’s locus and the binding’s context still locate the direct evidence for aug-coals at lines 39321–39340. That span supports the test of malice but excludes the very words on which the revised reading of the psalm depends. The distinction between prophecy and wish occurs at 39313 and 39341–39342, and the saints’ desire for their enemies’ good at 39343–39345. The registered §14 itself and research/source-pack.toml:69–74 have the correct extent."
-required_result = "Give the full NPNF I.8, Psalm LXXIX §14 range 39313–39349 in the local binding context and disposition locus. Include the distinction between prophecy and wish in the account of its use and refresh the affected binding digest. Keep the existing passage identifier."
-repair_target = "registration"
-
-[[observations]]
-stage = "research-review"
-location = "research/source-bindings.toml:177"
-note = "Binding 22 still describes only the giver’s change. Its place remains correct. When refreshing the local summaries, include the recipient’s change from the same line of Homily 22 and refresh the digest for any revised binding."
+observation_count = 0
