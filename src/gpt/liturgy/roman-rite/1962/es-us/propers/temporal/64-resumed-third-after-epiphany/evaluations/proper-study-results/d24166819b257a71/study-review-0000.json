@@ -1,0 +1,44 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/40-enemigo.tex:58",
+      "problem": "\u00abDa dos razones\u00bb cierra la respuesta de Agust\u00edn donde se interrumpe el extracto aug-praise. En el Sal 43 (44), \u00a7 9, despu\u00e9s de la liberaci\u00f3n y del reino perpetuo sigue un tercer \u00abquia\u00bb, \u00abquia complebitur in nobis\u00bb, con la promesa del Sal 83 (84), 5 sobre la alabanza de quienes habitan en la casa del Se\u00f1or. El pasaje registrado 43.9 contiene la frase entera. El extracto sostiene las dos afirmaciones seleccionadas, pero no ese recuento.",
+      "repair_target": "study",
+      "required_result": "Conservar el contraste de tiempos sin presentar como exhaustiva la selecci\u00f3n. Por ejemplo, \u00abAl explicar por qu\u00e9 nos gloriaremos en Dios y confesaremos su nombre, Agust\u00edn vuelve a combinar el pasado y el futuro. Dios nos ha librado de todos los que nos afligen y nos dar\u00e1 un reino perpetuo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-comentario.tex:12",
+      "problem": "\u00abEn lat\u00edn se oye dos veces la palabra captivitatem\u00bb cuenta las apariciones impresas en la p. 418 como si fueran las que se oyen. La ant\u00edfona y el vers\u00edculo dicen la palabra una vez cada uno, y vuelve a o\u00edrse en la repetici\u00f3n de la ant\u00edfona despu\u00e9s del Gloria Patri (Rubricae generales Missalis romani, n.\u00ba 427, y sections/10-textos.tex:12).",
+      "repair_target": "study",
+      "required_result": "Precisar d\u00f3nde se oye la palabra com\u00fan a ambas voces. Por ejemplo, \u00abTanto en la ant\u00edfona como en el vers\u00edculo del salmo se oye la palabra latina captivitatem, el cautiverio. Cambia la persona que habla\u00bb. Mantener despu\u00e9s la repetici\u00f3n de la ant\u00edfona.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/10-textos.tex:69, sections/20-comentario.tex:29 y 98",
+      "problem": "Los bloques reproducen las cursivas de Torres Amat, pero al citar en el comentario las adiciones \u00abGentiles\u00bb, \u00ab(los Jud\u00edos)\u00bb, \u00abque se pase\u00bb y \u00absin falta\u00bb se pierden las cuatro cursivas. En Rom 12, 19 incluso se dice que las palabras van en cursiva mientras se muestran en redonda. Las hojas AI159 0021, 0201 y 0063 confirman la distinci\u00f3n tipogr\u00e1fica.",
+      "repair_target": "study",
+      "required_result": "Conservar las cursivas dentro de las comillas. En el Evangelio se leer\u00eda \u00abEn los vers\u00edculos 11 y 12 las precisiones \u201c\\textit{Gentiles}\u201d y \u201c\\textit{(los Jud\u00edos)}\u201d son del traductor\u00bb. En la Ep\u00edstola, \u00abTorres Amat a\u00f1ade en cursiva \u201c\\textit{que se pase}\u201d\u00bb. Aplicar lo mismo a \u00ab\\textit{sin falta}\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/30-palabra.tex:30",
+      "problem": "\u00abAl que suponen a punto de expirar\u00bb puede dar la impresi\u00f3n de que la cercan\u00eda de la muerte era conjetura de los otros int\u00e9rpretes. En la homil\u00eda XXVI, inmediatamente despu\u00e9s de recoger su argumento, Cris\u00f3stomo remite a Lucas para ese dato. Lo que discute es la raz\u00f3n para dejar al criado en casa.",
+      "required_result": "Se puede evitar la ambig\u00fcedad sin a\u00f1adir otro relato. Por ejemplo, \u00abA juicio de esos int\u00e9rpretes, habr\u00eda sido imposible llevar en brazos a un enfermo en tal estado. Cris\u00f3stomo da otra raz\u00f3n\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/d24166819b257a71/seals/study-review-0000.json",
+    "sha256": "dca272947ccb8f991b00262e39d6998ff73333ee8a6fd525d5cfb93e18e31673"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed de principio a fin la p\u00e1gina convertida, cotej\u00e9 las 47 entradas con los 16 pasajes y consult\u00e9 los contextos latinos, griegos y espa\u00f1oles. Comprob\u00e9 las once piezas y las r\u00fabricas 18, 127, 298 y 427 en las im\u00e1genes del Misal de 1962, los ocho bloques de Torres Amat en la transcripci\u00f3n y las im\u00e1genes del impreso, y las diferencias de los cantos con la Vulgata Clementina. Las once piezas reciben explicaci\u00f3n propia y los cuatro sentidos de cada interpretaci\u00f3n se distinguen. No repet\u00ed la investigaci\u00f3n cronol\u00f3gica ni el cotejo del Misal de 1862. La palabra de Cristo. \u00bfC\u00f3mo pedir por un enfermo lejano sin saber si Jes\u00fas lo curar\u00e1? Podemos confiar en su poder y encomendarle el modo de socorrerlo, sin medir la fe de la familia por la curaci\u00f3n. En Jer\u00f3nimo, Comentario a Mateo I, sobre Mt 8, 2-3 y 5-10, se entiende bien por qu\u00e9 el leproso pregunta por la voluntad y por qu\u00e9 el oficial reconoce la majestad oculta. En Cris\u00f3stomo, Homil\u00edas sobre Mateo XXVI, la oferta de ir permite que nosotros conozcamos esa fe. El enemigo. \u00bfPuedo pedir justicia y dar pan a mi enemigo mientras deseo que Dios lo haga sufrir? Quien pide misericordia ha de querer que su enemigo se enmiende, aun cuando tenga que defenderse de \u00e9l. Comprob\u00e9 en Cris\u00f3stomo, Homil\u00edas sobre Romanos XXII, el paso de la esperanza de castigo al abandono del rencor, y en Agust\u00edn, Sal 78 (79), \u00a7 14, el caso de quien da pan por malicia y confunde el dolor del arrepentimiento con la indignaci\u00f3n divina. La comparaci\u00f3n conserva la diferencia y la aplica al enfermo sin exigir que la v\u00edctima vuelva a exponerse. Requieren correcci\u00f3n dos recuentos y las cursivas de cuatro glosas en las citas breves."
+}

@@ -59,8 +59,8 @@ This affects other studies that import the same material. Keep the
 shared generator stable during the runs and check all affected guides
 together when making that change.
 
-The Spanish resumed Fifth Sunday reviewer also identified the shared
-column headings and key in English. Provide *Pasaje*, *Contexto*,
+The Spanish reviews of the resumed Third and Fifth Sundays also
+identified the shared headings and key in English. Provide *Pasaje*, *Contexto*,
 *Fecha* and *Numeración de los salmos. Vg. = Vulgata, Heb. = hebreo*
 in the Spanish version of the table. Its labels belong to
 `src/common/chronology-table.tex` and `render_orientation_table` in
@@ -72,8 +72,10 @@ caring for their mother. Winter IV asks whose work we let others
 credit to us. Winter V asks what harm we may do in the act of
 correcting an injustice. Resumed III starts with the centurion’s
 concern for his servant’s pain and a family’s wish to relieve it.
-The Spanish resumed V asks whether we tell others when a brother
-keeps his word after breaking it. The revised English Nativity and
+The Spanish winter V asks whether we secretly want an injustice
+to be repeated in public. The Spanish resumed V asks whether we
+tell others when a brother keeps his word after breaking it.
+The revised English Nativity and
 resumed IV homilies use a parish supper and a husband praying for
 his wife. In the next workflow revision let authors check the
 scenes used in neighboring homilies before choosing theirs.

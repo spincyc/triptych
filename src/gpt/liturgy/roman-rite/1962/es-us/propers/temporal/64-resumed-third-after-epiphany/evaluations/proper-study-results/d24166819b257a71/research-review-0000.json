@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-pack.toml:114",
+      "problem": "En aug-praise, Agust\u00edn repite \u00ablaudabimur\u00bb al preguntar por la misma expresi\u00f3n que acaba de citar dos veces. La versi\u00f3n pasa de \u00abnos gloriaremos\u00bb a \u00ab\u00bfQu\u00e9 alabaremos?\u00bb, que corresponder\u00eda al activo \u00ablaudabimus\u00bb. Cambia la acci\u00f3n de los que cantan y se pierde la relaci\u00f3n de la pregunta con el vers\u00edculo que Agust\u00edn explica.",
+      "repair_target": "research",
+      "required_result": "Mantener el sentido de \u00ablaudabimur\u00bb tambi\u00e9n en la pregunta. Por ejemplo, \u00ab\u00bfPor qu\u00e9 nos gloriaremos? \u00bfPor qu\u00e9 confesaremos tu nombre? Porque nos libraste de todos los que nos afligen, porque nos dar\u00e1s un reino perpetuo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:22\u201323, 74\u201375",
+      "problem": "Dos marcas de omisi\u00f3n separan frases contiguas. En Sal 84, \u00a7 4, tras \u00ab(Rom. VII, 22-25).\u00bb sigue directamente \u00abDe hac gratia\u00bb. En Sal 78, \u00a7 14, tras \u00abut Dei judicio vindicentur.\u00bb sigue \u00abUbi est ergo\u00bb. En los dos originales solo hay un espacio en esos puntos.",
+      "required_result": "Retirar esas dos marcas en el lat\u00edn y en las versiones de trabajo. Conservar el primer corte de aug-justice, que s\u00ed omite texto.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 183,
+    "path": "build/tpt-runs/d24166819b257a71/seals/research-review-0000.json",
+    "sha256": "fad6737b8537b03fefbaa5d4a4c0e0d086fd56ed84225c3dcdebbf88ccb77af3"
+  },
+  "stage": "research-review",
+  "summary": "Cotej\u00e9 el t\u00edtulo espa\u00f1ol, las r\u00fabricas, los once textos y sus l\u00edmites con el Misal de 1962, pp. 417\u2013419 y 293, y la base de publicaci\u00f3n con Pustet y los registros de derechos. Compar\u00e9 las ocho citas de Torres Amat con Emendatio, los informes de cotejo y las im\u00e1genes, incluidas las cursivas. Le\u00ed en contexto los diecis\u00e9is extractos, comprob\u00e9 las huellas y los cortes, confront\u00e9 las versiones con el lat\u00edn o el griego y revis\u00e9 los v\u00ednculos, las decisiones y la condici\u00f3n de los cuatro Padres. No se aduce ning\u00fan comentarista de la misa como conjunto. Revis\u00e9 las quince filas cronol\u00f3gicas con los vers\u00edculos y las fuentes de la colecci\u00f3n. Para Haydock, Lapide y la Comisi\u00f3n B\u00edblica consult\u00e9 los registros de pasajes sin volver a cotejar las im\u00e1genes impresas. En la primera interpretaci\u00f3n, Jer\u00f3nimo, sobre Mt 8, 2\u20133, separa el poder reconocido de la voluntad consultada. La curaci\u00f3n inmediata no permite juzgar la fe de quien sigue enfermo. En la segunda, Agust\u00edn, Sal 78, \u00a7 14, distingue alegrarse de la justicia y deleitarse en la pena ajena. Las brasas del arrepentimiento y la defensa del agraviado en Cris\u00f3stomo, Homil\u00eda XXII sobre Romanos, permiten pedir justicia sin desear el da\u00f1o. Ambas interpretaciones se sostienen. Una pregunta de Agust\u00edn sobre el Gradual est\u00e1 mal traducida."
+}

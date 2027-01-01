@@ -273,3 +273,32 @@ the research record preserves that distinction, but its summary
 and the homily say they tell the story to the eyewitnesses.
 The initial reviews missed the inference. Keep the edition open
 for a revision including both studies.
+
+## Resumed Third Sunday after the Epiphany, U.S. Spanish
+
+1962, 64 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany/evaluations/proper-study-results/d24166819b257a71/record.md) · accepted
+
+The first research review found a change of voice in Augustine’s
+question on Psalm 43. The revision keeps the sense of *laudabimur*
+from the verse to the question. It removes two signs of omission
+between sentences that are consecutive in the Latin.
+The second review checked all sixteen passages and accepted the revision.
+
+The first study review found that the end of the excerpt from
+Augustine was treated as the end of his answer. It also distinguished
+the printed occurrences of *captivitatem* from the repetitions at
+Mass and asked for the italics of Torres Amat in the short quotations.
+The revision clarified the objection recorded by Chrysostom and
+the place of the Postcommunion in the first argument. The second
+review accepted the changes.
+
+The concise review accepted the study and raised the same request
+for Spanish labels in the shared chronology table as the reviewer
+of the resumed Fifth. I told the homily author that the English
+resumed Third and Spanish resumed Fifth already use siblings caring
+for their mother.
+
+The first homily review asked where the centurion gives the
+order to his servant. Matthew 8:9 gives no location.
+The second review accepted the sentence without the location.

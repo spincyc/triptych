@@ -50,21 +50,21 @@ run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -104,15 +104,6 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "blocking"
-location = "sections/homily/10-body.tex:20"
-problem = "«En su casa le encarga un trabajo a un criado» sitúa en la casa la orden que el centurión pone como ejemplo. En Mt 8, 6, «in domo» indica dónde yace el paralítico. En Mt 8, 9, «et servo meo: Fac hoc, et facit» no dice dónde se da ni dónde se cumple esa orden. El párrafo presenta ese lugar como parte de lo que el oficial le cuenta a Jesús."
-required_result = "Conservar la orden y la obediencia sin añadirles un lugar. Basta con decir «Le encarga un trabajo a su criado y el criado lo hace»."
-repair_target = "homily"
 
 [[escalations]]
 stage = "synthesis-review"

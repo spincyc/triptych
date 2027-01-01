@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: d24166819b257a71
+COMMIT: ffa7134bc872caed9c05246c8036aa250f2b9137
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t64es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-004","location":"sections/30-palabra.tex:30","problem":"\u00abAl que suponen a punto de expirar\u00bb puede dar la impresi\u00f3n de que la cercan\u00eda de la muerte era conjetura de los otros int\u00e9rpretes. En la homil\u00eda XXVI, inmediatamente despu\u00e9s de recoger su argumento, Cris\u00f3stomo remite a Lucas para ese dato. Lo que discute es la raz\u00f3n para dejar al criado en casa.","required_result":"Se puede evitar la ambig\u00fcedad sin a\u00f1adir otro relato. Por ejemplo, \u00abA juicio de esos int\u00e9rpretes, habr\u00eda sido imposible llevar en brazos a un enfermo en tal estado. Cris\u00f3stomo da otra raz\u00f3n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

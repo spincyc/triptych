@@ -1,0 +1,21 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "escalated_to": "src/common/chronology-table.tex and scripts/_proper_chronology.py",
+      "id": "SYN-001",
+      "location": "research/chronology-table.tex:3,27",
+      "problem": "En la p\u00e1gina convertida, los encabezados \u00abPassage\u00bb, \u00abContext\u00bb y \u00abDate\u00bb y la nota \u00abPsalm numbering\u00bb aparecen en ingl\u00e9s. El perfil es-US permite que las filas sigan en ingl\u00e9s, pero indica que el texto fijo de la p\u00e1gina y los encabezados est\u00e9n en espa\u00f1ol. La tabla com\u00fan fija los encabezados en src/common/chronology-table.tex:10 y scripts/_proper_chronology.py:3044 genera la nota.",
+      "required_result": "Dar en espa\u00f1ol los encabezados \u00abPasaje\u00bb, \u00abContexto\u00bb y \u00abFecha\u00bb y la nota \u00abNumeraci\u00f3n de los salmos. Vg. = Vulgata, Heb. = hebreo\u00bb en la edici\u00f3n es-US, conservando las filas comunes en ingl\u00e9s.",
+      "severity": "escalation"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 19,
+    "path": "build/tpt-runs/d24166819b257a71/seals/synthesis-review-0000.json",
+    "sha256": "d4ef1a66adec95bcfc53d78a91acde83ff97f37ffdddc83c287f4bbb2ccdda8b"
+  },
+  "stage": "synthesis-review",
+  "summary": "La s\u00edntesis permite distinguir dos respuestas a la promesa de la Comuni\u00f3n. Puedo confiarle a Cristo un enfermo lejano porque le basta una palabra para sanarlo. El leproso reconoce su poder sin saber todav\u00eda si quiere curarlo. Si ese enfermo es mi enemigo, tengo que examinar qu\u00e9 le deseo incluso cuando le mando pan. Las brasas pueden atraer al ofendido que a\u00fan desea el castigo, seg\u00fan Cris\u00f3stomo, pero Agust\u00edn reconoce en ellas el dolor del arrepentimiento del ofensor. Una interpretaci\u00f3n pregunta hasta d\u00f3nde alcanza la palabra de Cristo y la otra qu\u00e9 quiero que suceda cuando llegue. La curaci\u00f3n sigue en manos del Se\u00f1or. Beda refiere la certeza de alcanzar el perd\u00f3n a quien primero perdona. En la tabla, Mc 11, 24 sit\u00faa la ense\u00f1anza de Jes\u00fas sobre la fe y la oraci\u00f3n entre Betania y Jerusal\u00e9n antes de la Pasi\u00f3n, en el a\u00f1o 29 d. C., fecha derivada de la cronolog\u00eda de Maas. Comprob\u00e9 ese dato en el art\u00edculo de Maas y en el contexto de Marcos. Le\u00ed la p\u00e1gina convertida antes del estudio extenso, cotej\u00e9 los once textos sin opciones y los cuatro sentidos con el expediente y el lat\u00edn recogido en propers/verified.md, y contrast\u00e9 las 30 entradas de la hoja de trabajo con el estudio, Torres Amat y los pasajes de Jer\u00f3nimo y Beda en Sabbatismus, de Agust\u00edn en lat\u00edn y de Cris\u00f3stomo en griego. Se conservan las atribuciones y las dos advertencias sobre Torres Amat. No repet\u00ed el cotejo de facs\u00edmiles, la revisi\u00f3n de las dem\u00e1s fechas ni una prueba impresa. Sin impedimentos para la s\u00edntesis. Remito a la plantilla com\u00fan una cuesti\u00f3n de idioma de la tabla."
+}
