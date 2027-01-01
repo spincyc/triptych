@@ -1,11 +1,11 @@
 inventory_schema = 1
 record_type = "publication-source-inventory"
 provider = "claude"
-audited_on = "2026-12-31"
+audited_on = "2027-01-01"
 discovery_rule = "src/claude/**/main.tex"
 publication_count = 107
-source_surface_file_count = 5554
-snapshot = "sha256:d4b377fb4d5ecaf4ce1cc9e30586797569ed67d0c26fbec8cd39ec9ded1f6e95"
+source_surface_file_count = 5556
+snapshot = "sha256:00cdf73a43fa3ccf477f008f1ad199ae7d091c2059c2071662bf97617cdfb855"
 
 [[owners]]
 id = "owner.articles.faith.four-last-things"
@@ -19155,19 +19155,19 @@ owners = ["liturgy/roman-rite/postconciliar/2008-latin-2011-us-english/ordinary/
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/README.md"
-sha256 = "17493aefed55e9bc609c05ce74a9d4120a92b8f703460681f8e828b525ef033e"
+sha256 = "eddc5d4b3fbeeb74ff57909efe55e9831332c7df395f926dca6d226d2084fbde"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/formula-dispositions.md"
-sha256 = "b337b62c74598578cbe4608daa283421b0b46553c9d26fc0da53f6db2da1dd3d"
+sha256 = "d4426803516033412f4e2ff3b8a91d370f8dc8e50060bfbfec17fcc8381c63c1"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry/occurrences-2026.md"
-sha256 = "289bd6757b968eac98072bba6eb9d08daa3a8a9b498a06482df39bd35b30e776"
+sha256 = "62af6ac5feed857107fbda3acc3e6ea3602a351d87bd986d5b85cb66e8df810a"
 kind = "edition-registry"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
@@ -23198,8 +23198,20 @@ kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
 [[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+sha256 = "55e95de4a2813d6b4b96fd7005c75afdd4e664525da431377f75899b6ddc92a6"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
+path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s04-fourth-sunday-of-advent/propers/verified.md"
+sha256 = "171ed51ac18b39b6010a16f232eca2c42621a143bdb50dda7cbb9ec59476e75d"
+kind = "proper-verification"
+owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
+
+[[files]]
 path = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s05-nativity-of-the-lord/propers/verified.md"
-sha256 = "ba198a0f14c0eb0473f61a6a8d77f93b0f3b06372d43a9b1fcdf0bfb3dbfaf14"
+sha256 = "9daebb7eb296c009ee1f7a53bee9359f3a6f42845403599932d829078f90e090"
 kind = "proper-verification"
 owners = ["owner.liturgy.roman-rite.postconciliar.misal-romano-tercera-edicion-es-us-2018-propers"]
 
