@@ -244,3 +244,30 @@ images were not compared again.
 **For the next stages.** `source-bindings.toml` and `source-dispositions.toml`
 still describe the earlier, larger record. The present sections were written
 from it and name some rendering keys that no longer exist.
+
+## Source registration, iteration 0, run `7ff544146f4176e5` (1 January 2027)
+
+Workflow `proper-study` v27. Model `claude-opus-5-6`, dispatched reasoning effort
+high, in a Claude Code subagent. No finding was forwarded to the stage.
+
+**Written.** `source-bindings.toml` and `source-dispositions.toml` were written
+anew. They went from 324 bindings to 111 and from 333 rows to 113. What is left is
+the books that settle the Mass and its texts, the sources of `source-pack.toml`
+and `renderings.toml`, and what settled a right. Every source already had a
+record, so nothing was added or changed under `src/sources/`. The sources of
+`scope.md` §8 are no longer bound.
+
+**Checked here.** The hashes of the 17 files the research stage fetched match
+their records. The published Spanish of 18 renderings was matched to the
+registered texts. The collation of Torres Amat has a row for each of the 38 verses
+used, and none of the edition's five tables of corrections touches them. The
+*Catecismo*, the *Directorio homilético*, the calendar, the *Ordo* and the Latin
+Missal were read again at the places bound.
+
+**Corrected.** The locus of `aug-s171-3` in the source pack: its words all stand in
+section 3 of the sermon.
+
+**Limits.** The bindings say which readings are an earlier run's: the United States
+General Instruction, the day's Spanish readings, the 2008 variations to the Missal,
+the Greek New Testament, the restricted Spanish translations with their notice of
+rights, CSEL 44 and two texts of Aquinas on Paul.
