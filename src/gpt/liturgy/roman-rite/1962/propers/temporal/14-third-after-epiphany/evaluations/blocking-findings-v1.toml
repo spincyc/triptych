@@ -50,11 +50,11 @@ run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 4
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,56 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
-standing = 4
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/20-each-element.tex:5"
-problem = "The opening explanation says that the people who glory in idols ‘have just been put to shame.’ Psalm 96 (97):7 in the Douay–Rheims says ‘Let them be all confounded,’ corresponding to the Vulgate’s Confundantur. The psalmist calls for their shame. He does not report that it has already happened. Bellarmine’s explanation 7 likewise treats the words as a prayer in his second interpretation."
-required_result = "Keep the distinction between the first half of verse 7 and the command sung at Mass. For example, ‘Just before he calls on the angels to worship, the psalmist asks that those who boast of their idols be put to shame.’"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/30-under-my-roof.tex:66 and sections/40-a-hungry-enemy.tex:66"
-problem = "Both sets of four senses remain inside the last subsection on the converted page. ‘After receiving him’ now appears to govern the literal account of the cure, and ‘The hand that won the victory’ governs the literal instruction about feeding an enemy. The fourSenses environment creates a list without a heading."
-required_result = "Give each list a sibling subsection heading that takes the reader back to the entire interpretation. ‘The four senses of the centurion’s welcome’ and ‘The four senses of feeding an enemy’ would distinguish their subjects. Retain the specific applications already in the lists."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/20-each-element.tex:78"
-problem = "Note 14 directs the reader to ‘the Order of Mass, rubrics 480–481.’ These paragraphs are on printed p. xxxiv under Rubricae generales Missalis romani. The preceding paragraph on p. xxxiii itself refers the reader elsewhere to the Ordo Missae. The concluding words are accurately explained, but the note points to the wrong part of the book."
-required_result = "Identify the Mass rubrics as in the terminal references. A precise citation is ‘Missale Romanum, nos. 313 and 1082, and General Rubrics of the Roman Missal, p. xxxiv, nos. 480–481.’"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/10-appointed-texts.tex:3, 10–14, 26–30, 50–54, 66–70 and the Preface and Postcommunion"
-problem = "The converted page repeatedly prints V. and R. without ever explaining the signs. A reader encounters them first in the Introit and Collect and must then distinguish the two parts of the Preface dialogue. The change from Lasance and Walsh’s P. at the Preface to the Missal’s V. also goes unexplained."
-required_result = "Give the signs once before the first quotation, outside the received texts. For example, ‘Ps. marks the psalm verse. V. marks a versicle and R. the response. In the Preface dialogue V. marks the priest’s words.’ This can also identify the Missal as the source of the signs in both languages."
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-005"
-severity = "advisory"
-location = "sections/20-each-element.tex:69 and sections/40-a-hungry-enemy.tex:61"
-problem = "The explanation notices the three reports of encirclement in Psalm 117 (118):10–12. Each also ends with a claim of vengeance in the Lord’s name, a striking difficulty for the Christian told to renounce revenge. Those words are outside the Offertory, but a reader who follows the citation will find them three times."
-required_result = "Consider acknowledging the second repetition in the Offertory explanation and distinguishing what the chant actually sings. For example, ‘Each time he also speaks of being avenged in the Lord’s name. At Mass we hear what the Lord’s hand did for the singer himself.’ The later argument about the giver’s desire for justice can then refer back to that difference."
