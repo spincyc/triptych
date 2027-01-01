@@ -51,3 +51,11 @@ Restituí las cursivas de las cuatro adiciones de Torres Amat en los comentarios
 gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Escribí la síntesis a partir del estudio español y de los pasajes registrados. Tiene 3741 palabras, 126 en la presentación de los sentidos, 889 en el recorrido de la Misa y 2726 en la comparación. La coincidencia con el estudio es del 2,1 %. Conservé los diez textos ya declarados para el comentario. El Prefacio se explica en el recorrido.
 
 Comparé la fe del centurión y la caridad del que alimenta al enemigo a la luz de Rom 12, 16. Los argumentos de los comentaristas se dan en estilo indirecto según el registro de alcance. Al cotejar las 27 entradas de la hoja con los 20 pasajes citados, precisé la acogida de Zaqueo y la explicación del Ofertorio en Agustín. Revisé también las entradas corregidas. Las 23 notas llevan referencia. Verifiqué la conversión de las tablas, las cursivas de Torres Amat y las notas. Pasaron los controles de estructura, contenido, procedencia y pasajes. No había observaciones pendientes.
+
+## derive-homily, iteración 0
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Escribí la homilía en español, la nota y las referencias. Conservé los cuatro textos que ya figuraban en la declaración de la homilía. El recuento dio 1452 palabras para la predicación y 156 para la nota. A unas 130–140 palabras por minuto estimo entre 10,4 y 11,2 minutos. Hice una lectura como para pronunciarla, sin cronometrarla.
+
+En Mt 8, 6-8 Jesús se ofrece a ir a la casa cuando el centurión solo le ha contado lo que sufre su criado. Según san Juan Crisóstomo, una curación inmediata nos habría dejado sin conocer la fe y la humildad del oficial. De ahí la invitación a dar tiempo de hablar al que pide una oración por un enfermo. El caso de la madre es hipotético.
+
+Cotejé las 28 entradas de la hoja con los siete pasajes de los comentaristas y los textos de la Misa. Corregí el título del Misal en las referencias para que coincidiera con el de la nota y comprobé los encabezados y el texto de la conversión web. Pasaron los controles de estructura, contenido, procedencia y pasajes. No había observaciones pendientes.

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "56e90a75a8f8f0dc"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 4
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 2
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "56e90a75a8f8f0dc"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-008"
@@ -104,3 +116,11 @@ severity = "advisory"
 location = "sections/20-comentario.tex:5"
 problem = "«En la primera frase de la Misa» se entiende por el contexto como el comienzo del Introito, pero puede confundirse con las primeras palabras del celebrante. Las Rúbricas generales del Misal, nn. 424–427, distinguen las oraciones al pie del altar de la antífona de entrada."
 required_result = "Precisar el comienzo del canto al explicar el cambio de pronombre. Por ejemplo, «En la primera frase del Introito oímos ya el nombre de Dios» o «Al comenzar la antífona oímos ya a quién han de adorar los ángeles»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/04-themes.tex:6"
+problem = "El título circunscribe el ensayo al propio, pero «La primera alegría de que nos habla la Misa» puede entenderse de toda la celebración. En la Misa rezada ya se ha mencionado la alegría en la respuesta al pie del altar y en el Sal 42 (43), antes del Introito (Misal de 1962, p. 216, nn. 1014–1015)."
+required_result = "Precisar el canto al que se refiere la frase. Por ejemplo, «La primera alegría de que nos habla el Introito es la de una ciudad» o «El Introito nos habla de la alegría de una ciudad al enterarse de lo que hacían otros»."
