@@ -1,0 +1,765 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "vatican-missal"
+binding_index = 1
+binding_sha256 = "259ed9d04c362b6010f9494f261ea271c7b978672831529f8f3eac095883a600"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "General Rubrics 12, 16–18, 77, 91, 127a and table of precedence, no. 15 / Mass rubrics 427–428, 434b, 480–482, 485b, 494b / pp. 1–2, 43–47, 293 (PDF 82–83, 124–128, 374), nos. 1, 8, 298, 305–316, 320, 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The typical edition governs precedence, Sunday and ferial directions, the ten propers, the Trinity Preface and the common endings. The Alleluia is no. 310 on p. 45."
+
+[[sources]]
+id = "vatican-orations"
+binding_index = 2
+binding_sha256 = "215f68f9eb22fd3e39c65397def78c2d94d02407d18460af9506497c111a2bba"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-3-orations"
+source_fingerprint = "sha256:a568704e554d07c281b2ac08da8091685853023f698dd1021f329fa4817a9c23"
+locus = "Collect at printed p. 45, no. 307; artifact PDF p. 126; Secret at printed p. 46, no. 313; artifact PDF p. 127; Postcommunion at printed p. 46, no. 315; artifact PDF p. 127"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three petitions and the extent of their conclusion cues agree with the 1962 page collation."
+
+[[sources]]
+id = "vatican-epistle"
+binding_index = 3
+binding_sha256 = "fc85451002f9575a201db1921d7b6d92b669052bc2f1bf252e00951641747066"
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-epiphany-3-epistle-word-collation-2026-10-20"
+source_fingerprint = "sha256:5635c3597d1ca9a947e66cfab1c3900ce278064a050c141b53391beff580fd05"
+locus = "1962 CMAA target locus: {\"artifact_pages\": [126], \"end_column\": \"right\", \"following_node\": \"Graduale 309\", \"heading\": \"Léctio Epístolæ beáti Pauli Apóstoli ad Romános.\", \"marginal_number\": 308, \"printed_folios\": [45], \"printed_reference\": \"Rom. 12, 16-21\", \"start_column\": \"right\"}."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Epistle opens with Fratres and the final injunction of verse 16, after the clause read the preceding Sunday."
+
+[[sources]]
+id = "pustet-pages"
+binding_index = 4
+binding_sha256 = "e634d2806b440060058a7402ec9220687a540e15e9a39c3b8e3d73fc88673c5e"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2, 39–41, 251–252 (PDF 87–88, 125–127, 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The earlier printing witnesses the inherited Latin texts for the rights comparison, confirms the end of the Gospel and supplies the common formulas. Its additional prayers are excluded."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 5
+binding_sha256 = "8902646154f6494407a66ee3a97394ce223b18c4f90b00b9ba08b12f07ec450c"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Lines 17590–17812"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The uncorrected extract locates the 1862 formulary. The images settle corrupt readings such as qre for ore."
+
+[[sources]]
+id = "pustet-orations"
+binding_index = 6
+binding_sha256 = "b22f0e3f36d19c686f8243ca15efee6318d1616d91e74c88ad8c17920a372d3c"
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.epiphany-3-orations"
+source_fingerprint = "sha256:0ac456fbb10c0e8393bc01c67216d782b7a41cbbaea0434a39dade70a331b1ca"
+locus = "Collect at printed fol. 39; text-layer lines 17611-17617; Secret at printed fol. 40; text-layer lines 17761-17766; Postcommunion at printed foll. 40-41; text-layer lines 17799-17810"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three orations are attested in the earlier edition. Use the printed pages to resolve errors in this text layer."
+
+[[sources]]
+id = "lasance-walsh"
+binding_index = 7
+binding_sha256 = "6e90fde5565891a11a4d36ada211499b6b20ad4db1466349f30518acb9878e78"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "pp. 103, 189–190, 192, 194, 772–774, 819 (PDF 104, 190–192, 194, 770, 772–773, 818)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English for adapted chants, prayers, conclusions, Preface and liturgical frames. The scan lacks p. 191. The separate Matthew heading and time formula come from p. 194. The Lasance rights inventory covers the revised edition under A192159."
+
+[[sources]]
+id = "lasance-epistle"
+binding_index = 8
+binding_sha256 = "8f4906acb15e10eb79c4d418793efbc303af98ff3a9c670053411b66c51cf57c"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-append209-strict165-2026-10-23-verify-epiphany-3--main--epistle--all--1"
+source_fingerprint = "sha256:41d9fa7915795c246040dfcf7836762379480bd0b39c103a294194cc2efb6e17"
+locus = "Own-day epiphany-3 whole received Epistle body, including Brethren opening and exact source terminal clause. Source separate Lesson-from announcement and chapter/verse heading remain source apparatus, outside target body. Every source page inspected in full. Complete canonical Latin extent compared, no unappointed verse extension or concluding formula inferred.; printed p. 190; PDF p. 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The opening Brethren precedes the biblical text from Douay–Rheims. The separate heading is on the same page."
+
+[[sources]]
+id = "lasance-collect"
+binding_index = 9
+binding_sha256 = "6fc4e93cb2b3ffdc8278ebcae5dcdc3a6c7fc8701f4b5fd0990add7c7affa85a"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-epiphany-3--main--collect--all--1"
+source_fingerprint = "sha256:493b19bdbe4c98a38596c2c362eba9617804ca0585fbe213ca6c8210cfabc0d0"
+locus = "Lasance/Walsh revised-1945: Third Sunday after the Epiphany, Collect. Own source section and full continuation inspected.; printed p. 190; PDF p. 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English of the Collect, with the short conclusion cue."
+
+[[sources]]
+id = "lasance-secret"
+binding_index = 10
+binding_sha256 = "27d23cdb5bad8714a9c6cc0387394c9088b8b19f42efcc02e40fdb71d730ee19"
+source_id = "passage.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.resume-orations-phase2-2026-10-23-verify-epiphany-3--main--secret--all--1"
+source_fingerprint = "sha256:128d36d5876969f417e8e69b4590fd96bd78f3e66f93affe495ede94a0e5a3fe"
+locus = "Lasance/Walsh revised-1945: Third Sunday after the Epiphany, Secret. Own source section and full continuation inspected.; printed p. 192; PDF p. 192"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English of the Secret, with its conclusion completed at the Preface dialogue."
+
+[[sources]]
+id = "douay-challoner"
+binding_index = 11
+binding_sha256 = "a5e573c52bbb104600437855c984aaceac5bd05349ad1aec0d130414c7554097"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.gutenberg-text-7d10da78"
+source_fingerprint = "sha256:192362da4273317daa469770d5b137a16215f015fc72fae410c0ece2bf70e03f"
+locus = "Ps.96.1 / Ps.96.7-8 / Ps.101.16-17 / Ps.117.16-17 / Rom.12.16-21 / Matt.8.1-13 / Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The printed study uses the Challoner wording of the readings and the biblical phrases underlying the chants, with liturgical additions identified separately."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 12
+binding_sha256 = "71feaaef38ce42e5ec08527ed833c23d39469aeb54d5d16f4e95f32c50ff5b11"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.96.1-12 / Ps.101.1-29 / Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Latin. The reign of the Lord, the building of Sion and the victorious right hand in their psalms."
+
+[[sources]]
+id = "clementine-romans"
+binding_index = 13
+binding_sha256 = "a8f3a3ec71938923c9af519a4c1ee00c85962028cbe93727163e9d5a4d799c99"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.12.1-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Latin. The boundary within verse 16 and the sequence of commands ending in victory over evil."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 14
+binding_sha256 = "171b0d9963dd7accd690d74e7c75ec7ebb625df65115243d41bbbc61cbddda86"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.8.1-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Latin. The descent, two healings and the following cures."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 15
+binding_sha256 = "2272bd216988f4fef6d3cf0aa25094cac5ce9cd39e504d06c629ee1fa51544ce"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.16-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Clementine Latin. The synagogue reading, wonder and the question about Joseph omitted from the Communion."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 16
+binding_sha256 = "5cd27ba16a4c5bd09a8e285cd3e03f2f250170a086f82bfeae5b5a4f5b2dafe2"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.96.1-12 / Ps.101.1-29 / Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The reign of the Lord, the building of Sion and the victorious right hand in their psalms."
+
+[[sources]]
+id = "douay-romans"
+binding_index = 17
+binding_sha256 = "4d349ea594901a219ed4e4f28ea411f391e95ad88ddc8b7bafd709b820260b71"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-52-romans-4d45c497"
+source_fingerprint = "sha256:1b6036a02c7bcc743d143f4f4e17bb6927cb1f4d8dfff9115aeb3250cf287c64"
+locus = "Rom.12.1-21 / Rom.1.7 / Rom.15.25-26"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The boundary within verse 16 and the sequence of commands ending in victory over evil. The addressees and the collection for Jerusalem also bear on the chronology."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 18
+binding_sha256 = "fe2ec015b4ed57f49c47e5d7873f0978c397729b5d07cabe386656e131b6c10a"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.8.1-17 / Matt.7.28-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The descent, two healings and the following cures. The preceding verses report the authority of his teaching."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 19
+binding_sha256 = "465d72d382dfdba91e9fbb9d27d849e6f9bfba2e716154edac27627cff9c20fa"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.4.16-30 / Luke.1.1-4 / Luke.4.1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The synagogue reading, wonder and the question about Joseph omitted from the Communion. The prologue and the preceding temptation distinguish composition from narrative sequence."
+
+[[sources]]
+id = "douay-deuteronomy"
+binding_index = 20
+binding_sha256 = "63377c93149f77ed7da45d00f23a15ca3725b1557ba76019b7066b959360224d"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-05-deuteronomy-c99711de"
+source_fingerprint = "sha256:0d26c51a579102bfca198ef65eb9bdf23f21f93834ddb3582b391fb0eacb8c98"
+locus = "Deut.32.35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The claim of divine vengeance behind Romans 12:19."
+
+[[sources]]
+id = "douay-proverbs"
+binding_index = 21
+binding_sha256 = "c8970a854b6c241151e0bd0884bf49e48534c4c60de2b7cddbbf23e17af56af8"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-22-proverbs-e8c05f66"
+source_fingerprint = "sha256:483bdfb997b52fe6fb5c5a8fe17893eca7b6ee57a54ae75da6c25b001a3b670c"
+locus = "Prov.25.21-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner English. The food, drink and coals behind Romans 12:20 and the further reward clause."
+
+[[sources]]
+id = "psalter-introduction"
+binding_index = 22
+binding_sha256 = "aaf326d63eb625e98e6ab87f86e60ae59876bbea69206c50767a1895a1379faf"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+locus = "Psalms introduction"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology cites the introduction for the broad composition boundary, with no secure date for a particular psalm."
+
+[[sources]]
+id = "psalter-extract"
+binding_index = 23
+binding_sha256 = "f7945ad4761596f8f8bb6801214543701410ded6c69d6e2efcbedac4f2d68c68"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "Psalms introduction, dating paragraph in the restricted reader extract"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology also cites this restricted extract for the same broad limit. Its hash identifies only the extract."
+
+[[sources]]
+id = "gerard-nativity"
+binding_index = 24
+binding_sha256 = "8aafb5bb5635f08452ba23ad0854398988cc7f12a660e9a720f4d12e5fff5b5c"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "General Chronology, line 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Gerard reports the year of Rome 750 as 3 B.C., one of the dates for the Nativity as Christian referent of Psalm 96."
+
+[[sources]]
+id = "howlett-nativity"
+binding_index = 25
+binding_sha256 = "62e5effd074b2ca32ddae81b2110a3c8f7bad38d79446be1cd1d0479aac90eda"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Biblical Chronology, line 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Howlett proposes an earlier date for the Nativity, approximately 7 B.C."
+
+[[sources]]
+id = "corbett-david"
+binding_index = 26
+binding_sha256 = "1f41501faec8a917b5479d7e40ac979a0489e7d9d07fde88eb77e2fde9544a92"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "article 'David, King,' printed p. 642, opening paragraph"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The customary chronology of David’s reign is qualified by a later alternative. The heading of Psalm 96 gives no secure composition date."
+
+[[sources]]
+id = "corbett-david-text"
+binding_index = 27
+binding_sha256 = "d74b0d4a68479aa76d83ee9f7a41fe842e9dda5eb642485135d5f138d2c6029f"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, line 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Corbett juxtaposes the usual chronology with proposals thirty to fifty years later."
+
+[[sources]]
+id = "prat-romans"
+binding_index = 28
+binding_sha256 = "e0a619cdab3c54fefd42462461f1f244665822b7718c76e1c9d89a6884bd7fc9"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Paul’s itinerary places Romans in A.D. 57 in this reconstruction."
+
+[[sources]]
+id = "witham-romans"
+binding_index = 29
+binding_sha256 = "9051ad7f9555590507cf2c3594d8c88f047032a92a8d7cda714c36d0bd3967d5"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-composition-chronology"
+source_fingerprint = "sha256:2661841428e5ffd3efed355fc1d89e1a72b124c9b921945a44ab87e5cef0735f"
+locus = "RomIntroduction.1478"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Witham dates Romans to 57 or 58 in the introduction, in connection with Paul’s journey to Jerusalem."
+
+[[sources]]
+id = "haydock-index"
+binding_index = 30
+binding_sha256 = "864eebc4547793fdd460d4be4b4e4e1d093c4bf9a1f3d0883f18151cd8d6c7af"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-chronological-index"
+source_fingerprint = "sha256:3cff3bb0322fa7a6dfd862a7906d37e4a18cdddc3ac3e4c70bba18a5db7fcb71"
+locus = "NTChronologicalIndex.1660"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronological index lists the writing of Romans in the year 58."
+
+[[sources]]
+id = "lapide-preface"
+binding_index = 31
+binding_sha256 = "35c36d124f88d54c0301a5a56c924012dfdf257b464b28e801c428893a975269"
+source_id = "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.argumentum-in-epistolas-nota-septimo"
+source_fingerprint = "sha256:78e98e5ac1348be7130661017ccb0c32522c7d90864dc0fad933c0e7f8b4eeba"
+locus = "prooemium"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The seventh entry in the ordering attributed to Baronius places Romans at Cenchreae near Corinth in 58."
+
+[[sources]]
+id = "lapide-romans"
+binding_index = 32
+binding_sha256 = "d6b0ffb3387e4e074f405ee224401a2d581b44e661ffe837e8b1fdba57104b68"
+source_id = "passage.cornelius-a-lapide.commentaria-in-omnes-divi-pauli-epistolas.antwerp-1614.epistola-ad-romanos-argumentum"
+source_fingerprint = "sha256:6173c850f48e9e44cc2ab0c9c0fd86a2197c2791e4649ec7ce0059ca6e29a7de"
+locus = "epistola-ad-romanos-argumentum"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The argument to Romans dates it to 58 and identifies Corinth."
+
+[[sources]]
+id = "ladeuze-romans"
+binding_index = 33
+binding_sha256 = "5e347527f5a8ee910c09f3cecc924a9dca6b72b6ba2d5913d2e8273e6a28c5ef"
+source_id = "artifact.catholic-encyclopedia.volume-5.new-york-1909.newadvent-05485a-66d722ae-article-text"
+source_fingerprint = "sha256:1f1fff0c74949e159b7c41798a891333e64322a070bdbc6ded225800858f1456"
+locus = "Epistle to the Ephesians, line 69"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The comparison with Ephesians presupposes the year 58 for Romans."
+
+[[sources]]
+id = "haydock-catalogue"
+binding_index = 34
+binding_sha256 = "9bf527263ae2da64a10ac53b5e769211afdc9cedbeb9e0ab29af30a06a9e2b71"
+source_id = "passage.george-leo-haydock.douay-rheims-with-haydock-commentary.2014-loreto-feeney-memorial.romans-catalogue"
+source_fingerprint = "sha256:8c59a55019ff0c8db2af5142b2c6a3193f4a5a282e74de5eb1c68b3c9886a095"
+locus = "SacredBooks.51"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The catalogue’s approximate date for Romans is 58."
+
+[[sources]]
+id = "jacquier-matthew"
+binding_index = 35
+binding_sha256 = "7d95c7f6b981c351b3f8a04acfc755bd559b4a53b53ab23bbf38a8e1dbd88b16"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Gospel of St. Matthew, line 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The rival datings concern the putative Semitic original of Matthew. They supply no date for the healings."
+
+[[sources]]
+id = "durand-gospels"
+binding_index = 36
+binding_sha256 = "89f54f69a8ac3ffd8e42c864671229f01f7c89c7f388105dc068ea3052e39a39"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, lines 29 and 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article discusses the date of a Semitic Matthew separately from the date of its translation and the composition of Luke."
+
+[[sources]]
+id = "biblical-commission-luke"
+binding_index = 37
+binding_sha256 = "ff9a6b29732fbc44abfa85c208081f4c6680b8e2b9d554b250c188f3a0698bea"
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "responsa-i-ix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The response places Luke before Acts. This relative date is distinct from a proposed calendar year."
+
+[[sources]]
+id = "aug-islands"
+binding_index = 38
+binding_sha256 = "5e12084e66d5f39ea49ad40f3d869f69fb35c24f11e1f9190cb8cb9422371d89"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"
+source_fingerprint = "sha256:077f8c696b5bcf6d2f9bced3ce0f9e116f7e8515541faf7391adb2246ea506dd"
+locus = "Psalm XCVII §3, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. Expositions on the Psalms, Oxford English abridged by A. Cleveland Coxe. Psalm XCVII §3, NPNF I.8. Augustine asks why the sea should stop the word when it does not stop ships, then compares the churches amid persecution to islands breaking the waves."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"]
+
+[[sources]]
+id = "aug-sion"
+binding_index = 39
+binding_sha256 = "097273629d052da04bcdc019ac16892dbe615b6339fe1e84b85fda0f4d00b670"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"
+source_fingerprint = "sha256:58fa8c0fde4cb03b68490c740a655feb9a19ebe1b2148188a176c02c9ce818ff"
+locus = "Psalm XCVII §11, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. Expositions on the Psalms, Oxford English abridged by A. Cleveland Coxe. Psalm XCVII §11, NPNF I.8. Augustine hears the joy of the Church in Judaea on learning that the Gentiles too had received the word, as in the case of Cornelius."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"]
+
+[[sources]]
+id = "aug-walls"
+binding_index = 40
+binding_sha256 = "1ccbe06971c89bda7109e3af3f91883afb596b02191367140e9a27ca1214e536"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-101-coxe-16-17"
+source_fingerprint = "sha256:01bde64d9fce52f54bde86da638f56a907f119fb7359e6433ffa2ac477ae072d"
+locus = "Psalm CII §§16–17, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. Expositions on the Psalms, Oxford English abridged by A. Cleveland Coxe. Psalm CII §§16–17, NPNF I.8. The Gentile wall meets the other in the cornerstone, and Christ who lays the foundation in lowliness will appear as judge."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-101-coxe-16-17"]
+
+[[sources]]
+id = "aug-hand"
+binding_index = 41
+binding_sha256 = "e001a70189f52c86983bd6d896211e5648a4fb2d5d26881f74c90254c5c2cc70"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"
+source_fingerprint = "sha256:2dbb5c01f279cd4bf9e6451a7bebb960564a619a198d1b8c2f9d5fa86948e37a"
+locus = "Psalm CXVIII §§10–11, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. Expositions on the Psalms, Oxford English abridged by A. Cleveland Coxe. Psalm CXVIII §§10–11, NPNF I.8. The right hand lifts the lowly and gives victory through suffering, as Christ conquers by loving those who rage against him."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"]
+
+[[sources]]
+id = "aug-avenger"
+binding_index = 42
+binding_sha256 = "de3c98619c1ab2ae96965836ad9c31cd0d6e0d5984b818bfc04c00ba94436e7b"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-78-coxe-14"
+source_fingerprint = "sha256:1c2ef0245d64a2aa746cec63fbde0f1164e72f2087985b02940203f8415b2357"
+locus = "Psalm LXXIX §14, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. Expositions on the Psalms, Oxford English abridged by A. Cleveland Coxe. Psalm LXXIX §14, NPNF I.8. Love of divine justice excludes hoping God will hurt the enemy more than we could, even while we feed him."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-78-coxe-14"]
+
+[[sources]]
+id = "bell-96-1"
+binding_index = 43
+binding_sha256 = "2f8e211dfb0625416358208ad5167ebbc0ee6dd67a53dd1b00956cbad8f1e808"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-1"
+source_fingerprint = "sha256:293fffea488141ff825dfab37ef0a454f2a9c864aa6cca437a27b00b1bc9f4da"
+locus = "Psalm 96, explanation 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. A Commentary on the Book of Psalms, abridged English of John O’Sullivan. Psalm 96, explanation 1. Bellarmine offers both the supreme rule of God over earthly kings and the reign of the risen Christ."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-1"]
+
+[[sources]]
+id = "bell-96-8"
+binding_index = 44
+binding_sha256 = "c17ce08e59478dc4a934f3fbc254f198b7aac718edc3347bcc85e7a2d4b5033e"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-8"
+source_fingerprint = "sha256:7c1c9e76afedd1b45ac153df143b3c349cd652f65427185022d44e623d9640af"
+locus = "Psalm 96, explanation 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. A Commentary on the Book of Psalms, abridged English of John O’Sullivan. Psalm 96, explanation 8. Sion rejoices because even the angels are subjects of the one just king."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-8"]
+
+[[sources]]
+id = "bell-101-16"
+binding_index = 45
+binding_sha256 = "28cf896f297810a43883142180258b0c034f69671bee65c9b19b2149c6a99d3c"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"
+source_fingerprint = "sha256:36f5f0dd4890f1b4911e750cad736970b6b91710ce7ea5bb4a261d32536ae248"
+locus = "Psalm 101, explanation 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. A Commentary on the Book of Psalms, abridged English of John O’Sullivan. Psalm 101, explanation 16. The building of Sion in lowliness is present and the glorious judgment future."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"]
+
+[[sources]]
+id = "bell-117-16"
+binding_index = 46
+binding_sha256 = "4e3ebc341f843fd7010ab51fcf2a1757ee6445489c1c1c30e29be6897f9670e4"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-117-explanation-16"
+source_fingerprint = "sha256:4d27560790303246b04d258d5b43fdd8cdfb17f336490f0ec88125e327ca1f9c"
+locus = "Psalm 117, explanation 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. A Commentary on the Book of Psalms, abridged English of John O’Sullivan. Psalm 117, explanation 16. The right hand can signify the Son through whom the Father works, and the repeated clause expresses joy."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-117-explanation-16"]
+
+[[sources]]
+id = "chrys-will"
+binding_index = 47
+binding_sha256 = "01e482e95fc8988d636b53aa031bcb0da9c1adfba076dde95c21beeb0e699046"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXV §2 on Matthew 8:2–3, NPNF I.10, lines 16331–16350"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 2, last_chapter = 8, last_verse = 3 }]
+
+[[sources]]
+id = "chrys-touch"
+binding_index = 48
+binding_sha256 = "0a78bffcfe8a3f4bd44f295b5cbebd1128bcd00cd63f540aedbb6521c25863be"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXV §2 on Matthew 8:3, NPNF I.10, lines 16370–16396"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 3, last_chapter = 8, last_verse = 3 }]
+
+[[sources]]
+id = "chrys-priest"
+binding_index = 49
+binding_sha256 = "066760df55c00afa1c9728a199a0e789b042f60193afcaeaeb384bab9883c1f3"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXV §3 on Matthew 8:4, NPNF I.10, lines 16435–16449"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 4, last_chapter = 8, last_verse = 4 }]
+
+[[sources]]
+id = "chrys-offer"
+binding_index = 50
+binding_sha256 = "3f3d8f50c15aee09c6d69a92f39b6b9538c1011546bee10e5c7574b3e5b922fc"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXVI §1 on Matthew 8:5–8, NPNF I.10, lines 16702–16724"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 5, last_chapter = 8, last_verse = 8 }]
+
+[[sources]]
+id = "chrys-orders"
+binding_index = 51
+binding_sha256 = "4e5a7be30dfdf5fc4dd04d0a27cc3997ef1453644c4eeffeb7f91018ffa059af"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXVI §4 on Matthew 8:9, NPNF I.10, lines 16909–16920"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 9, last_chapter = 8, last_verse = 9 }]
+
+[[sources]]
+id = "chrys-kingdom"
+binding_index = 52
+binding_sha256 = "5eb489b67a49d9dbd8d4cdb79f8a00805fc8bf328c8cfe34e82a028bcbcd6dd3"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "XXVI §5 on Matthew 8:10–12, NPNF I.10, lines 16938–16959"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 10, last_chapter = 8, last_verse = 12 }]
+
+[[sources]]
+id = "aug-roof"
+binding_index = 53
+binding_sha256 = "0e7998c9bc55ccaeb4395c969c33ce3dab665a13508f047b8cf1a1d57b1e26ae"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XII (Benedictine 62) §1, NPNF I.6, lines 28436–28449"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 7, last_chapter = 8, last_verse = 8 }]
+
+[[sources]]
+id = "aug-guests"
+binding_index = 54
+binding_sha256 = "8295b1f9ec162789f24b7d4444c5816e4f3fe007d662c13cac53bc5211f7b065"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XII (62) §3, NPNF I.6, lines 28478–28493"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 8, last_chapter = 8, last_verse = 10 }]
+
+[[sources]]
+id = "aug-majesty"
+binding_index = 55
+binding_sha256 = "0caae1cc0c19a37baf1bb7cba530e13ed99d30ff324872891928c6946ef0c369"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XII (62) §4, NPNF I.6, lines 28495–28518"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 9, last_chapter = 8, last_verse = 9 }]
+
+[[sources]]
+id = "aug-feast"
+binding_index = 56
+binding_sha256 = "bfb284574b473ca8bcddc52e44598721ce85204b699ebcb0dd53a9915cd6fce7"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XII (62) §§6–7, NPNF I.6, lines 28545–28569"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 11, last_chapter = 8, last_verse = 12 }]
+
+[[sources]]
+id = "chrys-need"
+binding_index = 57
+binding_sha256 = "d942efdad84be7884a407055b6151e82e299e9ec39d6d9ff884e65e5aee6d5e3"
+source_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:946397ac23b4e49f16695157c22db50cfc802f7f641d83f8b8405552513cdc02"
+locus = "XXII on Romans 12:16, NPNF I.11, lines 45950–45969"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 16, last_chapter = 12, last_verse = 16 }]
+
+[[sources]]
+id = "chrys-peace"
+binding_index = 58
+binding_sha256 = "2788fc52bba9fbd3238c46b8567c2c68048bcc09e492749908aa7251906ae4b4"
+source_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:946397ac23b4e49f16695157c22db50cfc802f7f641d83f8b8405552513cdc02"
+locus = "XXII on Romans 12:17–18, NPNF I.11, lines 45971–46003"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 17, last_chapter = 12, last_verse = 18 }]
+
+[[sources]]
+id = "chrys-wrath"
+binding_index = 59
+binding_sha256 = "a2f0c883d8120305679edff801e5de8e6548699423fa579ffac91171eef55185"
+source_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:946397ac23b4e49f16695157c22db50cfc802f7f641d83f8b8405552513cdc02"
+locus = "XXII on Romans 12:19, NPNF I.11, lines 46005–46016"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 19, last_chapter = 12, last_verse = 19 }]
+
+[[sources]]
+id = "chrys-coals"
+binding_index = 60
+binding_sha256 = "1135d338b763e237911e270fa38d19b732363fde2a704afaaca555206df2d7d6"
+source_id = "segment.john-chrysostom.homilies-on-romans.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:946397ac23b4e49f16695157c22db50cfc802f7f641d83f8b8405552513cdc02"
+locus = "XXII on Romans 12:20–21, NPNF I.11, lines 46018–46047"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 20, last_chapter = 12, last_verse = 21 }]
+
+[[sources]]
+id = "aug-coals"
+binding_index = 61
+binding_sha256 = "7b2116f90b7c5c9f6760b27fbdc804b669616b51b941830f16203c2054d5e426"
+source_id = "segment.augustine.de-doctrina-christiana.ccel-web-2026-09-17.complete-work"
+source_fingerprint = "sha256:004bf21aa42d430e5a5ebf9b654f5bd2e409844b0f65aec733a4f8962c78ec41"
+locus = "III.16.24, NPNF I.2, lines 48090–48100"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English selection is located in the volume. Its exact boundaries and verse correspondence still need a shared passage record."
+missing_criteria = ["verified-passage", "scripture-edge"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 20, last_chapter = 12, last_verse = 20 }]
+
+[[sources]]
+id = "bede-joseph"
+binding_index = 62
+binding_sha256 = "82f837595b0bde417d4ed3c505888e557cb0218d5c5f4fa924a9b52e9dee750f"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"
+source_fingerprint = "sha256:77ef2191f1e8001a08ab919059a4e2f685451968d860a5e4598cdbb0a13e79f2"
+locus = "II, on Luke 4:22, PL 92, 375A–C"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already maps this verified passage. In Lucae evangelium expositio. II, on Luke 4:22, PL 92, 375A–C. Recognition of Christ in word and deed gives way to contempt because the people know his family."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"]
+
+[[sources]]
+id = "guer-birth"
+binding_index = 63
+binding_sha256 = "dfadc8fb237da4f6c18a1e5842899a6b863268ab49484ffdd28a356f15ea4e5b"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Third Sunday after the Epiphany, p. 572, after the Epistle"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The page image establishes the English wording. The shared commentary needs a checked passage for this paragraph of the Sunday exposition."
+missing_criteria = ["verified-passage", "formulary-locus"]
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 18, last_chapter = 12, last_verse = 18 }, { token = "Rom", first_chapter = 12, first_verse = 21, last_chapter = 12, last_verse = 21 }]
+
+[[sources]]
+id = "guer-touch"
+binding_index = 64
+binding_sha256 = "adfec6d0cc2044649876616edf1475fd17785e11461e0f7c0a01a50c9398e0fe"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Third Sunday after the Epiphany, p. 574, after the Gospel"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The page image establishes the English wording. The shared commentary needs a checked passage for this paragraph of the Sunday exposition."
+missing_criteria = ["verified-passage", "formulary-locus"]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 3, last_chapter = 8, last_verse = 10 }]
+
+[[sources]]
+id = "guer-word"
+binding_index = 65
+binding_sha256 = "cdef49ad08bd8dc181dd5cf16420a97a7647b15a822eb15492bfd096fe3c7c53"
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Third Sunday after the Epiphany, p. 576, before the Communion"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The page image establishes the English wording. The shared commentary needs a checked passage for this paragraph of the Sunday exposition."
+missing_criteria = ["verified-passage", "formulary-locus"]
+scripture_extents = [{ token = "Luke", first_chapter = 4, first_verse = 22, last_chapter = 4, last_verse = 22 }]
