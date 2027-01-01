@@ -71,3 +71,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor
 Vinculé el facsímil de Migne (PG 62, París, 1860) y precisé el alcance del pasaje griego de la homilía II. Comprobé las sumas SHA-256 de las dos imágenes de Internet Archive y cotejé la columna 400 en latín (n401) y en griego (n402). No descargué el PDF completo. El texto griego ya está en la colección de comentarios. Queda pendiente de incorporación la versión latina.
 
 Los 27 pasajes y los ocho bloques de Torres Amat conservan sus identificadores. Cotejé 25 extractos con los textos registrados y los dos restantes con las imágenes de Migne y Schuster. Los 56 vínculos tienen 58 decisiones sobre el uso de las fuentes.
+
+## author-study · iteración 0 · revisión de 1 Tes 1, 8-9 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Revisé el comienzo, la explicación de la Epístola y del Evangelio, la interpretación del testimonio y las referencias. En 1 Tes 1, 9 se habla de Pablo y sus compañeros. Ante la pregunta de quién se adelanta a contar la noticia, la homilía II de Crisóstomo señala a quienes no presenciaron los hechos. Ni el texto griego ni la versión latina nombran a los oyentes del relato. Precisar que se lo contaban a Pablo excedía lo documentado. Distinguí también a los oyentes de Jesús de los de Crisóstomo en el comentario de la mostaza.
+
+El estudio tiene 7076 palabras de exposición. Revisé las 91 entradas de la hoja de citas, los 27 pasajes, las 31 notas y las correcciones finales. Comparé además los versículos de contexto con Torres Amat y los paralelos latinos con la Vulgata clementina. Pasaron las comprobaciones de contenido y fuentes y la conversión web. Leí en la página convertida los pasajes revisados. No se preparó una edición impresa.

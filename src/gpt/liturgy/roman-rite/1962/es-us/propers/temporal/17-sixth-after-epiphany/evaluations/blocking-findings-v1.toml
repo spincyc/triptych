@@ -46,15 +46,15 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany"
 provider = "gpt"
-run_id = "af11d1419f135b6b"
+run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
-stage = "homily-review"
+stage = "research-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -73,12 +73,12 @@ observation_count = 0
 stage = "research-review"
 iteration = 0
 disposition = "PASS"
-run_id = "af11d1419f135b6b"
+run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -112,6 +112,14 @@ severity = "advisory"
 location = "sections/homily/10-body.tex:56"
 problem = "Después de nombrar a Agustín y al Señor en la misma frase, «Entre las maravillas que él reconoce en los mártires está la de haber vencido con su amor» deja momentáneamente en duda quién reconoce la maravilla y quién vence. Las frases siguientes aclaran que se trata de lo que hizo Cristo en los mártires."
 required_result = "Dar sujeto expreso a las dos frases. Por ejemplo, «Ahí está la Iglesia, dice san Agustín, viva y contando las obras del Señor. En los mártires vemos una de esas obras. Quien recibía los golpes vencía con su amor a quien lo golpeaba»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-001"
+severity = "advisory"
+location = "research/interpretations.md:11"
+problem = "En «Imagina que sus oyentes hacen cuentas» el posesivo puede referirse a los oyentes de Crisóstomo. En la homilía XLVI, 2, el predicador imagina la inquietud de quienes escuchaban las parábolas de Jesús."
+required_result = "Al desarrollar el argumento, expliciten de quién se trata. «Crisóstomo imagina qué podrían preguntarse los oyentes de Jesús después de oír las dos parábolas. Si se pierde tanta semilla, ¿cuántos llegarán a creer?»"
 
 [[advisories]]
 stage = "synthesis-review"
