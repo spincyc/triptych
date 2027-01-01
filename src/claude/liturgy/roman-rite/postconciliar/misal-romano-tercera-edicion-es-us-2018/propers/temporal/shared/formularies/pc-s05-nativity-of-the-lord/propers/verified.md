@@ -22,6 +22,12 @@ run read*.
 only added to it. Where the words above, and the table of the Masses located
 only, call the Mass at Dawn uncollated, they give the state before this
 addition. What it read is listed under *What the Dawn's run read*.
+**Day Mass added:** 31 December 2026, by the context resolution of the Claude
+`proper-study` v26 run `cff531388314c3e3` (model Claude Opus 5.6) for
+`PC-S05-ABC-DAY`. That run took this record as the Dawn's run had left it and
+only added to it. Where the words above, and the section on the Masses located
+only, call the Mass during the Day uncollated, they give the state before this
+addition. What it read is listed under *What the Day's run read*.
 **Provider:** Anthropic Claude.
 
 This is a non-publishable source of record at the stable registry's fixed path
@@ -121,6 +127,30 @@ and no commemoration is printed.
 The formulary prints no Offertory antiphon, second Collect, *Hanc igitur*,
 prayer over the people, second antiphon at either place or rubric of colour.
 
+## The Mass during the Day
+
+*Tempus Nativitatis, Die 25 decembris, In Nativitate Domini, Sollemnitas, Ad
+Missam in die*, physical pp. 106–107. It begins on p. 106 after the Mass at Dawn.
+The page turns between the Communion antiphon's citation and its text, and the
+formulary ends on p. 107 before the Holy Family. No rubric states an hour, and no
+commemoration is printed.
+
+| Order | Element | Latin incipit or locator | Printed citation or rubric | Status in the formulary |
+| ---: | --- | --- | --- | --- |
+| 1 | Entrance antiphon (*Ant. ad introitum*) | *Puer natus est nobis, et filius datus est nobis* | *Is 9, 6*, without *Cf.*, in the witness; ***Cf. Is 9, 5*** in the 2008 state (finding Y2) | appointed; one antiphon |
+| — | Gloria | — | *Dicitur Gloria in excelsis.* | said |
+| 2 | Collect (*Collecta*) | *Deus, qui humanae substantiae dignitatem* | conclusion *Qui tecum* | appointed |
+| — | Creed | — | *Dicitur Credo. Ad verba Et incarnatus est genuflectitur.* | said, kneeling at those words |
+| 3 | Prayer over the Offerings (*Super oblata*) | *Oblatio tibi sit, Domine, hodiernae sollemnitatis accepta* | conclusion *Per Christum* | appointed |
+| 4 | Preface | One of three, as at the Vigil: I (*De Christo luce*), Order of Mass no. 35, physical pp. 312–313; II (*De restauratione universa in Incarnatione*), no. 36, pp. 313–314; III (*De commercio in Incarnatione Verbi*), no. 37, pp. 314–315 | *Praefatio de Nativitate, pp. 520-522.* (finding Y4) | appointed; I, II and III are alternatives |
+| 5 | Proper *Communicantes* | As at the Dawn, day form, physical p. 349 | *Quando adhibetur Canon romanus, dicitur Communicantes proprium* (finding Y5) | conditional on Eucharistic Prayer I |
+| 6 | Communion antiphon (*Ant. ad communionem*) | *Viderunt omnes fines terrae salutare Dei nostri* | *Cf. Ps 97, 3* | appointed; one antiphon |
+| 7 | Prayer after Communion (*Post communionem*) | *Praesta, misericors Deus, ut natus hodie Salvator mundi* | conclusion *Qui vivit et regnat in saecula saeculorum* | appointed |
+| 8 | Solemn blessing | As at the Vigil, *Deus infinitae bonitatis*, physical pp. 370–371 | *Adhiberi potest formula benedictionis sollemnis, pp. 606-607.* (finding Y6) | optional |
+
+The formulary prints no Offertory antiphon, second Collect, *Hanc igitur*,
+prayer over the people, second antiphon at either place or rubric of colour.
+
 ## The other two Masses, located only
 
 | Mass | Physical pages | State |
@@ -131,6 +161,10 @@ prayer over the people, second antiphon at either place or rubric of colour.
 The Mass at Dawn was collated on 30 December 2026, after this table was written:
 see *The Mass at Dawn* above and its findings below. The Mass during the Day is
 still located only.
+
+The Mass during the Day was collated on 31 December 2026: see *The Mass during
+the Day* above and its findings below. No Mass of this parent is now without a
+collation.
 
 ## Findings on the Vigil Mass
 
@@ -379,6 +413,129 @@ the Catholic Book Publishing index and the Liturgical Press p. 665. These agree
 with findings 2, 5, 6 and 7. It did not repeat findings 1, 3 and 4 or the
 findings on the Night.
 
+## Findings on the Mass during the Day
+
+These findings are numbered with Y, because D is taken by the Dawn's.
+
+- **Y1. Composition.** The eight units above, in that order, with the Gloria and
+  Creed rubrics, are the whole Missal formulary.
+- **Y2. 2008 variation list: one entry touches this formulary.** Under *Tempus
+  Nativitatis* the list replaces *Is 9,6* with *Cf. Is 9,5* in the Entrance
+  antiphon's citation at printed pp. 160 and 165. The witness prints *Is 9, 6*
+  without *Cf.* over an antiphon at two places only, here and at 31 December
+  (physical p. 109), which has the same text. That p. 160 is this Mass follows
+  from the order of the two places. The entry changes the number to the *Nova
+  Vulgata*'s and adds *Cf.*; it changes no word. No other entry is attached to
+  this formulary, to the Prefaces, to the *Communicantes* or to the blessing.
+  This is a bounded check of a list, not a collation of a 2008 printing.
+- **Y3. The antiphons.** They were compared with the tracked Clementine Vulgate
+  and with the registered *Nova Vulgata* pages of Isaiah and the Psalms (fresh
+  copies hash-matched). The verse of Isaiah is 9, 5 in the 2008 citation and the
+  *Nova Vulgata*, and 9:6 in the Clementine.
+  - *Entrance.* It adapts its verse. Both Bibles begin *Parvulus enim natus est
+    nobis*; the antiphon has *Puer* and no *enim*. Both have *factus est
+    principatus*; the antiphon has *cuius imperium*. *Imperium* stands in both in
+    the next verse. For the whole series of names the antiphon has one, *magni consilii Angelus*. A search of the whole tracked
+    Clementine finds *magni consilii* nowhere, and the *Nova Vulgata*'s verse does
+    not have it. So the child of this antiphon is not called God, Father or
+    Prince of peace; those names are in the verse and not in what is sung. Where
+    the title comes from is for research.
+  - *Communion.* It is one line of its psalm. Both Bibles have *termini terrae*
+    at Ps 97:3; the antiphon has *fines terrae*. Is 52:10 has *videbunt omnes
+    fines terrae salutare Dei nostri*, so the antiphon has Isaiah's noun and the
+    psalm's past tense. *Salutare Dei nostri* stands in the Clementine in these
+    two verses only (finding 4). The Missal cites the psalm alone, with *Cf.*
+    Whether *fines* came from Isaiah or from another Latin text of the psalm is
+    not shown here.
+- **Y4. The Preface.** As at the Dawn (finding D4), the formulary names no title
+  and no number, prints no Preface inside itself and sends the reader to pp.
+  520–522. The rubrics of nos. 35, 36 and 37 assign each of the three, in the same
+  words, to the Masses of the Nativity and of its octave. So a Preface of the
+  Nativity is appointed, any of the three satisfies the rubric, and none is
+  preferred for this Mass. An argument that needs a word from one of them must
+  name it. Knowing God *visibiliter* and being drawn to what is unseen are in I
+  only. *Invisibilis in suis, visibilis in nostris* is in II only. *Hodie*,
+  *commercium* and *mirando consortio* are in III only.
+- **Y5. The *Communicantes* takes the day form.** The rubric after each Preface
+  (finding 5) gives the night form to the Vigil and the Night, and *deinde semper*
+  the day form, *diem sacratissimum … quo*.
+- **Y6. The blessing.** It is optional twice over, as at the Dawn (finding D6), and
+  no rubric assigns *noctem* or *diem*. That *diem* suits this Mass is an inference,
+  by likeness with finding Y5. Its first invocation has darkness driven off by the
+  Son's incarnation; its third asks that those present be *consortes* of the
+  heavenly Church, the word that this Mass's Collect has of the godhead. Its
+  second recalls the shepherds, who are not in this Mass's Gospel. No citation is
+  printed.
+- **Y7. What the texts share with others in this Missal** (literal search of the
+  witness's text layer).
+  - The Entrance antiphon is also that of 31 December (p. 109).
+  - The Collect's last clause, on sharing in the godhead of him who took a share
+    in our manhood, stands with small changes in the words that the deacon or
+    priest says quietly as he pours water into the wine (Order of Mass no. 24,
+    p. 309; also p. 386). Its pair *mirabiliter … mirabilius*, of God's making of
+    man and his greater work after it, has two likenesses in the Easter Vigil: the
+    shorter prayer after the reading of the creation (p. 213) and the blessing of
+    water (p. 221; also p. 779).
+  - The Prayer over the Offerings shares *divini cultus nobis est indita
+    plenitudo* and *perfecta placatio* with the prayer over the offerings of 23
+    December (p. 102).
+  - The openings of the Collect and of the Prayer after Communion, and the
+    Communion antiphon, were found nowhere else.
+- **Y8. How the prayers are built.** These points bear on any description of
+  them.
+  - *Collect.* The object of both verbs, *condidisti* and *reformasti*, is the
+    dignity of human nature. The Son is not named: he is *eius … qui*, and the
+    conclusion *Qui tecum* takes him up. Two words for sharing are used,
+    *consortes* of us and *particeps* of him. *Dignatus* answers *dignitatem* in
+    sound. The prayer names neither the image of God nor this day.
+  - *Prayer over the Offerings.* *Qua* may go back to *oblatio* or to
+    *sollemnitatis*, and the Latin of this prayer allows both. In the prayer of 23
+    December the second clause has the same words, and there *qua* can only be the
+    offering. That favours the offering here and does not prove it. *Et … et*
+    joins two gifts: the *placatio* that completes our reconciliation, and the
+    fullness of divine worship.
+  - *Prayer after Communion.* The subject of both clauses is *natus hodie Salvator
+    mundi*. The comparison is *sicut … ita et*. *Divinae … generationis* is our
+    being born of God, as *nobis* shows, of which he is *auctor*; the prayer asks
+    that he be also *largitor* of immortality. It ends with the Son as its subject,
+    and so its conclusion is *Qui vivit et regnat*.
+- **Y9. The Spanish book.** Finding 7 holds here too. The two previews show no
+  page of this formulary, and its Spanish heading, its rubrics and its texts are
+  not collated.
+
+- **Y10. Older sources of this Mass's texts** (added by the research stage of the
+  same Day run, 31 December 2026, and corrected the same day from the transcriptions
+  that source registration checked on the page images).
+  - *Entrance.* *Puer natus est nobis* stands at the day Mass in the Gregorian
+    antiphonary (PL 78, cols. 646 C-647 A) and in the margin of the Hadrianum (Wilson
+    1915, pp. 11-13). Leo quotes the verse as *Ecce natus est puer, et datus est
+    nobis filius, cujus imperium super humeros ejus* (*Sermo* 59, 4; PL 54): the
+    chant's *puer* and *cuius imperium*. *Magni consilii* is the Septuagint's
+    title; Augustine (*In Ioannem* 24, 7) and Jerome (*In Isaiam* III, on 9:6) have
+    it in Latin. No Latin Bible read has the whole line.
+  - *Communion.* *Viderunt omnes fines terrae* is there too, at the gradual and
+    the Communion. Augustine (*Enarratio* 97, 3) and Cassiodorus quote Ps 97:3
+    with *fines terrae*, so the antiphon need not have taken *fines* from Isaiah.
+  - *The three prayers.* All stand in the Veronense (ed. Feltoe 1896) in nearly
+    today's words; the offertory prayer has *festivitatis* there and a further
+    clause. The Gelasian (Wilson 1894, pp. 4-5) has two of them at the day, in section
+    I. iv: *Praesta, misericors Deus* as the second prayer, before the Secret, and the
+    offertory prayer as the Secret. The Collect stands apart, in section I. v, among
+    prayers for Vespers or Matins, with *ut eius efficiamur in divina consortes*. The
+    Hadrianum has another Collect and offertory prayer at the day, and *Praesta … natus
+    hodie* as the last prayer; it gives this Collect after the Mass, under *Aliae
+    orationes*. The Roman Missal of 1922 has only the last prayer at its third Mass.
+
+### What the Day's run read
+
+It fetched the Latin witness, the *Notitiae* issue and both previews again on 31
+December 2026, and each matched the hash given above. It read physical pp. 102,
+104–107, 109, 213, 221, 309, 312–315, 349, 370–371, 386 and 779 in the text layer,
+pp. 106–107 also in page images; the *Notitiae* list at artifact pp. 51–54; the
+Catholic Book Publishing index and the Liturgical Press p. 665. These agree with
+findings 2, 4 (for *salutare Dei nostri*), 5, 6, 7, D4 and D5. It did not repeat
+finding 1, or the findings on the Night and the Dawn that are not named here.
+
 ## Open for research
 
 - The older Latin sources of both antiphons, and the source of the Communion
@@ -396,3 +553,9 @@ findings on the Night.
 - For the Mass at Dawn, finding D10 answers in part. Still open: where the Prayer
   after Communion comes from; and when *sanctus* replaced *iustus*, and *veniet*
   replaced *venit*, in the Communion antiphon.
+- For the Mass during the Day: the Latin text from which *magni consilii Angelus*
+  and *cuius imperium* come; the Latin text of the psalm with *fines*; and the
+  early sacramentaries for its three prayers. The English leaf's
+  `propers/verified.md` names loci to begin from; none was checked here. Finding
+  Y10 answers in part. Still open: a Latin Bible with the whole line of the
+  Entrance antiphon.
