@@ -1,0 +1,96 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/11-holy-family"
+provider = "claude"
+run_id = "3cb161bc0882970d"
+workflow = "proper-study"
+workflow_version = 26
+stage = "research-review"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 3
+disposition = "CHANGES_REQUIRED"
+run_id = "3cb161bc0882970d"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-TWO-FATHERS-ONE-CARRIER"
+severity = "blocking"
+location = "research/interpretations.md, reading 2 `two-fathers`: Controlling claim (lines 261-271), Carrying authors (273-293), with 'Who may carry' (39-41) and the Comparison row 'Leading author' (1042); research/scope.md section 4, Gospel row ('C2 Augustine'), and section 6"
+problem = "Reading 2 has one carrying author. Under 'Carrying authors and their reasoning' stand three entries, all Augustine (Sermo 51, De nuptiis I.12, De consensu II.1.2-3); scope.md section 4 gives 'C2 Augustine' alone; the only bindings that say 'Carries «two-fathers»' are his (81, 82, 211, 273, 274). The three-document profile asks that each interpretation draw substantively on at least two distinct Fathers or saints who agree on its controlling claims, and says that other writers may support 'provided two eligible authors carry the reading'; the study's manifest must then name two in `carrying_authors`. Three works of one Father are one author. The record does not meet this, nor say that it does not. It says instead that the Church's teaching 'and not a count of authors' decides; that settles what may be taught, not whether two authors make the argument. The others are classed as supporting, limiting or contrary: Jerome, Bernard and Albert deny the word 'truly father', and Bede on 2:33 gives Jerome's answer and then Augustine's. So a drafter would have to choose the second author without research, and would be likely to credit someone with Augustine's whole thesis. 'Who may carry' also gives the wrong picture: it lists six names as the Fathers and Doctors with a row in the standing register, while scope.md section 6 and the register itself have others who are eligible, among them Thomas Aquinas, Cyril of Jerusalem, Chrysostom and Bonaventure."
+required_result = "Name a second eligible author (a Father, a canonized saint or a Blessed) who carries reading 2, set out his reasoning under 'Carrying authors', and say exactly which clauses of the controlling claim he holds and which are Augustine's alone. If no author holds the claim as worded, reword it to what two do hold and keep the rest beside it as Augustine's and the Church's. The passages already bound offer material; the choice is the research stage's. Aquinas, Summa III, 29, 2 (binding 282) argues that the marriage was omnino verum in its form, the undivided union of souls, and reached its second perfection in the bringing up of the child, from Augustine's De nuptiis; but in III, 28, 1 ad 1 he sets Bede's answer and Augustine's side by side with vel, and that limit must stand. Redemptoris custos 7 itself pairs Augustine and Thomas on the nature of this marriage (its note 15 cites III, q. 29, a. 2), while the record says only that the number cites Augustine. Bede on 2:48-49 and Cyril of Jerusalem, Catechesis VII.9, give the name of father to service and care, which is less than Augustine's claim. Correct 'Who may carry' so that it agrees with the register and scope.md section 6, and bring the Comparison table, scope.md sections 4 and 6, and the contexts and disposition reasons of the bindings concerned into line."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-HIDDEN-KING-CARRIERS-DIVIDED-ON-GROWTH"
+severity = "blocking"
+location = "research/interpretations.md, reading 3 `hidden-king`: Controlling claim (lines 526-534), the table row at line 47, Carrying authors (536-559) and Difficulty 1 (from 688; Bernard at 693, Jerome at 696-700); research/source-bindings.toml, bindings 84 and 87, and their rows in research/source-dispositions.toml"
+problem = "The controlling claim ends its account of Lk 2:52 with 'So it was a real growth, of the human and not of the Word', and the table says that 'he truly lived a human growth'. Of the three carrying authors only Athanasius says so (Contra Arianos III.52-53). Bernard, who is named as a carrying author, denies it of wisdom and grace on this same verse: 'non secundum quod erat, sed secundum quod apparebat, intelligendum est: non quia videlicet aliquid ei novum accederet, quod ante non haberet; sed quod accedere videretur' (Super Missus est II.10, binding 87; the published Spanish is 84). Jerome, the other leading author, is placed by the record itself near that answer: he will seem to advance, but the womb held a perfect man (on Jer 31:22), and the infancy of the body took nothing from the divine wisdom (on Is 7:15). The profile requires the authors to agree on the controlling claims and any narrower disagreement to be kept beside the claim concerned. Difficulty 1 lists Bernard and Jerome under 'He showed more and more what he had', but nowhere says that these are two of the reading's three carriers and that they do not hold the clause; nor does the controlling claim. The contexts and disposition reasons of bindings 84 and 87 hide it further: 84 is classed only as 'Contrary witness in «two-fathers»' with 'how what appeared is to be understood', though the passage is on Lk 2:52 and belongs to reading 3. The question 'how can Wisdom grow?' is one of the two that this reading answers, so a study drafted from the record would credit Bernard and Jerome with an answer that they reject or do not give."
+required_result = "Make the controlling claim one that its carrying authors hold together, and place the division beside it. For example: keep as the common claim that the Godhead was hidden in the flesh he took and was shown by degrees, and give the growth of the human as Athanasius's answer, with Bernard (Super Missus est II.10) and Jerome named there as not holding it; or keep the real growth as a controlling claim and have a second eligible author carry it with Athanasius (Ambrose, De incarnatione 7.71-76, binding 115, and Aquinas, III, 12, 2, bindings 117-121, are bound and argue it), stating that Bernard and Jerome carry the hiding only. In either case say for each carrying author which clause is his. Bring the table row at line 47, the Comparison table and scope.md sections 4 and 8.1 into line, and correct the contexts and disposition reasons of bindings 84 and 87 so that II.10 is recorded for reading 3, as a carrying author's contrary word on Lk 2:52."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-BERNARD-RESURR-3-4-CONTEXT"
+severity = "advisory"
+location = "research/source-bindings.toml, binding 225 (Bernard, In Resurrectione 3.4, context), and the same sentence in its row of research/source-dispositions.toml"
+problem = "The context says that Christ 'was subject to them until his thirtieth year'. Bernard says that he went down so as to be subject to them, and that what he had already begun he left off from then until his thirtieth year: 'quod jam tunc cœperat, extunc usque ad tricesimum ætatis suæ annum prorsus dimiserit' (binding 46). The term of years belongs to the work left off, not to the subjection, and reading 1, difficulty 3, turns on how long the subjection lasted. The body of interpretations.md says it rightly ('stretch the hidden years to the thirtieth')."
+required_result = "Reword the context and the disposition reason to say that he was subject to them and left off what he had begun until his thirtieth year."

@@ -1,0 +1,378 @@
+RETRIEVED -- Sanctae Familiae Iesu, Mariae, Ioseph (La Sagrada Familia, Dominica I post Epiphaniam),
+1962 Missale Romanum, with its public-domain antecedent in the Mame Missal of 1922
+Unedited finding aid. NOT publication text. Optical-reading errors are kept as they stand.
+
+Four machine pulls follow. None controls a published word. Every Latin form of the ten elements and
+of the two conditional chants in propers/verified.md was read on page images: the 1962 facsimile in
+300-dpi crops of each column (PDF pp. 120-121), the 1922 pages in 500-dpi crops (PDF pp. 614-616).
+The pulls let a later reader see what each text layer gives and where it fails. Retrieved and recorded
+on 2026-12-31 in the research stage (iteration 0) of proper-study run 3cb161bc0882970d.
+
+Each pull is reproduced byte for byte between its BEGIN and END lines, form feeds included. Where an
+extract does not end in a line feed, one is added before the END line; each stated extract SHA-256 is of
+the bytes as the tool emitted them.
+==============================================================================
+PULL 1 -- the controlling facsimile's embedded text layer, printed p. 39
+==============================================================================
+Represented edition : Missale Romanum, editio typica (Typis Polyglottis Vaticanis, 1962)
+Artifact            : artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf
+Retrieval URL       : https://media.churchmusicassociation.org/pdf/missale62.pdf
+Whole-file SHA-256  : 648fdb8fe830ed65a08aa4a95de6f94424c533ddf2398c8fc26b18735fd3518a
+                      82,815,941 bytes; fetched whole on 2026-12-31, equal to the registered SHA-256.
+Method              : poppler pdftotext 26.12.0, -layout, PDF p. 120. Two columns are flattened line by line.
+Boundaries shown    : the page opens with the rubrics on the First Sunday after the Epiphany; then the heading
+                      and nos. 261-267, Introit to paschal Alleluia. The Epistle breaks from the left column to the right.
+Known misreadings   : detached or lost drop capitals ("xsultat" for Exsultat, "omine" for Domine, "ratres" for
+                      Fratres); "MARINE" for MARIAE; "Graduate" for Graduale; "exsiiltet", "siibditus", "utriiisque";
+                      "tune" for tunc; "scrip- turn" for scriptum; "AUeliiia". The layer has no accents and few ligatures.
+Extract SHA-256     : 8e1d42df76f483f20e2d3704975bf0cabccd1af0fff084ba9407915de2ba84ec
+                      (4,129 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 1
+                             Sanctae Familiae Iesu, Mariae, Ioseph                         39
+
+        ^De dominica I post Epiphaniam suo die et Dominus donavit vobis, ita et vos.
+     nihil fit, sed eius locum tenet festum Sanc- Super omnia autem haec, caritatem ha-
+     tae Familiae Iesu, Mariae, Ioseph, cum omni-
+     bus iuribus et privilegiis dominicae.        bete, quod est vinculum perfectionis:
+        Diebus ferialibus a 7 ad 12 ianuarii ante et pax Christi exsultet in cordibus ve-
+     dominicam I post Epiphaniam occurren- stris, in qua et vocati estis in uno cor-
+     tibus, dicitur Missa de festo Epiphaniae; pore: et grati estote. Verbum Christi
+     post eandem dominicam vero Missa de ea-
+     dem dominica In excelso throno, ut infra habitet in vobis abundanter, in omni
+     40 cum G16ria et praefatione de Epiphania, sapientia, docentes, et commonentes
+     sine Ciredo et Communicantes proprio.        vosmetipsos, psalmis, hymnis, et can-
+                                                 ticis spiritualibus, in gratia cantantes in
+          Dominica I post Epiphaniam             cordibus vestris Deo. Omne, quodcum-
+         SANCTAE FAMILIAE                        que facitis in verbo, aut in opere, om-
+       IESU, MARINE, IOSEPH                      nia in nomine Domini Iesu Christi, gra-
+                      II classis                 tias agentes Deo et Patri per ipsum.
+                                                 Graduate                           Ps. 26, 4 264
+             Antiphona ad Introitum
+                Prov. 23, 24 et 25                  Unam petii a Domino, hanc requi-
+                                                 ram, ut inhabitem in domo Domini
+
+
+     E
+261          xsultat gaudio pater Iusti, gau-
+              deat Pater tuus et Mater tua,      omnibus diebus vitae meae. V. Ps. 83, 5
+              et exsiiltet quae genuit te.       Beati, qui habitant in domo tua, Domi-
+              Ps. 83, 2-3 Quam dilecta taber-    ne: in saecula saeculorum laudabunt te.
+    nacula tua, Domine virtutum! concupi-           Alleluia, alleluia. V. Isai. 45, 15 Vere 265
+    scit, et deficit anima mea in atria Do-      tu es Rex absconditus, Deus Israel Sal-
+    mini. V. Gloria Patri.                       vator. Alleluia.
+                                                     ^ In Missis votivis post Septuagesi-
+                       Oratio                      mam, omissis Alleluia et versu sequenti,
+262       omine Iesu Christe, qui, Mariae
+     D     et Ioseph siibditus, domesticam
+    vitam ineffabilibus virtutibus consecra-
+                                                   dicitur
+                                                   Tractus                    Hebr. 10, 5 266
+                                                      Hostiam et oblationem noluisti,
+    sti: fac nos, utriiisque auxilio, Familiae     corpus autem aptasti mihi. V. Ps. 39,
+    sanctae tuae exemplis instrui; et consor-      7-8 Holocaustum et pro peccato non
+    tium consequi sempiternum: Qui vivis           postulasti: tune dixi: Ecce venio.
+    et regnas cum Deo Patre in unitate.            V. Hebr. 10, 7 In capite libri scrip-
+       Et non fit commemoratio dominicae.          turn est de me: Ut faciam, Deus,
+                                                   voluntatem tuam.
+2(
+ >3 Lectio Epistolae beati Pauli Apostoli            ^ Tempore autem paschali omittitur
+       ad Colossenses.           Col. 3, 12-17     graduale, et eius loco dicitur :
+        ratres: Induite vos sicut electi Dei,         AUeliiia, aUeliiia. V. Prov. 8, 34 267
+     F   sancti et dilecti, viscera misericor-
+    diae, benignitatem, humilitatem, mo-
+                                                   Beatus homo qui audit me, et qui vi-
+                                                   gilat ad fores meas cotidie, et obser-
+    destiam, patientiam: supportantes invi-        vat ad postes ostii mei. Alleluia.
+    cem, et donantes vobismetipsis si quis         V. Col. 3, 3 Vita nostra est abscondita
+    adversus aliquem habet querelam: sicut         cum Christo in Deo. Alleluia.
+
+---------------------------------------------------------------- END PULL 1
+==============================================================================
+PULL 2 -- the same text layer, printed p. 40
+==============================================================================
+Source file         : the file of PULL 1
+Method              : poppler pdftotext 26.12.0, -layout, PDF p. 121. Two columns are flattened line by line.
+Boundaries shown    : nos. 268-272, Gospel to Postcommunion, with the rubrics; the page then goes on to the Mass
+                      of the First Sunday after the Epiphany (In excelso throno), which is not this formulary.
+Known misreadings   : "/ ° l u m" for Cum; "ilium" for illum; "fecistinobis"; "quserebatis"; "acat n s" for
+                      Placationis; "dicituf"; "Luc. 2, 42-5-2"; letters spaced out in the Offertory and the conclusion of
+                      the Secret.
+Extract SHA-256     : b629d840815e7f0c0605ebdb1bf7e4ef72af8e9d30e94adaafa1a35780a70d15
+                      (4,019 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 2
+   40                            Dominica I post Epiphaniam
+
+268 ^TjSequentia sancti Evangelii secun-            Per e u n d e m D o m i n u m n o s t r u m I e s u m
+    r
+       I 1 dum Lucam.              Luc. 2, 42-5-2   Christum, Filium t u u m : Q u i t e c u m vi-
+     / ° l u m factus esset Iesus annorum duo-      vit et regnat in unit ate.
+    K~s decim, ascendentibus illis Ieroso-             Et non fit commemoratio dominicae.
+    lymam secundum consuetudinem diei                  Praefatio de Epiphania, ratione temporis.
+    festi, consummatisque diebus, cum red-
+    irent, remansit puer Iesus in Ierusa-           Ant. ad Communionem           Luc. 2, 51 2 7 1
+    lem, et non cognoverunt parentes eius.            Descendit Iesus cum eis, et venit
+    Existimantes autem ilium esse in comi-          Nazareth, et erat subditus illis.
+    tatu, venerunt iter diei, et requirebant
+    eum inter cognatos et notos. Et non                             Postcommunio
+    invenientes, regressi sunt in Ierusalem,
+    requirentes eum. Et factum est, post
+    triduum invenerunt ilium in templo se-
+                                                    Q      uos caelestibus reficis sacramentis, 272
+                                                            fac, Domine Iesu, sanctae Familiae
+                                                    tuae exempla iugiter imitari: ut, in ho-
+    dentem in medio doctorum, audientem             ra mortis nostrae, occurrente gloriosa
+    illos, et interrogantem eos. Stupebant          Virgine Matre tua cum beato Ioseph;
+    autem omnes, qui eum audiebant, su-             per te in aeterna tabernacula recipi me-
+    per prudentia, et responsis eius. Et vi-        reamur: Qui vivis et regnas cum Deo
+    dentes admirati sunt. Et dixit mater eius       Patre in unitate.
+    ad ilium: Fili, quid fecistinobis sic? ec-         Et non fit commemoratio dominicae.
+    ce pater tuus, et ego dolentes quaereba-           T Si festum S. Familiae occurrerit die
+    mus te. Et ait ad illos: Quid est quod          13 ianuarii, Missa dicituf de festo S. Fami-
+    me quserebatis ? nesciebatis quia in his,       liae, sine commemoratione Baptismatis D.N.
+                                                    I. C , et sine commemoratione dominicae.
+    quae Patris mei sunt, oportet me esse?
+    Et ipsi non intellexerunt verbum, quod                               MISSA
+    locutus est ad eos. Et descendit cum
+    eis, et venit Nazareth: et erat subditus              DOMINICAE PRIMiE
+    illis. Et mater eius conservabat omnia                  post Epiphaniam
+    verba haec in corde suo. Et Iesus profi-          •[ Haec Missa dicenda est diebus feriali-
+    ciebat sapientia, et aetate, et gratia apud     bus huius hebdomadae.
+    Deum et homines.
+                                                         Antiphona ad Introitum
+        Credo.
+
+
+
+                                                    I
+                                                     n excelso throno vidi sedere virum, ^
+269
+    Ant. ad Offertorium            L u c . 2, 22      quern adorat multitudo Angelo-
+        Tulerunt Iesum parentes eius in Ie-           rum, psallentes in unum: ecce cu-
+    rusalem, u t sisterent e u m Domino.             .ius imperii nomen est in aeternum.
+                      Secreta                    Ps. 99, 1 Iubilate Deo, omnis terra: ser-
+270      acat    n s                             vite Domino in laetitia.
+    T)l       i ° i hostiam offerimus tibi,
+                                                    V. Gloria Patri.
+    JL Domine, suppliciter deprecantes:
+                                                   ^
+    ut, per intercessionem Deiparae Virginis minicae  Dicitur Gloria in excelsis, si Missa do-
+                                                          celebratur in feriis temporis Epi-
+    c u m beato Ioseph, familias nostras in phaniae, non vero, si post diem 13 ianuarii
+    pace et gratia t u a firmiter constituas. adhibetur.
+
+---------------------------------------------------------------- END PULL 2
+==============================================================================
+PULL 3 -- the same text layer, printed p. 285, the Epiphany Preface
+==============================================================================
+Source file         : the file of PULL 1
+Method              : poppler pdftotext 26.12.0, -layout, PDF p. 366. Two columns are flattened line by line.
+Boundaries shown    : the whole page: heading rubric, no. 1074, and the Sanctus.
+Known misreadings   : "PRJEFATTO"; "ssecula"; "tuse". No accents.
+Extract SHA-256     : 71e8e63bec7d36d3b8d40c0bbed058ce53b3ed1817e45ef11401f8f73953a0a1
+                      (1,508 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 3
+                                    Praefationes sine cantu                         285
+
+
+
+
+          PRJEFATTO DE EPIPHANIA DOMINI
+       Sequens praefatio dicitur: a) tamquam propria in Missis de festo Epiphaniae et de
+       Commemoratione Baptismatis D. N . Iesu Christi; b) tamquam de Tempore diebus
+                                        a 7 ad 13 ianuarii.
+
+
+1074             y. Per omnia ssecula saeculorum. R. Amen.
+                 V. Dominus vobiscum. R. Et cum spiritu tuo.
+                 V. Sursum corda. R. Habemus ad Dominum.
+                 V. Gratias agamus D o m i n o D e o nostro.
+                          R. Dignum et iustum est.
+
+
+       V     ere dignum et iustum est, aequum et salutare, nos tibi
+              semper et ubique gratias agere: Domine, sancte Pater,
+       omnipotens aeterne Deus: Quia, cum Unigenitus tuus in sub-
+       stantia nostrae mortalitatis apparuit, nova nos immortalitatis
+       suae luce reparavit. Et ideo cum Angelis et Archangelis, cum
+       Thronis et Dominationibus, cumque omni militia caelestis
+       exercitus, hymnum gloriae tuse canimus, sine fine dicentes:
+
+             Sanctus, Sanctus, Sanctus Dominus Deus Sabaoth.
+          Pleni sunt caeli et terra gloria tua. Hosanna in excelsis.
+                  Benedictus qui venit in nomine Domini.
+                              Hosanna in excelsis.
+
+                Infra Actionem Communicantes propr., ut infra in Canone 304.
+                                 Et dicitur in festo tantum.
+
+---------------------------------------------------------------- END PULL 3
+==============================================================================
+PULL 4 -- the 1922 antecedent's text layer, printed pp. 500-502
+==============================================================================
+Represented edition : Missale Romanum (Tours: Mame, 1922), editio quarta iuxta typicam
+Artifact            : artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a
+Retrieval URL       : https://archive.org/download/missaleromanum0000unse/missaleromanum0000unse.pdf
+Whole-file SHA-256  : 9873693a2937c6a573ed050351b30c545b7464b87b06390785e504fb0aac7005
+                      51,720,493 bytes; fetched whole on 2026-12-31, equal to the registered SHA-256.
+Method              : poppler pdftotext 26.12.0, -layout, PDF pp. 614-616. Two columns are flattened line by line.
+Boundaries shown    : p. 500 opens with the end of the preceding Mass; "FESTA JANUARII" and the heading open this
+                      formulary in its left column. P. 502 ends inside the postcommunion of the octave of the Epiphany.
+                      The commemorations of the Sunday and of the octave stand between the elements.
+Known misreadings   : "Familie", "Familiz", "Mariz" for Familiae, Mariae; "FR seetcestP" for Exsultat gaudio;
+                      "6mINE", "OTA", "()res", "Sraremcidt", "RESTA" for initial words; "|BI inate" for Placationis;
+                      "iPere" for Fratres; "hec", "mez"; "gui"; "requirénteseum"; most accents kept, some lost.
+Extract SHA-256     : 0990d2debd33504c9bf801e2fd0419873ed8af3f5144332c9885c1c329fb7d41
+                      (8,465 bytes, exactly as the tool emitted them)
+---------------------------------------------------------------- BEGIN PULL 4
+500         Sancte Familie Jesu, Mariz, Joseph
+Apdéstolo, tua circa nos Quam dilécta tabernacula
+propitiatus dona custddi. tua, Domine virtutum! con-
+Per Dominum.                     cupiscit, et déficit anima
+   Et fit Commemoratio Fe- mea in atria Domini. Y-
+ria, ut supra; et de ea legi- Gloria Patri.
+tur Evang. in fine in Missis
+non conyentualibus, si occur-                Oratio
+rat Feria Quatuor Temporum.          6mINE Jesu Christe, qui,
+   « In Missis votivis post           Mariz et Joseph subdi-
+Septuagesimam omnia dicun- tus, domésticam vitam inef-
+tur ut supra, sed post Gra-
+duale,    omissis   Alleluja_ et
+                                 fabilibus virtutibus conse-
+Versu sequenti, dicitur Tra- crasti : fac nos, utriusque
+clus.   Desidérium    ex Missa   auxilio,    Familie   sanctz
+ Statuit, de Communi unius tue exémplis instrui;            et
+Martyris 1° loco 3*              consortium consequi sem-
+   Tempore     autem    Paschali pitérnum : Qui vivis.
+Introitus et Offertorium su-       Et fit Com. Dominice infra
+muntur ex Missa Protexisti, Oct. Epiphanie :
+de Communi Martyrum 1° lo-
+co 16‘,reliqua dicuntur ut su-               Oratio
+pra, sed post Epistolam omit-        OTA, quesumus, Domi-
+tituar Graduale, et ejus loco         ne, supplicantis populi
+dicitur ¢                      celésti pietate proséquere :
+  Alleluja, allelija. V. Ps.   ut et que agénda sunt
+32,1. Gaudéte, justi, in Dé-   videant, et adimplénda que
+mino: rectos decet collau- viderint, convaléscant. Per.
+datio. Alleluja. ¥. Ps. 88, 6.   Deinde Com. Octava Epi-
+Confitebuintur cli           mirabi-
+                                       phaniee :
+lia tua,        Domine      : étenim               Oratio
+veritatem        tuam    in ecclésia   D™:       qui hodiérna die
+sanctorum. Alleluja.                        Unigénitum tuum gén-
+                                       tibus stella duce revelasti :
+        FESTA      JANUARII            concéde propitius; ut, qui
+                                       jam te ex fide cognovimus,
+ DOM.    INFRA OCT.      EPIPHANIZ     usque ad contemplandam
+                                       spéciem tuz        celsitudinis
+      SANCTZ FAMILIA                   perducamur. Per eumdem
+   JESU, MARIZ, JOSEPH                 Dominum.
+                Introitus
+                            Léctio Epistole beati Pauli
+        Proy.    23, 24 et 25 Apostoli ad Colossénses
+FR seetcestP paterJu-               Col. 3, 12-17
+    sti: gaudeat Patertuus iPere : Induite vos sic-
+    et Matertua,etexsultet      ut elécti Dei, sancti et
+que génuit te. Ps. 83, 2-3. dilécti, viscera misericor-
+           Sanctez Familiz Jesu, Mariz, Joseph                           501
+diz, benignitatem, humili-         sti, corpus          autem        aptasti
+tatem, modéstiam, patién-          mihi.       y. Ps.   39,   7-8.    Holo-
+tiam : supportantes invi-          caustum et pro peccato
+cem, et donantes vobismet-         non postulasti: tune dixi:
+ipsis si quis advérsus 4li-        Ecce     vénio. ¥. Hebr.           10, 7.
+quem    habet   querélam           In capite libri scriptum est
+sicut et Dominus donavit           de me: Ut faciam, Deus,
+vobis,   ita   et   vos.   Super   voluntatem tuam.
+omnia autem hec, carita-              Tempore   autem  Paschali
+tem habéte, quod est vin-          omittitur Graduale; et ejus
+culum perfectionis: et pax         loco dicitur :
+Christi exsultet in cordibus
+                                        Alleluja, alleluja. 7. Prov.
+vestris, in qua et vocati
+                                   8,    34.     Beatus       homo      qui
+estis in uno corpore : et
+                                   audit me, et qui vigilat ad
+grati_estote. Verbum Chri-
+                                   fores meas quotidie, et ob-
+sti habitet in vobis abun-
+                                   séryat ad postes Ostii mei.
+danter, in omni sapiéntia,
+                                   Alleluja. ¥. Col. 3, 3. Vita
+docéntes, et commonéntes
+                                   nostra est abscondita cum
+vosmetipsos, psalmis, hym-
+                                   Christo in Deo. Alleluja.
+nis et canticis spiritualibus,
+in gratia cantantes in cor-        4a Sequéntia sancti Evan-
+dibus vestris Deo. Omne              gélii secundum Lucam
+quodcumque facitis in ver-
+                                                Luc.    2, 42-52
+bo aut in Opere, Omnia in
+nomine Domini Jesu Chri-            um         factus esset Jesus an-
+sti, gratias agéntes Deo et   C norum duddecim, ascen-
+Patri per ipsum.             déntibus illis Jerosohlymam
+   Graduale,    Ps.  26,  4. secundum     consuetudinem
+Unam pétii a Domino, hanc diéi festi, consummatisque
+requiram, ut inhabitem in diébus, cum redirent, re-
+domo Démini émnibus dié- mansit puer Jesus in Jeru-
+bus vite mez. y. Ps. 83, 5. salem, et non cognovérunt
+Beati, gui habitant in domo paréntes ejus. Existimantes
+tua, Domine : in sécula autem illum esse in comi-
+seeculorum laudabunt te.     tatu, venérunt iter diéi, et
+   Alleluja, alleluja. y. Isai. requirébant eum inter co-
+45, 15. Vere tu es Rex abs-     gnatos et notos. Et non in-
+conditus, Deus Israél Sal-      veniéntes, regréssi sunt in
+vator. Alleluja.                Jerusalem, requirénteseum.
+  « In Missis votivis post Sep- Et factum est, post triduum
+tuagesimam, omissis Alleluja invenérunt illum in templo
+et Versu sequenti, dicitur      sedéntem in médio docto-
+   Tractus. Hebr. 10, 5. Hé- rum, audiéntem illos, et in-
+stiam et oblationem nolui- terrogantem eos. Stupébant
+502            Sanctz Familize Jesu, Mariz, Joseph
+autem omnes qui eum au-                  Pro Octava Epiphanie
+diébant super prudéntia et                                    Secreta
+responsis ejus. Et vidéntes              CCLESLZ tue, quéesumus,
+admirati sunt. Et dixit ma-              4 Domine, dona propitius
+ter ejus ad illum: Fili, quid          intuére : quibus non jam
+fecisti nobis sic? ecce pater          aurum,     thus   et     myrrha
+tuus et ego doléntes quz-              profértur : sed quod eisdem
+rebamus te. Et ait ad illos:           munéribus declaratur, im-
+Quid est quod me quere-                molatur et sumitur, Jesus
+batis? nesciebatis quia in             Christus Filius tuus Domi-
+his    que     Patris     mei sunt,    nus noster : Qui tecum.
+oportet me esse? Et ipsi non             Preefatio de Epiphania.
+intellexérunt verbum quod                Infra    Octavam     tantum
+locutus est ad eos. Et des-            etiam, Communicantes de ea-
+céndit cum eis, et venit               dem Epiphania.
+Nazareth : et erat subditus              Communio. Luc. 2, 51.
+illis. Et mater ejus conser-           Descéndit Jesus cum eis,
+vabat Omnia verba hec in               et venit Nazareth,        et erat
+corde suo.       Et Jesus     profi-   subditus illis.
+ciébat sapiéntia, et etate,                     Postcommunio
+et gratia apud Deum et ho-
+mines.                                 ()res celéstibus réficis
+      Credo.                                sacraméntis, fac, Do-
+  Offertorium. Luc. 2, 22.             mine Jesu, sancte Familie
+                                       tuee exémpla jugiter imi-
+Tulérunt Jesum paréntes
+                                       tari : ut, in hora mortis
+ejus in Jerusalem, ut siste-
+                                       nostre, occurrénte gloriosa
+rent eum Domino.
+                                       Virgine Matre tua cum bea-
+                Secreta                to Joseph; per te in eterna
+|BI inate hostiam offé-                tabernacula récipi merea-
+   rimus tibi, Domine,                 mur:     Qui vivis.
+suppliciter deprecantes : ut,   Pro Com. Dominice
+per intercessidnem Deiparee              Postcommunio
+Virginis cum beato Joseph, Sraremcidt te rogamus, om-
+familias nostras in pace et       nipotens Deus: ut quos
+gratia tua firmiter consti- tuis réficis sacraméntis, tibi
+tuas. Per eumdem Domi- étiam placitis moribus di-
+num.                          gnanter deservire concédas.
+      Pro Com. Dominice                   Pro Octava Epiphaniz
+                           Secreta                  Postcommunio
+ Qo               tibi,     Domine,        RESTA,    quesumus, om-
+     sacrificium,  vivificet                nipotens Deus : ut que
+ nos semper et muniat.                  solémni celebramus officio,
+
+---------------------------------------------------------------- END PULL 4

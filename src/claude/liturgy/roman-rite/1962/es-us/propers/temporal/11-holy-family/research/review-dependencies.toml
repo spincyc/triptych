@@ -1,0 +1,48 @@
+# Records outside this leaf that its research relies on and that
+# research/source-bindings.toml does not already seal. Declared on 31 December
+# 2026 by the research stage (iterations 0 to 3) of proper-study run
+# 3cb161bc0882970d; read again by source registration (iteration 2).
+#
+# - Rights and provenance behind propers/verified.md, the Spanish rights record
+#   that settles why no Spanish of the orations is printed, and the es-US names
+#   of the Mass parts and books.
+# - Titles, calendar and rubric inputs for the occurrence and the appointed loci,
+#   the Spanish title of the feast, and the expected-target rows of this formulary.
+# - Author standing (research/scope.md 6) and the records behind
+#   commentary-work-index: loci, passages, and what each collected volume holds
+#   (research/scope.md 1 and 13).
+#
+# Not declared: the research records of the English counterpart. They were read as
+# leads only. Every lead kept was read again at its source (research/scope.md 10).
+# They belong to another edition and language, and no file may be declared as an
+# input across that boundary.
+#
+# - The passage-locus index of the six biblical books that the Mass uses. It
+#   supports the counts of entries in research/scope.md 4.2 and 13, and through
+#   them every statement there that no witness was found for a verse. It grows with
+#   each passage registered for any guide; then those statements are to be tested
+#   again.
+#
+# The chronology engine seals the corpus files it reads, so they are not listed.
+paths = [
+  "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
+  "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
+  "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
+  "src/sources/inventories/liturgical-terms-es-us-v1.toml",
+  "src/sources/inventories/missal-expected-targets-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/inventories/source-containment-v1.toml",
+  "src/sources/calendars/roman-1962/propers.yaml",
+  "src/sources/calendars/roman-1962/rubrics.yaml",
+  "src/sources/calendars/roman-1962/titles.yaml",
+  "src/sources/calendar-ics/es-US/titles.yaml",
+  "src/sources/calendar-ics/es-US/subjects/00-movable-mysteries.yaml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/fragment-loci/Col.yaml",
+  "src/sources/commentary/fragment-loci/Heb.yaml",
+  "src/sources/commentary/fragment-loci/Is.yaml",
+  "src/sources/commentary/fragment-loci/Luke.yaml",
+  "src/sources/commentary/fragment-loci/Prov.yaml",
+  "src/sources/commentary/fragment-loci/Ps.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+]
