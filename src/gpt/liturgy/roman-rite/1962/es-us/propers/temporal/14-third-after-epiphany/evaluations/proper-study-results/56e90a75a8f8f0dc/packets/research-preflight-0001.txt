@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 56e90a75a8f8f0dc
+COMMIT: 425dad88f27b51eba4e21da420ff8a45b9682f94
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t14es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-005","location":"research/source-pack.toml:242","problem":"En ag-juez, la elipsis entre \u00abexoptat\u00bb y \u00abQuomodo\u00bb salta precisamente la explicaci\u00f3n de las ascuas que research/interpretations.md:44 atribuye con raz\u00f3n al comentario del Sal 78, \u00a714. La referencia completa lo permite comprobar, pero quien use el extracto solo ver\u00e1 la pregunta sobre vencer el mal.","required_result":"Conservar alguna de las palabras que aplican la prueba a Rom 12,20, en particular \u00abnon intelligens illum ignem esse poenitentiae urentem dolorem\u00bb, y dar su versi\u00f3n espa\u00f1ola. Conviene aclarar que el clamor bajo el altar procede de Ap 6,9\u201310.","severity":"advisory"},{"id":"RES-006","location":"propers/verified.md:79","problem":"En el Prefacio de la Trinidad, M, p. 293, n.\u00ba 1082, imprime \u00abomnipotens aeterne Deus\u00bb. La coma tras \u00abomnipotens\u00bb que conserva el cotejo est\u00e1 en P. La diferencia no altera el sentido.","required_result":"Mantener \u00abomnipotens aeterne Deus\u00bb como en M o indicar el criterio de normalizaci\u00f3n de la puntuaci\u00f3n.","severity":"advisory"},{"id":"RES-007","location":"research/source-pack.toml:143","problem":"En ag-casa la oraci\u00f3n \u00abLos otros dos anfitriones proceden de Lucas\u00bb sigue inmediatamente a la menci\u00f3n de Sim\u00f3n, de modo que cabe entender que esos dos son el oficial y Zaqueo.","required_result":"Precisar los nombres, por ejemplo \u00abAl comentar Mt 8, Agust\u00edn recuerda a Sim\u00f3n el fariseo y a Zaqueo, de Lc 7 y 19\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

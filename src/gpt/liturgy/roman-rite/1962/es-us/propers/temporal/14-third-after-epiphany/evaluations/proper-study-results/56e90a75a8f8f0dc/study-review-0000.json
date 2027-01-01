@@ -1,0 +1,61 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/00-apertura.tex:3",
+      "problem": "\u00abJes\u00fas se vuelve hacia los que lo siguen y les dice cu\u00e1nto admira la fe de ese hombre\u00bb a\u00f1ade a Mt 8, 10 el gesto que s\u00ed refiere Lc 7, 9 (conversus) y confunde lo que cuenta Mateo con lo que Jes\u00fas dice. En el Misal, n.\u00ba 311, el narrador refiere la admiraci\u00f3n y Jes\u00fas compara la fe del centuri\u00f3n con la que ha encontrado en Israel.",
+      "repair_target": "study",
+      "required_result": "Distinguir la reacci\u00f3n que cuenta Mateo de las palabras dirigidas a los seguidores, sin a\u00f1adir un gesto. Por ejemplo, \u00abJes\u00fas se admira y dice a quienes lo siguen que ni en Israel ha encontrado una fe tan grande\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-comentario.tex:5",
+      "problem": "El p\u00e1rrafo atribuye a dos grupos sendas reacciones ya producidas, \u00abQuedan confundidos los que sirven a los \u00eddolos\u00bb y \u00abSion y las hijas de Jud\u00e1 se alegran\u00bb. En el Sal 96 (97), 7, la Vulgata dice Confundantur y Torres Amat \u00abConf\u00fandanse\u00bb. El salmista pide la confusi\u00f3n de los id\u00f3latras. En el v. 8 s\u00ed refiere lo que ocurri\u00f3.",
+      "repair_target": "study",
+      "required_result": "Conservar la diferencia de modo. Por ejemplo, \u00abEl salmista pide que queden confundidos los que dan culto a los \u00eddolos. De Sion y de las hijas de Jud\u00e1 cuenta que se alegraron. Entre la petici\u00f3n y la noticia del gozo viene la orden de adorar al Se\u00f1or\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-comentario.tex:24",
+      "problem": "\u00abDespu\u00e9s de llamar hermanos a quienes lo escuchan, el Ap\u00f3stol\u2026\u00bb presenta el saludo como parte de la exhortaci\u00f3n de Pablo en Rom 12, 16. El vers\u00edculo pasa de sed humilibus consentientes a Nolite esse prudentes. El saludo Fratres lo a\u00f1ade el Misal al principio de la Ep\u00edstola, como distingue propers/verified.md, n.\u00ba 308.",
+      "repair_target": "study",
+      "required_result": "Precisar de qui\u00e9n es cada frase. Por ejemplo, \u00abAl retomar el vers\u00edculo, el Misal a\u00f1ade el saludo Fratres, \u201chermanos\u201d. Luego o\u00edmos c\u00f3mo san Pablo nos previene contra la buena opini\u00f3n que podamos tener de nuestra propia prudencia\u00bb. Marcar el lat\u00edn y emplear las comillas espa\u00f1olas de la gu\u00eda.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-comentario.tex:54",
+      "problem": "\u00abEl primer vers\u00edculo del Sal 96 (97) vuelve entero\u00bb contradice los dos testigos b\u00edblicos. En la Vulgata el v. 1 incluye Huic David, quando terra ejus restituta est y en Torres Amat, III, col. 70, el n\u00famero 1 precede al t\u00edtulo \u00abSalmo de David, cuando fu\u00e9 restaurada su tierra\u00bb. Ni el Introito ni el Aleluya lo cantan, como registra research/renderings.toml.",
+      "repair_target": "study",
+      "required_result": "Distinguir el vers\u00edculo del canto de la extensi\u00f3n del vers\u00edculo b\u00edblico. Por ejemplo, \u00abAntes del Evangelio volvemos a cantar el anuncio del reinado del Se\u00f1or y la invitaci\u00f3n a la tierra y a las islas a alegrarse. Tanto el Introito como el Aleluya omiten el t\u00edtulo con que empieza el Sal 96 (97), 1\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-casa.tex:50,70 y sections/40-enemigo.tex:18",
+      "problem": "Las citas breves de palabras suplidas por Torres Amat pierden las cursivas que s\u00ed conserva la secci\u00f3n de textos. Ocurre con \u00abGentiles\u00bb y \u00ablos Jud\u00edos\u00bb (IV, col. 11), \u00abel carpintero\u00bb en la nota (col. 87) y \u00abque se pase\u00bb (col. 232). En el \u00faltimo caso la frase dice expresamente que se intercalan en cursiva.",
+      "repair_target": "study",
+      "required_result": "Conservar en cursiva las cuatro adiciones tambi\u00e9n al citarlas en el cuerpo y en la nota. Por ejemplo, \u00abA \u201cmuchos\u201d a\u00f1ade \u201c\\textit{Gentiles}\u201d\u00bb y \u00abIntercala en cursiva las palabras \u201c\\textit{que se pase}\u201d\u00bb, con comillas angulares en el texto de la gu\u00eda.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/30-casa.tex:76 y sections/40-enemigo.tex:98",
+      "problem": "En la p\u00e1gina convertida los cuatro sentidos de cada interpretaci\u00f3n quedan dentro del \u00faltimo apartado, \u00abEl peligro de conocer a la familia\u00bb y \u00abUna victoria que se confundi\u00f3 con la muerte de la Iglesia\u00bb. El lector que sigue los encabezados encuentra all\u00ed, por ejemplo, el sentido literal de la curaci\u00f3n del criado bajo el comentario de Beda a Nazaret, y el del hambre del enemigo bajo el de los m\u00e1rtires.",
+      "repair_target": "study",
+      "required_result": "Abrir antes de cada bloque un apartado al mismo nivel que los dem\u00e1s de su interpretaci\u00f3n, por ejemplo \u00abLos cuatro sentidos\u00bb en ambos casos, y comprobar la jerarqu\u00eda en la p\u00e1gina convertida. Conservar los cuatro r\u00f3tulos y el contenido propio de cada interpretaci\u00f3n.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 24,
+    "path": "build/tpt-runs/56e90a75a8f8f0dc/seals/study-review-0000.json",
+    "sha256": "2e1a297292a6550925793ba3d4ac014bfe20c123c486f6452ca0b6714c542244"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed de principio a fin la p\u00e1gina convertida, con las notas y los ap\u00e9ndices. Contrast\u00e9 las 55 entradas de la hoja con los 24 pasajes, y las afirmaciones que quedan fuera de ella con sus textos. Consult\u00e9 los originales griegos, latinos y franceses, el Misal de 1962, pp. 1\u20132, 44\u201346 y 293, la Vulgata, las seis hojas de Torres Amat y la transcripci\u00f3n registrada de Vilari\u00f1o. Los once textos tienen explicaci\u00f3n y los diez bloques espa\u00f1oles concuerdan con sus testigos. No repet\u00ed el cotejo del Misal de 1862 ni la investigaci\u00f3n de las fechas de la tabla. \u00bfC\u00f3mo se reconoce a quien entrar\u00e1 en el reino si el centuri\u00f3n se declara indigno de recibir a Jes\u00fas? La humildad de su respuesta muestra que ya lleva a Cristo en el coraz\u00f3n y anticipa la fe de quienes vendr\u00e1n de lejos a la mesa de los patriarcas. En Cris\u00f3stomo, Homil\u00edas sobre Mateo XXVI, 1, comprob\u00e9 que la oferta de ir a la casa revela la fe que habr\u00eda quedado oculta de haber sanado enseguida el criado. El estudio explica ese paso y, con Agust\u00edn, Serm\u00f3n 62, 1 y 3\u20134, distingue la presencia en la casa de la presencia en el coraz\u00f3n. \u00bfHa vencido el mal quien alimenta a su enemigo esperando que Dios lo castigue? La diestra del Se\u00f1or vence en el agraviado cuando este desea la enmienda del culpable y puede alegrarse de que se libre de la pena. En Agust\u00edn, La doctrina cristiana III, 16, 24 y Comentarios al Sal 78 (79), 14, comprob\u00e9 c\u00f3mo la caridad resuelve la figura de las ascuas y distingue el amor a la justicia del deseo de hacer da\u00f1o. El estudio ense\u00f1a esa inferencia y la distingue de la raz\u00f3n por la que Cris\u00f3stomo, Homil\u00edas sobre Romanos XXII, cree que la amenaza puede mover al agraviado a dar el primer paso. Las dos interpretaciones se sostienen. Hay que corregir detalles del relato y de la explicaci\u00f3n b\u00edblica, las cursivas de las citas breves y la ubicaci\u00f3n de los cuatro sentidos."
+}

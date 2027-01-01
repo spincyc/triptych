@@ -1,0 +1,325 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "opening",
+        "kind": "front-matter",
+        "path": "sections/00-apertura.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "appointed-texts",
+        "kind": "appointed-text",
+        "path": "sections/10-textos.tex",
+        "references": [
+          "research/scope.md",
+          "propers/verified.md",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "appointed-texts"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "each-element",
+        "kind": "proper-treatment",
+        "path": "sections/20-comentario.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "under-my-roof",
+        "kind": "interpretive-lane",
+        "path": "sections/30-casa.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "a-hungry-enemy",
+        "kind": "interpretive-lane",
+        "path": "sections/40-enemigo.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "under-my-roof",
+          "a-hungry-enemy"
+        ],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "postcommunion"
+        ],
+        "key": "comparison",
+        "kind": "front-matter",
+        "path": "sections/50-comparacion.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "historical-appendix",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location.tex",
+        "references": [
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "study-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/90-referencias.tex",
+        "references": [
+          "research/context.md",
+          "research/scope.md",
+          "research/source-bindings.toml",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Bede"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "under-my-roof"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "under-my-roof",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "a-hungry-enemy"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "a-hungry-enemy",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/generated/scriptural-date-location.tex": "79411a77a1e16b0d102b1ab175e8dd8b93dce41bc45341d9687fd218597e5006",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/main.tex": "0750f5356bdfd1bfe675fd97811ebb75a2f23fc43c910c2eaddc2dfc68d9f827",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/propers/verified.md": "888b82e1ce2f6c3c62142bc592a1df4ef539f23de3717c1f90f6a67b007cf31a",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/chronology-annotations.tex": "2942c5b766f6786e8feb4f34ea5289008fe383cdf354b64ae422851887a1b3e9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/chronology-table.tex": "31cc3f60f8ece5bb970f2ce9b6d59e0d7c7d3489653d08291dcd9ec3537f85c9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/chronology.toml": "081412c545ce64c0fd665852201c3b83829220a3e45a6630bb89dddeb2c3653d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/context.md": "1ed619961f28d19f359ad273beea650cea4c3a723ba0525901c2423f9c4f931a",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/interpretations.md": "445f0319686fd000760999c0fe47476e5f401f1db133803f2d1810559c12cb19",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/renderings.toml": "49d6d3b01f4bc6d1f3bce341cea220d1dc903b839a7e411436cae819d96dcb37",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/scope.md": "d5206e796609a7ace0ddbe4f22b45c9a3b9c1a0343ec88638bd1bba8f58e9945",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/source-bindings.toml": "bf110d565104b8ecb080d91ca376438960cc3a2dfc941915a758132c4630041f",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/source-pack.toml": "edde7b207690364112db83ed87554fcef808723e16dd793d749790f321980102",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/00-apertura.tex": "2cacf2e653e3f65dcd541285e0fca34e337c89b515a5b3c17f94e967e883593b",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/10-textos.tex": "3b8a5eba8a3ebbdec6940330c1ad93e071899f4c0a820e695c7e20ebbcb773fe",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/20-comentario.tex": "33c916b0f277b340d83b18fb97a4db0de192e6a2e154253439aa2a14affa9bec",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/30-casa.tex": "49581a53eeffa456945af27637accfcf89bb1be43a73c809e04d02e8f715d907",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/40-enemigo.tex": "d4a6e3f493a9a324ab6662c452e9938226adfd000348d0d7400cbeeebcaf39df",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/50-comparacion.tex": "92e6dc8d67eb778e2e58a911628b9556a744ed33dab8880e2c114a5be5531a53",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/sections/90-referencias.tex": "0529842cb42c1a1f91a47d9f043fffc949f4c6ddc044a8780a0bf22f0e9aa1bd"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "56e90a75a8f8f0dc",
+          "425dad88f27b51eba4e21da420ff8a45b9682f94",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/56e90a75a8f8f0dc/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany.md": "9c274c50f1a4cc8c59284648ee498bd2f4d85715f39093acef2f6b944a39f839"
+  },
+  "provider": "gpt",
+  "review": "study",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

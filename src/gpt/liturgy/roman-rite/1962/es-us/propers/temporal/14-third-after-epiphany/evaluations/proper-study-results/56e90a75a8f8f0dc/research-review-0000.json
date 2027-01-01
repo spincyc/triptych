@@ -1,0 +1,66 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-bindings.toml:326",
+      "problem": "El testimonio directo 62.1-7-checked-excerpts-26699a83 del Serm\u00f3n 62 de Agust\u00edn omite una palabra en la l\u00ednea 2 de augustine-sermo-62-excerpts.txt. La imagen de PL 38, col. 415, \u00a71 (n214), dice \u00abdiscubuit et in domo cujusdam pharis\u00e6i superbi, nomine Simonis\u00bb. El extracto presentado como continuo y ag-casa en research/source-pack.toml:139\u2013140 dicen \u00abdiscubuit in domo\u00bb.",
+      "repair_target": "registration",
+      "required_result": "Restituir \u00abet\u00bb en la transcripci\u00f3n registrada y en ag-casa, con su equivalente en la versi\u00f3n de estudio, por ejemplo \u00abTambi\u00e9n se sent\u00f3 a la mesa en casa de cierto fariseo soberbio llamado Sim\u00f3n\u00bb. Actualizar la identificaci\u00f3n y las huellas del testimonio, sus v\u00ednculos y disposiciones y las referencias de ag-casa, ag-poder y ag-mesa.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:49",
+      "problem": "Dos cortes en la Homil\u00eda XXVI sobre Mateo alteran el argumento de Cris\u00f3stomo. En cris-oferta, \u00a71, se suprime \u00ab\u03bf\u1f50\u03c7\u1f76\u00bb justo antes de \u00ab\u03b8\u03b5\u03c1\u03b1\u03c0\u03b5\u1fe6\u03c3\u03b1\u03b9 \u1f10\u03c0\u03b1\u03b3\u03b3\u03ad\u03bb\u03bb\u03b5\u03c4\u03b1\u03b9 \u03bc\u03cc\u03bd\u03bf\u03bd\u00bb, con lo que queda \u00abpromete solo curar\u00bb donde la negaci\u00f3n da sentido a la oferta de ir. En cris-reino, l\u00edneas 75\u201379, \u00a75, el corte tras \u00ab\u03c0\u03c1\u03bf\u03ba\u03b5\u03af\u03c3\u03b5\u03c4\u03b1\u03b9\u00bb suprime \u00ab\u03ba\u03b1\u1f76 \u1f10\u03ba\u03b5\u03af\u03bd\u03bf\u03b9\u03c2 \u03bc\u1fb6\u03bb\u03bb\u03bf\u03bd \u1f22 \u03c4\u03bf\u03cd\u03c4\u03bf\u03b9\u00bb. La frase espa\u00f1ola cierra la comparaci\u00f3n con \u00abtanto a los jud\u00edos como a los gentiles\u00bb y pierde el \u00e9nfasis que el predicador da a los gentiles en su interpretaci\u00f3n de Mt 8,11\u201312.",
+      "repair_target": "research",
+      "required_result": "En cris-oferta incluir la negaci\u00f3n del griego, que ya respeta el sentido de la versi\u00f3n espa\u00f1ola. En cris-reino conservar el comparativo y traducirlo, por ejemplo \u00abPor eso el don se ofrecer\u00e1 a los jud\u00edos y tambi\u00e9n a los gentiles, y m\u00e1s a estos \u00faltimos que a los primeros\u00bb. Atribuir la comparaci\u00f3n al predicador y distinguirla de las palabras de Mateo.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/interpretations.md:24",
+      "problem": "\u00abLa disposici\u00f3n que el centuri\u00f3n cre\u00eda que le faltaba\u00bb atribuye al centuri\u00f3n el juicio de que le faltaba precisamente lo pedido en la Poscomuni\u00f3n. En Mt 8,8 se considera indigno de recibir a Jes\u00fas bajo su techo. Agust\u00edn, Serm\u00f3n 62, \u00a71, y Cris\u00f3stomo, Homil\u00eda XXVI, \u00a75, destacan la fe y la humildad que ya tiene. La oraci\u00f3n pide a Dios que disponga a quienes ya participaron de los misterios para recibir sus efectos. Tambi\u00e9n en la l\u00ednea 49 se a\u00f1ade a la Colecta la petici\u00f3n de ver la mano extendida, cuando se pide que el Se\u00f1or extienda la mano para ayudarnos.",
+      "repair_target": "research",
+      "required_result": "Distinguir lo que pide cada oraci\u00f3n de la comparaci\u00f3n que hace el estudio. Por ejemplo, \u00abEl centuri\u00f3n se juzga indigno de recibir a Jes\u00fas en su casa. Nosotros, que ya hemos participado de los misterios, todav\u00eda pedimos al Se\u00f1or que nos disponga a recibir sus frutos\u00bb. Para la Colecta, \u00abLa mano que pedimos al Se\u00f1or que extienda para ayudarnos toca al leproso en Mateo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-004",
+      "location": "research/interpretations.md:13",
+      "problem": "El plan afirma que Cris\u00f3stomo empieza la Homil\u00eda XXV con el primer enfermo. El \u00a71 comienza con la admiraci\u00f3n de la gente por la ense\u00f1anza de Jes\u00fas en Mt 7,28 y su autoridad. El comentario sobre la petici\u00f3n del leproso citado en cris-voluntad pertenece al \u00a72.",
+      "repair_target": "research",
+      "required_result": "Situar el comienzo del argumento sobre el leproso en el \u00a72, por ejemplo \u00abDespu\u00e9s de explicar el asombro de la gente ante la autoridad de Jes\u00fas, Cris\u00f3stomo se detiene en la petici\u00f3n del leproso\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-005",
+      "location": "research/source-pack.toml:242",
+      "problem": "En ag-juez, la elipsis entre \u00abexoptat\u00bb y \u00abQuomodo\u00bb salta precisamente la explicaci\u00f3n de las ascuas que research/interpretations.md:44 atribuye con raz\u00f3n al comentario del Sal 78, \u00a714. La referencia completa lo permite comprobar, pero quien use el extracto solo ver\u00e1 la pregunta sobre vencer el mal.",
+      "required_result": "Conservar alguna de las palabras que aplican la prueba a Rom 12,20, en particular \u00abnon intelligens illum ignem esse poenitentiae urentem dolorem\u00bb, y dar su versi\u00f3n espa\u00f1ola. Conviene aclarar que el clamor bajo el altar procede de Ap 6,9\u201310.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-006",
+      "location": "propers/verified.md:79",
+      "problem": "En el Prefacio de la Trinidad, M, p. 293, n.\u00ba 1082, imprime \u00abomnipotens aeterne Deus\u00bb. La coma tras \u00abomnipotens\u00bb que conserva el cotejo est\u00e1 en P. La diferencia no altera el sentido.",
+      "required_result": "Mantener \u00abomnipotens aeterne Deus\u00bb como en M o indicar el criterio de normalizaci\u00f3n de la puntuaci\u00f3n.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-007",
+      "location": "research/source-pack.toml:143",
+      "problem": "En ag-casa la oraci\u00f3n \u00abLos otros dos anfitriones proceden de Lucas\u00bb sigue inmediatamente a la menci\u00f3n de Sim\u00f3n, de modo que cabe entender que esos dos son el oficial y Zaqueo.",
+      "required_result": "Precisar los nombres, por ejemplo \u00abAl comentar Mt 8, Agust\u00edn recuerda a Sim\u00f3n el fariseo y a Zaqueo, de Lc 7 y 19\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 165,
+    "path": "build/tpt-runs/56e90a75a8f8f0dc/seals/research-review-0000.json",
+    "sha256": "c398209ee5f2af6092ea6b45483c98bb8591249b13d6d1220614e3c6afa54d78"
+  },
+  "stage": "research-review",
+  "summary": "Comprob\u00e9 el formulario sin fecha y sus once textos en el Misal de 1962 y en Pustet, el t\u00edtulo espa\u00f1ol, las opciones, las decisiones de uso, los diez testimonios de las citas en espa\u00f1ol, las 17 filas cronol\u00f3gicas y los 24 pasajes en su lengua original y en contexto. Contrast\u00e9 los 27 vers\u00edculos de Torres Amat con los cotejos y las im\u00e1genes. Revis\u00e9 la condici\u00f3n de los autores y el formulario de Gu\u00e9ranger, que abrevia las conclusiones, a\u00f1ade conmemoraciones y no imprime all\u00ed el Prefacio. Para Vilari\u00f1o us\u00e9 el cotejo registrado, sin volver a las im\u00e1genes. Para el griego us\u00e9 las ediciones digitales, sin repetir el cotejo tipogr\u00e1fico. Para la fecha l\u00edmite del Salterio consult\u00e9 el registro cronol\u00f3gico porque no pude abrir la introducci\u00f3n de la USCCB. En la primera interpretaci\u00f3n, Mt 8,11\u201312 amenaza a los hijos del reino. Las precisiones de Torres Amat est\u00e1n en cursiva. Agust\u00edn, Serm\u00f3n 62, \u00a7\u00a75\u20137, identifica a esos hijos con los jud\u00edos y vuelve la advertencia hacia sus propios oyentes. En el Sal 96, \u00a713, celebra que los creyentes de Judea se alegraran por Cornelio. No cabe un veredicto colectivo. En la segunda, Rom 12,20 parece dejar que el agraviado busque venganza dando de comer. Cris\u00f3stomo, Homil\u00eda XXII sobre Romanos, explica c\u00f3mo la amenaza inicial mueve a dar y c\u00f3mo el rencor ser\u00eda ya una derrota. Agust\u00edn, La doctrina cristiana III, 16, 24 y Sal 78, \u00a714, lee las ascuas como dolor de arrepentimiento y pregunta si nos alegra que el enemigo corregido escape a la pena. La defensa del agraviado sigue siendo posible y nadie garantiza que el agresor cambie. Ambas lecturas se sostienen, pero hay que corregir los testimonios y las atribuciones se\u00f1aladas antes de redactar."
+}

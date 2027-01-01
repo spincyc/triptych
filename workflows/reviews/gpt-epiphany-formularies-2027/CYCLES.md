@@ -420,3 +420,38 @@ are the same people.
 The homily passed on first reading. It follows a meal kept for
 the son working late and the guest he brings home. The reviewer
 assessed the speech without timing a delivery.
+
+## Third Sunday after the Epiphany, U.S. Spanish
+
+1962, 14 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/evaluations/proper-study-results/56e90a75a8f8f0dc/record.md) · accepted
+
+The first research review found a missing *et* in Augustine’s Sermon
+62. The facsimile at PL 38, col. 415, §1 reads *discubuit et in domo*.
+It also found two cuts that changed Chrysostom’s argument, including
+a missing negative. The study plan needed to distinguish the
+centurion’s words from the prayer after Communion and to locate the
+leper after the opening of Homily 25.
+The registrar restored the Latin and Spanish under a new transcription
+identity. The former text is marked as superseded. The second review
+confirmed all seven corrections and advised widening the location
+in one disposition to include §1 of Homily 25. The source pack
+already locates the beginning correctly.
+
+The study review found a gesture from Luke in the retelling of
+Matthew, a liturgical greeting treated as part of Romans and a
+claim that a verse returned in full. It asked for the force of
+the words about the idolaters and Sion, the translator’s italics
+and a heading for each set of four senses.
+The revision also restored the exact address of the consulted
+Guéranger volume. Its filename had an extra hyphen.
+The second review accepted all six corrections. It noted that two
+summaries in the research notes could still suggest the earlier
+readings. It also suggested naming the Introit instead of referring
+to the first words of the Mass.
+
+The concise review raised a similar point. The first mention of
+joy in the propers comes in the Introit. A Low Mass has already
+mentioned joy in the prayers at the foot of the altar.
+
+The homily passed on first reading.
