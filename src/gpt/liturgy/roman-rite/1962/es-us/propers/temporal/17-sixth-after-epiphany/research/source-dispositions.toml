@@ -373,7 +373,7 @@ relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "La colección ya cuenta con este pasaje de la misma edición y lo vincula a los versículos que explica."
 passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.homily-2"]
-binding_sha256 = "693fd8b67c237f1ac8739c6857b7178d1fd7513db942d70ed6051d2fd3578fe0"
+binding_sha256 = "cc27b766603a607863a0441f20e1643cab40f034a747b7242283f81833c247c4"
 
 [[sources]]
 id = "agustin-levadura"
@@ -652,3 +652,16 @@ relationship = "not-commentary"
 disposition = "not-commentary"
 reason = "Sirve exclusivamente para la cronología bíblica. No proporciona texto para los bloques en español."
 binding_sha256 = "2f457c8679ab224fb35b65d0fb451a2fa6acbc1a5950c9eca219c10457dec4d0"
+
+[[sources]]
+id = "crisostomo-noticia-latin"
+binding_index = 56
+source_id = "artifact.jacques-paul-migne.patrologia-graeca-volume-62.1860-paris.ia-pdf-775b1628"
+source_fingerprint = "sha256:19db57b1b451e4d6d4b9833cd8e22ed14afbe5c63bdb7e1fb49200c30836622c"
+locus = "In epistulam I ad Thessalonicenses, hom. II, 1, PG 62, col. 400, latín (n401, PDF 402), desde «Non exspectant» hasta «ea ipsi priores dicunt»"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La colección ya recoge el original griego. Para incorporar la versión latina falta identificar al traductor y verificar el pasaje como texto independiente en esta edición."
+missing_criteria = ["translator", "verified-passage"]
+scripture_extents = [{ token = "1Thess", first_chapter = 1, first_verse = 8, last_chapter = 1, last_verse = 9 }]
+binding_sha256 = "6bdc579e61dbed7f136b4a650b98e03ccb6677721b3a7c8ebe8411e97a05d936"

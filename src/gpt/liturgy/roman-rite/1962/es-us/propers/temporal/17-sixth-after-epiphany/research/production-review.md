@@ -63,3 +63,11 @@ Conservé las dos interpretaciones. Precisé qué compara Jesús en cada parábo
 Revisé los once elementos en el facsímil de 1962 a 200 y 400 ppp y sus antecedentes en Pustet y Cummiskey. Comprobé las divisiones de los versículos y las cursivas de los ocho pasajes de Torres Amat en las siete hojas y consulté las seis tablas de cotejos y correcciones. Comparé 25 de los 27 pasajes con los textos registrados y los otros dos con las imágenes de Schuster y Migne. Reutilicé los resultados de las búsquedas por pasaje y formulario.
 
 El registro y las anotaciones cronológicas estaban al día. Revisé las diecisiete filas, las fuentes electrónicas de la Enciclopedia Católica y las fichas del corpus para los límites relativos a Lucas y el Salterio. No volví a los impresos de la Enciclopedia. Las fechas propuestas para la carta corresponden a su composición. Sigue sin determinarse la ocasión de cada salmo.
+
+## source-registration · iteración 0 · revisión de 1 Tes 1,8–9 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Vinculé el facsímil de Migne (PG 62, París, 1860) y precisé el alcance del pasaje griego de la homilía II. Comprobé las sumas SHA-256 de las dos imágenes de Internet Archive y cotejé la columna 400 en latín (n401) y en griego (n402). No descargué el PDF completo. El texto griego ya está en la colección de comentarios. Queda pendiente de incorporación la versión latina.
+
+Los 27 pasajes y los ocho bloques de Torres Amat conservan sus identificadores. Cotejé 25 extractos con los textos registrados y los dos restantes con las imágenes de Migne y Schuster. Los 56 vínculos tienen 58 decisiones sobre el uso de las fuentes.
