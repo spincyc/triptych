@@ -57,3 +57,13 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del s
 Revisé la síntesis de 3650 palabras (59 en los cuatro sentidos, 888 en el recorrido de la Misa y 2703 en la comparación). En el cuadro inicial restituí la invitación del Introito a los ángeles. En el comentario distinguí la llegada de Pedro del don del Espíritu Santo antes del bautismo, según Agustín sobre el Salmo 96, 13 y Hch 10, 24–48. En Beda sobre Lc 4, 22, precisé que los nazarenos reconocían necesitar en todo los dones de Jesús.
 
 Cotejé las 28 entradas de la hoja con los 18 pasajes. Para el sermón 73, apartado 1, y el comentario al Salmo 117, apartados 11–12, leí el latín de Augustinus.it conservado en la investigación. Pasaron los controles de contenido y la conversión web. Comprobé las tres correcciones en la versión convertida. No se preparó una edición impresa.
+
+## derive-homily · iteración 0
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del servidor y demás parámetros no expuestos.
+
+Escribí la homilía para una asamblea parroquial hispana de adultos en los Estados Unidos (1430 palabras habladas), la nota (173 palabras) y las referencias. A un ritmo de 130 a 140 palabras por minuto, la duración estimada es de 10 minutos y 13 segundos a 11 minutos. Hice una lectura mental a ritmo de predicación, sin cronometrarla.
+
+El dueño niega a los criados permiso para recoger hoy la cizaña y reserva ese encargo para los segadores. La espera que protege al trigo no da al culpable permiso para aplazar su conversión. La situación de los hermanos que cuidan a su madre es imaginaria. La homilía une el mandato de perdonar de la Epístola con la petición de la Secreta por los corazones vacilantes. Pide a los oyentes que rueguen por la enmienda de quien los ofendió.
+
+Cotejé las ocho entradas de la hoja con los cuatro pasajes del sermón 73 de san Agustín y de la homilía VIII de san Juan Crisóstomo sobre Colosenses. Precisé cómo Agustín incluye a los que presiden. Pasaron los controles de contenido y la conversión web. Leí la homilía y su nota en la versión convertida. No se preparó una edición impresa.
