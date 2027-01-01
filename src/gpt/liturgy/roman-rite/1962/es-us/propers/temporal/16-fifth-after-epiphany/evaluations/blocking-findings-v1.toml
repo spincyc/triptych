@@ -49,24 +49,24 @@ provider = "gpt"
 run_id = "8c1dd6f3962770d5"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
 standing = 2
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "PASS"
 run_id = "8c1dd6f3962770d5"
 workflow = "proper-study"
 workflow_version = 27
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -98,6 +98,14 @@ location = "sections/30-spare-the-wheat.tex:39"
 problem = "«A quienes se tienen por buenos» convierte en una apreciación de los oyentes lo que Agustín afirma de ellos. Tras hablar a la cizaña dice «Ideo et triticum alloquor» y se dirige a «christiani, qui bene vivitis» (Sermón 73, 3–4, PL 38, col. 471). Solo después llega la advertencia paulina al que cree estar de pie. La diferencia afecta al argumento, pues el que de veras vive bien aún puede equivocarse y caer."
 required_result = "Conservar el cambio de destinatario y dejar la advertencia de 1 Co 10, 12 en su lugar. «Después de hablar a la cizaña, Agustín se dirige al trigo, a los cristianos que viven bien. Cuando se compara con los criados, se incluye también él»."
 repair_target = "study"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-001"
+severity = "advisory"
+location = "research/source-dispositions.toml:419–424, research/source-bindings.toml:234 y 298"
+problem = "La ficha de Prevost conserva el cotejo de las líneas 27157–27201 (Mt 13,28–30). La ampliación de research/scope.md:47 empieza en la línea 27081, donde se compara esta parábola con la del sembrador. El argumento sobre el sueño ya consta en el griego de chrys-sleep y la vinculación de Prevost abarca XLVI, 1, por lo que el desfase del registro auxiliar no deja sin fundamento la exposición."
+required_result = "Al actualizar el registro, ampliar la ficha de Prevost a las líneas 27081–27201 y a Mt 13,24–30. Indicar en los dos registros de la homilía que Crisóstomo contrasta el peligro del sueño con los del camino, la piedra y las espinas."
 
 [[advisories]]
 stage = "study-review"

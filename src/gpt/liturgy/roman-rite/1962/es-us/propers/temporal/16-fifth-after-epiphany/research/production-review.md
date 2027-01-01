@@ -33,3 +33,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del s
 Volví a leer Mt 13 y la homilía XLVI, 1, de Crisóstomo en el griego de Field (líneas 210–211) y la versión de Prevost (27081–27201). Para STU-001 restituí en `chrys-sleep` la comparación entre las dos parábolas y distinguí la causa del engaño de la razón para velar. En `chrys-spare` precisé las razones para esperar y las dos maneras de entender qué trigo se perdería. Revisé las interpretaciones (1558 palabras) y el alcance (2117). Los dos pasajes siguen reservados a la exposición indirecta por las erratas de la transcripción griega.
 
 La cronología siguió al día al regenerarla. Revisé sus diecisiete filas frente a las lecturas, los cantos y las distinciones del registro cronológico. Se conserva el cotejo de los propios de la primera investigación. Queda trasladar las precisiones al estudio y ampliar la localización de Prevost en el registro de fuentes.
+
+## author-study · iteración 1
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del servidor y demás parámetros no expuestos.
+
+Revisé el estudio extenso (7114 palabras de exposición). En la homilía XLVI de san Juan Crisóstomo distinguí el parecido de las plantas, que explica el engaño, del sueño de los hombres, que amenaza la cosecha aun después de los peligros de la parábola del sembrador. Separé sus razones para esperar de las dos maneras de entender quién es el trigo que se perdería. En el sermón 73 de san Agustín cotejé el paso de la cizaña al trigo al final del apartado 3 y al principio del 4 en la columna 471 de Migne. Los extractos de ambos apartados omiten esa transición. Restituí el destinatario y mantuve en su lugar la advertencia de san Pablo. Precisé cuándo se celebra esta Misa antes de Septuagésima.
+
+Leí las 39 entradas de la hoja de cotejo frente a los 18 pasajes. Para los dos pasajes sin transcripción consulté el latín de Augustinus.it del sermón 73, apartado 1, y del comentario al Salmo 117, apartados 11–12. Pasaron los controles de contenido y la conversión web. Comprobé los párrafos revisados en el texto convertido.
