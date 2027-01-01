@@ -3,9 +3,9 @@
 Written on 1 January 2027 by the research stage of `proper-study` run
 `a299a6db7a62c312`. It replaces the long record of the run before it, which
 stands in the repository's history. What it says was read on 1 January 2027 was
-read in this stage; earlier dates belong to earlier stages. The words of every
-passage, with its limits, are in [`source-pack.toml`](source-pack.toml); the keys
-below are its keys. The Mass and its date are in [`context.md`](context.md).
+read in this stage; earlier dates belong to earlier stages. It was corrected the same
+day, in iteration 1, after the research review. The words of every passage, with its
+limits, are in [`source-pack.toml`](source-pack.toml); the keys below are its keys. The Mass and its date are in [`context.md`](context.md).
 
 ## 1. The texts and what each says by itself
 
@@ -19,7 +19,7 @@ What may be printed of each text is in section 2.
 | Sal 88, 2-5. 27. 29 | Praise of God's mercy and of his oath to David. V. 28 (first-born) is skipped; from v. 39 the psalm laments the fallen throne | Answers the reading | `bellarmine-ps88-2`, `bellarmine-ps88-4-5`, `bellarmine-ps88-29`, `aug-ps88-1-2`, `aug-ps88-1-5-throne`, `aug-ps88-1-28-heir`, `ta-sal-88-39-52` |
 | Rm 16, 25-27 | The praise that ends the letter. Chrysostom reads it after chapter 14 | Chosen for the season | `chrysostom-rom-27-1-mystery`, `chrysostom-rom-27-1-obedience`, `jerome-eph-3-5`, `aquinas-rom-16` |
 | Acclamation, Lc 1, 38 | Mary's answer, without the angel's departure | The assembly hears her last words first | `ambrose-luc-2-16`, `bede-hom-1-1-follow` |
-| Lc 1, 26-38 | Follows the message to Zechariah (1, 20: he is struck dumb for not believing); Elizabeth's «dichosa la que ha creído» (1, 45) comes after | The Gospel | `ambrose-luc-2-9`, `ambrose-luc-2-15`, `augustine-serm-291-5`, `bede-hom-1-1-how`, `bernard-me-4-8`, `bernard-me-4-4`, `irenaeus-3-22-4` |
+| Lc 1, 26-38 | Follows the message to Zechariah (1, 20: he is struck dumb for not believing); Elizabeth's «dichosa la que ha creído» (1, 45) comes after | The Gospel | `ambrose-luc-2-9`, `ambrose-luc-2-15`, `augustine-serm-291-5`, `bede-hom-1-1-how`, `bede-hom-1-1-believing`, `bernard-me-4-8`, `bernard-me-4-4`, `irenaeus-3-22-4` |
 | Over the offerings | The Spirit who filled Mary's womb is asked to sanctify the gifts | Echoes Lc 1, 35 | `mr-offerings`, `ambrose-myst-53` |
 | Preface II | Christ foretold by the prophets, awaited by his Mother, shown by John; he lets us go to meet his birth with joy | For 17-24 December | `mr-preface-2`, `bernard-me-2-11` |
 | Communion, Is 7, 14 | A sign given to Ahaz in war. Vv. 15-16 tie it to those years | The name «Dios con nosotros» at Communion | `jerome-is-7-14`, `jerome-is-7-14-now`, `aquinas-is-7-sign`, `aquinas-is-7-above`, `irenaeus-3-21-6`, `cec-497` |
@@ -41,9 +41,14 @@ Years A, B and C, so they were not chosen to go with these readings.
   argument: the reign over Jacob's house closes v. 32 in him and opens v. 33 in
   the *Nova Vulgata*; and «no conozco ni jamás conocere» adds a resolve that Luke's
   words do not state.
-- **The response** speaks to God («tus misericordias»), as the Septuagint and
-  Augustine's Latin do. Torres Amat's v. 2 speaks of him in the third person, so it
-  must not be printed as the response.
+- **The response:** in the *Ordo*'s Latin it speaks to God (*Misericordias tuas*), as
+  the Septuagint and Augustine's Latin do. The Spanish response was not read: do not say
+  how it is worded, or whether it addresses God. Torres Amat's v. 2 speaks of God in the
+  third person and is not the response. An author may write: «En el latín del *Ordo*, la
+  respuesta se dirige a Dios: *Misericordias tuas*. No hemos podido leer la respuesta en
+  español».
+- **Sal 88, 39 and 50:** Torres Amat's v. 39 does not have the word *distulisti*, on
+  which Augustine argues. The limits of `aug-ps88-2-7-deferred` say how to quote him.
 - **The Missal's Latin and the *Ordo*'s headings:** incipit and a description in
   Spanish only. The seven descriptions in the pack (`mr-*`) were set beside the
   Latin on 1 January 2027. Do not present them as a translation.
@@ -86,15 +91,17 @@ search. Say «no lo hemos encontrado», not «nadie lo dice».
 ## 4. Disagreements to keep
 
 1. **Solomon.** Augustine and Bellarmine refuse him the promise; Lapide, with many,
-   gives it to him by the letter.
+   gives it to him by the letter. On v. 12 Augustine argues that Solomon was king while
+   David lived; Lapide says that he did not yet reign fully.
 2. **Is 45, 8 by the letter.** Cyrus (Aquinas) or Christ (Lapide). Jerome reports both
    at v. 8 and does not choose there; his «con más rectitud y más verdad» is on v. 13.
 3. **The mystery, and from whom it was hidden.** Chrysostom: nobody before us knew it.
    Jerome: the prophets did. Aquinas: the calling of the nations, then the Incarnation.
 4. **Mary's question.** No doubt of the fact: Ambrose, Augustine, Bede, Bernard,
    Bonaventure, Chrysologus. Help to believe: Chrysostom (Genesis 49, 2). Doubt:
-   Ambrosiaster. In his fourth homily on Matthew, read on 1 January 2027, Chrysostom
-   gives a milder reason for the angel's open coming: the news was so great, and
+   Ambrosiaster. On Elizabeth (Lc 1, 36) Bede says the contrary of Chrysostom: not
+   examples for an unbeliever, but further wonders for one who believed. In his fourth
+   homily on Matthew, read on 1 January 2027, Chrysostom gives a milder reason for the angel's open coming: the news was so great, and
    came before the event.
 5. **«No conozco varón».** Purpose (Bede), vow (Augustine, Bernard). The Church has
    not defined it.

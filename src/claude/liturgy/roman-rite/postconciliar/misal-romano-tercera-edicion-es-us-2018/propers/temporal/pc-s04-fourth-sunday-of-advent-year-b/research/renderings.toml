@@ -51,7 +51,7 @@ voice = "scripture-study-text"
 language = "es"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 locus = "Sal 88 (89), 2-3"
-notes = """The print (leaf AI158 0051) reads «Señor.— A hijos», without the accent of the transcription; quote the print. No italic addition; the dash is printed. «Las misericordias del Señor» is the third person of the Clementine: it must not be given as the response, which addresses God (propers/verified.md, finding 3). The note on «apoyo» in v. 3 is the translator's."""
+notes = """The print (leaf AI158 0051) reads «Señor.— A hijos», without the accent of the transcription; quote the print. No italic addition; the dash is printed. «Las misericordias del Señor» is the third person of the Clementine: it must not be given as the response, whose Spanish is unread (propers/verified.md, findings 3 and 8). The note on «apoyo» in v. 3 is the translator's."""
 
 [[renderings]]
 key = "ta-sal-88-4-5"
@@ -68,6 +68,14 @@ language = "es"
 source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
 locus = "Sal 88 (89), 27 y 29"
 notes = "V. 28 is not sung; do not quote it as part of the psalm. Italic additions on leaf AI158 0052: v. 27 «diciéndome:»; v. 29 «mia». Clementine susceptor; Nova Vulgata refugium."
+
+[[renderings]]
+key = "ta-sal-88-39-52"
+voice = "scripture-study-text"
+language = "es"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+locus = "Sal 88 (89), 39 y 50"
+notes = """Not sung at Mass: say so. V. 39: italic addition «Señor» (leaf AI158 0052; scan-collation-4c95808d). V. 50: no row in any collation table. It was read word by word on 1 January 2027 on the full-size image of the same leaf (registered as ia-ai158-leaf-0052-de052d43, same SHA-256): it agrees with the transcription and has no italic addition. V. 39 was read again there. The translator's note 8, at the end of v. 50, refers to II Reg. VII, 11, Nathan's promise. «Te has irritado contra él» does not carry the distulisti of Augustine and the Clementine: see aug-ps88-2-7-deferred."""
 
 [[renderings]]
 key = "ta-rm-16-25-27"
@@ -513,7 +521,7 @@ locus = "Enarrationes in Psalmos In Ps. 88, sermo II, 7"
 original_source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-9-latin-text"
 original_language = "la"
 original_locus = "In Ps. 88, sermo II, 7"
-notes = "Words: source-pack.toml, aug-ps88-2-7-deferred. V. 39 is not sung at Mass. What follows in the sermon is polemic against the Jews: do not use it."
+notes = "Words: source-pack.toml, aug-ps88-2-7-deferred. V. 39 is not sung at Mass. The argument is on distulisti, which Torres Amat's v. 39 does not have: quote the Latin and explain it, as the pack shows. What follows in the sermon is polemic against the Jews: do not use it."
 
 [[renderings]]
 key = "ambrose-luc-3-43-kingdom"
@@ -626,11 +634,11 @@ notes = "Words: source-pack.toml, athanasius-ps88. The attribution of this comme
 key = "lapide-2s7"
 voice = "own-rendering"
 language = "es"
-locus = "Commentarius in II Regum c. 7, v. 14"
+locus = "Commentarius in II Regum c. 7, vv. 12 and 14"
 original_source_id = "passage.cornelius-a-lapide.commentarius-in-secundum-librum-regum.lapide-org-latin.chapter-7-verse-14"
 original_language = "la"
-original_locus = "c. 7, v. 14"
-notes = "Words: source-pack.toml, lapide-2s7. The contrary opinion to Augustine and Bellarmine; he grants that the reference to Christ is of faith (Hb 1, 5). Ecclesiastical writer, supporting."
+original_locus = "c. 7, vv. 12 and 14"
+notes = "Words: source-pack.toml, lapide-2s7. The words before the first cut are on v. 12 (chapter-7-verse-12 of the same text). The contrary opinion to Augustine and Bellarmine; he grants that the reference to Christ is of faith (Hb 1, 5). Ecclesiastical writer, supporting."
 
 [[renderings]]
 key = "gregory-ez-1-1-16"
@@ -671,6 +679,16 @@ original_source_id = "passage.augustine.sermo-291.1845-migne-pl38.291.5"
 original_language = "la"
 original_locus = "291, 5"
 notes = "Words: source-pack.toml, augustine-serm-291-5-faith."
+
+[[renderings]]
+key = "bede-hom-1-1-believing"
+voice = "own-rendering"
+language = "es"
+locus = "Homiliae evangelii I, 1"
+original_source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.1"
+original_language = "la"
+original_locus = "I, 1"
+notes = "Words: source-pack.toml, bede-hom-1-1-believing. On Lc 1, 36. He names no one he is answering."
 
 [[renderings]]
 key = "bede-luc-1-34"
@@ -805,7 +823,7 @@ language = "es"
 source_id = "artifact.bernard-of-clairvaux.homiliae-super-missus-est.2026-sabbatismus-es.spanish-4c4f9d28"
 locus = "Homiliae super Missus est I, 1"
 translator = "Sabbatismus (Inversiones San Juan Diego)"
-notes = "Words: source-pack.toml, bernard-me-1-1. The Father who joins the Entrance antiphon to this Gospel outright: these words open his homilies on *Missus est*."
+notes = "Words: source-pack.toml, bernard-me-1-1. The Father who joins the Entrance antiphon to this Gospel outright: they stand in the first homily, after the preface and his question about Luke's proper names."
 
 [[renderings]]
 key = "bernard-me-2-11"
@@ -873,4 +891,4 @@ locus = "Commentarius in evangelium Lucae c. 1, nn. 62-63"
 original_source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-1.35-n62-63"
 original_language = "la"
 original_locus = "c. 1, nn. 62-63"
-notes = "Words: source-pack.toml, bonaventure-lc-1-35. He does not cite Is 45, 8."
+notes = "Words: source-pack.toml, bonaventure-lc-1-35. Only for «comes upon, that is, comes from above». He does not cite Is 45, 8, and his Gideon is a figure of the birth without pain, not of the Spirit's descent."

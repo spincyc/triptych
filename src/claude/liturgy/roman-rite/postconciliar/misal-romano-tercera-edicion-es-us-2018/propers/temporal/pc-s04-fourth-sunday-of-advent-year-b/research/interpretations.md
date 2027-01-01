@@ -30,7 +30,7 @@ people in whom he reigns, now by faith and grace, afterwards in sight.
 - **Ambrose**, *On Luke* III. The psalm promises a throne like the days of
   heaven; Solomon, Rehoboam and Jechoniah did not sit on it. «¿Quieres saber
   quién se sentó?» He of whom the angel speaks to Mary
-  (`ambrose-luc-3-43-throne`). Then he meets the difficulty: Scripture says that
+  (`ambrose-luc-3-43-throne`). Then the difficulty: Scripture says that
   he reigns and does not show him reigning. Christ answers, «Mi reino no es de
   este mundo» (`ambrose-luc-3-43-kingdom`).
 - **Bede**, Homily I.1. David's throne is the kingdom of the people he ruled for
@@ -40,8 +40,8 @@ people in whom he reigns, now by faith and grace, afterwards in sight.
   and love, and will reign when he brings them home (`bede-hom-1-1-jacob`).
 - **Bernard**, *Missus est* IV. He asks how Jesus was given the throne if he
   never reigned in Jerusalem, and answers: the true throne, of which David's was
-  the image (`bernard-me-4-1`). Then he asks who will be the house of Jacob:
-  whoever fights his vices, so that Jesus reigns in him (`bernard-me-4-2`).
+  the image (`bernard-me-4-1`). Then: who will be the house of Jacob?
+  Whoever fights his vices, so that Jesus reigns in him (`bernard-me-4-2`).
 - **Bellarmine**, on Ps 88. The oath of vv. 4-5 is Nathan's promise: David
   wished to build a house, and God rewarded the wish with a house. It fits
   Christ alone, as Gabriel declares (`bellarmine-ps88-4-5`, `bellarmine-ps88-29`).
@@ -50,21 +50,21 @@ Also: Irenaeus (`irenaeus-3-10-2`, `irenaeus-3-21-5`, `irenaeus-3-21-9`), Peter
 Chrysologus (`chrysologus-144`), Bonaventure (`bonaventure-lc-1-32-33`). The Catechism cites
 2 S 7, the psalm and Lc 1, 32-33 together (`cec-709`).
 
-**Reasoning.** Bellarmine joins first reading, psalm and Gospel, Ambrose the psalm and Gospel, Bonaventure Nathan and
-Gabriel. The promise outlasts every king of Judah.
-Gabriel gives it to Mary's son. Since he was never seen on David's throne, the
-kingdom must be of another kind, and the house must be a people.
+**Reasoning.** Bellarmine joins first reading, psalm and Gospel, Ambrose the psalm and
+Gospel, Bonaventure Nathan and Gabriel. Gabriel gives the promise to Mary's son. Since
+he was never seen on David's throne, the kingdom must be of another kind, and the house
+must be a people.
 
-**Difficulty.** The psalm does not end where the Mass stops. From v. 39 it
-complains that God has cast off his anointed and broken down the throne
-(`ta-sal-88-39-52`). Augustine notices
-«distulisti»: God has put his Christ off, not taken him away
-(`aug-ps88-2-7-deferred`), and those who ask «¿Dónde están tus misericordias
-antiguas?» ask in hope (`aug-civ-17-12-lament`). Eusebius, supporting, says
-promised and not yet given (`eusebius-quaest-15`).
-A second one: Augustine and Bellarmine deny the words to Solomon. Lapide, with
-many, gives them to Solomon by the letter and to Christ in the higher sense
-(`lapide-2s7`); v. 14b, left out at Mass, speaks of a son who can sin. State both.
+**Difficulty.** The psalm does not end where the Mass stops. From v. 39 it complains
+that God has cast off his anointed and broken down the throne (`ta-sal-88-39-52`).
+Augustine notices *distulisti* in his Latin: God has put his Christ off, not taken him
+away (`aug-ps88-2-7-deferred`; Torres Amat lacks the word, so quote the Latin). Those
+who ask «¿Dónde están tus misericordias antiguas?» ask in hope (`aug-civ-17-12-lament`).
+Eusebius, supporting, says promised and not yet given (`eusebius-quaest-15`). Second:
+Augustine and Bellarmine deny the words to Solomon. Lapide, with many, gives them to him
+by the letter and to Christ in the higher sense; for him Solomon, though anointed, did not
+reign fully while David lived (`lapide-2s7`); v. 14b, left out at Mass, speaks of a son
+who can sin. State both.
 
 **Senses.** *Literal:* a dynasty promised to David, and the same throne
 promised by Gabriel to Jesus. *Allegorical:* Solomon and his temple are the
@@ -100,7 +100,7 @@ hears. This is the obedience of faith to which the nations are called.
   «¿Cómo sabré esto?» (Zechariah's words) but «¿Cómo será esto?»: she asks the
   order of the obedience she is to give, not a sign for believing
   (`bede-luc-1-34`). In the homily, the prophet left the manner to the angel
-  (`bede-hom-1-1-how`). Then he turns to his hearers: let us follow her voice and
+  (`bede-hom-1-1-how`). Then, to his hearers: let us follow her voice and
   mind, and pray that it be done to us according to Christ's word
   (`bede-hom-1-1-follow`).
 - **Augustine**, Sermon 291. Two like questions, two unlike hearts; the angel's
@@ -124,27 +124,28 @@ Also: Chrysologus (`chrysologus-142-question`, `chrysologus-142-word`,
 `chrysologus-141`), Bonaventure (`bonaventure-lc-1-34`), Aquinas on the epistle
 (`aquinas-rom-16`).
 
-**Reasoning.** The join of Rm 16, 26 and the Annunciation is the Church's:
-*Redemptoris Mater* 13 says that the obedience of faith was perfectly realized in
-Mary (`redemptoris-mater-13`), after the Council (`dei-verbum-5`); see
-`cec-148` and `lumen-gentium-56`. The Fathers read here join hidden mystery and Mary's question
-through Ef 3, 9, not through Rm 16. Paul says that the mystery is made known by their writings, and Ambrose and
-Bede say that Mary had read one of them.
+**Reasoning.** The join of Rm 16, 26 and the Annunciation is the Church's: *Redemptoris
+Mater* 13 says that the obedience of faith was perfectly realized in Mary
+(`redemptoris-mater-13`), after the Council (`dei-verbum-5`); see `cec-148` and
+`lumen-gentium-56`. The Fathers read here join hidden mystery and Mary's question
+through Ef 3, 9, not through Rm 16. Paul says that the prophets' writings make it known,
+and Ambrose and Bede that Mary had read one.
 
 **Difficulty.** If she believed, why did she ask, and why was Zechariah punished
 for nearly the same words? The answer above is that of Ambrose, Augustine, Bede
-and Bernard. It is not everyone's. Chrysostom holds that the angel leads her by the
-hand to faith through the barren women (`chrysostom-gen-49-2`), and Ambrosiaster,
+and Bernard. Chrysostom holds that the angel leads her by the
+hand to faith through the barren women (`chrysostom-gen-49-2`). Bede, on the same
+words about Elizabeth: not as to an unbeliever, but to one who already believed
+(`bede-hom-1-1-believing`). Ambrosiaster,
 supporting, says that she doubted (`ambrosiaster-q51`). The Church
-speaks of her undivided faith (`cec-497`). Three further differences must not be
-smoothed:
+speaks of her undivided faith (`cec-497`). Keep three further differences:
 
 - what the mystery is: the calling of the nations, or the Incarnation (Aquinas
   gives both, in that order);
 - from whom it was hidden: from everyone before us (Chrysostom), or not from the
   prophets (Jerome);
 - why she says «no conozco varón»: her purpose (Bede), her vow (Augustine,
-  Bernard), or nothing said of either (Ambrose here). None is defined doctrine.
+  Bernard), or neither (Ambrose here). None is defined doctrine.
 
 **Senses.** *Literal:* Paul closes his letter praising God for a mystery now
 proclaimed; Mary asks the manner and consents. *Allegorical:* Mary is the new Eve,
@@ -170,45 +171,44 @@ same Spirit makes what is given at the font and, as the Mass prays, at the altar
 
 **Who carries it, in each one's order**
 
-- **Bernard** opens his homilies on *Missus est* with the antiphon's words: on
-  that day the heavens dropped dew, the clouds rained the Just One, and the glad
-  earth opened and budded the Saviour (`bernard-me-1-1`). Later, from Gideon's
-  fleece and Ps 71, 6, he notices how it falls: first silently into the Virgin,
-  then over the whole earth by the preachers; without that fullness we are «tierra
-  árida» (`bernard-me-2-7`). On Lc 1, 35 the shadow hides the manner, known to
+- **Bernard**, early in the first homily on *Missus est*, tells the day of the
+  Annunciation in the antiphon's words: the heavens dropped dew, the clouds rained the
+  Just One, and the glad earth opened and budded the Saviour (`bernard-me-1-1`). Later,
+  from Gideon's fleece and Ps 71, 6, he notices how it falls: first silently into the
+  Virgin, then over the whole earth by the preachers; without that fullness we are
+  «tierra árida» (`bernard-me-2-7`). On Lc 1, 35 the shadow hides the manner, known to
   Christ and to her (`bernard-me-4-4`).
-- **Aquinas**, *On Isaiah* 45, in the mystical sense. The heavens are plural
-  because the Trinity works; the clouds are angel, prophets and the just; the
-  earth is the Virgin, opened in affection to grace, in mind to believe the angel,
-  in womb to conceive (`aquinas-is-45-mystical`). At Is 7 he finds a sign from
-  below in the Virgin who bears and from above in God who is born, with Ps 84, 13
-  (`aquinas-is-7-above`). He uses the same psalm verse at Is 45, 8,
-  which ties the two antiphons, though he does not say so.
+- **Aquinas**, *On Isaiah* 45, in the mystical sense. The heavens are plural because the
+  Trinity works; the clouds are angel, prophets and the just; the earth is the Virgin,
+  opened in affection to grace, in mind to believe the angel, in womb to conceive
+  (`aquinas-is-45-mystical`). At Is 7 he finds a sign from below in the Virgin who bears
+  and from above in God who is born, with Ps 84, 13 (`aquinas-is-7-above`). He uses the
+  same psalm verse at Is 45, 8, which ties the two antiphons, though he does not say so.
 - **Leo**, Sermon 24. At Christ's birth Is 45, 8 was fulfilled: the earth of human
-  flesh, cursed in the first transgressor, gave a blessed shoot. The font is like
-  the virgin womb, filled by the same Spirit (`leo-24-3`); Sermon 25 says it from
-  Lc 1, 35 (`leo-25-5`).
+  flesh, cursed in the first transgressor, gave a blessed shoot. The font is like the
+  virgin womb, filled by the same Spirit (`leo-24-3`); Sermon 25 says it from Lc 1, 35
+  (`leo-25-5`).
 - **Irenaeus** III.21. A young woman who bears by a man is no sign. Salvation was
   unlooked-for, and so was the birth: God gives it, and man does not work it
-  (`irenaeus-3-21-6`, `irenaeus-3-21-7`). As Adam was formed from earth not yet
-  rained on or tilled, so the Word was born of Mary, still virgin
-  (`irenaeus-3-21-10`).
+  (`irenaeus-3-21-6`, `irenaeus-3-21-7`). As Adam was formed from earth not yet rained
+  on or tilled, so the Word was born of Mary, still virgin (`irenaeus-3-21-10`).
 - **Jerome** knows both readings of Is 45, 8, Cyrus and the Lord's coming
-  (`jerome-is-45-8`), and sets Lc 1, 35 beside vv. 9-13 in the words of those who
-  refer them to Christ (`jerome-is-45-10`). At Is 7 he stresses the new and
-  wonderful sign (`jerome-is-7-14`).
+  (`jerome-is-45-8`), and sets Lc 1, 35 beside vv. 9-13 in the words of those who refer
+  them to Christ (`jerome-is-45-10`). At Is 7 he stresses the new and wonderful sign
+  (`jerome-is-7-14`).
 
-Also: Ambrose (`ambrose-myst-53`), Bede (`bede-hom-1-1-spirit`), Bonaventure
-(`bonaventure-lc-1-35`), Albert (`albert-lc-1-31`), Augustine on dew and good works
-(`aug-ps88-1-6-dew`). Supporting: **Luis de León**, whose comparison of Isaiah with
-Gabriel, clause by clause, is the closest found, and is in Spanish
-(`luis-de-leon-pimpollo`); Rupert (`rupert-3-6`); Lapide (`lapide-is-45-8`).
+Also: Ambrose (`ambrose-myst-53`), Bede (`bede-hom-1-1-spirit`), Bonaventure, only for
+«comes upon, that is, comes from above» (`bonaventure-lc-1-35`), Albert
+(`albert-lc-1-31`), Augustine on dew and good works (`aug-ps88-1-6-dew`). Supporting:
+**Luis de León**, whose comparison of Isaiah with Gabriel, clause by clause, is the
+closest found, in Spanish (`luis-de-leon-pimpollo`); Rupert (`rupert-3-6`); Lapide
+(`lapide-is-45-8`).
 
-**Reasoning.** Bernard and Luis de León join antiphon and Gospel outright; Leo says
-that the verse was fulfilled; the Church sees Is 7, 14 fulfilled in this conception
-(`cec-497`). The dew says that nobody earns or makes
-him; the opened earth, that he is truly ours and that she was asked. The prayer over the offerings asks the Spirit who filled Mary's
-womb to sanctify the gifts.
+**Reasoning.** Bernard and Luis de León join antiphon and Gospel outright; Leo says that
+the verse was fulfilled; the Church sees Is 7, 14 fulfilled in this conception
+(`cec-497`). The dew says that nobody earns or makes him; the opened earth, that he is
+truly ours and that she was asked. The prayer over the offerings asks the Spirit who
+filled Mary's womb to sanctify the gifts.
 
 **Difficulty.** The prophet was speaking to other people. By the letter, Is 45, 8
 belongs to the oracle on Cyrus: so Aquinas (`aquinas-is-45-literal`), against
@@ -246,6 +246,5 @@ second, earth in the third. They can be held together, and part at Gabriel's
 words: the first rests on vv. 32-33, the second on vv. 34 and 38, the third on v. 35.
 
 The study's own: that the three cover the whole Mass, and that David's offer and
-Mary's consent are two answers to God who acts first. The Lectionary states only that Old Testament
-reading and Gospel are paired, and that the season governs the rest
-(`olm-67-93`).
+Mary's consent are two answers to God who acts first. The Lectionary pairs only
+first reading and Gospel (`olm-67-93`).

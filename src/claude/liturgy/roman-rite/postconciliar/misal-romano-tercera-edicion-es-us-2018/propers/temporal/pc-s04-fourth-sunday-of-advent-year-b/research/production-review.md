@@ -201,3 +201,38 @@ agree with them.
   passage of Chrysostom, translated here from the Greek, as the name of Aquinas's
   restricted commentary on Romans, the one bound source with that word in its identifier.
   Nothing of Aquinas is set there. No other source was bound only to quiet the check.
+
+## Research, iteration 1 (`proper-study` v27)
+
+Done on 1 January 2027 in run `a299a6db7a62c312` by `claude-opus-5-6` in a fresh Claude
+Code harness subagent (dispatched reasoning effort high). It repairs the four blocking
+findings of the research review and takes up its advisory.
+
+### Changed
+
+- **RES-001.** `bonaventure-lc-1-35` ends at «descendens a Patre luminum». Gideon is out of
+  its words and of `says`; the limits say what his Gideon is a figure of. Interpretation 3
+  and `renderings.toml` use him only for «comes from above».
+- **RES-002.** That the response speaks to God is said only of the *Ordo*'s Latin, in
+  `scope.md`, `ta-sal-88-2-5` and `ta-sal-88-2-3`. `bellarmine-ps88-2` spoke of «the
+  mercies of the response» and now speaks of v. 2.
+- **RES-003.** `renderings.toml` has the key `ta-sal-88-39-52`, with the italic «Señor» of
+  v. 39. V. 50 was read word by word on the full-size image of leaf AI158 0052 and agrees
+  with the transcription. The limits of both passages say that Torres Amat lacks
+  *distulisti*. They name whose Latin has it, because the *Nova Vulgata* does not.
+- **RES-004.** The pack, `renderings.toml` and interpretation 3 say where the words stand
+  in Bernard's first homily.
+- **RES-005 (advisory).** New passage `bede-hom-1-1-believing`, on Lc 1, 36. `lapide-2s7`
+  now begins with his words on v. 12. Bernard, *Missus est* IV, 6, was read and left out:
+  Bede answers on the same words, and his passage is bound.
+
+The pack has 107 passages and `renderings.toml` 94 keys. Every changed passage was
+compared again with the library's text of its source.
+
+### Owed to source registration
+
+- Lapide on 2 S 7, 12 (`chapter-7-verse-12`) is a registered passage without a binding. The
+  key is bound through v. 14 of the same text.
+- The binding of the Septuagint psalm says that it speaks to God «as the response does».
+  That is true of the *Ordo*'s Latin response only.
+- V. 50 of Psalm 88 has no row in a collation table.
