@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0746c1e3d022851f"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -69,6 +69,36 @@ accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "0746c1e3d022851f"
+workflow = "proper-study"
+workflow_version = 27
+standing = 2
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/20-commentary.tex:9"
+problem = "Con «la antífona» por sujeto, «dejando entre ambos las palabras sobre la búsqueda» da a entender que el canto conserva entre las dos promesas la búsqueda de todo corazón. El Misal de 1962, p. 420, n.º 1749, pasa de la escucha al regreso sin esas palabras. Es en la carta donde se intercala Jer 29, 13. La distinción es necesaria para entender la cercanía de las dos acciones que explica la frase siguiente."
+required_result = "Explicitar la omisión en el comentario al Introito. Por ejemplo, «La antífona pasa de la promesa de escuchar a la de reunir a los dispersos. Omite las palabras de la carta sobre la búsqueda de todo corazón»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/30-patience-and-conversion.tex:82 y sections/40-promise-prayer-and-pledge.tex:87"
+problem = "En la página convertida, los cuatro sentidos de la primera interpretación quedan dentro de «Mientras el hermano tarda» y los de la segunda dentro de «Qué falta después del perdón». Las listas recapitulan cada interpretación completa, pero el lector que navega por los subtítulos las encuentra subordinadas a un solo paso de cada argumento."
+required_result = "Dar a cada lista un subtítulo del mismo nivel que los anteriores dentro de su interpretación, por ejemplo «Los cuatro sentidos» antes de cada bloque fourSenses. Comprobar que la página convertida cierre las dos subsecciones anteriores antes de «Literal»."
+repair_target = "study"
+
 [[advisories]]
 stage = "research-review"
 id = "RES-004"
@@ -76,3 +106,19 @@ severity = "advisory"
 location = "research/source-pack.toml:12"
 problem = "La versión de trabajo propia de «Quæritis me» en «jeronimo-cautivos» usa las formas de vosotros («buscáis», «encontraréis», «busquéis»). El registro de esta edición pide ustedes. El sentido se conserva y el pasaje solo se prevé para exposición indirecta."
 required_result = "En esa versión propia cabe escribir «Me buscan y me encontrarán cuando me busquen de todo corazón». Conservar intactas las formas de Torres Amat en sus citas."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "sections/00-opening.tex:3-5"
+problem = "«Sabe hasta quién la sembró» puede sugerir que el dueño identifica a una persona determinada, cuando en Mt 13, 28 responde que lo hizo un enemigo. «Una ocasión» y «ahora su hermano espera de él» dan detalles al caso hipotético de Col 3, 13 que pueden leerse como parte de la exhortación de Pablo. El mandato vale también para el hermano que aún no busca el perdón."
+required_result = "Se puede precisar el comienzo con «El dueño del campo sabe que la sembró un enemigo» y «San Pablo le recuerda al agraviado que el Señor lo ha perdonado y le pide que perdone también a su hermano»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-004"
+severity = "advisory"
+location = "sections/90-apparatus.tex:24"
+problem = "Las referencias identifican la colección y los tomos ingleses de Crisóstomo, pero omiten los responsables de las dos versiones. Los preliminares de los propios tomos X y XIII distinguen expresamente a traductores y revisores."
+required_result = "Completar los créditos de ambas versiones. Para Mateo, «traducción inglesa de George Prevost, revisada por M. B. Riddle». Para Colosenses, «traducción inglesa de J. Ashworth, revisada por John A. Broadus»."
