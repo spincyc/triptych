@@ -207,3 +207,37 @@ read against its verses, and none was changed.
   whose words may since have changed. Author-study has to write them again.
 - Most of the Spanish from Latin and Greek is this study's own, and no second reader has
   compared it with the originals yet.
+
+## Source registration, run `7a02d1df8763eba4`, iteration 0 (1 January 2027)
+
+Workflow `proper-study` v27. Model Claude Opus 5.6 (`claude-opus-5-6`), a Claude
+Code harness subagent, dispatched effort high.
+
+**Changed.**
+
+- `research/source-bindings.toml`, made again: 181 bindings where there had been 582.
+  They are the 125 sources that the pack and the renderings name; the two Missals, the
+  rubrics and the two *Ordos*; the Latin, Hebrew and Greek Bibles; the scans and the
+  collation of Torres Amat; two more pages of the Catechism; the Latin behind nineteen
+  of the published Spanish passages, in two cases in more than one printing; and one
+  chapter of Rupert, for a remark in `research/scope.md`. Each context names the keys of
+  the pack it carries.
+- `research/source-dispositions.toml`, made again: one row for each binding. Deferred rows
+  now name the exact obstacle that `held-passage-review.yaml` records.
+- `research/source-pack.toml`: four places corrected from the held text. Ambrose on the
+  shepherds is II, 53-54; Ambrose, *De fide*, is III, 8, 55; Bede on the manger comments on
+  Lk 2:15; Cyril 15, 1 stands in column 869. No `source_id` and no quoted word was changed.
+- No record was added under `src/sources/`: every source was registered already.
+
+**Compared.** Each quoted fragment of the pack was found by script at its lines in the
+held text. John of the Cross, which the checker leaves undecided because of the stanza
+numbers, was compared apart and agrees. The six pages of the Catechism have the registered
+digests, and the numbers cited are on them.
+
+**Limits for a later worker.**
+
+- `research/renderings.toml` belongs to research and still has the four old places.
+- The states of the bindings are those that earlier runs recorded. The pages of the
+  Missals and of the printed books were not opened again.
+- The sections of the v26 study cite sources that are no longer bound. Author-study
+  writes them again; whatever it takes back needs its binding.
