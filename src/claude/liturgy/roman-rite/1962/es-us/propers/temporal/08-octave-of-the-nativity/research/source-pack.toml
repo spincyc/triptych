@@ -1,6 +1,6 @@
 # The passages that the three Spanish documents may rest on, in their own words.
 # Written on 1 January 2027 by the research stage (iteration 0) of proper-study
-# run b3a8d52bffb223d5.
+# run b3a8d52bffb223d5, and corrected the same day in iteration 1.
 #
 # The words under `original` were copied by script from the text that the library
 # holds for the passage named, so a cut is marked with "..." and nothing else is
@@ -11,7 +11,9 @@
 # Spanish, made here from the Latin, Greek or Hebrew (`translation = "own"`: call
 # it «traducción propia»). Where `language` is "es" the words are a published
 # Spanish, Sabbatismus (Inversiones San Juan Diego), CC BY-SA 4.0, whose Bible
-# references in parentheses are the edition's own.
+# references in parentheses are the edition's own. Two entries of councils,
+# `quiercy-853` and `calcedonia-451`, have the Holy See's Spanish instead of one
+# made here, as their `translation` says (research/scope.md 3).
 #
 # For a quotation set as a block, research/renderings.toml has the row; its keys
 # are finer than these. `says` and `limits` are this record's. What each passage
@@ -131,7 +133,7 @@ locus = "I.10 (PL 94)"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.10"
 language = "la"
 original = "Quare autem puer qui natus est nobis, et [Al. om. et] filius qui datus est nobis, Jesu, id est, Salvatoris nomen acceperit, non expositione ut a nobis possit intelligi, sed sollicita ac vigili eget intentione, ut etiam nos possimus ejusdem nominis participatione salvari. ... Legimus quippe, angelo interpretante, Quia ipse salvum faciet populum suum a peccatis eorum ... Et indubitanter credimus ac speramus, qui a peccatis salvat, ipse etiam a corruptionibus, quæ ob peccata contigerunt, et ab ipsa morte salvare non omittit"
-english = "Por qué el niño que nos ha nacido, el hijo que se nos ha dado, recibió el nombre de Jesús, es decir, de Salvador, no necesita explicación para que lo entendamos, sino un empeño solícito y vigilante para que también nosotros podamos salvarnos participando de ese nombre. Pues leemos, según lo interpreta el ángel: porque él salvará a su pueblo de sus pecados. Y sin dudar creemos y esperamos que quien salva de los pecados no deja de salvar también de las corrupciones que vinieron por los pecados, ni de la misma muerte"
+english = "Por qué el niño que nos ha nacido, el hijo que se nos ha dado, recibió el nombre de Jesús, es decir, de Salvador, no necesita explicación para que lo entendamos, sino un empeño solícito y vigilante para que también nosotros podamos salvarnos participando de ese nombre. ... Pues leemos, según lo interpreta el ángel: porque él salvará a su pueblo de sus pecados. ... Y sin dudar creemos y esperamos que quien salva de los pecados no deja de salvar también de las corrupciones que vinieron por los pecados, ni de la misma muerte"
 translation = "own"
 says = "Using the Introit's words, he says the name needs not so much explaining as care on our part, so that we may be saved by sharing in it."
 limits = """He joins the prophecy and the name; the printing has a doubtful "et" before "filius". The three sentences follow on one another."""
@@ -143,10 +145,11 @@ work = "Homiliae evangelii"
 locus = "I.10 (PL 94)"
 source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.10"
 language = "la"
-original = "Et hæc est vera et plenaria nostra circumcisio, cum in die judicii cunctis simul animæ carnisque corruptionibus exuti, mox peracto judicio ad videndam perpetuo Creatoris faciem, aulam regni cœlestis ingredimur ... Sex etenim sunt hujus sæculi ætates notissimis temporum distinctæ articulis, in quibus pro Deo laboribus insistere, et pro adipiscenda requie sempiterna ad tempus operari necesse est. ... Septima est ætas non in hac, sed in alia vita quiescentium usque ad tempus resurrectionis animarum. ... Octava autem ætas ipsa est dies resurrectionis sine ullo temporis fine beata"
-english = "Y esta es nuestra circuncisión verdadera y plena: cuando, en el día del juicio, despojados a la vez de toda corrupción del alma y de la carne, y terminado ya el juicio, entramos en el palacio del reino celestial para ver por siempre el rostro del Creador ... Porque son seis las edades de este mundo, distinguidas por momentos muy señalados, en las que es necesario perseverar por Dios en los trabajos y obrar por un tiempo para alcanzar el descanso eterno. La séptima edad es la de las almas que descansan, no en esta vida, sino en la otra, hasta el tiempo de la resurrección. La octava edad es el día mismo de la resurrección, dichosa sin que el tiempo le ponga fin"
+original = "Et hæc est vera et plenaria nostra circumcisio, cum in die judicii cunctis simul animæ carnisque corruptionibus exuti, mox peracto judicio ad videndam perpetuo Creatoris faciem, aulam regni cœlestis ingredimur ... Quod desideratissimum tempus cœlestis introitus illa dies octava, qua circumcisio celebratur, indicat. ... Sex etenim sunt hujus sæculi ætates notissimis temporum distinctæ articulis, in quibus pro Deo laboribus insistere, et pro adipiscenda requie sempiterna ad tempus operari necesse est. ... Septima est ætas non in hac, sed in alia vita quiescentium usque ad tempus resurrectionis animarum. ... Octava autem ætas ipsa est dies resurrectionis sine ullo temporis fine beata"
+english = "Y esta es nuestra circuncisión verdadera y plena: cuando, en el día del juicio, despojados a la vez de toda corrupción del alma y de la carne, y terminado ya el juicio, entramos en el palacio del reino celestial para ver por siempre el rostro del Creador ... Ese tiempo tan deseado de la entrada en el cielo lo señala aquel día octavo en que se celebra la circuncisión. ... Porque son seis las edades de este mundo, distinguidas por momentos muy señalados, en las que es necesario perseverar por Dios en los trabajos y obrar por un tiempo para alcanzar el descanso eterno. ... La séptima edad es la de las almas que descansan, no en esta vida, sino en la otra, hasta el tiempo de la resurrección. ... La octava edad es el día mismo de la resurrección, dichosa sin que el tiempo le ponga fin"
 translation = "own"
 says = "The eighth day points to the eighth age, the day of the resurrection, when our true and full circumcision is done."
+limits = "From «Quod desideratissimum» on, the sentences follow one another; only before it is anything left out."
 
 [[passages]]
 key = "beda-hom-cotidiana"
@@ -265,7 +268,7 @@ source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-e
 language = "es"
 original = "Porque también nosotros, hermanos, necesitamos ser circuncidados, y recibir así el nombre de la salvación: circuncidados, claro está, no según la letra, sino en espíritu (Rom 2,29) y en verdad; circuncidados no en un solo miembro, sino en todo el cuerpo a la vez. ... se le manda ser bautizado en todo el cuerpo, que es la circuncisión íntegra del hombre entero. ... Es necesario, digo, que ante todo nos imponga el nombre de la salvación el Ángel del gran consejo (Is 9,5, según los Setenta)."
 says = "We too need to be circumcised in spirit and receive the name of salvation, first from the Angel of great counsel; baptism is the whole circumcision of the whole man."
-limits = "The name is given to us here, not to the Child. He preaches to monks. This is the one place where he uses the Introit's own title."
+limits = "The name is given to us here, not to the Child. He preaches to monks. Elsewhere he gives the Introit's title to the Child himself: «al nacer el Ángel del gran consejo» (In Vigilia Nativitatis VI.8), and to the boy Jesus in the temple (In Resurrectione III.4). Neither sermon is in this pack."
 
 [[passages]]
 key = "bernardo-circ-2-2"
@@ -285,8 +288,8 @@ locus = "§ 3"
 source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-2-3"
 language = "es"
 original = "Con razón, pues, cuando es circuncidado el Niño que nos ha nacido (Is 9,5), se le llama Salvador, puesto que desde entonces comenzó a obrar nuestra salvación, derramando por nosotros aquella sangre inmaculada. Pues los cristianos ya no tienen que preguntarse por qué quiso Cristo el Señor ser circuncidado. Porque fue circuncidado por lo mismo por lo que nació, por lo que padeció. Nada de esto fue por sí mismo, sino todo por los elegidos (2 Tim 2,10). Ni fue engendrado en pecado, ni circuncidado del pecado, ni murió por pecado suyo, sino más bien por nuestros delitos (Rom 4,25). Con el que lo había llamado el ángel, dice, antes de que fuera concebido en el seno (Lc 2,21). Llamado, sí, no impuesto: porque este nombre es suyo desde la eternidad. De su propia naturaleza le viene ser Salvador; este nombre le es innato, no puesto por criatura humana o angélica."
-says = "The child born to us is rightly called Saviour when he is circumcised, for then he begins to save by shedding his blood; the name was called, not imposed, for it is his from eternity."
-limits = "Luke mentions no blood: give the thought as Bernard's. «(Is 9,5)» is the edition's Hebrew numbering."
+says = "The child born to us is rightly called Saviour when he is circumcised, for then he begins to save by shedding his blood; the name was called, not imposed: it is his from eternity and by nature, set on him by no human or angelic creature."
+limits = "He does not say that the Father gave the name: that is Albert's thought (alberto-nombre). Luke mentions no blood: give the thought as Bernard's. «(Is 9,5)» is the edition's Hebrew numbering."
 
 [[passages]]
 key = "bernardo-circ-2-4-5"
@@ -564,11 +567,11 @@ work = "In Ioannem"
 locus = "homily 15, on Jn 1:18 (PG 59)"
 source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
 language = "grc"
-original = "διὸ καὶ Λόγος λέγεται, καὶ Μεγάλης βουλῆς ἄγγελος. ... οὐκ ἔτι διὰ προφητῶν, ἀλλὰ διὰ τοῦ Υἱοῦ λαλήσαντος ἡμῖν τοῦ Θεοῦ ἐπ᾽ ἐσχάτων τῶν ἡμερῶν τούτων"
-english = "por eso se le llama Verbo y también Ángel del gran designio. ... pues Dios nos ha hablado, ya no por medio de profetas, sino por medio del Hijo, en estos últimos días"
+original = "Ἡ τοίνυν ἐξήγησις ἐνταῦθα τὸ σαφέστερον τῆς διδασκαλίας δηλοῖ διὸ καὶ Λόγος λέγεται, καὶ Μεγάλης βουλῆς ἄγγελος. Ἐπεὶ οὖν καὶ μείζονος καὶ τελειοτέρας κατηξιώθημεν τῆς διδασκαλίας, οὐκ ἔτι διὰ προφητῶν, ἀλλὰ διὰ τοῦ Υἱοῦ λαλήσαντος ἡμῖν τοῦ Θεοῦ ἐπ᾽ ἐσχάτων τῶν ἡμερῶν τούτων, πολλῷ μείζονα καὶ ἀξίαν πολιτείαν ἐπιδειξώμεθα τῆς τιμῆς."
+english = "«Dar a conocer» indica aquí, pues, la mayor claridad de la enseñanza; por eso se le llama Verbo y también Ángel del gran designio. Puesto que hemos sido hallados dignos de una enseñanza mayor y más perfecta, habiéndonos hablado Dios, ya no por medio de profetas, sino por medio del Hijo, en estos últimos días, mostremos una conducta mucho mayor y digna de tal honor."
 translation = "own"
-says = "He is called Word and Angel of great counsel because his teaching is clearer; the next sentence uses the Alleluia's words of God speaking in his Son."
-limits = "On Jn 1:18. The join of Introit title and Heb 1 is his; he does not speak of this Mass."
+says = "He is called Word and Angel of great counsel because the word of Jn 1:18, he has made him known, shows the greater clearness of his teaching. The next sentence, an exhortation, has the Alleluia's words: since God has spoken to us by the Son, let us show a much better life."
+limits = "On Jn 1:18. The reason for the title is the clearer teaching, not the words of Heb 1, which belong to the exhortation. He sets the two side by side; he does not speak of this Mass. The machine text has a stray full stop after τελειοτέρας, left out here."
 
 [[passages]]
 key = "crisostomo-jn-81"
@@ -654,7 +657,7 @@ original = "Nobis ergo quod non erat, natum est: hoc est, puer ex Virgine, corpu
 english = "Para nosotros nació, pues, lo que no existía: es decir, el niño de la Virgen, el cuerpo de María; esto es posterior a nosotros, aquello es anterior a nosotros. ... Y él, ciertamente, por su misericordia nació para todos; pero la perfidia de los herejes hizo que no naciera para todos el que nació para todos."
 translation = "own"
 says = "What is born for us is the child of the Virgin; what is given is the Son, who was before us. He was born for all."
-limits = "Between the two sentences stands a list against opponents, Jews among them, which is not quoted. He supports."
+limits = "Between the two sentences stands a list against opponents, Jews among them, which is not quoted. Keep both things that he says: in his mercy he was born for all; and, two sentences later, because of unbelief, not for all but for the faithful («Sicut ergo puer non omnibus natus est, sed fidelibus»). He supports."
 
 [[passages]]
 key = "tomas-37-2"
@@ -725,8 +728,8 @@ work = "Enarrationes in evangelium Lucae"
 locus = "on Lk 2:21 (Borgnet 22)"
 source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-nomen-jesus"
 language = "la"
-original = "De primo dicit : « Vocatum est, » hoc est divulgatum est inter Sanctos, « nomen ejus Jesus. » Hujus enim nominis notam fecit : quia, Matth. I, 21 : Salvum faciet populum suum a peccatis eorum. Psal. XCVII, 2 : Notum fecit Dominus salutare suum : in conspectu Gentium revelavit justitiam suam. Isa. XLIX, 6 : Dedi te in lucem gentium, ut sis salus mea usque ad extremum terræ. ... Cum enim eum Salvatorem genuit, nomen Jesus imposuit. ... Unde dicit Glossa, quod « sicut a Christo dicimur Christiani, ita a Jesu dicimur salvati. » Unde, infra in eodem, ℣℣. 30 et 31 : Salutare tuum, quod parasti ante faciem omnium populorum."
-english = "De lo primero dice: «Fue llamado», es decir, fue divulgado entre los santos, «su nombre, Jesús». Pues dio a conocer este nombre; porque, Mateo 1, 21: Salvará a su pueblo de sus pecados. Salmo 97, 2: El Señor dio a conocer su salvación; a la vista de las naciones reveló su justicia. Isaías 49, 6: Te puse por luz de las naciones, para que seas mi salvación hasta el extremo de la tierra. ... Porque, cuando lo engendró como Salvador, le impuso el nombre de Jesús. ... Por eso dice la Glosa que, así como de Cristo nos llamamos cristianos, así de Jesús nos llamamos salvados. Por eso, más abajo en el mismo, versículos 30 y 31: Tu salvación, que preparaste ante la faz de todos los pueblos."
+original = "De primo dicit : « Vocatum est, » hoc est divulgatum est inter Sanctos, « nomen ejus Jesus. » Hujus enim nominis notam fecit : quia, Matth. I, 21 : Salvum faciet populum suum a peccatis eorum. Psal. XCVII, 2 : Notum fecit Dominus salutare suum : in conspectu Gentium revelavit justitiam suam. Isa. XLIX, 6 : Dedi te in lucem gentium, ut sis salus mea usque ad extremum terræ. ... « Priusquam in utero conciperetur. » Innuit tertium quod ante conceptum in matre et in patribus ... est illud nomen ab æterno per generationem Filio a Patre impositum. ... Cum enim eum Salvatorem genuit, nomen Jesus imposuit. ... Unde dicit Glossa, quod « sicut a Christo dicimur Christiani, ita a Jesu dicimur salvati. » Unde, infra in eodem, ℣℣. 30 et 31 : Salutare tuum, quod parasti ante faciem omnium populorum."
+english = "De lo primero dice: «Fue llamado», es decir, fue divulgado entre los santos, «su nombre, Jesús». Pues dio a conocer este nombre; porque, Mateo 1, 21: Salvará a su pueblo de sus pecados. Salmo 97, 2: El Señor dio a conocer su salvación; a la vista de las naciones reveló su justicia. Isaías 49, 6: Te puse por luz de las naciones, para que seas mi salvación hasta el extremo de la tierra. ... «Antes de que fuera concebido en el seno.» Insinúa lo tercero: que, antes de ser concebido en la madre y en los padres ..., ese nombre le fue impuesto al Hijo por el Padre desde la eternidad, por la generación. ... Porque, cuando lo engendró como Salvador, le impuso el nombre de Jesús. ... Por eso dice la Glosa que, así como de Cristo nos llamamos cristianos, así de Jesús nos llamamos salvados. Por eso, más abajo en el mismo, versículos 30 y 31: Tu salvación, que preparaste ante la faz de todos los pueblos."
 translation = "own"
 says = "Explaining the Gospel's name he quotes the Gradual's verse, Notum fecit, and Simeon's words; the Father gave the name from eternity in begetting him as Saviour."
 limits = "The join of Gospel and Gradual is his. He does not speak of the Mass."
@@ -824,14 +827,12 @@ limits = "On the angel's message to Mary."
 key = "pio-xi-quas-primas"
 author = "Pius XI"
 work = "Quas primas (1925)"
-locus = "AAS 17 (1925), p. 596"
-source_id = "passage.pius-xi.quas-primas.2026-10-26-vatican-la.isaiah-9-6-7"
-language = "la"
-original = "Huc vel uberiora accedunt prophetarum oracula, illudque in primis Isaiae pervagatissimum: Parvulus... natus est nobis"
-english = "A esto se añaden, aún más abundantes, los oráculos de los profetas, y en primer lugar aquel de Isaías, tan conocido: «Un niño... nos ha nacido"
-translation = "own"
-says = "He names Isaiah's oracle first among the prophecies of Christ's kingship."
-limits = """He quotes the Vulgate, without the title "Angel". He does not say whom the first hearers had in mind."""
+locus = "no. 8 of the Holy See's Spanish (AAS 17, 1925, p. 596)"
+source_id = "artifact.pius-xi.quas-primas.2026-10-26-vatican-es.html-0cc870c7"
+language = "es"
+withheld = "The library marks the Holy See's Spanish text restricted; paraphrase it and name the number."
+says = "Among the prophets' testimonies to Christ's kingship he puts first the well-known oracle of Isaiah on the child born to us, and quotes it with the names, the peace without end and the throne of David."
+limits = """He quotes the Vulgate's names, without the title "Angel". He does not say whom the first hearers had in mind. The Latin is bound too: passage.pius-xi.quas-primas.2026-10-26-vatican-la.isaiah-9-6-7."""
 
 [[passages]]
 key = "calcedonia-451"
@@ -840,10 +841,11 @@ work = "Definition of faith (451)"
 locus = "DH 301-302 (no. 148 in the edition of 1911)"
 source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.148"
 language = "la"
-original = "per omnia nobis similem absque peccato; ante saecula quidem de Patre genitum secundum deitatem, in novissimis autem diebus eundem propter nos et propter nostram salutem ex Maria virgine Dei genitrice secundum humanitatem ... unum eundemque Christum Filium Dominum unigenitum, in duabus naturis inconfuse, immutabiliter, indivise, inseparabiliter agnoscendum"
-english = "semejante en todo a nosotros, menos en el pecado; engendrado del Padre antes de los siglos según la divinidad, y el mismo, en los últimos días, por nosotros y por nuestra salvación, engendrado de María Virgen, Madre de Dios, según la humanidad ... que se ha de reconocer a uno solo y el mismo Cristo, Hijo, Señor, unigénito, en dos naturalezas, sin confusión, sin cambio, sin división, sin separación"
-translation = "own"
-says = "One and the same Son in two natures, like us in all but sin."
+original = "per omnia nobis similem absque peccato ... unum eundemque Christum Filium Dominum unigenitum, in duabus naturis inconfuse, immutabiliter, indivise, inseparabiliter agnoscendum ... magisque salva proprietate utriusque naturae, et in unam personam atque subsistentiam concurrente"
+english = "en todo semejante a nosotros, excepto en el pecado ... Se ha de reconocer a un solo y mismo Cristo Señor, Hijo único en dos naturalezas, sin confusión, sin cambio, sin división, sin separación. ... quedan a salvo las propiedades de cada una de las naturalezas y confluyen en un solo sujeto y en una sola persona"
+translation = "Catecismo de la Iglesia Católica, n. 467, on the Holy See's site"
+says = "One and the same Son in two natures, which meet in one person; like us in all but sin."
+limits = "That page is registered restricted (artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p1s2a3p1-sp-html-37a68eab): quote a clause inside a sentence, name the number, and never set it as a block."
 
 [[passages]]
 key = "ccc-430-432-435"
@@ -935,11 +937,11 @@ work = "Enarrationes in Psalmos"
 locus = "In Ps. 97, 3 (PL 37)"
 source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
 language = "la"
-original = "Isaael est Videns Deum. Videbimus per speciem, si nunc videamus per fidem. Habeat oculos fides nostra, et exhibebitur veritas fidei: credamus in eum quem non videmus, et gaudentes videbimus; desideremus non visum, et fruemur viso. ... Non dictum est, omnis terra; sed, «omnes fines terrae:» quomodo dicitur, a termino usque ad terminum. Nemo concidat, nemo dissipet; fortis est unitas Christi. Totum emit, qui tantum pretium dedit: «Viderunt omnes fines terrae salutare Dei nostri."
-english = "Israel significa «el que ve a Dios». Veremos en visión si ahora vemos por la fe. Tenga ojos nuestra fe, y se nos mostrará la verdad de la fe: creamos en aquel a quien no vemos, y llenos de gozo lo veremos; deseémoslo sin verlo, y gozaremos de él al verlo. ... No se dijo «toda la tierra», sino «todos los confines de la tierra», como quien dice de un extremo al otro. Nadie corte, nadie disperse; fuerte es la unidad de Cristo. Todo lo compró el que dio precio tan grande: «Todos los confines de la tierra han visto la salvación de nuestro Dios»."
+original = "Isaael est Videns Deum. Videbimus per speciem, si nunc videamus per fidem. Habeat oculos fides nostra, et exhibebitur veritas fidei: credamus in eum quem non videmus, et gaudentes videbimus; desideremus non visum, et fruemur viso. Ergo et modo Israel per fidem; tunc autem Israel per speciem, facie ad faciem. ... quemadmodum dictum est a Joanne, «Dilectissimi, filii Dei sumus, et nondum apparuit quid erimus: scimus quia cum apparuerit, similes ei erimus; quoniam videbimus eum sicuti est» ... Non dictum est, omnis terra; sed, «omnes fines terrae:» quomodo dicitur, a termino usque ad terminum. Nemo concidat, nemo dissipet; fortis est unitas Christi. Totum emit, qui tantum pretium dedit: «Viderunt omnes fines terrae salutare Dei nostri.»"
+english = "Israel significa «el que ve a Dios». Veremos en visión si ahora vemos por la fe. Tenga ojos nuestra fe, y se nos mostrará la verdad de la fe: creamos en aquel a quien no vemos, y llenos de gozo lo veremos; deseémoslo sin verlo, y gozaremos de él al verlo. Así, pues, también ahora hay un Israel por la fe; pero entonces habrá un Israel por la visión, cara a cara. ... como dijo Juan: «Queridísimos, somos hijos de Dios, y todavía no ha aparecido lo que seremos; sabemos que, cuando aparezca, seremos semejantes a él, porque lo veremos tal como es» ... No se dijo «toda la tierra», sino «todos los confines de la tierra», como quien dice de un extremo al otro. Nadie corte, nadie disperse; fuerte es la unidad de Cristo. Todo lo compró el que dio precio tan grande: «Todos los confines de la tierra han visto la salvación de nuestro Dios»."
 translation = "own"
-says = "Now we see by faith, then by sight; and the whole earth is his, for he who gave so great a price bought the whole."
-limits = "What he bought (totum) is the whole earth, against those who would divide the Church; not salvation. Faith and sight are said on the name Israel in the half-verse this Mass does not sing. He speaks of faith and sight, not of the second coming: that link is the study's. The print has Isaael for Israel."
+says = "Now we see by faith, then by sight, face to face, as he is (1 Jn 3:2); and the whole earth is his, for he who gave so great a price bought the whole."
+limits = "What he bought (totum) is the whole earth, against those who would divide the Church; not salvation. Faith and sight are said on the name Israel in the half-verse this Mass does not sing. He speaks there of the vision to come, with 1 Jn 3:2, and ties it neither to Viderunt nor to Titus: that link is the study's. The text read is a web transcription; its Isaael, for Israel, stands also in the scan of PL 37, by the library's record of the passage."
 
 [[passages]]
 key = "agustin-sal-88-i-15"
@@ -978,7 +980,7 @@ original = "Misericordia autem semper in Deo fuit, tamen olim circa homines late
 english = "La misericordia estuvo siempre en Dios, pero en otro tiempo permanecía oculta para los hombres ... pero, al tomar carne Cristo, Hijo de Dios, apareció la gracia. ... Y esta gracia no se propone a un solo pueblo, el de los judíos, como en otro tiempo, sino a todos los hombres. «Toda carne verá a la vez lo que habló la boca del Señor. Y todos los confines de la tierra verán la salvación de nuestro Dios.» ... «sobriamente», respecto de sí; «justamente», respecto del prójimo; «piadosamente», respecto de Dios. ... aunque vivamos sobria, piadosa y justamente, todavía estamos esperando. ... Y dice «la venida de la gloria», porque la primera venida fue de humildad. ... Porque para esto vino, y esto significa su nombre: él salvará a su pueblo de sus pecados."
 translation = "own"
 says = "Mercy, hidden before, appeared when the Son took flesh, for all men and not one people; the first coming was of humility, the second will be of glory; Saviour is what his name means."
-limits = """"All the ends of the earth" is for him Is 52:10, the source of the psalm's words."""
+limits = """He quotes Is 40:5 and Is 52:10, in the future tense, and says nothing of Psalm 97. The words of Is 52:10 are nearly those of Ps 97:3, which the Gradual and the Communion sing."""
 
 [[passages]]
 key = "tomas-heb-1"
@@ -1186,9 +1188,10 @@ locus = "ch. 4; DH 624 (nos. 318-319 in the edition of 1911)"
 source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.318-319"
 language = "la"
 original = "ita nullus est, fuit vel erit homo, pro quo passus non fuerit; licet non omnes passionis eius mysterio redimantur."
-english = "no hay, ni hubo, ni habrá hombre alguno por quien no haya padecido; aunque no todos sean redimidos por el misterio de su pasión."
-translation = "own"
+english = "no hay, ni hubo ni habrá hombre alguno por quien no haya padecido Cristo; aunque no todos sean redimidos por el misterio de su pasión."
+translation = "Catecismo de la Iglesia Católica, n. 605, on the Holy See's site, as far as «Cristo»; the rest own"
 says = "There is no one for whom Christ did not suffer, though not all are redeemed by his passion."
+limits = "Give both halves. The Catechism has only the first. Its page is registered restricted: quote the clause inside a sentence, name the number, and never set it as a block."
 
 [[passages]]
 key = "trento-1547"
@@ -1221,6 +1224,7 @@ source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p
 language = "es"
 withheld = "The library marks the Holy See's Spanish text restricted; paraphrase it and name the number."
 says = "Christ died for all without exception; it quotes the synod of Quiercy."
+limits = "Its clause of Quiercy stands in quiercy-853."
 
 [[passages]]
 key = "ccc-1041"

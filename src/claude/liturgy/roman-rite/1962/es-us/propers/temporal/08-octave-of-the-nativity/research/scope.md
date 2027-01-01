@@ -1,6 +1,6 @@
 # Scope: Octava de la Natividad del Señor (1962, es-US)
 
-Written on 1 January 2027 (run `b3a8d52bffb223d5`). It condenses the record of run `f3b01cd6d389e679` of 31 December 2026, whose stages made the searches told here. On 1 January every passage in `research/source-pack.toml` was read again in the library's text. The Catechism numbers and the Greek of Titus were read again on files fetched that day, equal to the registered ones.
+Written on 1 January 2027 (run `b3a8d52bffb223d5`). It condenses the record of run `f3b01cd6d389e679` of 31 December 2026, whose stages made the searches told here. On 1 January every passage in `research/source-pack.toml` was read again in the library's text. The Catechism numbers and the Greek of Titus were read again on files fetched that day, equal to the registered ones. Iteration 1, the same day, corrected the points that the first review found.
 
 ## 1. The twelve texts and what each does
 
@@ -61,8 +61,21 @@ Searched on 31 December 2026: the library's index of commentary by book and vers
 | --- | --- | --- |
 | Bernard's sermons, Leo, Hilary, Jerome on Isaiah and Titus, Irenaeus, Chrysologus | Sabbatismus (Inversiones San Juan Diego) | CC BY-SA 4.0: credit and licence. Bible references in parentheses are the edition's, by the Hebrew numbering |
 | Ambrose, Bede, both Cyrils, Chrysostom, Augustine, Athanasius, Gregory of Nyssa, Aquinas, Albert, Bonaventure, Bellarmine, Cassiodorus, Ambrosiaster, Cassian, Theophylact, Sicard; Jerome's *Commentarioli*, the homily on Ps 97, Bernard's *Missus est* | None free was found, or those seen are restricted or of unsettled rights | «traducción propia del latín» or «del griego». Made from the original, never from English |
-| Councils and popes | None is bound or was sought | Own translation from the Latin; Latin of Denzinger, 1911, and of Friedberg, 1879 |
+| Councils and popes | The Holy See's Spanish where it has one: see the next table | Otherwise own translation from the Latin of Denzinger, 1911, and of Friedberg, 1879 |
 | Catechism | The Holy See's Spanish, marked restricted | Paraphrase; name the number |
+
+**Teaching of the Church: where the Holy See has Spanish.** Looked for on 1 January 2027 in all 108 pages of its Spanish Catechism; in its Spanish pages for Eugene IV, Innocent III and the councils, of which it has Vatican I and II only; in six other Spanish documents on its site, among them two of the International Theological Commission; and by web search.
+
+| Text | The Holy See's Spanish | What the guide uses |
+| --- | --- | --- |
+| *Quas primas*, no. 8 | Yes | Paraphrase; name the number |
+| Chalcedon | Yes: Catechism 467 | The clauses in the pack, in its words |
+| Quiercy, ch. 4 | Yes: Catechism 605, the first clause | That clause in its words; the second is our own. The Commission's *La esperanza de salvación para los niños que mueren sin bautismo*, n. 49, has the same words for it |
+| Innocent III, 1201 | Not found. The same document quotes other sentences of the letter | Own |
+| Florence, 1439 and 1442 | Not found. The Holy See has both bulls in Latin and Italian; the Catechism cites other parts | Own |
+| Trent, session VI, ch. 3 | Not found | Own |
+
+Those Spanish pages are registered as restricted: their rights record gives no permission to reproduce them. So they are paraphrased, and only the clauses of the two councils are quoted, inside a sentence, with the number of the Catechism, never as a block.
 
 Any longer quotation beyond the pack needs the same check.
 
@@ -130,7 +143,7 @@ The table's wording comes in English from the shared corpus, even in this Spanis
 
 ## 8. Read but not used
 
-Identifiers, editions and fingerprints are in `research/source-bindings.toml`; all are in the library. All were read on 31 December 2026, and some again on 1 January.
+Identifiers, editions and fingerprints are in `research/source-bindings.toml`; all but the last are in the library, and were read on 31 December 2026, some again on 1 January. The last was read on 1 January.
 
 - **On circumcision:** Ambrose, *De Abraham* I.77, II.81; *Ambrosiaster*, *Quaestiones* 50; Athanasius, *Ad Epictetum* 5; Codex Zacynthius, scholium 81; Albert, three notes on Lk 2:21; Bonaventure, nn. 46-49; Cornelius on Lk 2:21; *Catena aurea* (English); Bernard, *In Circumcisione* III.11 and *In Epiphania* I; Aquinas, III, 37, 1, ad 2-3; 37, 3, ad 2; 70, 4, ad 4; Origen, *In Lucam* 14; Justin, *Dialogus*.
 - **On Isaiah 9:** Hilary, *De Trinitate* IV.23-24; Gregory of Nazianzus, *Or.* 38.2; the commentary under Basil's name, 226; Severian, *In cosmogoniam* IV; Eusebius, *In Isaiam* and *Eclogae* IV; Cyril, *In Isaiam* (machine text); Ambrose, *De fide* III.7, IV.1 and *De patriarchis*; Jerome on Is 7 and 9:1-5; Cassian II.3; Athanasius, *Contra Arianos* I.55, first part; Justin, *First Apology* 35; Ephrem, *Nativity* I and XIII; Leo, *Ep.* 28.2; Hesychius, fragment 6; Cornelius; Berno on the Introit; Luis de León; Denzinger 83 (DH 178).
@@ -138,6 +151,7 @@ Identifiers, editions and fingerprints are in `research/source-bindings.toml`; a
 - **On Titus and Hebrews:** Theophylact on Tit 2:12, 14-15 and Heb 1:1-2; Jerome on 2:15; Cornelius; Theodoret's prefaces.
 - **Leo,** *Sermones* 22.1-2, 24.1, 29.3, 33.5, 63.2.
 - **Catechism:** n. 580, and four other pages.
+- **International Theological Commission,** *La esperanza de salvación para los niños que mueren sin bautismo* (2007), n. 49, on the Holy See's site; the rest was only searched; not registered. SHA-256 `40e33d5b32f2a0a57b651239832e136da8ae7500469fc51e5a77eae3b7e08a2d`.
 
 Some of these still have a row in `research/renderings.toml`. A document that wants one must first have it added to the pack.
 
@@ -145,4 +159,4 @@ Some of these still have a row in `research/renderings.toml`. A document that wa
 
 - Machine texts with faults (Ambrosiaster on Titus, Chrysostom on John 81, Augustine on John 17) are quoted only in clean clauses.
 - A list of authors here is a list of passages read, not a count of the tradition.
-- On 1 January only the Holy See's Catechism pages and the Nestle file were fetched. Nothing was refused.
+- On 1 January only pages of the Holy See and the Nestle file were fetched. None was refused.

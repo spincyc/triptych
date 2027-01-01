@@ -560,3 +560,40 @@ up to date. No commentary passage was newly admitted.
 
 **Limits.** The unused bindings were not read again. Whether the pack's Spanish is a true translation was not judged
 here.
+
+## Research, iteration 1 (proper-study v27)
+
+1 January 2027. Run b3a8d52bffb223d5. Author: Claude Opus 5.6 (`claude-opus-5-6`), reasoning effort high, in a Claude
+Code harness subagent. It repairs the five blocking findings of the first research review, and its four advisories.
+
+**The name (RES-01).** Albert says that the Father gave it from eternity; Bernard, that it is the Son's from eternity and
+by nature, set on him by no creature. `interpretations.md` gives each his own clause in both places, and the pack now
+has Albert's sentence on eternity.
+
+**Aquinas on Titus (RES-02).** The pack and the plan say only that he quotes Is 52:10, whose words are nearly those of
+Ps 97:3. No dependence is named.
+
+**Chrysostom on John 1:18 (RES-03).** His two sentences are given whole, with their Spanish. The reason for the title is
+the clearer teaching; the words of Heb 1 belong to the exhortation that follows.
+
+**The Church's teaching in Spanish (RES-04).** `scope.md` 3 says which texts have the Holy See's Spanish and where it was
+looked for. *Quas primas* is now cited from it and paraphrased, since its page is restricted; Quiercy's first clause and
+the clauses of Chalcedon have the Catechism's words. Innocent III, Florence and Trent keep a translation made here. The
+clauses of Chalcedon were cut to those needed, and the one on the single person was added.
+
+**Bernard's use of the title (RES-05).** The false limit is struck. The two other places were read in the Spanish text and
+are named.
+
+**Advisories.** Augustine's words on the vision to come, and Bede's sentence on the day of the circumcision, are now in
+the pack; Ambrose's restriction is in its limits. In `renderings.toml` five places were corrected: a reference in the
+header, and the notes of `tomas-is-9-6-ezequias`, `agustin-sal-97-fe-y-vision`, `crisostomo-jn-15-mensajero` and the row
+on Ambrose, *De fide* III.8. `context.md` gives the calendar's own words.
+
+**Bindings.** The review asked for the encyclical's Spanish to be bound, and the registration stage is not run when no
+finding is addressed to it. So this stage added that binding and its disposition (now 295), put n. 467 among the loci of
+its page, and adjusted the contexts of the two pages of the Catechism that the pack quotes.
+
+**Length,** by `wc -w`: `interpretations.md` 2,499, `scope.md` 2,441, `context.md` 1,000.
+
+**Limits.** "Not found" is said of the Holy See's pages named in `scope.md` 3 and of a web search, not of its whole site.
+The new Spanish has had no second reader. The sections were not touched: they are older than this pack.

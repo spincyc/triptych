@@ -2870,13 +2870,13 @@ scripture_extents = []
 [[sources]]
 id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p122a4p2-sp-html-b8fd3cb3"
 binding_index = 242
-binding_sha256 = "2f6e0e4c9c2dfae5a13e2ebe15a255d5fe318e6a423b515528640715f3ced9f4"
+binding_sha256 = "7a45229a947f3f211485b7be259959381b8be2d50464c91f4fcb90491b4fb2c2"
 source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p122a4p2-sp-html-b8fd3cb3"
 source_fingerprint = "sha256:6e0a8c0de77aeaae89dac5678ab79e7218155be4dd711325c376f5d68b847970"
 locus = "597; 605"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "Catechism, official Spanish: the Jews and the trial of Jesus; Christ died for all. Fetched; equal to the registered hash. Rights restricted: paraphrased. The numbers read expound no verse of this Mass. The text may not be kept or quoted, so it cannot carry a passage."
+reason = "Catechism, official Spanish: the Jews and the trial of Jesus; Christ died for all, with a clause of Quiercy that the source pack quotes. Fetched; equal to the registered hash. Rights restricted: the rest is paraphrased. The numbers read expound no verse of this Mass. The page may not be kept, so it cannot carry a passage."
 missing_criteria = ["redistribution-rights", "tracked-text-controller", "passage-record", "scripture-extent"]
 scripture_extents = []
 
@@ -2921,13 +2921,13 @@ passage_ids = ["passage.pius-xi.quas-primas.2026-10-26-vatican-la.isaiah-9-6-7"]
 [[sources]]
 id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p1s2a3p1-sp-html-37a68eab"
 binding_index = 246
-binding_sha256 = "d004356e11aa4ac80e8e56e409bf88d925ec7cfe1fc675cf90ec0625c63164df"
+binding_sha256 = "7f31892c7b9ee7186a131588d71a826f135e08c192ee80593232ba4b67f5a4dc"
 source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p1s2a3p1-sp-html-37a68eab"
 source_fingerprint = "sha256:a5bead3f55727d02c1140a43c3dfedc6d453cced85a520f7f08147a5f12c2bfb"
-locus = "465"
+locus = "465; 467"
 relationship = "doctrinal-illumination"
 disposition = "deferred"
-reason = "Catechism, official Spanish: Nicaea. Fetched; equal to the registered hash. Rights restricted: paraphrased. The numbers read expound no verse of this Mass. The text may not be kept or quoted, so it cannot carry a passage."
+reason = "Catechism, official Spanish: Nicaea; the definition of Chalcedon, whose Spanish the source pack quotes in clauses. Fetched; equal to the registered hash. Rights restricted: no more is quoted. The numbers read expound no verse of this Mass. The page may not be kept, so it cannot carry a passage."
 missing_criteria = ["redistribution-rights", "tracked-text-controller", "passage-record", "scripture-extent"]
 scripture_extents = []
 
@@ -3504,3 +3504,16 @@ disposition = "deferred"
 reason = "Justin, Dialogus 41.4, 76.3 and 126.1, in Greek: the eighth day as a figure of the true circumcision, through him who rose on the first day; Isaiah’s Angel of great counsel, who alone taught openly what the Father had counselled for men. Web text, fetched; equal to the registered hash; not compared with a page. Read and not used. No passage of this Greek is registered."
 missing_criteria = ["verified-transcription", "passage-record"]
 scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }]
+
+[[sources]]
+id = "pius-xi-quas-primas-2026-10-26-vatican-es-html-0cc870c7"
+binding_index = 295
+binding_sha256 = "1bcddff3768f157da20e15f9f643cdf7fa1e991a217b523a3fa80fa0086e433f"
+source_id = "artifact.pius-xi.quas-primas.2026-10-26-vatican-es.html-0cc870c7"
+source_fingerprint = "sha256:09cf557e97a7757d2f88358e3ada07bcba90663be52c9990ddb6f03d28835010"
+locus = "8"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Pius XI, Quas primas (1925), the Holy See’s Spanish, no. 8: among the prophets’ testimonies to Christ as king he puts the oracle of Is 9:6-7 first. Fetched; equal to the registered hash. Rights restricted: paraphrased. The page may not be kept, so it cannot carry a passage; the Latin of the same place is admitted."
+missing_criteria = ["redistribution-rights", "tracked-text-controller", "passage-record"]
+scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 7 }]

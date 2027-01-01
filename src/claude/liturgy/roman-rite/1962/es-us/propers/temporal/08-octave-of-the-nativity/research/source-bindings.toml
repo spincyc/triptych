@@ -1811,7 +1811,7 @@ loci = ["597", "605"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:6e0a8c0de77aeaae89dac5678ab79e7218155be4dd711325c376f5d68b847970"
-context = "Catechism, official Spanish: the Jews and the trial of Jesus; Christ died for all. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+context = "Catechism, official Spanish: the Jews and the trial of Jesus; Christ died for all, with a clause of Quiercy that the source pack quotes. Fetched; equal to the registered hash. Rights restricted: the rest is paraphrased."
 
 [[bindings]]
 source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s2c2a2-sp-html-7f8895f7"
@@ -1838,11 +1838,11 @@ context = "Pius XI, Quas primas (1925): among the prophets’ words on Christ as
 
 [[bindings]]
 source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p1s2a3p1-sp-html-37a68eab"
-loci = ["465"]
+loci = ["465", "467"]
 role = "reception"
 states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:a5bead3f55727d02c1140a43c3dfedc6d453cced85a520f7f08147a5f12c2bfb"
-context = "Catechism, official Spanish: Nicaea. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+context = "Catechism, official Spanish: Nicaea; the definition of Chalcedon, whose Spanish the source pack quotes in clauses. Fetched; equal to the registered hash. Rights restricted: no more is quoted."
 
 [[bindings]]
 source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s1c2a1-sp-html-42948f1d"
@@ -2199,3 +2199,13 @@ states = ["cataloged", "acquired", "inspected"]
 source_fingerprint = "sha256:6c792ea05d280f364509af65152917cabcfc0cdb9caf4990da04556f4bb98fb1"
 context = "Justin, Dialogus 41.4, 76.3 and 126.1, in Greek: the eighth day as a figure of the true circumcision, through him who rose on the first day; Isaiah’s Angel of great counsel, who alone taught openly what the Father had counselled for men. Web text, fetched; equal to the registered hash; not compared with a page. Read and not used."
 loci = ["41.4", "76.3", "126.1"]
+
+# Added by the research stage, iteration 1, on 1 January 2027.
+
+[[bindings]]
+source_id = "artifact.pius-xi.quas-primas.2026-10-26-vatican-es.html-0cc870c7"
+loci = ["8"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:09cf557e97a7757d2f88358e3ada07bcba90663be52c9990ddb6f03d28835010"
+context = "Pius XI, Quas primas (1925), the Holy See’s Spanish, no. 8: among the prophets’ testimonies to Christ as king he puts the oracle of Is 9:6-7 first. Fetched; equal to the registered hash. Rights restricted: paraphrased."

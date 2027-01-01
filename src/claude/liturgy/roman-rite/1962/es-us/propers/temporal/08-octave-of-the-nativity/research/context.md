@@ -9,7 +9,7 @@ Condensed on 1 January 2027 from the record of run `f3b01cd6d389e679`, whose sta
 | Edition | *Missale Romanum*, editio typica, 1962; facsimile of the Church Music Association of America, SHA-256 `648fdb8f…d3518a` | Read on page images |
 | Place | Printed pp. 33-34 (PDF 114-115), nos. 226-235; Preface no. 1073 (PDF 365); *Communicantes* no. 1093, p. 304 (PDF 385) | Read |
 | Latin heading | *Die 1 ianuarii. In octava Nativitatis Domini. I classis. Statio ad S. Mariam trans Tiberim* | Read, p. 33 |
-| Spanish title | **Octava de la Natividad del Señor** | Renders the heading; the library's es-US calendar text for January has the same words. The catalog's "Octava de la Natividad (1 de enero)" is a short form |
+| Spanish title | **Octava de la Natividad del Señor** | Renders the heading; the es-US calendar text has «Día de la octava de la Natividad del Señor». The catalog's "Octava de la Natividad (1 de enero)" is a short form |
 | Mass key | `octava-nativitatis-domini`, registry 08 | `src/sources/calendars/roman-1962/propers.yaml` |
 | Date | Friday 1 January 2027 | Dominical letter C |
 | Rank | I class | Calendar; RG 67; RG 91, row 5 |

@@ -1,11 +1,11 @@
 # Interpretations: Octava de la Natividad del Señor (1962, es-US)
 
-Three readings of the whole Mass. Keys in code type are entries of `research/source-pack.toml`, which has the words. No Father read here comments on this Mass as a whole: each speaks of one text, and sometimes joins two. A join made by an author is given to him. Every other is marked **Editorial** and belongs to the study.
+Three readings of the Mass. Keys in code type are entries of `research/source-pack.toml`. No Father read here comments on this Mass as a whole: each speaks of one text, and sometimes joins two. A join made by an author is given to him. Every other is marked **Editorial**: it is the study's.
 
-Two cautions serve all three readings.
+Two cautions:
 
 - Isaiah 9 speaks first to Judah under the Assyrian threat. The Mass hears it of Christ.
-- Psalm 88 praises God's oath to David and ends in a lament (vv. 39-52) that the oath seems broken. The Offertory sings only its praise. Each study says so in a sentence.
+- Psalm 88 praises God's oath to David and ends in a lament (vv. 39-52) that the oath seems broken. The Offertory sings only its praise. Each study says so.
 
 ## 1. `eighth-day-cleansing`
 
@@ -30,7 +30,7 @@ Support: `hilario-sal-118`, `buenaventura-lc-45`, `teofilacto-lc-2-21`, `leon-22
 
 - *What did circumcision give?* Genesis 17:11 calls it the sign of the covenant; it gives no reason for the eighth day and says nothing of cleansing. That it was a remedy for sin is the Fathers' teaching. Bede: it healed as baptism does, **except** that it did not open heaven (`beda-hom-bautismo`). Innocent III says the same (`inocencio-iii-1201`). Aquinas: it gave grace as a sign of faith in the Passion to come, not by its own power (`tomas-70-4`). Florence: the old sacraments prefigured that grace would be given **only** through the Passion of Christ (`florencia-1439`), and fitted the worship of their age (`florencia-1442`). Those perfect under the law were saved by Christ's grace, through faith (`beda-lc-fe`). A document says: the sign of the covenant, and, for Bede and Bernard, a remedy too.
 - *Which eighth day?* Christ's resurrection (Augustine, Cyril), the age to come (Ambrose, Bede), the crown of the kingdom (Bernard). His resurrection begins ours, so they agree.
-- *How it is said of Israel.* Jesus is circumcised as a son of Israel. Cyril's "nothing" is said of the rite. Bernard's third sermon turns on the Jews in § 4; only its sentence on the law is used. See `ccc-597`, `ccc-839`.
+- *How it is said of Israel.* Jesus is circumcised as a son of Israel. Cyril's "nothing" is said of the rite. Bernard's third sermon turns on the Jews; that part is not used. See `ccc-597`, `ccc-839`.
 - *Blood.* Luke mentions none. That he then began to shed it for us is Bernard's and Bonaventure's thought (`bernardo-circ-2-3`, `buenaventura-lc-45`).
 - *The Postcommunion.* Its "cleansing from guilt" is no leave to communicate in grave sin without confession (`ccc-1385`).
 
@@ -46,24 +46,24 @@ Support: `hilario-sal-118`, `buenaventura-lc-45`, `teofilacto-lc-2-21`, `leon-22
 
 **Carried by**
 
-- **Chrysostom.** On "he has made him known" (Jn 1:18): the teaching is now clearer, so he is called Word and Angel of great counsel, since God has spoken no longer by prophets but by the Son (`crisostomo-jn-15`). He has the title above all because he announced the Father (`crisostomo-jn-81`). He sets it beside Titus 2:13 to prove the Son great God (`crisostomo-flp-6`). He thus joins the Introit with Alleluia and Epistle.
+- **Chrysostom.** On "he has made him known" (Jn 1:18): the word shows that the teaching is now clearer, so he is called Word and Angel of great counsel. The next sentence, an exhortation, has the Alleluia's words: God has spoken, no longer by prophets, but by the Son (`crisostomo-jn-15`). He has the title above all because he announced the Father (`crisostomo-jn-81`). He sets it beside Titus 2:13 to prove the Son great God (`crisostomo-flp-6`). So he sets the Introit's title beside Alleluia and Epistle.
 - **Augustine.** "Angel" means messenger. Christ is an angel in such a way that he is Lord of the angels (`agustin-jn-24`). The psalm's salvation is Christ himself, whom Simeon saw (`agustin-sal-97-2`).
-- **Bernard.** The child born to us is rightly called Saviour when he is circumcised. He was *called* so, not given the name by anyone: it is his from eternity (`bernardo-circ-2-3`). Why did Isaiah leave it out? Perhaps his six names are this one, pressed out and poured; were one lacking, he would not be Saviour (`bernardo-circ-2-4-5`). Circumcision shows the true son of Abraham, the name the true Son of God (`bernardo-circ-1-2`).
+- **Bernard.** The child born to us is rightly called Saviour when he is circumcised. The name was *called*, not imposed: it is his from eternity and by nature, set on him by no human or angelic creature (`bernardo-circ-2-3`). Why did Isaiah leave it out? Perhaps his six names are this one, pressed out and poured; were one lacking, he would not be Saviour (`bernardo-circ-2-4-5`). Circumcision shows the true son of Abraham, the name the true Son of God (`bernardo-circ-1-2`).
 - **Jerome.** The Seventy, he thinks, were frightened by the majesty of the names and wrote one title instead. It means that he announced that Israel would be set aside for a time and the nations saved. He gives **two** explanations of the shoulder, the cross and the strength of the arm, and chooses neither (`jeronimo-is-9-6`).
 - **Aquinas.** A name from God signifies a gift: Christ as man was given that all be saved through him (`tomas-37-2`). "Emmanuel" names the cause of salvation, the union of the divine and human natures in the person of the Son; "Wonderful" and the rest, its way and its end (`tomas-37-2-ad-1`). Others were called Jesus for a particular and passing deliverance; for a spiritual and universal one the name is his alone, and new (`tomas-37-2-ad-2`).
 - **Albert.** He explains "his name was called Jesus" by the Gradual's own verse: the Lord *made known* his salvation (`alberto-nombre`). That join is his.
 
-Support: `cirilo-is-9-6`, `niseno-eunomio` (he speaks of the Son's titles), `ireneo-3-16-3`, `ireneo-3-10-2`, `beda-hom-nombre`, `beda-lc-salvados`, `beda-hom-unigenito`, `cirilo-lc-nombre`, `belarmino-sal-88-4-5` (Isaiah 9:7 with Psalm 88), `belarmino-sal-88-12`, `leon-59-4`, `ambrosio-fe-3-8`, `bernardo-missus-3-14`, `tomas-37-2-ad-3`, `ccc-430-432-435`.
+Support: `cirilo-is-9-6`, `niseno-eunomio`, `ireneo-3-16-3`, `ireneo-3-10-2`, `beda-hom-nombre`, `beda-lc-salvados`, `beda-hom-unigenito`, `cirilo-lc-nombre`, `belarmino-sal-88-4-5`, `belarmino-sal-88-12`, `leon-59-4`, `ambrosio-fe-3-8`, `bernardo-missus-3-14`, `tomas-37-2-ad-3`, `ccc-430-432-435`.
 
 **What the texts give.** Introit: the title. Gospel: the name. Gradual and Communion: *salutare*. Alleluia: God speaks in the Son. Epistle: *Salvatoris nostri Iesu Christi*. Offertory: the throne, the earth he founded. Collect: *auctorem vitae*. Preface: *dum visibiliter Deum cognoscimus*.
 
 **Difficulties**
 
-- *Who is the child of Isaiah 9?* Aquinas reports the Jewish reading, Hezekiah, and answers that his reign did not last for ever and that the names say more than a man (`tomas-is-9`). Pius XI counts the oracle among those of Christ the King (`pio-xi-quas-primas`); see also `ccc-712`. Say that the Church reads it of Christ and give her reasons. Do not say that the Jews misread their book. The library holds no Jewish commentary on Isaiah.
-- *The title is Greek.* The Septuagint has it in place of the names (`is-9-6-griego`, `is-9-5-hebreo`). Neither the Vulgate nor Torres Amat has an angel, so his Spanish proves nothing here.
+- *Who is the child of Isaiah 9?* Aquinas reports the Jewish reading, Hezekiah, and answers that his reign did not last for ever and that the names say more than a man (`tomas-is-9`). Pius XI counts the oracle among those of Christ the King (`pio-xi-quas-primas`); see also `ccc-712`. Say that the Church reads it of Christ and give her reasons. Do not say that the Jews misread their book.
+- *The title is Greek.* The Septuagint has it in place of the names (`is-9-6-griego`, `is-9-5-hebreo`). Neither the Vulgate nor Torres Amat has an angel, so his Spanish proves nothing.
 - *"Angel".* A messenger, not one of the angels: see Augustine.
-- *Is the name eternal or given?* Bernard and Albert: the Father gave it in begetting the Saviour. Aquinas: it was given to the man. Chalcedon's one person in two natures lets both stand (`calcedonia-451`).
-- *"Jesus" in the psalm.* A homily given to Jerome says that the Hebrew has "his Jesus" (`jeronimo-hom-sal-97`). The Hebrew has the common noun, of the same root (`sal-98-2-3-hebreo`). Its ascription is disputed.
+- *Is the name eternal or given?* Albert: the Father gave it from eternity, when he begot him as Saviour. Bernard: it is his from eternity and by nature, called and not imposed. Aquinas: it was given to the man. Chalcedon's one person in two natures lets both stand (`calcedonia-451`).
+- *"Jesus" in the psalm.* A homily given to Jerome (disputed) says that the Hebrew has "his Jesus" (`jeronimo-hom-sal-97`). The Hebrew has the common noun, of the same root (`sal-98-2-3-hebreo`).
 - *The throne.* David's throne was destroyed. Augustine: the promises failed in him so that we should look for another (`agustin-sal-88-ii-6`). Compare `jeronimo-com-sal-88`.
 
 **Four senses.** Literal: a child for David's house; a child named as the angel said. Allegorical: both are the Son, the Father's messenger. Moral: to live as those who carry his name (`beda-hom-nombre`), and learn his humility (`bernardo-missus-3-14`). Anagogical: saved now in hope, then by sight (`beda-lc-salvados`).
@@ -82,7 +82,7 @@ Support: `cirilo-is-9-6`, `niseno-eunomio` (he speaks of the Son's titles), `ire
 - **Cyril of Jerusalem.** Explaining the Creed: almost everything in the Lord is double. First swaddled in a manger, then robed in light. We do not stop at the first coming. He cites Titus as proof: Paul gives thanks for one and awaits the other (`cirilo-jer-15`).
 - **Bernard.** Grace showed itself in a little child to teach us; he will come great, and make great those whom the little one taught humility (`bernardo-nat-4-3`). Between the two he comes into the soul, and there the Offertory's justice prepares him a seat, when each is given his due (`bernardo-adv-3-4`).
 - **Augustine.** To live as Titus says is the great fast of this life, and the blessed hope is its wages (`agustin-jn-17`). At the end justice and judgment appear, but mercy has gone before (`agustin-sal-88-i-15`).
-- **Aquinas.** Mercy was always in God but hidden from men; when the Son took flesh, grace appeared, for all men. He confirms it with "all the ends of the earth", from Isaiah 52, the source of the Gradual's words. Even living well, we are still waiting. "Of glory", because the first coming was of humility (`tomas-tit-2`). The old speaking promised; this one gives (`tomas-heb-1`).
+- **Aquinas.** Mercy was always in God but hidden from men; when the Son took flesh, grace appeared, for all men. He confirms it with Isaiah 52:10, whose words are nearly those of Psalm 97:3, sung in the Gradual and Communion. Even living well, we are still waiting. "Of glory", because the first coming was of humility (`tomas-tit-2`). The old speaking promised; this one gives (`tomas-heb-1`).
 - **Bellarmine.** Psalm 97 foretells both comings, one to save and one to judge (`belarmino-sal-97-dos`). God shows mercy first, then justice; otherwise all would perish (`belarmino-sal-88-15`).
 
 Support: `jeronimo-tit-2`, `leon-21-1`, `leon-21-3`, `agustin-sal-97-1`, `agustin-sal-97-3`, `casiodoro-97-3`, `casiodoro-88-15`, `teofilacto-tit-2-11`, `teofilacto-tit-2-13`, `casiano-2-4` (the word only), `sicardo-octava`.
@@ -95,14 +95,14 @@ Support: `jeronimo-tit-2`, `leon-21-1`, `leon-21-3`, `agustin-sal-97-1`, `agusti
 - *One person or two at 2:13?* Chrysostom, Jerome, Aquinas and Theophylact hear one, Jesus Christ, our great God. Ambrosiaster hears the Father's glory, shown with Christ as judge (`ambrosiaster-tit-2`). The single Greek article favours the first. See `ccc-449`.
 - *"All men".* Grace is offered to all, and Christ died for all, but not all receive it (`quiercy-853`, `trento-1547`, `ccc-605`). Bellarmine takes "all the ends" as many of every nation (`belarmino-sal-97-3`); Augustine as the whole earth, which Christ bought (`agustin-sal-97-3`).
 - *Which coming does Psalm 97 sing?* Mostly the first; the judgment is in v. 9, which is not sung.
-- *Seen how?* By faith (`casiodoro-97-3`). Augustine's "by faith, then by sight" is said on the name Israel, in the half-verse that the Mass leaves out. He does not speak there of the second coming.
-- *Hope or fear?* Jerome: impiety fears, piety awaits. `ccc-1041` has both conversion and the blessed hope.
+- *Seen how?* By faith (`casiodoro-97-3`). Augustine's "by faith, then by sight" is said on the name Israel, in the half-verse that the Mass leaves out. He goes on to the vision to come, with 1 John 3:2, but ties it neither to *viderunt* nor to Titus.
+- *Hope or fear?* Jerome: impiety fears, piety awaits. `ccc-1041` has conversion and the blessed hope.
 
 **Four senses.** Literal: Paul tells Titus what to teach every rank of the household. Allegorical: the two comings. Moral: soberly toward oneself, justly toward the neighbour, devoutly toward God (Aquinas). Anagogical: the blessed hope.
 
 **Editorial.** That the Communion, sung as the Lord is received, sets *viderunt* between the two comings; `ccc-1404` joins the Eucharist with the blessed hope. Nothing in the texts ties the Mass to the new civil year.
 
-## How they differ, and how they meet
+## How they differ and meet
 
 The first begins from the rite and asks what was done to him for us; the second from the name, and asks who he is; the third from the Epistle, and asks what has come and what has not.
 
