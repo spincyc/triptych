@@ -1,0 +1,126 @@
+# Appointment-query input for tools/tpt proper-chronology. It carries citations
+# and ownership only. It authors no date and is not a chronology source.
+# Written on 2026-12-16 by the research stage (iteration 0) of proper-study run
+# 0a1b8e5de712ce75. Citations are those of research/context.md (the Ordo
+# lectionum Missae no. 8, with no. 7 for the acclamation verse, and the es-US
+# owner's formulary); Missal elements are owned by the es-US Third Sunday of
+# Advent shared owner, Lectionary elements by this leaf. The printed refs here
+# are the chronology tool's citation form; the documents print the Spanish
+# liturgical style of research/context.md.
+#
+# - Entrance antiphon: printed Phil 4, 4-5 without Cf., but it omits the first
+#   clause of v. 5 and adds enim (owner finding 4; research/scope.md section
+#   2.6), so the relationship is adaptation while the ref keeps the witness's
+#   form.
+# - First reading: Is 61:1-2a, 10-11 as the Ordo cites it. The studied extent
+#   of v. 2 is that of the proclaimed Spanish, the year of the Lord's favour; the
+#   extent the Ordo means by 2a is not settled (research/scope.md section 2.1).
+# - Responsorial psalm: a Gospel canticle, Luke 1:46-48, 49-50, 53-54, with the
+#   Ordo's response from Isaiah 61:10 (exsultabit anima mea in Deo meo). The
+#   Spanish response proclaimed has the sense of Luke 1:47; the Ordo's locator
+#   is kept.
+# - Acclamation: Is 61:1 as cited in Luke 4:18 (Ordo no. 7, taken by reference
+#   at no. 8): appointed Isaiah 61:1, and Luke 4:18 as the identified basis of
+#   the wording the Ordo prints (evangelizare pauperibus misit me).
+# - Communion antiphon: Cf. Is 35, 4, an adaptation (owner finding 4).
+# - Collect, Prayer over the Offerings, Preface, Prayer after Communion and
+#   solemn blessing: composed texts with no scriptural locator.
+schema = 1
+record_type = "proper-chronology-inputs"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+calendar = "postconciliar"
+formula = "PC-S03-B"
+shared_owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+
+[[elements]]
+key = "entrance-antiphon"
+name = "Antífona de entrada"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Philippians 4:4-5", citation = "Philippians 4:4-5", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "collect"
+name = "Oración colecta"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator. Its people awaiting the feast of the Lord's Nativity and its joys of salvation are the study's comparison with the readings, not a verse it cites."
+
+[[elements]]
+key = "first-reading"
+name = "Primera lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 61:1-2a, 10-11", citation = "Isaiah 61:1-2a, 10-11", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "responsorial-psalm"
+name = "Salmo responsorial"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Luke 1:46-48, 49-50, 53-54", citation = "Luke 1:46-48, 49-50, 53-54", system = "vulgate", kind = "appointed" },
+  { ref = "Isaiah 61:10b", citation = "Isaiah 61:10b", system = "vulgate", kind = "response" },
+]
+
+[[elements]]
+key = "second-reading"
+name = "Segunda lectura"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "1 Thessalonians 5:16-24", citation = "1 Thessalonians 5:16-24", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "acclamation"
+name = "Aclamación antes del Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "Isaiah 61:1", citation = "Isaiah 61:1", system = "vulgate", kind = "appointed" },
+  { ref = "Luke 4:18", citation = "Luke 4:18", system = "vulgate", kind = "identified-basis" },
+]
+
+[[elements]]
+key = "gospel"
+name = "Evangelio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/propers/verified.md"
+citations = [
+  { ref = "John 1:6-8, 19-28", citation = "John 1:6-8, 19-28", system = "vulgate", kind = "appointed" },
+]
+
+[[elements]]
+key = "prayer-over-offerings"
+name = "Oración sobre las ofrendas"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator, repeated on the Advent weekdays (owner finding 3)."
+
+[[elements]]
+key = "preface"
+name = "Prefacio"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Preface I of Advent, De duobus adventibus Christi: a composed text with no scriptural locator."
+
+[[elements]]
+key = "communion-antiphon"
+name = "Antífona de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = [
+  { ref = "Cf. Isaiah 35:4", citation = "Isaiah 35:4", system = "vulgate", kind = "adaptation" },
+]
+
+[[elements]]
+key = "prayer-after-communion"
+name = "Oración después de la Comunión"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "Composed oration with no scriptural locator, repeated on the Advent weekdays (owner finding 3)."
+
+[[elements]]
+key = "solemn-blessing"
+name = "Bendición solemne"
+owner = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent/propers/verified.md"
+citations = []
+non_scriptural_reason = "The Advent solemn blessing, a composed text with no scriptural locator."

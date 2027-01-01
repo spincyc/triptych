@@ -1,0 +1,197 @@
+# Controlling evidence this leaf's research reads outside the leaf and outside
+# the ancestry of its registered source bindings. Written on 2026-12-16 by the
+# research stage (iteration 0) of proper-study run 0a1b8e5de712ce75. The engine
+# separately seals the leaf's own research/, propers/ and instance/ records,
+# every bound source record with its ancestry and available payloads, and, for
+# the chronology, the computation code, the stable PC identity registry, every
+# file the chronology computation opens and every source its answer cites.
+#
+# - The es-US Third Sunday of Advent directory is this edition-locale's
+#   canonical shared Missal owner (findings 1-6). Nothing is imported from the
+#   English edition-locale's owner.
+# - The es-US edition registry directory holds the index, the formula
+#   dispositions and the 2026 occurrence record (row PC-S03-B) that
+#   research/context.md resolves.
+# - The two postconciliar calendar files are the finding aids
+#   research/context.md used for the day and precedence.
+# - Rights and terms. The Spanish liturgical rights record settles why no
+#   Spanish of the Misal or the Leccionario is reproduced and how the
+#   celebration's title may be used; the Latin rights record settles why the
+#   Latin typical text and the Nova Vulgata are quoted only in short
+#   identifying phrases; the es-US terms record governs the Spanish names of
+#   the Mass parts the records use.
+# - The author-standing registry decides which authors carry a reading and
+#   records the censures of Origen and Theodoret
+#   (research/interpretations.md); the formulary-loci file and the
+#   passage-commentary index are the finding aids that located the reception
+#   witnesses (research/scope.md section 5).
+# - The six Scripture-chronology files are the corpus whose answer is
+#   research/chronology.toml, chronology-annotations.tex and
+#   chronology-table.tex. This stage added nothing to them.
+# - Added by the research repair pass (iteration 1, 2026-12-16): the
+#   augustinus.it Spanish welcome page and copyright note, which identify the
+#   published BAC translation of Augustine and its reservation of rights, and
+#   the registered Spanish BAC edition of the Enarrationes (research/scope.md
+#   sections 5 and 8); and the editions that settle what the library holds of
+#   the leads dropped in research/scope.md section 1.1 (Augustine's letters in
+#   CSEL 44 and Letter 130 in English, Migne PL 16 and Ambrose's Letter 63 in
+#   English, Gregory of Nyssa's In diem luminum, Irenaeus's Adversus
+#   haereses).
+# - The canon data the chronology computation opens: the Clementine book index
+#   and chapter files, which are also the tracked Clementine text this stage
+#   collated.
+# - Added by the research stage's second repair pass (iteration 2,
+#   2026-12-16): the Torres Amat book index, the authority
+#   research/context.md (Spanish names used) uses for the full Spanish book
+#   names the documents print in prose (Isaías, Lucas, 1 Tesalonicenses,
+#   Juan, Filipenses); it is neither bound nor in the chronology seal. The
+#   same pass re-checked every record that research/context.md, Sources read
+#   for this resolution, names: those that are neither bound nor sealed nor
+#   already listed are added here. They are the registered Spanish and
+#   English United States General Instruction editions, on which the context's
+#   statement that the United States text adds options at nos. 48, 61 and 87
+#   rests (its branch rows); the registered 13 December passages of both
+#   national calendars and the second Titulos liturgicos passage, which the
+#   context cites as stating the same entries as the bound artifacts; and the
+#   registered Spanish BAC edition of Augustine's Letter 199, part of the
+#   holdings statement of research/scope.md section 5. Not added: the es-US
+#   owners of the First and Second Sundays (read for form only), the
+#   superseded Torres Amat corrections table scan-corrections-713b360d
+#   (replaced by the bound scan-corrections-26102476), the stable PC identity
+#   registry (sealed with the chronology) and the Makefile (a build edge, not
+#   evidence).
+# - Added by the research stage (iteration 0) of proper-study v23 run
+#   df1e59e41a15df72 (2026-12-23): the Spanish editions registered at the
+#   current base that research/scope.md section 5 (Spanish translations at the
+#   current base) records as searched and not usable at the loci (no translator
+#   named, loci not held, or only a publisher's record, sample or preview).
+#   They settle that negative search and are neither bound nor sealed. The
+#   Spanish translations that are used are bound (bindings 114-122), so their
+#   records are sealed with the bindings.
+# - Noted by the research repair pass (iteration 1) of the same run
+#   (2026-12-23): no path is added. Of the lead editions listed above, the
+#   CSEL 44 scan and the Sabbatismus Spanish of Letter 130 are now bound
+#   (bindings 124-125), with Chrysostom's Homily 6 (binding 126). Ambrose's
+#   Letter 63 was read on PL 16 leaf 625, which the library did not then
+#   register (research/scope.md section 6). Source registration (iteration 1
+#   of the same run) has since registered it as
+#   src/sources/works/migne/patrologia-latina-16/editions/paris-1880/artifacts/leaf-625-image-c36b7473/
+#   and bound it as binding 127, so its record is sealed with the bindings;
+#   the PL 16 edition directory above remains declared for the holdings
+#   statement of research/scope.md section 1.1 (corrected 2026-12-23 by
+#   source registration, iteration 2; no path changed). The
+#   Gregory of Nyssa directory above also holds the Mercabá Spanish edition
+#   on which research/scope.md section 1.1 now gives its reason.
+# - Added by the research repair pass (iteration 1) of proper-study v26 run
+#   fee263a21c9e312f (2026-12-31), after every outside record that the research
+#   cites was compared by script with the bindings and with this list:
+#   - the index of held passages by verse for the five books of this Mass
+#     (fragment-loci: Is, Luke, John, 1Thess, Phil). The comparison of the
+#     library's passages with every appointed verse (research/scope.md section 5.1)
+#     was made from it, and what that section, research/interpretations.md and
+#     propers/verified.md say was not found in any Father rests on that comparison;
+#   - the provenance record of the older printed Latin of the postconciliar
+#     propers, which research/context.md («Older printed Latin») cites for the
+#     collation of three of this Sunday's texts and for what may be quoted;
+#   - the two publishers' previews of the Misal Romano, read by context resolution
+#     (research/context.md);
+#   - Dessain's printing of Aquinas on Philippians 4:4-7, read and collated
+#     (research/scope.md section 3.1) but not bound, since its tracked file is
+#     absent from this checkout; and the segment that bounds Aquinas on
+#     1 Thessalonians 5 in Marietti, named in a disposition row;
+#   - editions on which a statement of holdings rests (research/scope.md sections 5,
+#     7 and 10): the Ciudad Nueva De patriarchis of Ambrose, registered without its
+#     text; the Spanish and the Latin Catena aurea on Luke; Schuster's Italian
+#     second volume; and Guéranger's French Advent, registered without its text.
+#   Not added, with the reason: the containment inventory
+#   (source-containment-v1.toml), cited only to say what source registration
+#   entered in it; release/site-languages.toml, a build registry that names the
+#   language code; the two later Torres Amat tables, which research/context.md says
+#   touch no verse of this Mass; the finding aid's own join tables; and the
+#   fragment-loci files of other books, against which the research gate checks each
+#   admitted row whenever it runs. The editions of Irenaeus on which the variant
+#   at IV.7.1 rests, Harvey's and the Oxford New Testament of Irenaeus, were registered
+#   by source registration on the same day and are bound (bindings 273, 274, 276 and
+#   277), so their records are sealed with the bindings (corrected by the research
+#   repair pass, iteration 2).
+#   Not added by the research repair pass, iteration 3 (31 December 2026): the research
+#   scope of the older order's Vigil of the Nativity in Spanish, which records the date and
+#   the status of the refusal of augustinus.it (research/scope.md section 7). The rule that
+#   keeps the two calendars' content apart does not let this list name it; only the fact of
+#   the refusal is taken from it.
+#   Added by source registration, iteration 3, of the same run (31 December 2026): the
+#   printing of 1845 with whose pages Ambrose, De institutione virginis, was compared
+#   (research/scope.md section 6); and the checked opening of Bernard, In Adventu 5.3, which
+#   the row of binding 74 names. Harvey's two volumes stand under the directory of
+#   Irenaeus's work, listed below.
+#   The research repair pass, iteration 4, of the same run (31 December 2026) had added the
+#   machine text of PL 52, in which the Latin of Peter Chrysologus, Sermon 106, was read.
+#   Source registration, iteration 4, took it out the same day: the sermon is now a checked
+#   passage (binding 324), which is sealed with the bindings, and no statement rests on the
+#   machine text any more.
+paths = [
+
+  "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/shared/formularies/pc-s03-third-sunday-of-advent",
+  "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/registry",
+  "src/sources/calendars/postconciliar/propers.yaml",
+  "src/sources/calendars/postconciliar/rubrics.yaml",
+  "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
+  "src/sources/inventories/liturgical-terms-es-us-v1.toml",
+  "src/sources/inventories/postconciliar-latin-rights-v1.toml",
+  "src/sources/inventories/author-standing-v1.toml",
+  "src/sources/commentary/formulary-loci.yaml",
+  "src/sources/commentary/passage-commentary-index.yaml",
+  "src/sources/chronology/profiles.yaml",
+  "src/sources/chronology/events.yaml",
+  "src/sources/chronology/composition.yaml",
+  "src/sources/chronology/bindings.yaml",
+  "src/sources/chronology/gaps.yaml",
+  "src/sources/chronology/orientation.yaml",
+  "src/sources/works/catholic-church/vulgata-clementina/editions/ebible-latvuc/artifacts/book-index-fcad78c2",
+  "src/sources/bibles/clementine-vulgate/chapters",
+  "src/sources/works/augustinus-it/spanish-welcome-page",
+  "src/sources/works/augustinus-it/spanish-copyright-notice",
+  "src/sources/works/augustine/enarrationes-in-psalmos/editions/2026-12-12-spanish-bac-augustinus-it",
+  "src/sources/works/augustine/epistulae/editions/goldbacher-csel-44-1904",
+  "src/sources/works/augustine/epistula-130",
+  "src/sources/works/migne/patrologia-latina-16",
+  "src/sources/works/ambrose/letter-63",
+  "src/sources/works/gregory-of-nyssa/in-diem-luminum",
+  "src/sources/works/irenaeus/adversus-haereses",
+  "src/sources/works/felix-torres-amat/sagrada-biblia/editions/1883-barcelona-montaner-y-simon/artifacts/book-index-c15f4757",
+  "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/2019-spanish-us-usccb-web",
+  "src/sources/works/catholic-church/institutio-generalis-missalis-romani/editions/english-us-2011-emended-2021",
+  "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2026/passages/december-13-third-sunday-of-advent.toml",
+  "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2027/passages/december-13-third-sunday-of-advent.toml",
+  "src/sources/works/united-states-conference-of-catholic-bishops/liturgical-calendar-dioceses-united-states/editions/2027/passages/titulos-liturgicos-tiempo-de-adviento.toml",
+  "src/sources/works/augustine/epistula-199/editions/2026-12-12-spanish-bac-augustinus-it",
+  "src/sources/works/cyril-of-alexandria/commentarius-in-isaiam/editions/2026-el-testigo-fiel-oficio-es",
+  "src/sources/works/cyril-of-alexandria/commentary-on-john/editions/2026-el-testigo-fiel-oficio-es",
+  "src/sources/works/cyril-of-alexandria/commentary-on-luke/editions/2026-rincon-esperanza-es",
+  "src/sources/works/bede/in-lucae-evangelium-expositio/editions/2026-12-16-el-testigo-fiel-es",
+  "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/1966-bac-257",
+  "src/sources/works/ambrose/expositio-evangelii-secundum-lucam/editions/2023-ciudad-nueva-bpa-124",
+  "src/sources/works/john-chrysostom/homilies-on-philippians/editions/2022-merino-ciudad-nueva",
+  "src/sources/works/john-chrysostom/homilies-on-first-thessalonians/editions/2023-merino-ciudad-nueva",
+  "src/sources/works/john-chrysostom/homilies-on-john/editions/2001-garzon-garcia-jalon-ciudad-nueva",
+  "src/sources/works/john-chrysostom/homilies-on-john/editions/1991-apostolado-mariano",
+  "src/sources/works/john-chrysostom/homilies-on-john/editions/2017-ivory-falls",
+  "src/sources/works/thomas-aquinas/super-evangelium-ioannis-lectura/editions/agape-cavallero-tomo-x-es",
+  "src/sources/commentary/fragment-loci/Is.yaml",
+  "src/sources/commentary/fragment-loci/Luke.yaml",
+  "src/sources/commentary/fragment-loci/John.yaml",
+  "src/sources/commentary/fragment-loci/1Thess.yaml",
+  "src/sources/commentary/fragment-loci/Phil.yaml",
+  "src/sources/inventories/postconciliar-proper-latin-provenance-v1.toml",
+  "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-catholic-book-publishing",
+  "src/sources/works/catholic-church/missale-romanum/editions/2018-spanish-us-liturgical-press",
+  "src/sources/works/thomas-aquinas/super-philippenses/editions/1857-dessain-volume-2/passages/philippians-4-4-7.toml",
+  "src/sources/works/thomas-aquinas/super-primum-ad-thessalonicenses/editions/1929-marietti/segments/5-2.toml",
+  "src/sources/works/ambrose/de-patriarchis/editions/2026-ciudad-nueva-bpa-141",
+  "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/2026-12-16-hjg-es/edition.toml",
+  "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/latin-corpusthomisticum-web-2026-09-05/edition.toml",
+  "src/sources/works/ambrose/de-institutione-virginis/editions/1845-migne-pl16",
+  "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/passages/bernard-in-adventu-5.3-opening.toml",
+  "src/sources/works/ildefonso-schuster/the-sacramentary/editions/1933-marietti-volume-2-italian/edition.toml",
+  "src/sources/works/prosper-gueranger/the-liturgical-year/editions/1911-french-oudin-volume-1-avent/edition.toml",
+]

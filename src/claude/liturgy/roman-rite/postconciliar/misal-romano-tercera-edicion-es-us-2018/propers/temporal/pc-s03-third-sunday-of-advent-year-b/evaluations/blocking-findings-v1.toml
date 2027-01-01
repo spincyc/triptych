@@ -1,0 +1,86 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b"
+provider = "claude"
+run_id = "fee263a21c9e312f"
+workflow = "proper-study"
+workflow_version = 26
+stage = "research-review"
+iteration = 4
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 4
+disposition = "PASS"
+run_id = "fee263a21c9e312f"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CYRIL-LUKE-CATENA"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md, sections 3.6 and 4.2; research/interpretations.md, reading 3 (before-the-judge), Cyril of Alexandria on Luke 4:19; research/source-bindings.toml, bindings 45 and 46"
+problem = "Cyril of Alexandria on Luke 4:18-19 carries readings 1 and 3 from the Greek of PG 72. The library's edition record calls that text «Greek catena fragments», edited by Angelo Mai; the leaf never says so. It matters at 4:19, where the record sets this sentence (the day of recompense is the day of judgment) against Cyril's own commentary on Isaiah, which puts the day at the first coming. Payne Smith prints the 4:19 sentence as Cyril's (library passage luke-4-18-21 of the 2026-09-05 English edition), but his preface warns that Mai's collection mixes in other works and other authors. No reading depends on this sentence alone: Irenaeus, Bede and Peter Chrysologus say that the judgment follows the year."
+required_result = "Scope 3.6 or 4.2, and the context of binding 46, say that the Greek on Luke comes from catena fragments, that Payne Smith's English has the 4:19 sentence as Cyril's, and what that leaves uncertain when it is weighed against his commentary on Isaiah. A document that sets Cyril's two explanations side by side can then name the kind of text it cites."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-DIRECTORIO-88-89"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s03-third-sunday-of-advent-year-b/research/scope.md, section 3.14 (and 3.9); research/interpretations.md, the places that report the Directorio homilético; research/source-bindings.toml, binding 175"
+problem = "The record reports the Directorio homilético at nos. 78, 79, 86, 90 and 93-95, and does not mention nos. 87-89, its own treatment of John the Baptist for the Second and Third Sundays of Advent. No. 88 cites Origen (Hom. in Luc. IV, 6) for John going before each coming of the Lord. No. 89 says that John also goes before the Lord's coming among us and, in the communion of saints, is present in our assemblies in these days. Both bear directly on this Gospel, on reading 2 and on reading 3. The omission weakens no argument."
+required_result = "Section 3.14 and the context of binding 175 report nos. 87-89 from the registered Spanish, as guidance for homilists, and say which reading they support or that none uses them. Origen's sentence is reported as the Directorio cites it unless his homily is read at that place."
