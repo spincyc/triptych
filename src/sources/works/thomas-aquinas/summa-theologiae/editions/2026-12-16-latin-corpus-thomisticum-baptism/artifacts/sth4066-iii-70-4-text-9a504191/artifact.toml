@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.sth4066-iii-70-4-text-9a504191"
+edition_id = "edition.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Thomas Aquinas’s thirteenth-century Latin is in the public domain in the United States. The extraction keeps the historical Latin only; Corpus Thomisticum’s navigation, markup, paragraph numbers and wrapper are excluded."
+rights_jurisdiction = "United States"
+provenance = "Derived on 31 December 2026 by the source-registration stage of the Claude es-US proper study of the 1962 Octave of the Nativity (run f3b01cd6d389e679) from the complete page, fetched again that day and equal to the registered SHA-256. No source wording was supplied by a model."
+retrieved = "2026-12-31"
+sha256 = "9a5041917c81134701a67723c0e86b60df22aaa912b44e237f3a8683b25ab79e"
+byte_size = 7031
+path = "src/sources/works/thomas-aquinas/summa-theologiae/editions/2026-12-16-latin-corpus-thomisticum-baptism/artifacts/sth4066-iii-70-4-text-9a504191/iii-70-4.txt"
+derived_from = "artifact.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.sth4066-html-61092c6b"
+transformation = "Decode ISO-8859-1; take the twelve P elements whose TITLE begins III q. 70 a. 4, in page order; drop the electronic reference label; strip remaining markup, decode entities and normalize whitespace; drop the heading of question 71, which follows the last reply in the same element; write one paragraph to a line, opened by its locus in braces. The Latin wording is not altered."
+indexable = true
+encoding = "utf-8"
+notes = "MACHINE TEXT: this is the site’s electronic Latin and was not compared with a printed page. One article only: III, question 70, article 4, whole."

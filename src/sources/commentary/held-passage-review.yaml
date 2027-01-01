@@ -40,7 +40,10 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   The 2027-01-01 review of Christmas and Epiphany sources adds five Latin passages on the Psalms
   and four passages on John in Gibb’s English. The Psalm references use Clementine numbering.
   Existing English Psalm entries and whole-tractate records for John represent other witnesses.
-  The four Gibb passage records specify the limits of their collation individually.'
+  The four Gibb passage records specify the limits of their collation individually.
+  A 2026-12-31 review for a Spanish study of the Octave of the Nativity adds ten passages: a place of Durandus,
+  one reply of Summa Theologiae III q. 70 a. 4, six acts from the Enchiridion of 1911, a decretal of Innocent III
+  and Guéranger on 1 January. The same day it adds the note of Jerome’s Commentarioli on Psalm 97, which expounds no verse.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47991,3 +47994,61 @@ reviews:
   basis: 'Tractate III.20 explains grace for grace in John 1:16 by the passage from faith to sight, with John 17:3 and
     Psalm 26:4. Compare Gibb’s English at CCEL lines 1580–1598 with the printed NPNF I.7 and check the boundaries of
     the secondary loci.'
+- passage_id: passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.14-15
+  passage_sha256: e44cf47596f527007e2ea80eb1284a507a6204ae14b3f12e89bc78347878b47c
+  disposition: no-scripture-commentary
+  basis: Rationale VI.15, articles 14 and 15. Durandus explains what the octave signifies and expounds the Lauds antiphon
+    O admirabile commercium. He expounds no verse of Scripture. Reviewed on 31 December 2026.
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.iii-70-4-reply-4
+  passage_sha256: a07f2174c85697eb77bb2888bd053a732dbd1a1e883467e2909fce7beba2d7a8
+  disposition: no-scripture-commentary
+  basis: Summa theologiae III, q. 70, a. 4, reply 4. Aquinas parts the guilt of the person from the hindrance of the whole
+    nature, which the passion of Christ removed. He cites no verse. Reviewed on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.83
+  passage_sha256: 6e8974ac4e6787a311d3535b96d0308848e209749f8ab93f6535c6a9931d72ee
+  disposition: incidental-citation
+  basis: An explanation of the seven gifts of the Spirit who rests in Christ, which the Enchiridion takes from the acts
+    of a Roman synod of 382. It sets one text beside each gift, Isaiah 9:6 beside counsel, and explains none of them. The
+    register of authors has no row for a synod. Reviewed on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.148
+  passage_sha256: dc1f43414e7f62d078a4c068837ce8306bce11ef3aadae83793f411f6b27ca1b
+  disposition: incidental-citation
+  basis: The definition of Chalcedon, 451. It takes like us in all things without sin from Hebrews 4:15 and expounds no
+    verse. The register of authors has no row for a council. Reviewed on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.318-319
+  passage_sha256: b5590932288d5228d05940fdd754dee236aea34c1e187fab0cdb3529f283c42e
+  disposition: incidental-citation
+  basis: The council of Quiercy, 853, chapters 3 and 4. It uses the words of 1 Timothy 2:4 and Galatians 5:6 in its own
+    teaching and expounds neither. The register of authors has no row for a council. Reviewed on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.695
+  passage_sha256: 419487d8844ffe6371adcdcb763974c7edc5fb52ebd960361d5ae65afd8e77c4
+  disposition: no-scripture-commentary
+  basis: The decree for the Armenians, 1439, on the difference between the sacraments of the old law and the new. It cites
+    no verse. Reviewed on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.712
+  passage_sha256: 918c0aaf5ecbcf80473fece1035d49f08c6a4f6ad95e772b5bc639f2dcaac3f6
+  disposition: no-scripture-commentary
+  basis: The decree for the Jacobites, 1441, on the end of the rites of the law of Moses. It cites no verse here. Reviewed
+    on 31 December 2026.
+- passage_id: passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.795
+  passage_sha256: 62e2f5df99a06b803656026dad16a162363d956b5970a2b959658e93e1061e63
+  disposition: incidental-citation
+  basis: Trent, session VI, chapter 3. It uses the words of 2 Corinthians 5:15, he died for all, to say that not all receive
+    the benefit of his death. It is a decree and no exposition, and the register of authors has no row for a council. Reviewed
+    on 31 December 2026.
+- passage_id: passage.gregory-ix.decretales.1879-friedberg-leipzig.3.42.3-circumcision-and-baptism
+  passage_sha256: 0dffd83c01cfe7c67ebff4bafd493a8b911667f9b4332cfdd8f622c0aab43439
+  disposition: incidental-citation
+  basis: Innocent III sets Genesis 17:14 beside John 3:5 to prove that infants are to be baptized and that baptism gives
+    more than circumcision gave. The words are proofs in a decretal letter. The work record names Gregory IX, who published
+    the collection, and the register of authors has a row for neither pope. Reviewed on 31 December 2026.
+- passage_id: passage.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.vol-ii-p-497
+  passage_sha256: 3564ee91e1e15cf76a1807c0825dadb7df5faefe1707ded7f2aa1ffbf78c5f4c
+  disposition: no-scripture-commentary
+  basis: L’Année liturgique, Le Temps de Noël I (1911), pp. 497-498. Guéranger names the mysteries of 1 January, the Circumcision,
+    the Name and the Mother of God. He explains the day and no verse. Reviewed on 31 December 2026.
+- passage_id: passage.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.97
+  passage_sha256: 00394c63ae0daa231df16e5577d24b6452a9d7cfc3a0e818ee18b96eb5149f57
+  disposition: no-scripture-commentary
+  basis: Commentarioli in Psalmos, Psalm 97, Morin, p. 72. Jerome says in one sentence that this psalm and the one before
+    it have no title. He expounds no verse. Reviewed on 31 December 2026.

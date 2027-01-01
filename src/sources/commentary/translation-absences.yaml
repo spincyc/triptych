@@ -41,7 +41,7 @@
 #   not-surveyed          nobody has looked; this is data, not an estimate
 #   no-verified-translation  a bounded search found no eligible English counterpart
 schema: triptych-commentary-translation-absences/v1
-updated: 2026-12-30
+updated: 2026-12-31
 
 question: >-
   for each work the catena holds, is there a public-domain English translation
@@ -1266,6 +1266,52 @@ absences:
     of other works, but no English of this one. One web search the same day found none. HathiTrust and WorldCat
     were not searched, so this is what those searches found and not proof that none exists.'
   overturned_by: 'An identified English translation of the commentary on Luke that covers these passages.'
+- work_id: work.luis-de-leon.de-los-nombres-de-cristo
+  language: en
+  finding: no-verified-translation
+  checked_on: '2026-12-31'
+  aliases_searched:
+  - Luis de León, De los nombres de Cristo
+  - The Names of Christ
+  - 'Names of Christ: Readings from Nombres de Cristo'
+  reason: The registered printing supplies the Spanish. A selection in English of 1926 was located only as a bibliographic
+    entry, and the later translation is in copyright. No English of the chapter Hijo de Dios was verified.
+  evidence: One free-text web search. It returned a Blackfriars review of Names of Christ, readings translated by a Benedictine
+    of Stanbrook (Burns Oates and Washbourne, 1926; https://resolve.cambridge.org/core/journals/blackfriars/article/abs/names-of-christ-readings-from-nombres-de-cristo-by-fray-luis-de-leon-translated-from-the-spanish-by-a-benedictine-of-stanbrook-with-a-preface-by-father-benedict-zimmerman-ocd-burns-oates-and-washbourne-6-net/AD6643825E41D721A7B350004E8345F0),
+    and the 1984 translation by Manuel Durán and William Kluback (Paulist Press). Neither book was opened. HathiTrust and
+    WorldCat were not searched.
+  overturned_by: A copy of the 1926 selection that contains the pages on the five births or on Isaiah 9:6, or an openly
+    licensed English.
+- work_id: work.basil-of-caesarea.enarratio-in-prophetam-isaiam
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-31'
+  aliases_searched:
+  - Basil, Commentary on the Prophet Isaiah, English translation
+  - Enarratio in prophetam Isaiam, Lipatov
+  reason: Nikolai A. Lipatov translated the whole commentary (Commentary on the Prophet Isaiah, Edition Cicero, 2001,
+    441 pages). No grant that would allow its redistribution was found. Sophia Scriptura has an English text by Claude, which
+    it offers under CC0 1.0; it is not held here.
+  evidence: Roger Pearse's page describes Lipatov's book and its copy on Academia.edu
+    (https://roger-pearse.com/weblog/2017/12/05/a-translation-of-basil-the-greats-commentary-on-isaiah-is-online). The machine
+    English stands at https://sophiascriptura.com/fathers/basil-commentarius-isaiam/. One free-text web search was made on
+    31 December 2026. The book was not opened. HathiTrust and WorldCat were not searched.
+  overturned_by: A grant covering Lipatov's English, or an identified public-domain translation of the section on Isaiah
+    9:6.
+- work_id: work.thomas-aquinas.super-hebraeos
+  language: en
+  finding: in-copyright
+  checked_on: '2026-12-31'
+  aliases_searched:
+  - Thomas Aquinas, Commentary on the Epistle to the Hebrews, English translation
+  - Super Epistolam ad Hebraeos, Fabian Larcher, Chrysostom Baer
+  reason: Two English translations were found, by Chrysostom Baer (St. Augustine's Press, 2006) and by Fabian Larcher (Aquinas
+    Institute, 2012; Emmaus Academic, 2018). No grant that would allow the redistribution of either was found.
+  evidence: One free-text web search on 31 December 2026 returned booksellers' and catalogue entries for both, among them
+    https://blackwells.co.uk/bookshop/product/Commentary-on-the-Epistle-to-the-Hebrews-by-Thomas-Aquinas-author-Chrysostom-Baer-translator/9781587311277
+    and https://www.theportobellobookshop.com/9781623400057. Neither book was opened. HathiTrust and WorldCat were not
+    searched.
+  overturned_by: A redistribution grant or an identified public-domain translation of the lecture on Hebrews 1:1-2.
 
 also_found:
 - work_id: work.rabanus-maurus.expositio-in-librum-esther

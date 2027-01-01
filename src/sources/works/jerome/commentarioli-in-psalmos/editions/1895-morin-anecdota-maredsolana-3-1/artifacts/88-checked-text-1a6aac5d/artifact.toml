@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.88-checked-text-1a6aac5d"
+edition_id = "edition.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one short note of Jerome as Germain Morin printed it in 1895. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.ia-leaf-0095-347dbca0 (sha256 347dbca0625c1d5e606a2975bc0e323cc84ed224aa2b7041d986e6a5bab4ce3a) and artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.ia-leaf-0096-6261516b (sha256 6261516b10d0ff5c77cbf9df81ed45c07d02974d82b13179310cfefe41e01f46); derived_from names the first. The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "1a6aac5d765cd0093f5485011944e51b4482f64ba8d82b0bb3c00e1b812411b1"
+byte_size = 1883
+path = "src/sources/works/jerome/commentarioli-in-psalmos/editions/1895-morin-anecdota-maredsolana-3-1/artifacts/88-checked-text-1a6aac5d/jerome-commentarioli-88.txt"
+derived_from = "artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.ia-leaf-0095-347dbca0"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page. A unit that crosses a page is divided there. Keep the printed wording, spelling and punctuation. Join words divided at a line end, close the printer’s spaces before punctuation and inside quotation marks, and print the small capitals of the Hebrew word as capitals. Italics, line numbers, the apparatus and the notes are omitted."
+indexable = true
+encoding = "utf-8"
