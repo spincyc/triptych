@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.22-52-checked-text-4811737a"
+edition_id = "edition.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces parts of a thirteenth-century Latin commentary as the Franciscans of Quaracchi printed it in 1895. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n79-a8f74715 (sha256 a8f747154933d72bfc8253e6dd3283cc77712d9f35a8d4ba580619beaf262590) and artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n89-7230f15c (sha256 7230f15c4311952e15eb44306be8c544c1d73d65d6fbe189a01406b6a081d4aa) and artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n91-284869f0 (sha256 284869f0ddd5d2b7fdbd5a64993ba9b8a575bef17c3deabe6ae58c34edb78123) and artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n92-97e41369 (sha256 97e41369863f47d150a5a85261aef30f644dac8eb6ba1928645423a4236caa8e). derived_from names the first. The tracked optical text was used to find the place; where it differs, the page governs. The page governs."
+retrieved = "2026-12-31"
+sha256 = "4811737add4185f6ba5ec9fe45d3fc1208b2ce1770672699a4ab98162a176e9a"
+byte_size = 7126
+path = "src/sources/works/bonaventure/commentarius-in-evangelium-lucae/editions/1895-quaracchi/artifacts/luke-2.22-52-checked-text-4811737a/bonaventure-luke-2-22-52.txt"
+derived_from = "artifact.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.ia-leaf-n79-a8f74715"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. The paragraph numbers and the verse numbers of the printing are kept. Italics, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"
+notes = "Seven paragraphs on Luke 2:22-52: numbers 51, 95, 105, 106, 107, 108 and 110. What lies between them is not transcribed."

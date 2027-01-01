@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-1.27-checked-text-7003b0d3"
+edition_id = "edition.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This focused transcription reproduces part of Albert's Latin as printed in Borgnet's edition of 1894, which is in the public domain in the United States by date of publication (guidance/missals.md section 5); the text itself is likewise in the public domain. A faithful transcription adds no original authorship, and nothing of the Internet Archive's delivery is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n59-0d95f0b7 (sha256 0d95f0b7d3fdee61be7326988eb8d1cb38f30d11fa46f8e9b8ac1d75fa8481dd) and artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n60-b1a3c6e0 (sha256 b1a3c6e03f0b3122725d78dbde08e6c262b02135a22bc57a62b916d8c3e8f9d3), read on the images themselves, printed pp. 52 and 53. Afterwards it was compared with the optical text of the book by a script, letter by letter, and every difference was a fault of the optical text or came from its mixing of the columns."
+retrieved = "2026-12-31"
+sha256 = "7003b0d3496647a9ba17d1a07023b1300f4ea178023c4d5062a8e6278ac24bdd"
+byte_size = 2521
+path = "src/sources/works/albert-the-great/enarrationes-in-evangelium-lucae/editions/1894-vives-borgnet-volume-22/artifacts/luke-1.27-checked-text-7003b0d3/luke-1.27.txt"
+derived_from = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n59-0d95f0b7"
+transformation = "Read the named printed pages on the parent page images (local crops of the unmodified fetched bytes, enlarged) and transcribe the extents with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator; preserve the wording, spelling, capitalization, quotation marks and punctuation of the print; join line-end hyphenation; omit the superscript note numbers, the notes, the marginal numerals and the running heads; italics are not marked; expand nothing. Write one space before every colon and question mark, where the print's own spacing varies with the line, and keep its ligatures; write as ordinary capitals the numerals that it sets in small capitals. A lemma printed on a line of its own is omitted, unless the sentence needs it. The text is not continuous: the passage records say what is left out."
+indexable = true
+encoding = "utf-8"

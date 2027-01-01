@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.acta-papal-archives.aas.006.1914-acta-aas-006.rites-1914-04-28-day-of-the-holy-family-checked-text-c18bea93"
+edition_id = "edition.acta-papal-archives.aas.006.1914-acta-aas-006"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of an act of the Holy See as printed at Rome in Acta Apostolicae Sedis 6 (1914). The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.acta-papal-archives.aas.006.1914-acta-aas-006.ia-leaf-n27-9c7015af (sha256 9c7015afd2fd57e86e53688ba0ad1f391a1d08e10c489b58648a486e728c5ef9) and artifact.acta-papal-archives.aas.006.1914-acta-aas-006.ia-leaf-n28-ae847edd (sha256 ae847edd9f6f46744f96132098298c01a9e7f1b8c053cd1ccd05764ea02aa8e3). derived_from names the first. The tracked text of the volume that the Holy See publishes was compared afterwards. The page governs."
+retrieved = "2026-12-31"
+sha256 = "c18bea93ba88b40113d400fbb3c81751a23875ffcb9aa4701ce2eea9b2e5fa24"
+byte_size = 1599
+path = "src/sources/works/holy-see/acta-apostolicae-sedis/editions/1914-acta-aas-006/artifacts/rites-1914-04-28-day-of-the-holy-family-checked-text-c18bea93/aas-6-196-dubia.txt"
+derived_from = "artifact.acta-papal-archives.aas.006.1914-acta-aas-006.ia-leaf-n27-9c7015af"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics and running heads are omitted; abbreviations keep their tilde. "
+indexable = true
+encoding = "utf-8"

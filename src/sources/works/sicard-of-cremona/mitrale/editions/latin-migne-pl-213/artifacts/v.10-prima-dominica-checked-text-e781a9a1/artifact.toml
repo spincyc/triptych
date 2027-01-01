@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.10-prima-dominica-checked-text-e781a9a1"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of one chapter of a Latin work of about 1200 as Migne prints it. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n125-7b512ae4 (sha256 7b512ae494b4c7a9e7587662fd9a2313df4df1739352f7092271718884f07b4d). The tracked optical text of the volume was used to find the place and was compared afterwards; every difference that remained was a fault of the optical text. The page governs."
+retrieved = "2026-12-31"
+sha256 = "e781a9a164310acd97b21c1987fc104924a820bda16b1b507b0ba7d565d2eb5a"
+byte_size = 995
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.10-prima-dominica-checked-text-e781a9a1/sicard-mitrale-v-10-prima-dominica.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n125-7b512ae4"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. References are kept in parentheses as printed; italics, column letters and notes are omitted."
+indexable = true
+encoding = "utf-8"

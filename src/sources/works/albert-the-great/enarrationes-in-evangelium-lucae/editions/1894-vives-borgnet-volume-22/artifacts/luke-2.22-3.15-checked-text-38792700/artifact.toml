@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.22-3.15-checked-text-38792700"
+edition_id = "edition.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces parts of a thirteenth-century Latin commentary as Vivès printed it at Paris in 1894. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n236-8f26dad6 (sha256 8f26dad6a19c1db088e110ca5949ce8de269e3dff2c5350bf6665dfe17098974) and artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n237-7132df57 (sha256 7132df57f30ceb221360f554005ef010c054f978165a991b2d5786f70db6083d) and artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n288-6dc7af8a (sha256 6dc7af8a602db7f1bdd66fed42016359cece71a2abbf4560e8e08cb7d9ac44bf). derived_from names the first. The tracked optical text was used to find the place; where it differs, the page governs. The page governs."
+retrieved = "2026-12-31"
+sha256 = "3879270063dbbb44f9cc0596b78adf34a431be7467712e3d0c8d3a5b24e157ee"
+byte_size = 1653
+path = "src/sources/works/albert-the-great/enarrationes-in-evangelium-lucae/editions/1894-vives-borgnet-volume-22/artifacts/luke-2.22-3.15-checked-text-38792700/albert-luke-2-22-3-15.txt"
+derived_from = "artifact.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.ia-leaf-n236-8f26dad6"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Inline references are kept, and so are the printer’s spaces before colons and inside quotation marks. Italics, headings, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"
+notes = "Parts of the comment on Luke 2:22, 2:23 and 3:15. What lies between them is not transcribed."

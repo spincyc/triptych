@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.augustine.de-peccatorum-meritis-et-remissione.1913-urba-zycha-csel-60.2.48-checked-text-b5ca941c"
+edition_id = "edition.augustine.de-peccatorum-meritis-et-remissione.1913-urba-zycha-csel-60"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of a work of Augustine as the Vienna Corpus printed it in 1913. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.augustine.de-peccatorum-meritis-et-remissione.1913-urba-zycha-csel-60.ia-leaf-0144-b915c328 (sha256 b915c328c532195cde3c97022bc99a4b282bd0f33c99f6850ef8a4db2be6dcbe) and artifact.augustine.de-peccatorum-meritis-et-remissione.1913-urba-zycha-csel-60.ia-leaf-0145-11744b82 (sha256 11744b8253ff8ba36c0e970fd96709fea5b1c8099cca8f77bb6018dfe3cb5bc8). derived_from names the first. The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "b5ca941ca9339e458c5d8d7b5309492ef03dca657b66a9da25648774c7c969ab"
+byte_size = 2112
+path = "src/sources/works/augustine/de-peccatorum-meritis-et-remissione/editions/1913-urba-zycha-csel-60/artifacts/2.48-checked-text-b5ca941c/augustine-de-peccatorum-meritis-2-48.txt"
+derived_from = "artifact.augustine.de-peccatorum-meritis-et-remissione.1913-urba-zycha-csel-60.ia-leaf-0144-b915c328"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics, chapter and line numbers, biblical references and the apparatus are omitted."
+indexable = true
+encoding = "utf-8"

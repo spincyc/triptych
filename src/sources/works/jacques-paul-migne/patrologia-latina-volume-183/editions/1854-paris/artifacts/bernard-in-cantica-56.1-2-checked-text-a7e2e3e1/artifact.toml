@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-cantica-56.1-2-checked-text-a7e2e3e1"
+edition_id = "edition.jacques-paul-migne.patrologia-latina-volume-183.1854-paris"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a twelfth-century Latin sermon as Migne printed it in 1854. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n528-663229ef (sha256 663229efb9d5865b876618eb287753d0295a7cb92760ee5d985dcfd2f6ad457b) and artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n529-dd845326 (sha256 dd845326dc477539f868878849f2c145af0e39d1f4fd7695904fa3e70bfd7a71). derived_from names the first. The tracked optical text was used to find the place; where it differs, the page governs. The page governs."
+retrieved = "2026-12-31"
+sha256 = "a7e2e3e1ead66bbed84bd07d790133c8ac14008932bea98977d6c061351e76ce"
+byte_size = 3737
+path = "src/sources/works/jacques-paul-migne/patrologia-latina-volume-183/editions/1854-paris/artifacts/bernard-in-cantica-56.1-2-checked-text-a7e2e3e1/bernard-in-cantica-56-1-2.txt"
+derived_from = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-leaf-n528-663229ef"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Inline references are kept. Italics, headings of sections, marginal page numbers, column letters, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"

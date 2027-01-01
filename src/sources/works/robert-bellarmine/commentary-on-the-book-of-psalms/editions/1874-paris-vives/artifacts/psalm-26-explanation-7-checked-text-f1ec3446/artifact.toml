@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-26-explanation-7-checked-text-f1ec3446"
+edition_id = "edition.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one explanation of Bellarmine’s Latin commentary as Vivès printed it in 1874. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30 (sha256 1c616a30b2f93e3699282a4e81c1ae38cce5904e81d668c4051f466f2069d0e3). The page is PDF page 155, printed p. 152, rendered at 300 dpi. The tracked optical text of the volume was used to find the place and was compared afterwards; every difference that remained was a fault of the optical text. The page governs."
+retrieved = "2026-12-31"
+sha256 = "f1ec34461dc5728731bcaf756a405ce1874110bd7351c43a88c2801185e08108"
+byte_size = 2470
+path = "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/psalm-26-explanation-7-checked-text-f1ec3446/bellarmine-psalm-26-explanation-7.txt"
+derived_from = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-1-pdf-1c616a30"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. The freestanding biblical lemma, marginal headings and italics are omitted; small-cap numerals are given in capitals."
+indexable = true
+encoding = "utf-8"

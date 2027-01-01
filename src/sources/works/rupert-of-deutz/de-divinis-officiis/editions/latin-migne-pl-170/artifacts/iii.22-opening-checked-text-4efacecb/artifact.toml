@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-opening-checked-text-4efacecb"
+edition_id = "edition.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a chapter of a twelfth-century Latin work as Migne printed it. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n46-df343125 (sha256 df3431251e4ca92d4775ba586e1b6bf62501aec90c112d6b454ad86506a5fb79). The tracked optical text was used to find the place; where it differs, the page governs. The page governs."
+retrieved = "2026-12-31"
+sha256 = "4efacecbec3b5e9ea78298417883bdae5fbe8297264cb2bdf23732ee908ce59d"
+byte_size = 1472
+path = "src/sources/works/rupert-of-deutz/de-divinis-officiis/editions/latin-migne-pl-170/artifacts/iii.22-opening-checked-text-4efacecb/rupert-de-divinis-officiis-iii-22-opening.txt"
+derived_from = "artifact.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.ia-leaf-n46-df343125"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Inline references are kept. Italics, headings of sections, marginal page numbers, column letters, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"

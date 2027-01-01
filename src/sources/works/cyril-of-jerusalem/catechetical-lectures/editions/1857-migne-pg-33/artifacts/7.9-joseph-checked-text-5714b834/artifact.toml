@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.7.9-joseph-checked-text-5714b834"
+edition_id = "edition.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a fourth-century Greek lecture as Migne printed it in 1857. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.ia-leaf-0312-cbcf68cb (sha256 cbcf68cb7f4e9c195f84c1c3e9e4133f6601a40951b4f94b790489d484c05637). The Sophia Scriptura transcription was compared by script. The page governs."
+retrieved = "2026-12-31"
+sha256 = "5714b83467b64b619b110b6f298d40e456c49c57b1bde856610c617fa095933b"
+byte_size = 1589
+path = "src/sources/works/cyril-of-jerusalem/catechetical-lectures/editions/1857-migne-pg-33/artifacts/7.9-joseph-checked-text-5714b834/cyril-of-jerusalem-7-9-joseph.txt"
+derived_from = "artifact.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.ia-leaf-0312-cbcf68cb"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Only the Greek is transcribed; the facing Latin, references, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"

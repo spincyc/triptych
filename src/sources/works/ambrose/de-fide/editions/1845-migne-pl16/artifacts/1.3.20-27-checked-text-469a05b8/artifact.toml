@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.ambrose.de-fide.1845-migne-pl16.1.3.20-27-checked-text-469a05b8"
+edition_id = "edition.ambrose.de-fide.1845-migne-pl16"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a chapter of a fourth-century Latin work as Migne printed it in 1845. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n268-383109bb (sha256 383109bb3f6bd0fedc3235caceba9ed7aa7b2cb64e55ad3833b58b6ba61718ab). The words were compared by script with the Latin that Wikisource gives of this work; where they differ, in one word (utromque for Utrobique in section 23), the page governs. The page governs."
+retrieved = "2026-12-31"
+sha256 = "469a05b843b12b6a7a7794b651e41f604b27956e87183191d9454267a96c14ba"
+byte_size = 3735
+path = "src/sources/works/ambrose/de-fide/editions/1845-migne-pl16/artifacts/1.3.20-27-checked-text-469a05b8/ambrose-de-fide-1-3-20-27.txt"
+derived_from = "artifact.ambrose.de-fide.1845-migne-pl16.ia-leaf-n268-383109bb"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Inline references are kept. Italics, headings of sections, marginal page numbers, column letters, note marks and notes are omitted. "
+indexable = true
+encoding = "utf-8"

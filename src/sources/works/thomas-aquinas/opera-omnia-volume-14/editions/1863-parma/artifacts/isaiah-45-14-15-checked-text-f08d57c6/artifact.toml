@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.isaiah-45-14-15-checked-text-f08d57c6"
+edition_id = "edition.thomas-aquinas.opera-omnia-volume-14.1863-parma"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a thirteenth-century Latin commentary as printed at Parma in 1863. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n558-a48be099 (sha256 a48be0994c15e223d0e1d4239a786453f068b6d97ea41b4c92ce88d01d9e171e) and artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n559-267a3dd0 (sha256 267a3dd02eda5855613335304dfd232c0c75ae2ab6da113b268dc27d88370fea). derived_from names the first. The Corpus Thomisticum text and the optical text of the volume were used to find the place. The page governs."
+retrieved = "2026-12-31"
+sha256 = "f08d57c66db58253ceb06578e55549de90981739dfaefe5de995639c2fda191c"
+byte_size = 797
+path = "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/isaiah-45-14-15-checked-text-f08d57c6/super-isaiam-45-14-15.txt"
+derived_from = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n558-a48be099"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics, running heads, paragraph numbers, note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"
