@@ -73,7 +73,7 @@ if ! grep -q '"approval_conferred": false' "$sandbox/prepare.json"; then
 	echo "prepare did not declare approval_conferred false" >&2
 	exit 1
 fi
-for key in '"schema_version"' '"pdfs"' '"site_sources"' '"sha256"'; do
+for key in '"schema_version"' '"publications"' '"site_sources"' '"sha256"'; do
 	if ! grep -qF "$key" "$sandbox/prepare.json"; then
 		echo "prepare inventory lacks $key" >&2
 		exit 1
@@ -113,9 +113,9 @@ reject verify --deployment-target nonesuch
 # disk but which the manifest does not offer must never be copied, and must
 # never survive verification if it is planted in an assembled root.
 python3 - "$repo" "$sandbox/data-root" <<'PY'
+import gzip
 import importlib.machinery
 import importlib.util
-import hashlib
 import json
 import shutil
 import sys
@@ -186,6 +186,13 @@ with tool.held_repository_inputs():
         for path in (tool.ROOT / tool.WEB_BROWSER_ROOT_RELATIVE / directory).glob("*")
         if path.is_file() and not path.is_symlink() and path.suffix in (".html", ".css", ".js")
     }
+    if tool.reading_plan_ics_declared():
+        real_browser_expected |= {
+            (tool.WEB_BROWSER_ROOT_RELATIVE / (language.prefix + page)).as_posix()
+            for language in tool.published_languages()
+            if not language.default and language.tag in tool.READING_PLAN_ICS_PAGES
+            for page in tool.READING_PLAN_BROWSER_PAGES
+        }
     real_browser_expected |= {
         "src/web/browser/shared/fonts/OFL-Junicode.txt",
         "src/web/browser/shared/fonts/triptych-punctus-elevatus.woff2",
@@ -203,25 +210,11 @@ with tool.held_repository_inputs():
 tool.ROOT = sandbox
 # The release gate deliberately refuses a public-data root when its hash-only
 # English quarantine ledger is absent. This isolated root therefore carries a
-# complete synthetic ledger: it exercises the same 172-row floor without
+# synthetic one, built by the suite that tests the ledger itself, without
 # copying or materializing any protected wording.
-quarantine = sandbox / tool.POSTCONCILIAR_TRANSLATIONS_RELATIVE
-quarantine.parent.mkdir(parents=True, exist_ok=True)
-quarantine.write_text(
-    "".join(
-        "[[untranslated]]\n"
-        'lang = "en"\n'
-        'extent = "body"\n'
-        f'quarantined_text_sha256 = ["{digest}"]\n'
-        for digest in (
-            hashlib.sha256(
-                f"project-created-public-alpha-quarantine-{index}".encode("utf-8")
-            ).hexdigest()
-            for index in range(tool.POSTCONCILIAR_QUARANTINE_BASELINE_ROWS)
-        )
-    ),
-    encoding="utf-8",
-)
+sys.path.insert(0, str(repo / "tools/tests"))
+from test_public_alpha_quarantine import install_test_quarantine
+install_test_quarantine(tool, sandbox, "project-created-public-alpha-quarantine")
 # The page ships with the data it reads, so a sandbox carrying a data root
 # carries a browser too; without one the assembly refuses, which is the
 # invariant that keeps a corpus from going live with nothing to serve it.
@@ -709,7 +702,7 @@ for entrance in tool.WEB_BROWSER_ENTRANCES:
     assert '<header class="site-header">' in served, served
     assert '<link rel="stylesheet" href="../assets/site.css">' in served, served
     assert '<link rel="stylesheet" href="../shared/browser-core.css">' in served, served
-    assert '<script src="../shared/browser-core.js"></script>' in served, served
+    assert '<script src="../shared/browser-core.js" defer></script>' in served, served
     assert "fixture" in served, served
     # One skip link, the layout's, pointing at the layout's main element.
     assert served.count('class="skip-link"') == 1, served
@@ -735,12 +728,12 @@ else:
     raise AssertionError("a page carrying unplaceable head markup was accepted")
 strayed.write_text(kept, encoding="utf-8")
 
-assert (site / f"{root}/offered/chapters/Ps/24.json").is_file()
+# Chapters are served in packs. The offered edition is Vulgate-numbered, so the
+# Hebrew loci of the same citation demand nothing: numbering is a property of
+# the system, not a translation to be shipped twice.
+pack = site / tool.bible_pack_path("offered", "Ps", 24)
+assert list(json.loads(gzip.decompress(pack.read_bytes()))["chapters"]) == ["24"]
 assert not (site / f"{root}/licensed").exists()
-# The offered edition is Vulgate-numbered, so the Hebrew loci of the same
-# citation demand nothing: numbering is a property of the system, not a
-# translation to be shipped twice.
-assert not (site / f"{root}/offered/chapters/Ps/25.json").exists()
 assert tool.verify_web_data(site) == []
 
 # Artifact-local checksums cannot authenticate copied browser programs. Even
@@ -758,15 +751,16 @@ tool.write_checksums(site)
 assert tool.verify_web_data(site) == []
 
 # Planted after assembly, an unoffered edition still fails verification.
-planted = site / f"{root}/licensed/chapters/Ps/24.json"
-planted.parent.mkdir(parents=True)
-planted.write_text("{}\n", encoding="utf-8")
-errors = tool.verify_web_data(site)
-assert any("unpublishable" in error and "licensed" in error for error in errors), errors
-shutil.rmtree(site / f"{root}/licensed")
+for planted in (site / f"{root}/licensed/chapters/Ps/24.json",
+                site / tool.bible_pack_path("licensed", "Ps", 24)):
+    planted.parent.mkdir(parents=True)
+    planted.write_bytes(pack.read_bytes() if planted.suffix == ".gz" else b"{}\n")
+    errors = tool.verify_web_data(site)
+    assert any("unpublishable" in error and "licensed" in error for error in errors), errors
+    shutil.rmtree(site / f"{root}/licensed")
 
 # A cited chapter with no fragment in the artifact is a reader-visible hole.
-(site / f"{root}/offered/chapters/Ps/24.json").unlink()
+pack.unlink()
 errors = tool.verify_web_data(site)
 assert any("no fragment for" in error for error in errors), errors
 
