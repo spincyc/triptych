@@ -50,47 +50,29 @@ run_id = "0746c1e3d022851f"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0746c1e3d022851f"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
 
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/interpretations.md:11"
-problem = "Al enumerar «al Hijo del hombre, al enemigo, a los hijos de cada cual», el plan atribuye a Jesús la identificación de la buena semilla con los hijos del Hijo del hombre. En Mt 13,37–39 («mateo-segadores») Jesús identifica al Hijo del hombre como el sembrador y a la buena semilla como los hijos del reino."
-required_result = "Conservar cada identificación de Jesús. Por ejemplo, «En casa Jesús explica que el campo es el mundo. El Hijo del hombre siembra la buena semilla, que representa a los hijos del reino. El enemigo es el diablo, la cizaña representa a los hijos del maligno y los segadores son los ángeles»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/interpretations.md:19,36"
-problem = "El plan atribuye a los Padres inferencias y preguntas del estudio. Jerónimo («jeronimo-cautivos», PL 24, 893 B–D) dice que los falsos profetas prometen un regreso próximo. La paciencia de que habla concierne a los sufrimientos de los cautivos. No atribuye impaciencia a los profetas. Explica además por qué Dios invita a pedir aun pudiendo cumplir su promesa sin súplicas. Agustín («agustin-grito», Sal 129, 1–2) afirma que la voz es de quien sube y pregunta desde dónde clama, quién clama y con qué esperanza. El plan pone en su boca otra pregunta sobre la paradoja de la subida."
-required_result = "Dejar al estudio sus preguntas y atribuir a cada Padre lo que explica. En la línea 19 cabe decir «Jerónimo contrapone el regreso próximo que anuncian los falsos profetas al plazo fijado por el Señor». En la línea 36, «¿Cómo puede empezar tan abajo un canto de subida? Agustín reconoce la voz del que sube en el clamor del pecador y pregunta con qué esperanza clama». Al final, «Jerónimo explica por qué Dios exhorta a pedir lo prometido. Agustín muestra qué puede seguir esperando quien ya recibió el perdón»."
-repair_target = "research"
-
 [[advisories]]
 stage = "research-review"
-id = "RES-003"
+id = "RES-004"
 severity = "advisory"
-location = "research/scope.md:40,50"
-problem = "El resultado negativo de la búsqueda por formulario deja sin explicar qué se hizo con una pista del expediente previo. En la continuación de Lucien Fromage, The Liturgical Year, XI, apéndice, pp. 524–528, Dublín, 1883, figuran los cinco cantos, las dos lecturas y las tres oraciones. Faltan el Prefacio de la Trinidad y una exposición del conjunto. Ninguna de las dos interpretaciones depende de este testimonio."
-required_result = "Indicar si se descartó esta pista o si se consultó el apéndice y se prescindió de él. Si se consultó, identificar la edición y el lugar entre las lecturas sin uso."
+location = "research/source-pack.toml:12"
+problem = "La versión de trabajo propia de «Quæritis me» en «jeronimo-cautivos» usa las formas de vosotros («buscáis», «encontraréis», «busquéis»). El registro de esta edición pide ustedes. El sentido se conserva y el pasaje solo se prevé para exposición indirecta."
+required_result = "En esa versión propia cabe escribir «Me buscan y me encontrarán cuando me busquen de todo corazón». Conservar intactas las formas de Torres Amat en sus citas."

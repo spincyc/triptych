@@ -1,0 +1,27 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = "Quinto Domingo después de Epifanía, reanudado · Missale Romanum de 1962 · Estudio de los propios"
+pdfsubject = "El trigo que se perdería por la prisa de los criados y la esperanza de quien clama desde lo profundo."
+title = "Quinto Domingo después de Epifanía, reanudado"
+subtitle = "Dominica quinta quae superfuit post Epiphaniam"
+source-line = "Missale Romanum de 1962 · Domingo de segunda clase"
+occasion-line = "El tiempo de perdonar y de pedir perdón"
+body = [
+  { component = "opening" },
+  { component = "appointed-text" },
+  { component = "commentary" },
+  { component = "patience-and-conversion" },
+  { component = "promise-prayer-and-pledge" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
