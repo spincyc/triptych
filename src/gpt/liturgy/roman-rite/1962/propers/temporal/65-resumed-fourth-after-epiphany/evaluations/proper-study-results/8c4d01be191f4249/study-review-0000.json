@@ -1,0 +1,37 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "research/source-pack.toml:110, with consequences for sections/40-revenge.tex:64 and sections/90-apparatus.tex:26",
+      "problem": "The argument from Psalm 129:4 to the sacrifice uses Augustine\u2019s identification of propitiation with the price of innocent blood. Bellarmine, the other expositor of this very psalm in the study, explicitly weighs that interpretation. He affirms the Redeemer\u2019s blood is propitiation, yet thinks it simpler to take these words here as God\u2019s readiness to pardon penitents, since the price of redemption comes at the end of the psalm. That material difference over the very word used to reach the altar is absent from the records and the study. See the registered Latin passage psalm-129-explanation-4, Viv\u00e8s II, pp. 372b\u2013373a, from \u2018Nota pr\u00e6terea illud\u2019 through \u2018ut paulo post videbimus\u2019.",
+      "repair_target": "research",
+      "required_result": "Add Bellarmine\u2019s judgment and its reason to the evidence for the argument, including the passage and its binding. The study should be able to set it briefly beside Augustine at the word \u2018propitiation\u2019 and retain Augustine\u2019s route to the offering. Keep clear that the difference concerns what this verse means, with both men affirming the sacrifice.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-commentary.tex:5,23",
+      "problem": "Two instructions change in the retelling. In Jeremiah 29:5 \u2018eat the fruit\u2019 is part of the command, whereas \u2018They will eat the fruit\u2019 makes it a prediction. Romans 13:7 distinguishes those to whom each payment is due. \u2018Some owe tribute and others customs duties\u2019 divides the payers into groups Paul does not specify.",
+      "repair_target": "study",
+      "required_result": "Keep the commands and the direction of the debt. For example, \u2018God tells the exiles to build houses and live in them, to plant orchards and eat their fruit.\u2019 And \u2018Paul tells the Romans to pay tribute and customs duties to those entitled to them and to give honor and respect where they are due.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-sleeping.tex:68 and sections/40-revenge.tex:72",
+      "problem": "On the converted page the four senses belong to the last subsection in each argument, \u2018When the sick person dies\u2019 and \u2018The offering for the guilty\u2019. Neither heading describes what the literal, allegorical, moral and anagogical paragraphs cover.",
+      "repair_target": "study",
+      "required_result": "Give each existing list a heading at the same level as those subsections, for example \u2018The four senses of the rescue\u2019 and \u2018The four senses of waking Christ in the heart\u2019. Check the converted page to see that both lists close their entire interpretations.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/8c4d01be191f4249/seals/study-review-0000.json",
+    "sha256": "6d7cc1e6e68a46eaa905c5d580a521aee2ba4a1f9a2fd60851457678654d0e88"
+  },
+  "stage": "study-review",
+  "summary": "I read the full converted study and checked all 31 worksheet entries against the pack and the cited passages. I compared the eleven appointed texts with the collation, the 1962 and Cummiskey page images and the Douay\u2013Rheims verses. I also checked the surrounding biblical passages, the Missal rubrics, the authors\u2019 arguments and Gu\u00e9ranger\u2019s pages. I read the chronology as printed without independently rebuilding its dates, and did not repeat the Pustet collation or test external links. Each text receives its own explanation and the English witnesses are named. The two arguments are distinct and worth keeping. Why does Jesus question the faith of men who turn to him for rescue? They know he can save them awake and have yet to learn he can do it asleep, so they can ask for actual help without first having to get his attention. In Homilies on Matthew XXVIII.1, Chrysostom gives the defense of the disciples to an objector, and the study follows his reply accurately. Bellarmine on Psalm 129, explanations 1\u20132, supplies the other half of the argument by distinguishing hearing a cry from granting the request. When does an angry Christian need to wake Christ? Remembering the crucified Lord\u2019s forgiveness rescues the heart in danger of taking pleasure in revenge and leaves it owing the offender real good. In Sermon 63 \u00a7\u00a71\u20133 Augustine distinguishes the wave of anger from the wreck of delight in another\u2019s harm, and the study teaches that distinction accurately. Chrysostom on Romans XXIII explains the continuing debt and Bede on Mark 11:25 the condition for confidently asking pardon. The study still needs the narrower difference over propitiation, two corrections to its biblical reports and a clear place for each interpretation\u2019s four senses."
+}

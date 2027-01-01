@@ -150,3 +150,29 @@ Both revisions passed on rereading.
 
 The concise study passed on first reading.
 The homily also passed on first reading.
+
+## Resumed Fourth Sunday after the Epiphany, English
+
+1962, 65 · [Research](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/evaluations/proper-study-results/8c4d01be191f4249/record.md) · accepted
+
+The first research review corrected the account of Jonah’s prayer,
+the promise of peace and the lesson Chrysostom draws from the rescue.
+The study review reopened the evidence on Psalm 129. Bellarmine reads
+verse 4 as a promise of pardon to penitents. The study now sets this
+beside Augustine’s reading of the sacrifice. The source check required
+a binding for the added Latin passage before the new research passed.
+
+The study revision also corrected the commands in Jeremiah and the
+direction of the debts in Romans. The headings now show which account
+of the four senses belongs to each interpretation. The second study
+review accepted the revision.
+
+The concise study passed on first reading.
+
+The homily review distinguished the crowd in Chrysostom from the
+disciples and asked the speaker to keep the case of bereavement
+hypothetical. I told the author that four other homilies use the
+example of siblings caring for their mother.
+The revised scene follows a husband praying for his wife.
+The second homily review accepted both corrections.

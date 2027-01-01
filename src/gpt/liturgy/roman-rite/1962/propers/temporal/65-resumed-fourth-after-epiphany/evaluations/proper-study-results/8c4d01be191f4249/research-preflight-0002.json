@@ -1,0 +1,15 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-pack-bindings",
+      "id": "GATE-SOURCE-PACK-BINDINGS",
+      "problem": "command exited 1: source-pack error: passage bellarmine-propitiation: source_id 'passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-129-explanation-4' is not bound in research/source-bindings.toml",
+      "repair_target": "registration",
+      "required_result": "Every passage in research/source-pack.toml must name the registered source it comes from.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 2,
+  "stage": "research-preflight"
+}

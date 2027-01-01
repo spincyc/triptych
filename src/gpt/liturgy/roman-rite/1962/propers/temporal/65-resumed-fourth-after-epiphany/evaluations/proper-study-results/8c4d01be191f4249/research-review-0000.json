@@ -1,0 +1,37 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-pack.toml:116\u2013118",
+      "problem": "The summary calls Jonah\u2019s prayer \u2018audible\u2019. The first cut in augustine-sacrifice omits Augustine\u2019s immediate qualification of his image of a voice reaching God. In NPNF I.8, Psalm CXXX \u00a71, lines 62178\u201362182, he says that God\u2019s ears were already in the praying person\u2019s heart. The passage establishes that God heard Jonah, without establishing a physical sound.",
+      "repair_target": "research",
+      "required_result": "Describe Jonah\u2019s prayer reaching God, as the binding does. Preserve Augustine\u2019s qualification in the extract or its limits so the author can distinguish God\u2019s hearing from the sound of a voice.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/scope.md:66\u201367",
+      "problem": "\u2018Asks for conversion and peace\u2019 turns the psalmist\u2019s expectation into a petition. In Douay\u2013Rheims Ps 84 (85):5, 8 he asks for conversion, mercy and salvation. In verse 9 he listens for the Lord, who will speak peace.",
+      "repair_target": "research",
+      "required_result": "Distinguish what Israel asks for from the peace the Lord will speak. Keep the connection between the promise in Jeremiah and the blessing recalled in Ps 84:2 in the setting of the Introit.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/source-pack.toml:8\u201311",
+      "problem": "The explanation in research/interpretations.md:20\u201324 depends on Chrysostom\u2019s account of why the disciples had to confess their danger after witnessing benefits to others. The quotation for chrysostom-training cuts out the very inference about their confession in Matthew XXVIII.1, CCEL lines 17955\u201317957, outside the listed ranges. It also skips his account of the earlier benefits in lines 17965\u201317968. Both are present in the registered homily.",
+      "repair_target": "research",
+      "required_result": "Include Chrysostom\u2019s sentences connecting confession of the danger with learning the greatness of the miracle and the benefit to others with the disciples\u2019 own rescue. Extend the locus to cover the restored words, or limit the planned report to what the extract contains.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 120,
+    "path": "build/tpt-runs/8c4d01be191f4249/seals/research-review-0000.json",
+    "sha256": "d04896c0e4d22041076824f7f1811926fbc6211f6afef53b2abb376b483ac9e9"
+  },
+  "stage": "research-review",
+  "summary": "I checked the undated resumed Fourth against RG 18(c\u2013d), RGMR 298, Missal pp. 419\u2013420 and 293, all eleven entries against the page images and Pustet, Cummiskey and Douay\u2013Rheims, the prayer cues against Benziger, and the calendar, rights and author records. I read all fifteen excerpts in context, including the three translations from Latin, checked Gu\u00e9ranger\u2019s five different chants and shared lessons, prayers and Trinity Preface on pp. 579\u2013582, and examined the bindings, dispositions and all fifteen chronology rows. I used the verified passage records for Haydock, a Lapide and the Biblical Commission without reopening their remote scans. I did not repeat the discovery searches. The two interpretations stand apart. For the first, Chrysostom, Matthew XXVIII.1, rejects the defense of waking Jesus because the disciples did not know his power in sleep. Bellarmine, Ps 129, explanation 2, allows a real request even where God already hears. Augustine, Psalm XLIV \u00a7\u00a76\u20137, looks to everlasting praise, so the petition need not imply immediate recovery. For the second, Augustine, Sermon 63 \u00a7\u00a71\u20133, urges waking Christ by recalling his forgiveness. Anger endangers the heart and delight in revenge wrecks it. Chrysostom on Romans XXIII requires a positive good even after injury stops. Three research corrections are needed before drafting."
+}

@@ -1,0 +1,168 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "communion"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Robert Bellarmine",
+          "Augustine of Hippo",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Robert Bellarmine"
+        ],
+        "component_keys": [
+          "sleeping"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeping",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Bede",
+          "Prosper Gu\u00e9ranger",
+          "Robert Bellarmine"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Bede"
+        ],
+        "component_keys": [
+          "revenge"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "revenge",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/homily.tex": "afe1d4293b5eba96f2f44dbfb41e5032e5b136d2cf5f43c305cb9adbf54826df",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/interpretations.md": "853e26efd222c081ecaf3f8f1763d54d147cd453c38e78f0a86af6d7a8da9c53",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/scope.md": "0eed40d77c664bc0cb1ff2e60dc8310b68b9cd1ed96c86a7aad176258fd58572",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/source-bindings.toml": "9dc2147a42d31ac0b877b394c37ca4094c9749e513e0b70c89db08cb553dc348",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/source-pack.toml": "f20ce8f1556d3590d5a526f64d16d0e60a5f978ee5647061825636a4cad2ab22",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/sections/homily/10-body.tex": "2ea5b002a27353e1fd2c245a756a1c3c948f82791367c8612d3efcd01ff4f260",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/sections/homily/90-apparatus.tex": "e3b679ac705e2a36c0b9e3aeb68229e07ada092c703d37e432c3a08229a249c1"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "8c4d01be191f4249",
+          "7283c92667591d92d540b14714fe1b92b324aba0",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "pages": {
+    "build/tpt-runs/8c4d01be191f4249/web/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany-homily.md": "29d9a802ef0aba7536ddc34a18a82a4aabd46d3c86be9a4e9109d753e247a34c"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

@@ -1,0 +1,187 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 8c4d01be191f4249
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: derive-synthesis
+ITERATION: 0
+EXECUTION: single
+EFFORT: high
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+--- FRAGMENT: proper-study/brief.md ---
+# Your task
+
+You are one worker in the making of a guide to one Mass. The guide is three
+documents: an expansive study, a concise study and a homily. This packet is
+your whole instruction. The header above states the facts of this run. The
+sections below give the form of your result, what every stage shares, and your
+own stage's work.
+
+Where the packet writes a header's name in angle brackets, such as `<RUN_ID>`
+or `<STAGE>`, use its value; `<version>` is the number in `WORKFLOW`.
+`DOCUMENT_ROOT` is the leaf, the directory that holds everything about this
+Mass. Names such as `research/scope.md` and `sections/` are inside it. Paths
+that begin with `guidance/`, `scripts/`, `src/`, `tools/`, `workflows/`,
+`library/`, `es/` or `build/` start at the repository root, where every command
+runs. `ARGS` gives the requested date, the homily's audience, the language, and
+an earlier research dossier if there is one.
+
+- Read in full the guidance files this packet tells you to read. They were
+  chosen for this task and are the whole of its reading list.
+- Keep downloads, drafts and tool output in
+  `build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/`.
+- Change only the files your stage owns. Others may be working in the same
+  checkout, and the driver makes the commits.
+- Do the whole stage yourself, without sub-agents: the run records one worker
+  for each packet.
+- Write that something was read, checked or verified only when you did it, or
+  when the record you cite says who did.
+- Leave machine paths, user names and session identifiers out of the leaf.
+
+--- FRAGMENT: proper-study/result-author.md ---
+# Your result
+
+Write one JSON object to the path the driver gives you.
+
+```json
+{
+  "stage": "<STAGE>",
+  "iteration": 0,
+  "disposition": "PASS",
+  "summary": "One or two sentences: what you did, and what you did with each carried finding.",
+  "notes": "Optional: what a later worker needs to know and the leaf does not say.",
+  "finding_dispositions": [
+    {"id": "STU-003", "outcome": "repaired"},
+    {"id": "STU-007", "outcome": "not-repaired", "note": "What stopped you."}
+  ]
+}
+```
+
+- `stage` and `iteration` repeat the header exactly; `iteration` is a number.
+- `PASS` means the stage's work is done. `BLOCKED` means it cannot be done:
+  `summary` says what is missing, and the run stops.
+
+## Findings you were given
+
+| Header | Repair it | List it in `finding_dispositions` |
+| --- | --- | --- |
+| `PRIOR_FINDINGS` | yes | every id, exactly once, copied exactly |
+| `CARRIED_FINDINGS` | yes | never; report it in `summary` |
+| `ADVISORY_FINDINGS` | where you are already editing | never |
+
+When `PRIOR_FINDINGS` is empty, leave `finding_dispositions` out. `outcome` is
+`repaired` or `not-repaired`. If you are unsure that a repair worked, report
+`not-repaired` with a note: it costs you nothing, and only you can tell the run
+that a repair is failing.
+
+Repair the cause wherever it occurs, not only at the line cited, and leave sound
+work as it stands. Compare each sentence you change with its source again.
+
+## When the evidence does not support the plan
+
+Write what it does support: narrow the claim, rest it on another passage, or
+leave the point out. Files that an earlier stage owns stay as they are. If one
+of them is wrong, say which and why in `notes`: the next reviewer reads it and
+can send the file back.
+
+## Record of the work
+
+Add an entry for this stage and iteration to `research/production-review.md`:
+the model and effort you run at, what you wrote or changed, any word count your
+stage asks for, and limits a later worker should know. If
+`generation-metadata.tex` exists, add one line to it as well:
+
+```tex
+\AIModelContribution{<model id>}{<settings you can see; unexposed: the rest>}{<harness; stage and iteration; what you wrote>}
+```
+
+The engine refuses a result that breaks these rules and changes nothing.
+Correct it and submit it again.
+
+--- FRAGMENT: proper-study/contract.md ---
+# The guide
+
+Triptych publishes this guide for adult Catholics who want to understand the Mass
+they are going to hear. The expansive study (`main.tex`) explains every text of the
+Mass and argues two to five interpretations of the whole from the Fathers and saints.
+The concise study (`synthesis.tex`) compares those interpretations for a reader with
+half an hour. The homily (`homily.tex`) works out one argument for the audience named
+in `ARGS`.
+
+A good guide lets its reader see what the texts say, what the Fathers and saints found
+puzzling in them, and how they answered. Every claim in it can be followed back to words
+that someone read.
+
+## What the leaf holds
+
+| File | What it is |
+| --- | --- |
+| `research/context.md` | which Mass this is: edition, date and options |
+| `research/scope.md` | its texts in order, what was searched, and what may be printed |
+| `propers/verified.md` | the appointed texts, collated |
+| `research/source-pack.toml` | the passages the documents rely on, in their own words |
+| `research/interpretations.md` | the plan of the interpretations |
+| `research/source-bindings.toml`, `research/source-dispositions.toml` | the registered sources this leaf uses |
+| `publication.toml`, `proper-components.toml` | what the documents are made of |
+| `sections/` | their prose |
+| the three entrypoints, `generated/` | written by `tools/tpt document-types refresh`, never by hand |
+
+Print an appointed text only in a wording `research/scope.md` allows. Describe one it
+withholds, without translating or closely paraphrasing it.
+
+--- FRAGMENT: proper-study/derive-synthesis.md ---
+# Write the concise study
+
+You are the author of a new piece of writing: 3,500 to 4,500 words for a reader who will
+give this Mass half an hour and may never open the expansive study. It succeeds when that
+reader can say how the interpretations answer the same question differently, and why each
+author reads the words as he does. Take the evidence and the arguments from the expansive
+study, and write the sentences afresh.
+
+Read `guidance/liturgy/propers-three-documents.md`, `guidance/editorial.md`, and, in
+`guidance/liturgy/propers/`, `concise.md`, `models.md` and `manifest.md`. For a
+postconciliar Mass read also "Published text and English" in
+`guidance/liturgy/postconciliar-propers.md`, and print its notice here too. Then read the
+expansive study, and keep `research/source-pack.toml` open as you write.
+
+Give about 900 of the words to "The Propers: Themes and Movement" and most of the rest to
+the comparison. Write its scope appendix and references short.
+
+Errors enter when a longer argument is shortened: two authors' points merge into one, a
+"perhaps" drops out, an author's example becomes his conclusion. Compare each paragraph
+with the passages it reports before you go on, and mark each report with the key of its
+passage.
+
+If the comparison seems to need a claim the expansive study does not make, leave the point
+out and say so in `notes`.
+
+## The files
+
+Write the components declared for this document in `sections/concise/`, with the page
+markers `manifest.md` lists. Declare `[document.synthesis]` in `publication.toml`: the
+inventory and the overview in the `opening` region, everything else in `body`. In
+`proper-components.toml`, set the commentary's `element_keys` to the texts it uses.
+
+The homily may be in the making at the same time. In the files you share, edit only your
+own tables and lines, and read the file again before each edit.
+
+## Before you return
+
+Run these and repair what they report; the next gate runs the same checks. Then read the
+worksheet through, each sentence against its passage. Record the word count that the last
+command prints.
+
+```sh
+tools/tpt document-types refresh --leaf gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany
+python3 scripts/_proper_study.py check --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --date undated --phase content --edition synthesis --require-presentation --require-format --require-authority --require-coverage --require-orientation --require-orientation-v4 --mode source
+tools/tpt check-content-preflight --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --edition synthesis --check-set content --run-workflow proper-study --run-workflow-version <version> --run-workflow-digest <WORKFLOW_DIGEST> --run-id <RUN_ID> --run-seed-commit <COMMIT>
+python3 scripts/_source_pack.py check --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --phase content --edition synthesis
+python3 scripts/_proper_study.py convert --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --edition synthesis --run-id <RUN_ID>
+python3 scripts/_source_pack.py worksheet --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --edition synthesis --output build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/worksheet.md
+tools/tpt check-content-preflight --provider gpt --document liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany --edition synthesis --count
+```

@@ -1,0 +1,247 @@
+{
+  "awaiting_result_for": null,
+  "current_stage": "ACCEPTED",
+  "disposition": "ACCEPTED",
+  "escalations": [],
+  "iteration": 31,
+  "packet_hash": "120d46a54c9e69742923c8d19c5778068f5ee2a1872d37cec38ea49066a14396",
+  "packet_path": "build/tpt-runs/8c4d01be191f4249/packets/publication-gates-0000.txt",
+  "packets_emitted": 31,
+  "repo_commit": "7283c92667591d92d540b14714fe1b92b324aba0",
+  "results_received": 31,
+  "run_id": "8c4d01be191f4249",
+  "stage_failures": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "stage_iterations": {
+    "author-study": 2,
+    "derive-homily": 2,
+    "derive-synthesis": 1,
+    "homily-preflight": 2,
+    "homily-review": 2,
+    "publication-gates": 1,
+    "publish": 1,
+    "research": 3,
+    "research-preflight": 4,
+    "research-review": 3,
+    "scope-gate": 1,
+    "source-gates": 1,
+    "source-registration": 2,
+    "study-preflight": 2,
+    "study-review": 2,
+    "synthesis-preflight": 1,
+    "synthesis-review": 1
+  },
+  "stage_novel": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "stage_repeats": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "standing_findings": [],
+  "transitions": [
+    {
+      "disposition": "PASS",
+      "from": "scope-gate",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "research-preflight",
+      "via": [
+        {
+          "action": "skipped",
+          "stage": "source-registration"
+        }
+      ]
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-review",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-preflight",
+      "to": "study-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "study-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "research-preflight",
+      "via": [
+        {
+          "action": "skipped",
+          "stage": "source-registration"
+        }
+      ]
+    },
+    {
+      "disposition": "FAIL",
+      "from": "research-preflight",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-review",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-preflight",
+      "to": "study-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-review",
+      "to": "derive-synthesis"
+    },
+    {
+      "disposition": "PASS",
+      "from": "derive-synthesis",
+      "to": "synthesis-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "synthesis-preflight",
+      "to": "synthesis-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "synthesis-review",
+      "to": "derive-homily"
+    },
+    {
+      "disposition": "PASS",
+      "from": "derive-homily",
+      "to": "homily-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-preflight",
+      "to": "homily-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "homily-review",
+      "to": "derive-homily"
+    },
+    {
+      "disposition": "PASS",
+      "from": "derive-homily",
+      "to": "homily-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-preflight",
+      "to": "homily-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-review",
+      "to": "source-gates"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-gates",
+      "to": "publish"
+    },
+    {
+      "disposition": "PASS",
+      "from": "publish",
+      "to": "publication-gates"
+    },
+    {
+      "disposition": "PASS",
+      "from": "publication-gates",
+      "to": "ACCEPTED"
+    }
+  ],
+  "workflow_digest": "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+  "workflow_id": "proper-study",
+  "workflow_version": 27
+}

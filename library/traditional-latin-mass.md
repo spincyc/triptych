@@ -148,6 +148,7 @@ Each row lists available editions by provider; *Study* links each Full Study Gui
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/61-twenty-first-after-pentecost -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/61-twenty-first-after-pentecost -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king -->
 <!-- triptych-publication-id: claude:liturgy/roman-rite/1962/propers/temporal/f01-christ-the-king -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/propers/temporal/f02-all-saints -->
@@ -249,7 +250,7 @@ for the Sundays of Advent.
 | ID | Sunday | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
 | 64 | **Resumed Third Sunday after the Epiphany** ‡ | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany-homily.html) | Planned | Planned |
-| 65 | **Resumed Fourth Sunday after the Epiphany** ‡ | Planned | Planned | Planned |
+| 65 | **Resumed Fourth Sunday after the Epiphany** ‡ | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany-homily.html) | Planned | Planned |
 | 66 | **Resumed Fifth Sunday after the Epiphany** ‡ | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-homily.html) | [Study](../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany-homily.html) | Planned |
 | 67 | **Resumed Sixth Sunday after the Epiphany** ‡ | [Study](../web/gpt/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) · [Synthesis](../web/gpt/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany-synthesis.html) · [Homily](../web/gpt/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany-homily.html) | [Study](../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) · [Synthesis](../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany-synthesis.html) · [Homily](../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany-homily.html) | Planned |
 

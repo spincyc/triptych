@@ -50,21 +50,21 @@ run_id = "8c4d01be191f4249"
 workflow = "proper-study"
 workflow_version = 27
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "8c4d01be191f4249"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -104,21 +104,3 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "blocking"
-location = "sections/homily/10-body.tex:32–34"
-problem = "The last men identified in the speech are the disciples who woke Jesus (line 17). Without introducing the Gospel’s closing question, ‘the men’ and ‘What puzzled them’ give a listener only those disciples as the subject of Chrysostom’s account of the wonder. In XXVIII.1 he distinguishes the disciples from the multitudes and expressly assigns that wonder to the multitudes. Matthew 8:27 simply says ‘the men.’"
-required_result = "Introduce the question and explain the two signs without making the disciples the subject of Chrysostom’s comment on the crowd. For example, ‘At the end of the Gospel the men ask what sort of man this can be. Chrysostom points out how easy it was to see that Jesus was a man. He took a boat to cross the water and fell asleep. Yet the sea obeyed him as its Creator.’"
-repair_target = "homily"
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-002"
-severity = "blocking"
-location = "sections/homily/10-body.tex:57"
-problem = "‘Some of us have made that prayer for somebody we loved right up to the hour she died’ leaves the hypothetical hospital visit and asserts a particular experience of people present. The speaker has no basis for claiming this about the parish."
-required_result = "Keep the death and the difficulty of hearing the Communion promise within the case already imagined. For example, ‘Suppose you keep praying for your mother to get well right up to the hour she dies.’"
-repair_target = "homily"
