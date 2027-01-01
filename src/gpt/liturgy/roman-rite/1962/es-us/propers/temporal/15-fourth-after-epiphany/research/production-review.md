@@ -33,3 +33,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto asignado. Los demás aj
 Leí en el griego de la homilía 28, 1–2, de Crisóstomo la distinción entre las multitudes y los discípulos. Conservé la comparación del mar en calma con el grito de los demonios sin atribuir a los discípulos un recorrido que Mateo no narra. Separé la explicación de Belarmino sobre la gloria que temerán los reyes en el versículo 16 de la variante del Gradual en el 17. Corregí las invitaciones del Introito y del Aleluya y mantuve los dones de Dios como sujeto de la petición de la Poscomunión. Restituí las cursivas de tres suplementos de Torres Amat. Di a cada grupo de cuatro sentidos un apartado propio y a la comparación el título de la pregunta que aborda.
 
 Pasaron las comprobaciones de estructura, contenido, metadatos y pasajes, así como la conversión. Leí las 33 entradas de la hoja de cotejo frente a los quince pasajes. En la página convertida comprobé la tabla, las tres cursivas, los apartados del mismo nivel con sus cuatro etiquetas y el título de la comparación. No preparé una edición impresa.
+
+## Derive-synthesis, iteration 0 — 2027-01-01
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto asignado. Los demás ajustes y la revisión del servidor no son visibles. Redacté la síntesis en español a partir del estudio extenso. El recuento de preflight dio 3609 palabras, 132 en los cuatro sentidos, 910 en los temas de la Misa y 2567 en la comparación. La coincidencia con el estudio fue del 2,2 %.
+
+Comparé las dos interpretaciones a partir de lo que significa despertar a Jesús en la barca y en el corazón del ofendido. Conservé las dos traducciones propias del estudio y la atribución indirecta a Beda por medio de Lapide. Los once textos que intervienen en la comparación ya figuraban en su lista de componentes.
+
+Pasaron las comprobaciones de estructura, contenido y pasajes y la conversión web. Cotejé las 26 entradas de la hoja con los quince pasajes. Las veinte notas tienen marca. Inspeccioné en la página convertida las tablas iniciales, las dos citas, los títulos y las referencias. No preparé una edición impresa.
