@@ -35,3 +35,9 @@ I read the worksheet against the originals, checked the surrounding passages in 
 GPT-6 via Codex, high effort as assigned. Other settings unexposed. The content preflight count is 6,624 words of exposition. I corrected the Trinity Preface reference against the image of p. XXXIV, distinguished the two psalms and their addressees, and kept the continuing action of the Secret and Postcommunion distinct from our need for help. I clarified Augustine’s references to Cornelius and to Ephesians 3:17, distinguished the hand missal pages from the Vatican numbers and limited the rights statement to the named witnesses for the Mass texts.
 
 I read the 54 worksheet entries against the passages, the appointed texts and their biblical contexts. The source, preflight and passage checks passed. In the converted study each set of four senses now begins under a level-three heading alongside the other subsections of its interpretation. The earlier collation still governs the appointed texts. Independent review of these repairs remains ahead.
+
+## Derive-synthesis, iteration 0 — 2027-01-01
+
+GPT-6 via Codex, high effort as assigned. Other settings unexposed. I wrote the concise study, declared its publication order and refreshed the entrypoint and chronology page. Preflight counted 3,683 words, with 91 in the overview, 902 in the essay and 2,690 in the comparison. Overlap with the expansive study was 0.1 percent. The commentary uses all eleven texts already listed for it.
+
+I read the 38 worksheet entries against the 16 passages and the Mass texts in the expansive study, including the alternative about the testimony at Nazareth as reported by Lapide. The two responses to the insult and the example of credit for work are applications. The content, preflight and passage checks passed, with 30 marked footnotes. I inspected the converted web text. This edition relies on the earlier collation. Independent review remains ahead.

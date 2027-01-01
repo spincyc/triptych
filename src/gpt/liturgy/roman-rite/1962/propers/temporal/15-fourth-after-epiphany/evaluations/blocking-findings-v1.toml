@@ -50,11 +50,11 @@ run_id = "a8a02a42c491a18b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 6
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,82 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "a8a02a42c491a18b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 6
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/90-apparatus.tex:3"
-problem = "The only Rubrics of the Mass paragraph cited for the Sunday appointment is 485b. On printed p. XXXIV this assigns the Epiphany Preface on January 7–13. The Trinity Preface for Sundays of the second class outside Christmastide and Eastertide is at 494b. The research record includes both references and the study prints the right Preface."
-required_result = "Cite Rubrics of the Mass 494b for this Sunday. The direct instruction under no. 323 and the text at no. 1082 already agree with it."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/20-each-element.tex:50–52 and sections/30-sleeper.tex:50"
-problem = "“Now kings have been told of the Lord’s glory” changes the addressee. The Gradual addresses the Lord and predicts that kings will fear his glory. “The two scenes belong together in the psalm itself” then leaves the reader looking for those kings in Psalm 96:1–2. Later the Gradual is credited with counting fear among the signs of the Lord’s reign. Hearing that fear in light of the reign proclaimed in the Alleluia is the study’s inference across two psalms."
-required_result = "Keep the speaker and each chant’s contribution clear. For example, “In the Gradual we have just told the Lord that kings will fear his glory. Now we call on the whole earth to rejoice in his reign.” Introduce the next verse as the continuation of Psalm 96. In the interpretation, “The Gradual says that nations will fear the Lord’s name. Why should they fear the King whose reign we have just welcomed with joy?”"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/20-each-element.tex:81"
-problem = "The sentence about semper makes the Latin specify how long we shall need help. In no. 323 semper qualifies the requested action of the offered gift, purget semper et muniat. Our continuing need is a reasonable inference, but the prayer asks for continuing help."
-required_result = "Put the adverb with the petition and let the study draw the inference separately. For example, “The Latin adds semper, ‘always.’ We ask that the offering always cleanse and strengthen us. Lasance and Walsh leave that word implicit.”"
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/30-sleeper.tex:60 and sections/40-obedience.tex:70"
-problem = "On the converted page the first list of senses is still under “The fear of kings” and the second under “What the right hand of the Lord can do.” Both lists interpret the whole argument. Neither has a heading to end the preceding subsection."
-required_result = "Give each list its own sibling subsection before the fourSenses environment, for example “The four senses of the sleeping Lord’s dominion” and “The four senses of obedience.” Verify the resulting heading levels on the converted page."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-005"
-severity = "blocking"
-location = "sections/90-apparatus.tex:5"
-problem = "The scope statement assigns public-domain status to “the English texts cited here” without delimiting them. The immediately preceding evidence for the dates quotes the New American Bible, Revised Edition introduction to Psalms. The two sources identified for that introduction in research/chronology.toml:67 are registered as restricted. The research grounds the statement for the historical English of the Mass."
-required_result = "Limit the assertion to the inherited Latin and the named historical English witnesses for the appointed texts, for example “The inherited Latin of these Mass texts and the English taken from Challoner and from Lasance and Walsh are in the public domain in the United States.” Retain the license distinction. The generated appendix needs no change."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-006"
-severity = "blocking"
-location = "sections/20-each-element.tex:10"
-problem = "“He sent Cornelius on to Peter” makes it sound as if Cornelius went to Peter in person. Augustine’s shorthand in Expositions XCVII §10 is clarified in §11, where Peter comes to Cornelius. Acts 10:5–8, 22–25 has Cornelius send messengers and wait at home. The phrase “on to” invites the wrong picture."
-required_result = "Use the sense of referral already given in the source pack, for example “The angel directed Cornelius to Peter.” The argument needs only that the angel and Peter serve the same Lord."
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-007"
-severity = "advisory"
-location = "sections/40-obedience.tex:9"
-problem = "“He begins with a saying of the Apostle” is imprecise about the order of Sermon 63 §1. In the opening Augustine first asks whether sleep could have overcome the Almighty against his will and connects Christ awake in us with faith awake. He then quotes Paul."
-required_result = "A small change would clarify the sequence and identify the quotation. For example, “Augustine explains what it means for faith to be awake by recalling St Paul’s words to the Ephesians, ‘that Christ may dwell in your hearts by faith.’” The sermon’s note gives Ephesians 3:17."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-008"
-severity = "advisory"
-location = "sections/20-each-element.tex:19, 103, 110 and sections/90-apparatus.tex:13"
-problem = "The notes put Vatican numbers 317, 324 and 325 next to Lasance and Walsh as if readers could look up those numbers in the hand missal. The references name the Sunday but omit its printed pages."
-required_result = "Distinguish the Vatican numbers from the hand missal’s places. For example, “Roman Missal, no. 317. English in Lasance and Walsh, p. 193” and “Roman Missal, no. 325. English in Lasance and Walsh, p. 195.” The Communion is also on p. 195. The references can give pp. 193–195, 772–774 and 819."
