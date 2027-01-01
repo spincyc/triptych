@@ -11,53 +11,69 @@ Last reconciled: 2027-01-01.
 
 <!-- promised-deliverable: gpt-christmas-epiphany-formularies-2027 -->
 
-The maintainer requested rows 1–9 before resuming the 2027 calendar.
-For GPT, prepare the Second Sunday after the Nativity (`PC-S08-ABC`),
-the 1962 Third through Sixth Sundays after Epiphany (14–17), and
-the resumed Third and Fourth (64–65) in English and U.S. Spanish.
-Add U.S. Spanish editions of the resumed Fifth and Sixth (66–67).
-Each of the sixteen editions has an expansive study, a concise study
-and a homily. The existing English editions of 66 and 67 stand.
+The sixteen GPT editions requested before resuming the 2027 calendar
+are complete locally. Each has a full study, a synthesis and a homily.
+The four catalogs link to 48 new reader pages. No print build,
+push or deployment was part of this work.
 
-The work is local. The [production plan](guidance/liturgy/propers-production-plan.md)
-records all sixteen authorizations. Study the formularies without
-assigning them to a 2027 Sunday. The two U.S. registries now distinguish
-the Second Sunday after the Nativity in the books from the Epiphany
-appointed on the national calendar. Both resolve to their own source
-records. The U.S. Lectionary sample confirms no. 19 for all three cycles
-through the first reading. The complete series was checked in the Latin
-order of readings. The U.S. Spanish altar book index confirms the title
-and page. The full Spanish proper and the Mexican Lectionary remain
-unverified.
+| Formulary | English | U.S. Spanish |
+| --- | --- | --- |
+| Second Sunday after the Nativity, PC-S08-ABC | [New](library/novus-ordo-liturgy.md) | [New](es/library/novus-ordo-liturgy.md) |
+| 1962, Third through Sixth after Epiphany, winter (14–17) | [New](library/traditional-latin-mass.md) | [New](es/library/traditional-latin-mass.md) |
+| 1962, Third and Fourth resumed after Pentecost (64–65) | New | New |
+| 1962, Fifth and Sixth resumed after Pentecost (66–67) | Already present | New |
+
+The [production plan](guidance/liturgy/propers-production-plan.md)
+records the authorizations. These are studies of the formularies
+without assigned dates. The two U.S. registries distinguish the
+Second Sunday after the Nativity in the books from Epiphany on the
+national calendar. The catalogs cite the rubrics for the four
+possible resumptions. The winter Fifth Sunday now has its own links
+in row 16. Row 66 keeps the resumed Mass.
+
+**Evidence for the Second Sunday after the Nativity.** The U.S.
+Lectionary sample confirms no. 19 for all three cycles through the
+first reading. The Latin order supplies the full series. The U.S.
+Spanish altar book index confirms the title and page. The complete
+Spanish proper and the Mexican Lectionary remain unverified.
+The Latin Missal citations use the 2002 edition and the published
+list of 2008 changes. The full 2008 reprint was not collated.
 
 The [review history](workflows/reviews/gpt-epiphany-formularies-2027/CYCLES.md)
-links each completed guide to its evidence and decisions. The
+links each guide to its evidence and decisions. The
 [delivery register](promised-deliverables.toml) tracks the three
-reader pages per edition. The
+pages per edition. The
 [research dossiers](workflows/handoffs/gpt-epiphany-formularies-2027)
 identify sources and the corresponding English sections for the
-Spanish authors. The catalogs distinguish the four possible
-resumptions and cite the rubrics. The winter Fifth Sunday belongs
-in row 16. The resumed Fifth Sunday belongs in row 66.
+Spanish authors.
+
+**Source checks.** All 48 catalog links match their release records.
+The source inventories and the collection register for all 73 books
+passed `make check-sources`. Nine Augustine excerpts used in these
+studies still need comparison with print for separate use in the
+shared commentary. The [passage review](src/sources/commentary/held-passage-review.yaml)
+records the five sections on the Psalms and the four on John.
+The [containment inventory](src/sources/inventories/source-containment-v1.toml)
+distinguishes the portions of Sermons 73 and 74 on a single leaf
+from the full volume of Migne.
 
 **Author instructions.** Version 27 of the proper-study workflow asks
 for the harness and visible settings but omits the qualifier syntax
-and the client or revision requirement. The first Fifth Sunday source
-check rejected the contribution declarations after all four reviews
-had passed. The driver can supply the inherited model identifier and
-client version. The other runtime settings and server revision remain
-unavailable. In the next workflow revision, give authors this syntax
+and the client or revision requirement. The first source check for the
+Fifth Sunday rejected the contribution declarations after all four
+reviews had passed. The driver supplied the inherited model identifier
+and client version. Other runtime settings and the server revision
+were unavailable. In the next workflow revision, give authors this syntax
 in both languages and run `tools/check-generation-metadata` as soon as
-the declarations exist. The workflow must stay fixed during these runs.
+the declarations exist. These runs kept the same workflow version.
 
 **Shared chronology follow-up.** The English Fifth Sunday review
 identified an unexplained “A.U.C. 780” in the generated Gospel evidence
 for Matthew 13. The Scripture chronology generator should spell out
 the count from the founding of Rome on first use, in the language of
 the reader, and preserve the quotation and the accompanying A.D. date.
-This affects other studies that import the same material. Keep the
-shared generator stable during the runs and check all affected guides
-together when making that change.
+This affects other studies that import the same material. Check all
+affected guides together when changing the shared generator.
 
 The Spanish reviews of the resumed Third and Fifth Sundays also
 identified the shared headings and key in English. Provide *Pasaje*, *Contexto*,
@@ -75,11 +91,10 @@ concern for his servant’s pain and a family’s wish to relieve it.
 The Spanish winter V asks whether we secretly want an injustice
 to be repeated in public. The Spanish resumed V asks whether we
 tell others when a brother keeps his word after breaking it.
-The revised English Nativity and
-resumed IV homilies use a parish supper and a husband praying for
-his wife. In the next workflow revision let authors check the
-scenes used in neighboring homilies before choosing theirs.
-Keep the independent review of each speech.
+The revised English Nativity and resumed IV homilies use a parish
+supper and a husband praying for his wife. In the next workflow
+revision let authors check the scenes used in neighboring homilies
+before choosing theirs. Keep the independent review of each speech.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
