@@ -1,6 +1,6 @@
 # The texts, the searches and the rights (es-US)
 
-Research stage, iteration 0, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027, Claude
+Research stage, iterations 0 and 1, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027, Claude
 Opus 5.6. "The earlier run" is `cff531388314c3e3` of 31 December 2026. Its collations and searches
 are credited to it below. Every passage of [`source-pack.toml`](source-pack.toml) was read again
 at its source for this record.
@@ -68,19 +68,31 @@ The page's words were read by the earlier run. The Hebrew, Greek and Latin are i
 | *Dies sanctificatus* | Rupert; the *Directorio* | no biblical source is claimed; the Fathers were not searched for it |
 | the prayers | the *Directorio*; the older sacramentaries | a commentator on today's Collect, Prayer over the Offerings or blessing |
 
-The earlier run searched with `commentary-work-index discover`, compared the whole passage index with
-these verses, and found no commentator listed by formulary. This stage made no new search of the
-index. What an unopened work says is unknown, and no document may call it silent.
+The earlier run searched with `commentary-work-index discover` and the whole passage index, and found
+no commentator listed by formulary. The index was not searched again. What an unopened work says is
+unknown; no document may call it silent.
 
-**Commentators on the day.** Rupert, Honorius and Aquinas wrote of the older third Mass. It had the
-same Introit, readings, acclamation, Gospel and Communion, and the same last prayer; but another
-Collect, *Concede … nova per carnem Nativitas*, and another Secret (Missal of Tours, 1922). They may
-be cited only for what both Masses share. All three of today's prayers are in the Veronense; the
-earlier run read them there.
+**Commentators on the day.** Keep two older third Masses apart, and cite a commentator only for what
+his Mass shares with today's. Aquinas names only the Introit and the Gospel.
+
+| | Rupert and Honorius | Missal before the reform | Today |
+| --- | --- | --- | --- |
+| Readings | Is 52 and Hebrews | Heb 1:1-12 alone | Is 52:7-10; Heb 1:1-6 |
+| After them | gradual *Viderunt omnes*; Alleluia *Dies sanctificatus* | the same | Ps 97:1-6 with response; the same Alleluia verse |
+| Gospel | the beginning of John | Jn 1:1-14 | Jn 1:1-18, or the shorter form |
+| Introit, Communion | *Puer natus*; *Viderunt omnes* | the same | the same |
+| Prayers | Honorius: a Collect on the yoke of sin | *Concede*; *Oblata*; *Praesta, quaesumus, omnipotens Deus* | the first two are others; the last has *misericors Deus* |
+
+So the Mass just before the reform did **not** read Isaiah; today's has him again. Sources: the two
+authors, with the antiphonary in PL 78 for the chants; the repository's collated 1962 text (printed
+pp. 20-22) and, for the prayers, the Missal of Tours, 1922. The Veronense has
+today's three prayers, read there by the earlier run.
 
 **Points of fact that change a sentence**
 
 - Cyril quotes Hb 1:1-2 at Is 52:**6**, which is not read.
+- At Is 52:8 his Greek has *your eyes*, those of Zion, the Church. The watchmen who see face to face
+  are Jerome's.
 - Jerome names the captivity and the burnt city, not the return.
 - «Es menos admirable que el hombre progrese hacia lo divino» is Leo's thought (24, 2), not
   Augustine's or Bede's.
@@ -88,10 +100,13 @@ earlier run read them there.
 - Chrysostom's one who visits the prisoners is the reconciler who goes out to them, not the king.
 - Chrysostom gives *today* to the flesh, but *You are my Son* to the birth from the Father.
   Bellarmine and Lapide list him otherwise; follow his own text.
+- Bellarmine's three literal senses are of the psalm. At Hb 1:5 he admits only the eternal birth.
 - Cassiodorus names a promise of Isaiah at Ps 97:3 and quotes Is 40:5, though his edition prints
   52:10.
-- Aquinas's darkness at Is 9 is the Assyrian attacks; the light is the relief of Jerusalem.
-- *Los suyos* (Jn 1, 11) are, for Augustine, the people of Israel (*In Ioannem* 2, 12).
+- Aquinas's darkness at Is 9 is Judah's perplexity under the third Assyrian attack, Sennacherib's;
+  the shadow of death, the heavy persecution; the light, God's consolation.
+- *Los suyos* (Jn 1, 11) are, for Augustine, the human beings he made, and then, as his own above
+  all, the Jews, his kin by the flesh (*In Ioannem* 2, 12).
 
 ## 4. Rights and notices
 
@@ -103,8 +118,7 @@ earlier run read them there.
 | Catechism, *Directorio homilético*, Benedict XVI, John Paul II | reported, or a few words; no block quotation | author, number and page cited |
 | *Nova Vulgata*, Missal 2002 | single words, incipits, short phrases | as the Latin rights record has it |
 
-Sabbatismus follows the Latin word by word. Where its Spanish is hard to follow aloud, a document may
-report the sense.
+Where Sabbatismus is hard to follow aloud, report the sense.
 
 **No Spanish witness that may be printed** was found for any passage marked `own-rendering` in
 [`renderings.toml`](renderings.toml): Augustine, Chrysostom, Cyril, Ambrose, Bede, Gregory of
@@ -113,8 +127,8 @@ of Augustine and of Chrysostom on John are registered as restricted; web version
 Cassiodorus have unsettled rights. None was used.
 
 **Electronic Greek.** The texts of Chrysostom on John (PG 59) and Cyril on Isaiah (PG 70) have many
-reading errors. The pack copies clean stretches only. At Is 52:8 and Jn 1:14 the printed page, read by
-the earlier run, has the right letter.
+reading errors. The pack copies clean stretches only. At Is 52:8 (read again now) and Jn 1:14 the
+printed page has the right letters.
 
 ## 5. Standing of the authors
 
@@ -138,6 +152,7 @@ and 839-840 go with it.
 | *flesh* at Jn 1:14 | changed: the page has *hombre*; argue *flesh* from Torres Amat, the Latin or the Greek |
 | the second starts from the child's shoulder | changed: it starts from *hoy*, which is heard twice |
 | the third starts from the Collect | changed: it starts from Jn 1, 12-14; the Collect cannot be quoted in Spanish |
+| Athanasius for the third (*Contra Arianos* II, 59) | dropped: the counterpart read him in English; no original was read here |
 | Chrysostom on "grace for grace" (*In Ioannem* 14) | dropped: not read |
 | witnesses read only in English | dropped: section 7 |
 
@@ -153,16 +168,13 @@ The counterpart's `sections/`, entrypoints, evaluations and production review we
 | Augustine, *In Ioannem* 11, 6; 12, 2 | PL 35, electronic | the two births, and the Church as womb; on Nicodemus. Leo 25, 5 says it of this feast |
 | Augustine, *Enarratio* 97, 9 | Wikisource, PL | on a verse not sung |
 | Augustine, *Sermones* 191, 293; *In Ep. Ioannis* 2; *In Ioannem* 24, 7 | earlier | repeat what is used |
-| Augustine, *De Trinitate*, *De peccatorum meritis*, *Enchiridion* 49, *Sermo* 121 | earlier, in English | no original read |
 | Bede, *In Acta* and *Retractatio* on Acts 13:33 | PL 92, earlier | two views of *today*; Hilary is enough |
 | Leo, *Sermones* 24, 1. 3; 25, 1; 26, 1. 5; 30, 3 | Sabbatismus | repeat what is used |
 | Bernard, *In Nativitate* 2, 4 | PL 183 | joins Hb 1 and Jn 1 for another purpose |
 | Ambrose, *In Lucam* II, 55 | CSEL 32, earlier | has *puer natus est nobis*; wording only |
-| Theodoret, on Psalms 2 and 97 and on Hebrews | earlier | support only |
-| Eusebius, Didymus, Hesychius, on the Psalms | earlier | support only |
+| Theodoret, on Psalms 2 and 97 and on Hebrews; Eusebius, Didymus, Hesychius, on the Psalms; Theophylact, on Hebrews 1 | earlier | support only |
 | *Expositiones in Psalmos* under Athanasius's name | earlier | authorship not secure |
-| Theophylact, on Hebrews 1 | earlier | support only |
-| Justin, *Dialogus*; Methodius, *Symposium* 8, 9; Hilary, *De Trinitate*; Jerome, *Adversus Iovinianum* | earlier, in English | no original read |
+| Augustine, *De Trinitate*, *De peccatorum meritis*, *Enchiridion* 49, *Sermo* 121; Justin, *Dialogus*; Methodius, *Symposium* 8, 9; Hilary, *De Trinitate*; Jerome, *Adversus Iovinianum* | earlier, in English | no original read |
 | Irenaeus, III, 19, 2 | earlier | Jn 1:13 in the singular; told once at most, not quoted |
 | Aquinas, *Super Ioannem* 1, lect. 6 and 7 | Venice 1745 | agrees with Leo and Cyril on *flesh* |
 | Lapide, on Isaiah, Hebrews and John | earlier | support only; misreports Chrysostom at Hb 1:5 |
@@ -170,16 +182,12 @@ The counterpart's `sections/`, entrypoints, evaluations and production review we
 | Guéranger; Schuster | earlier, in English | another Collect and Secret |
 | Veronense, Gelasian, Hadrianum; antiphonary in PL 78; Würzburg and Murbach lists | earlier | history of the formulary; no argument needs it |
 
-The eleven files fetched again on 1 January 2027 (eight pages of the Catechism, the *Directorio*,
-Benedict XVI, John Paul II) are byte-identical to the registered states, whose identifiers carry
-their hashes.
+The eleven files fetched again on 1 January 2027 are byte-identical to the registered states.
 
 ## 8. Dates
 
-[`chronology-inputs.toml`](chronology-inputs.toml) gives the fourteen keys; the table is generated.
-Psalm 97 has the reign of David by its attribution and the Nativity as what it foretells; Is 52 has
-Isaiah's ministry and the end of the exile; Is 9:6, his ministry; Hebrews and John, their usual dates of
-writing. No interpretation rests on one of them.
+[`chronology-inputs.toml`](chronology-inputs.toml) gives the fourteen keys; the table is generated, and
+its rows were read against their verses. No interpretation rests on a date.
 
 ## 9. Limits
 

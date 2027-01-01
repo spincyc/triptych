@@ -127,9 +127,11 @@ No Spanish of the *Misal* or the *Leccionario* is reproduced anywhere in this le
    finding Y10.
 7. **Older forms of the prayers.** All three stand in the Veronense, in nearly
    today's words. The Collect and the Prayer over the Offerings were not those of
-   the third Mass of Christmas in the Roman Missal of 1922. So the medieval
-   commentators, and Guéranger and Schuster, explain another Collect and another
-   Secret (`research/scope.md`, section 3).
+   the third Mass of Christmas in the Roman Missal of 1922; the last prayer had
+   *quaesumus, omnipotens Deus* there, where today's has *misericors Deus*. So
+   Guéranger and Schuster explain another Collect and another Secret, and
+   Honorius another Collect (`research/scope.md`, section 3, which also sets out
+   how the older readings differ; corrected 2027-01-01).
 8. **Study-text additions.** The words that Torres Amat prints in italic are listed
    by verse in `research/renderings.toml`. A quotation omits or marks them.
 

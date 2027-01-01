@@ -1,7 +1,7 @@
 # The three interpretations of the Mass during the Day (es-US)
 
-Research stage, iteration 0, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027. The
-keys are those of the English guide; the evidence was read again and refutes none. Names in
+Research stage, iterations 0 and 1, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027.
+The keys are those of the English guide; the evidence was read again and refutes none. Names in
 `code` are passages of [`source-pack.toml`](source-pack.toml). Each interpretation stands with
 either form of the Gospel and needs no optional text. In the documents each is called an
 *interpretación* and named by its claim.
@@ -22,12 +22,12 @@ eyes saw a man, faith sees who he is, and the sight face to face is still to com
 **Carrying authors, in the order of the argument.**
 
 - **Jerome** (`jeronimo-is-52-9`, `jeronimo-is-52-8`, `jeronimo-is-52-10`) notices the ruins that
-  sing. A captive people and a burnt city come first. Then he who spoke in the prophets «habitó
-  en nosotros y se hizo carne», and the waste places were restored. To see eye to eye is to see
-  face to face.
-- **Cyril** (`cirilo-is-52-8`, `cirilo-is-52-10`) asks whom the watchmen will see. Christ, he
-  answers, because the Word had been made flesh. The ends of the earth saw the salvation that is
-  *through faith*.
+  sing. A captive people and a burnt city come first. Then he who spoke in the prophets «habitó en
+  nosotros y se hizo carne», and the waste places were restored. The watchmen, who are the
+  apostles, see eye to eye, that is, face to face.
+- **Cyril** (`cirilo-is-52-8`, `cirilo-is-52-10`) asks whom the eyes of Zion will see; Zion, for
+  him, is the Church. Christ, he answers, because the Word had been made flesh. The ends of the
+  earth saw the salvation that is *through faith*.
 - **Augustine on the psalm** (`agustin-sal-97-2`, `agustin-sal-97-3-confines`,
   `agustin-sal-97-3-fe`) notices that arm and salvation are one person, whom Simeon held. All the
   ends of the earth have seen; so there must be a seeing by faith, which will become sight. He
@@ -44,13 +44,14 @@ eyes saw a man, faith sees who he is, and the sight face to face is still to com
   with the hard word so that wound and medicine are seen together. V. 18 is John's answer to an
   objection: the prophets saw likenesses, and only the Son by nature sees the Father.
 - **Bede** (`beda-1-7-luz`, `beda-1-7-gloria`): they saw a manhood bright with miracles and
-  understood the godhead within, those above all who saw the Transfiguration, the Resurrection
-  and the Ascension.
+  understood the godhead within, those above all who saw the Transfiguration, the Resurrection and
+  the Ascension.
 
-Leo (`leon-36-1`, `leon-22-2`, `leon-27-2`) says that Isaiah is being fulfilled in all who are
-called. Bernard (`bernardo-vig-6-6`) finds the glory in a Father's kindness. Cassiodorus supports
-(`casiodoro-sal-97-3`), and John Paul II says that
-the nations have now received the salvation and not only looked on it (`juan-pablo-ii-sal-97`).
+Leo says that the unseen became visible in what is ours (`leon-22-2`), that *flesh* means the
+whole man (`leon-27-2`), and that Isaiah is being fulfilled in all who are called (`leon-36-1`).
+Bernard (`bernardo-vig-6-6`) finds the glory in a Father's kindness. Cassiodorus supports
+(`casiodoro-sal-97-3`), and John Paul II says that the nations have now received the salvation and
+not only looked on it (`juan-pablo-ii-sal-97`).
 
 **Strongest difficulty.** If faith is enough, why say *seen*? And if no one has seen God, what
 did John see? Answer: he saw the man, truly and with his eyes, and through him the Son; not the
@@ -90,16 +91,18 @@ receives it as man, for us; so *hoy* can name a day without giving the Son a beg
   why: God before the ages is told *today* so that we may be received in him as sons. Ambrose and
   Gregory of Nyssa agree on the birth in time (`ambrosio-fe-5-1`, `niseno-ecl-2`).
 - **Hilary** (`hilario-sal-2-hoy`) notices that every day is in time, and follows the Apostle in
-  Acts 13:33: the Resurrection. Bellarmine keeps all three as literal, by his own judgement
-  (`belarmino-sal-2-7`).
+  Acts 13:33: the Resurrection. Bellarmine (`belarmino-sal-2-7`) keeps all three as literal senses
+  of the *psalm*, by his own judgement, but not of Hb 1, 5: there he admits only the eternal
+  birth.
 - **Chrysostom on the heir** (`crisostomo-hb-1-heredero`, `crisostomo-hb-1-mayor`,
   `crisostomo-hb-3-entra`) goes to Ps 2:8, *Ask of me*. The Son is made heir, and made higher than
   the angels, in the flesh; the name of heir shows a true Son and a lordship that cannot be lost.
   He who was in the world (Jn 1, 10) could be brought into it only in the flesh. Aquinas says the
   same by the two natures (`aquino-hb-1-2`, `aquino-sal-2-8`), as Augustine does of *Ask of me*
-  (`agustin-sal-2-8`). The Father brings him in so that he may bring us in: he goes out to
-  prisoners, cleanses them and leads them to the king (`crisostomo-hb-3-sale`). He came not for
-  himself (`cirilo-is-9-nosotros`).
+  (`agustin-sal-2-8`). The Father *brings him in* by putting the world in his hands; Christ calls
+  the same coming a *going out*, as to prisoners whom one reconciles and leads in to the king
+  (`crisostomo-hb-3-sale`). That he is brought in so as to bring us in is the study's link. He
+  came not for himself (`cirilo-is-9-nosotros`).
 - **Augustine on the coheirs** (`agustin-jn-2-13-herencia`) joins Ps 2 to Jn 1, 12: his
   inheritance does not grow narrow when many hold it. Also Jerome (`jeronimo-ga-4-7`) and Leo
   (`leon-29-3`). So the only Son is also the *firstborn*, of many brothers (`aquino-hb-1-6`).
@@ -109,13 +112,22 @@ receives it as man, for us; so *hoy* can name a day without giving the Son a beg
   Gregory of Nazianzus and Aquinas say the cross (`leon-59-4`, `nacianceno-38-2`,
   `aquino-is-9-ezequias`).
 
-**Strongest difficulty.** The Fathers do not agree on *today*, and the psalm spoke first to a king
-of Judah. Benedict XVI (`benedicto-xvi-2010`) starts from the coronation: no king matched the
-words, and they waited for one. `cec-441-445` says that in the literal sense they need not mean
-more than a man; `cec-653-654` uses them of the Resurrection, and `cec-1165` calls the liturgy's
-*hoy* the hour of Christ's Passover. Is 9 was spoken under Assyria (`aquino-is-9-luz`); Aquinas reports that some Jews
-understood Hezekiah and says why the names do not fit him. What all hold is the faith itself: one
-Son, begotten before the ages, born of Mary (`cec-242`, `cec-464-469`). No author denies either birth.
+**Strongest difficulty.** Bellarmine puts it. Hebrews must prove the Son greater than the angels;
+by a created birth they too are sons of God; so at Hb 1, 5 *hoy* can only be eternity. Chrysostom,
+who refers *hoy* to the flesh, finds the proof in another word (`crisostomo-hb-2-hoy`): the name
+*Son*, which sets him above them only because he is from the Father. Of that line only *today*
+goes to the flesh, with an «it seems to me». Aquinas (`aquino-hb-1-5`) prefers eternity and allows
+the birth in time. So *hoy* can name a day there, not must. That this meets Bellarmine is the
+study's judgement.
+
+Nor do the Fathers agree on *today*, and the psalm spoke first to a king of Judah. Benedict XVI
+(`benedicto-xvi-2010`) starts from the coronation: no king matched the words, and they waited for
+one. `cec-441-445` says that in the literal sense they need not mean more than a man;
+`cec-653-654` uses them of the Resurrection, and `cec-1165` calls the liturgy's *hoy* the hour of
+Christ's Passover. Is 9 was spoken under Assyria: for Aquinas the darkness is Judah's perplexity
+when Sennacherib besieged Jerusalem (`aquino-is-9-luz`). He reports that the Jews read Hezekiah
+here, and why the names do not fit him. What all hold is the faith itself: one Son, begotten
+before the ages, born of Mary (`cec-242`, `cec-464-469`). No author denies either birth.
 
 **Four senses.** *Literal*: God is king and returns to Zion; the Son is set above the angels.
 *Allegorical*: the king of Isaiah and the psalm is Christ, as child and on the cross. *Moral*: let

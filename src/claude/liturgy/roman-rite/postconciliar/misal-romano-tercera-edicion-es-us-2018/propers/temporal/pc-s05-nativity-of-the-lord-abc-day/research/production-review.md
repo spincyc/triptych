@@ -662,3 +662,34 @@ in his order.
 left them, apart from those references. The records of Sabbatismus's Leo, Hilary and Jerome state the
 licence and no `rights_jurisdiction`; adding it would change fingerprints that other guides pin. The shared link of
 Cyril's section 5.1.5 names Is 52:7 only, though the section begins with v. 6.
+
+## Research stage, iteration 1, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027
+
+`claude-opus-5-6`, dispatched reasoning effort high, in a Claude Code harness subagent. This iteration
+answers the first research review. The three interpretations, their keys and the 89 passages stay.
+
+**The four blocking findings**
+
+- RES-001. At Is 52:8 the eyes are those of Zion, the Church, in Cyril; the watchmen are left to
+  Jerome. The pack has the words «your eyes» and the reason, the Word made flesh.
+- RES-002. Bellarmine's three literal senses are given to the psalm, and his words on Hebrews are
+  added: only the eternal birth can be meant there. This is now the first difficulty of `child-king`.
+  The answer comes from Chrysostom's own text on Heb 1:4-5, of which two more pieces were copied; that
+  it meets Bellarmine is marked as the study's judgement.
+- RES-003. Aquinas's darkness at Is 9 is the perplexity of Judah under the third attack. The Latin
+  that says so was added.
+- RES-004. `scope.md` sets the Mass of Rupert and Honorius, the Missal before the reform and today's
+  Mass side by side. The limits of both authors and finding 7 of `propers/verified.md` agree with it.
+
+**Advisories.** RES-005 to RES-012 were followed. Athanasius is dropped as a lead, because no original
+was read.
+
+**Read for this.** Each changed entry was compared with the registered text it names. Cyril at Is 52:8
+was read on an image of the printed page that the review stage had fetched. The older Mass was read in
+the collated 1962 text of the repository, not on a page image.
+
+**Word counts** (`wc -w`): context 823, limit 1,000; scope 2,499, limit 2,500; interpretations 2,498,
+limit 2,500. To make room, `scope.md` lost a summary of the chronology rows and some bookkeeping.
+
+**Limits.** Nothing was fetched and nothing needs registering. What iteration 0 lists as not done again
+is still not done. The prose of the three documents is still that of the earlier run.
