@@ -19,3 +19,11 @@ Registré las dos imágenes griegas de PG 57 que contienen los cuatro extractos 
 Cotejé los diecinueve extractos, incluidos los cortes. Leí en imagen el griego de Mateo, las dos columnas del Sermón 63 y las pp. 653–654 de Guéranger. La lectura de PL 38 es *cedens*. El cotejo de *De Trinitate* se limita al texto digital con las dos erratas ya señaladas. Para las fechas basadas en facsímiles registrados consulté las fichas de los pasajes, sin repetir el examen de esas páginas.
 
 Los nueve registros de citas españolas remiten a los versículos de Torres Amat, la traducción de Beda de Sabbatismus o el original latino de Belarmino. Las atribuciones de terceros constan en el registro común. Los vínculos incluyen las siete hojas de la Biblia, la concordancia de Emendatio, los informes de cotejo y correcciones y las fuentes de la cronología. De las 66 decisiones, ocho remiten a pasajes ya presentes en el comentario compartido y nueve dejan pendiente la incorporación. Las demás documentan la celebración, los textos, los derechos y las fechas.
+
+## research · iteración 1 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Volví a leer el Sermón 63, §§1–2, en PL 38, col. 424. Corregí el resumen y el plan para respetar el orden de la condición de Agustín e identifiqué al oyente por su reacción al insulto. Cotejé la respuesta de Crisóstomo a la objeción en PG 57, col. 351, y la explicación de Guéranger en las pp. 653–654. La distinción entre el impulso de vengarse y el consentimiento queda como aplicación del estudio.
+
+Comprobé en la p. 420 del Misal que la Poscomunión expresa una petición. Añadí a las dependencias el registro que fundamenta las estimaciones para la colección de los hijos de Coré y la deportación de Jeconías. Revisé las quince filas y volví a generar la cronología y las anotaciones sin que cambiaran. El control de los diecinueve pasajes comparó doce con los textos disponibles. Para los versículos de Torres Amat conservé el cotejo de la primera iteración.

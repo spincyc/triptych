@@ -1,0 +1,104 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany"
+provider = "gpt"
+run_id = "16c464b829d2fcb9"
+workflow = "proper-study"
+workflow_version = 27
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "16c464b829d2fcb9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 2
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/source-pack.toml:183 y research/interpretations.md:27"
+problem = "El resumen de «nave» y el plan invierten la condición de Agustín. En el Sermón 63, §1, PL 38, col. 424, «si autem in vobis vigilat Christus, vigilat fides vestra» parte de que Cristo vela en sus oyentes. La traducción de trabajo conserva ese orden. «Cuando la fe vela, Cristo vela en nosotros» atribuye al predicador la inferencia inversa."
+required_result = "Conservar el sentido de la condición en ambos lugares. En «nave» puede decirse «Si Cristo vela en sus oyentes, vela también la fe de ellos. La nave representa a la Iglesia y cada uno navega en su corazón». En el plan, «Cuando Cristo vela en nosotros, también vela nuestra fe»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/interpretations.md:35"
+problem = "Al resolver la dificultad se dan como datos de los autores dos precisiones que los pasajes no ofrecen. En el Sermón 63, §§1–2, Agustín habla a quien oye el Evangelio y ha olvidado a Cristo. El sermón no precisa que ese oyente esté bautizado. Guéranger, pp. 653–654, describe una voluntad que sigue unida a Dios en la tentación. La aplicación al consentimiento en la venganza es del estudio."
+required_result = "Ajustar el destinatario a las palabras del sermón y dar la aplicación concreta en voz del estudio. Por ejemplo, «Agustín se dirige a quien, al oír un insulto, olvidó las palabras de Cristo en la cruz». Y «Guéranger observa que la voluntad puede seguir unida a Dios en plena tentación. Aplicado al agravio, esto nos ayuda a distinguir entre sentir el impulso de vengarnos y consentir en él»."
+repair_target = "research"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-003"
+severity = "advisory"
+location = "research/scope.md:38"
+problem = "«Atribuye a los dones recibidos su liberación» identifica el sujeto de la acción, pero puede leerse como un efecto ya cumplido. En el n.º 1748, expediant e instaurent expresan lo que se pide."
+required_result = "Explicitar la petición. Por ejemplo, «Después de comulgar, la Iglesia pide a Dios que los dones recibidos la liberen del apego a los placeres terrenos y la renueven continuamente con el alimento del cielo»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-004"
+severity = "advisory"
+location = "research/review-dependencies.toml:1"
+problem = "La lista deja fuera src/sources/chronology/orientation.yaml. Allí se justifican las estimaciones de 740–536 y 598–597 a. C. que aparecen impresas. El registro cronológico local conserva las formulaciones relativas de los testimonios."
+required_result = "Incluir src/sources/chronology/orientation.yaml entre las dependencias para que queden identificadas las filas que justifican esas estimaciones."
