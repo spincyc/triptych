@@ -101,3 +101,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor
 Distinguí la explicación de Schuster sobre los medios que Dios escoge de su aplicación a quienes contaron lo sucedido en Tesalónica. En la homilía I sobre 1 Tes 1, 3, restituí la pregunta de Crisóstomo y su distinción entre querer sin más y amar de veras. Aclaré también el ejemplo de la Colecta sobre la justicia al hablar del prójimo.
 
 La síntesis tiene 3729 palabras, 62 en los cuatro sentidos, 851 en la exposición inicial y 2816 en la comparación. La coincidencia con el estudio es del 1 %. Cotejé las 57 entradas de la hoja de citas con sus 25 pasajes y revisé los párrafos modificados en la versión web. Pasaron las comprobaciones de contenido y fuentes y la conversión web. No se preparó una edición impresa.
+
+## derive-homily · iteración 0 · revisión de 1 Tes 1, 8-9 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Revisé la homilía, la nota y las referencias. En Mt 13, 33, la mujer esconde la levadura en la harina hasta que fermenta toda la masa. Para Crisóstomo, lo que ya fermentó se vuelve levadura para el resto. Relacioné ese detalle con la iniciativa de quienes no estuvieron en Tesalónica y se adelantan a contar lo que allí ocurrió. La Epístola y las versiones griega y latina de la homilía II de Crisóstomo dejan sin identificar a los oyentes del relato. En el ejemplo imaginado, el nieto que vivía lejos cuenta a sus hijos la historia que oyó de su hermano.
+
+La homilía tiene 1450 palabras y la nota 178. A 130–140 palabras por minuto estimo una duración de 10,4 a 11,2 minutos. Leí el texto como si se fuera a pronunciar, sin cronometrar una predicación. Cotejé las 20 entradas de la hoja de citas con sus nueve pasajes y revisé el texto convertido, incluidos los cambios finales. Pasaron la conversión web y los controles de contenido y fuentes. No se preparó una edición impresa.
