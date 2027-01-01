@@ -46,28 +46,28 @@ standing_findings_schema = 4
 record_type = "standing-blocking-findings"
 document = "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord"
 provider = "claude"
-run_id = "80b3458ad10f4b8c"
+run_id = "7a02d1df8763eba4"
 workflow = "proper-study"
-workflow_version = 26
-stage = "study-review"
-iteration = 4
+workflow_version = 27
+stage = "research-review"
+iteration = 0
 disposition = "CHANGES_REQUIRED"
-standing = 2
+standing = 7
 accepted_count = 0
-advisory_count = 8
-observation_count = 0
+advisory_count = 11
+observation_count = 2
 
 [[stages]]
 stage = "research-review"
 iteration = 0
-disposition = "PASS"
-run_id = "80b3458ad10f4b8c"
+disposition = "CHANGES_REQUIRED"
+run_id = "7a02d1df8763eba4"
 workflow = "proper-study"
-workflow_version = 26
-standing = 0
+workflow_version = 27
+standing = 5
 accepted_count = 0
-advisory_count = 4
-observation_count = 0
+advisory_count = 7
+observation_count = 2
 
 [[stages]]
 stage = "study-review"
@@ -80,6 +80,51 @@ standing = 2
 accepted_count = 0
 advisory_count = 4
 observation_count = 0
+
+[[findings]]
+stage = "research-review"
+id = "RES-001"
+severity = "blocking"
+location = "research/source-pack.toml, passage hilario-2-resurreccion, original"
+problem = "The first sentence of `original`, «Las palabras “hoy te he engendrado” pertenecen a la resurrección.», is a section heading of the Spanish edition, not Hilary's words. In the held text it stands alone on its line before the paragraph, as «Las naciones, herencia de Cristo.» does before the next one. The Latin (CSEL 22) has only the sentence that follows: «Sed id, quod nunc in psalmo est: filius meus es tu, ego hodie genui te, non ad uirginis partum neque ad lauacri generationem, sed ad primogenitum ex mortuis pertinere apostolica auctoritas est.» An author who quotes the passage would print an editor's words as a Father's."
+required_result = "`original` begins at «Pero lo que ahora está en el salmo: Mi Hijo eres tú…» and no longer holds the heading. `says` and `limits` are right and can stay."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-002"
+severity = "blocking"
+location = "research/source-pack.toml, passage bernardo-vig-6-3-hoy, original and says; research/interpretations.md, two-births, author 4"
+problem = "Both places give Bernard a reason that he does not give. `says` ends «…nació en el tiempo; por eso la Iglesia dice cada año que Cristo nace», and interpretations.md says «This is why the Church says each year that he is born». In the sermon the eternal birth became known by the birth in time; then, as a new point, he asks why anyone should wonder that the Church still says «nace»: «Pero ¿qué tiene de extraño que hasta hoy se diga en la Iglesia «Cristo, el Hijo de Dios, nace», cuando tanto tiempo antes se decía, sin duda de él: Un niño nos ha nacido (Is 9,5)? Hace mucho que se empezó a oír esta palabra, y ninguno de los santos se ha cansado nunca de ella. Pues Jesucristo, el Hijo de Dios, es ayer, y hoy, y por siempre (Heb 13,8).» His reasons are the prophet's words and Heb 13:8. The ellipsis in `original` cuts out the only sentence on the Church, so the quoted words do not support `says` at all."
+required_result = "`original` includes the sentences between «(Jn 1,14)» and «Pues Jesucristo». `says` and the statement in interpretations.md give his own reason, for example: «El nacimiento eterno estaba escondido en el Padre, y para darse a conocer nació en el tiempo. Y no extraña que la Iglesia diga todavía “nace”: el profeta lo decía mucho antes, y Jesucristo es ayer, hoy y siempre (Heb 13, 8)»."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-003"
+severity = "blocking"
+location = "research/interpretations.md, exchange, In support"
+problem = "«Schuster finds the same request in the night Secret and the day Postcommunion» is not what he says. Of the night Secret (p. 367) he says that we ask to become like Christ by the garment of grace. Of the day Postcommunion (p. 377) he says: «we pray that the newborn Babe, as he is the author of our new birth in the sublimity of the divine regeneration, may also be the bounteous rewarder of our merits in the glory of eternity». The second prayer states our divine birth and asks for immortality; it does not ask for likeness to Christ. What the two comments share is the thought of the exchange: his next paragraph says that he is born of woman that we may be raised to sonship."
+required_result = "The sentence says that Schuster finds the same exchange behind both prayers, and keeps apart what each one asks: likeness to Christ by grace in the night Secret, immortality from the author of our divine birth in the day Postcommunion."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-004"
+severity = "blocking"
+location = "research/source-pack.toml, passage lapide-lc-2-2-censo, original, says and limits; research/scope.md, section 5, The census"
+problem = "Lapide's position is reported wrongly in both files. `says` gives «las soluciones antiguas: un censo anterior, o uno hecho por otro gobernador», and scope.md says «Lapide reports an earlier census, or one held under another governor». He holds that this was the first census and that the second came ten years later under the same Quirinius. He quotes Tertullian for Sentius Saturninus and then, in the words cut off after «Saturnino», reconciles him with Luke: «qui scilicet ad eam peragendam proprie legatus et missus erat ab Augusto eo tempore, quo Syriae Cyrinus in omnibus, et consequenter in censu praesidebat. Aut, ut alii, Cyrinus inchoatum a se censum perficiendum reliquit Saturnino». So Quirinius governs in both of his answers, and `limits` («No resuelve la dificultad histórica; la muestra») is wrong that he offers no solution. An author who followed the record would attribute to him a solution that he does not give."
+required_result = "`original` and its Spanish include the words from «qui scilicet» to «reliquit Saturnino». `says` and scope.md state his view: a first census under Quirinius, which Saturninus carried out as special legate or finished for him, and a second one ten years later. `limits` says that this is Lapide's own harmony and that historians do not agree on it."
+repair_target = "research"
+
+[[findings]]
+stage = "research-review"
+id = "RES-005"
+severity = "blocking"
+location = "research/scope.md, section 2: dawn Secret, day Secret, Preface and Communicantes, day Alleluia"
+problem = "Four entries on what was found are wrong, and the texts that show it are bound in this leaf. (1) Dawn Secret, «No author was found»: Schuster, p. 372, explains it: as the child is God and man, so the offerings, which look like any earthly substance, may bestow on us «quod divinum est—that is, Jesus Christ with his divine nature and all the treasures of his merits and graces». (2) Day Secret, «No author was found»: Schuster, p. 377, says that we ask God to sanctify the offerings in commemoration of the temporal birth, so that we may be purified from all stain of sin. (3) Preface and Communicantes, «No author was found on either»: Schuster, p. 367, quotes both, cites Pope Vigilius to Profuturus for the first, and says that the insertions go back at least to the fourth century. (4) Day Alleluia, «Its opening words were found in Bernard, and in Guéranger»: no Guéranger text held here has them, in Latin, French or English (the held text of his day Mass, pp. 281-287, is extracts, and I did not open the whole facsimile); Schuster, p. 376, does explain it («borrowed from the Byzantine Liturgy. “A hallowed day hath shone upon us”»). Authors write a study of each text from this list, and would tell readers that nobody comments on these prayers."
+required_result = "The four entries name Schuster with his page and say that no Father was found. The statement about Guéranger is removed, or given with the page where he has the words. The pack has a Schuster passage for each of these texts on which a document will use him, the dawn Secret at least (`third-mass-in-daylight-pp375-377`, `second-mass-at-dawn-pp369-372` and `midnight-mass-prayers-and-epistle-pp365-368` are already bound)."
+repair_target = "research"
 
 [[findings]]
 stage = "study-review"
@@ -101,35 +146,59 @@ repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
-id = "RES-NAZIANZEN-38-4-LOCUS"
+id = "RES-006"
 severity = "advisory"
-location = "research/interpretations.md:602 (exchange, 'Section 3 has the feast given so that we may put off the old man'); research/scope.md:128 and 394; research/source-bindings.toml, binding 316 (loci and context); research/source-dispositions.toml, row of binding_index 316"
-problem = "The sentence on putting off the old man and putting on the new is in section 4 of Nazianzen's Oration 38, not section 3. PG 36:313-316, read on the page images, ends section 3 with the two names of the feast, Theophany and Birthday, and begins section 4 with 'Hoc festum nostrum est … deposito veteri homine'. The electronic text prints section 4 inside its unit 38.3 and marks it [4]. A reader sent to 38.3 would not find the words there."
-required_result = "The five places cite 38.4 (PG 36:315-316) for the old man put off, and keep 38.3 only for the names Theophany and Birthday. The binding may say that the file prints section 4 within its unit 38.3."
+location = "research/scope.md, section 2, entries for the other prayers"
+problem = "For the night Collect and Postcommunion, the dawn Collect and Postcommunion and the day Collect, the entries say that no Father was found, or name Honorius or Leo. That is true, but the bound commentators speak of them too: Schuster on pp. 365-366, 368, 370, 372 and 375; Guéranger on the night Postcommunion (p. 240), the dawn Collect (p. 264) and the day Collect (p. 282)."
+required_result = "Name them beside each prayer, so that the authors know where to look."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-AQUINAS-IS-9-2-STALE"
+id = "RES-007"
 severity = "advisory"
-location = "research/source-dispositions.toml, row of binding_index 319 ('His words on Is 9:2 have no passage'); research/scope.md:351 ('Read, and still without a passage: … and on Is 9:2')"
-problem = "Both statements are out of date. Binding 523, passage …1863-parma.isaiah-9-1-5, is admitted and gives Aquinas on Is 9:1-5 in the public-domain Parma text of 1863; its own row says so. The record therefore contradicts itself on whether his exposition of the dawn Introit's verse may be quoted."
-required_result = "Row 319 names binding 523 for Is 9:1-5 beside bindings 418 and 429, and scope.md:351 no longer lists Is 9:2 among the texts without a passage."
+location = "research/source-pack.toml, passage honorio-aurora; research/scope.md"
+problem = "Migne prints «in exortu legis», and the registered passage notes that «lucis» might be expected. «La misa que se celebra al empezar la ley» translates a probable misprint, and `limits` does not warn. Also, Honorius comments on a dawn Mass with two lessons («Duæ lectiones leguntur»), a difference from 1962 that scope.md does not record."
+required_result = "Quote only the sentence on the Collect, or add the doubt to `limits`. Record the second lesson in scope.md."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-VERBUM-TWO-SPANISH-WORDS"
+id = "RES-008"
 severity = "advisory"
-location = "research/renderings.toml:1075 (agustin-s-189-3-renacer) and 1135 (bernardo-cant-22-5-pastores)"
-problem = "These two own renderings put 'la Palabra' for Verbum. The other own renderings that translate it (lines 746, 1285 and 1355) have 'el Verbo', as do Torres Amat's John 1 and Vilariño's Preface, which the guide quotes. Line 1355 treats the same verses as line 1135. In line 1075 the feminine noun is then taken up by the masculine 'él'. A reader would meet two words for one name in the same argument."
-required_result = "Both renderings say 'el Verbo', with their pronouns and participles in agreement. The published Sabbatismus Spanish at line 617, which has 'La Palabra', stays as printed."
+location = "research/interpretations.md, king-comes, author 4 and Difficulty; research/source-pack.toml, passage belarmino-95-13-venidas"
+problem = "The pack's limit on `agustin-sal-95-14-primera` says that Augustine's first coming is in the apostles who preach, not the birth in particular. interpretations.md leaves this out, so «He came first» reads as Christmas. For Bellarmine, «prefiere repartir» is true, but it rests on his explanation 9 (p. 152, «quod et nobis probabilius esse videtur»), not on the words quoted, which call the other reading simpler and perhaps more literal."
+required_result = "Carry Augustine's limit into interpretations.md. Add Bellarmine's words from p. 152 to the passage, or cite the page in `says`."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-DEPENDENCY-NOTE-SIX-EDGES"
+id = "RES-009"
 severity = "advisory"
-location = "research/review-dependencies.toml, header comment on the index of passage loci"
-problem = "The comment says that every admitted row rests on the declared fragment-loci files. Six admitted passages have their Catena entries in files that are not declared: Bernard, In vig. 5.4 (Ecclus.yaml); Leo 25.4 (Gal.yaml), 21.1 (Job.yaml) and 28.1 (Phil.yaml); Jerome on Mic 5:2 in Latin and in Spanish (Mich.yaml). Nothing controlling is missing, because the review inputs seal all 447 admitted edges themselves; only the sentence is wrong."
-required_result = "Either the five files are declared, or the comment says that the entries of these six passages stand in files outside the list and are sealed by the engine."
+location = "research/interpretations.md, light-seen, author 3"
+problem = "«No earlier angel in the Old Testament had come with such light»: Bede says that they had not appeared with light (cum luce), not that the light was less."
+required_result = "«No earlier angel in the Old Testament is said to have appeared with light»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-010"
+severity = "advisory"
+location = "research/source-pack.toml, passages leon-28-1-nuestra, cirilo-jer-15-1-bendito, schuster-dia-poscomunion and agustin-s-185-3-gracia"
+problem = "Small faults of quotation. Leo: an ellipsis where nothing is left out. Cyril: the Spanish leaves out the last Greek clause without a mark. Schuster: `says` reports his sentence on the prayer («author of our new birth»), which `original` does not contain. Augustine: «hominis filium» is singular and `says` makes it plural."
+required_result = "Correct the marks, add Schuster's sentence, and follow Augustine's singular."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-011"
+severity = "advisory"
+location = "research/renderings.toml, rows ambrosio-fe-3-8-nacido, beda-hom-1-6-pesebre, cirilo-jer-15-1-bendito and ambrosio-lc-2-50-pastores"
+problem = "The locus differs from the pack: 54-55 against 55; Lc 2, 16 against 2, 15; 869-872 against 869; 50-54 against 53-54."
+required_result = "Give one locus in both files."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-012"
+severity = "advisory"
+location = "research/scope.md, section 5, Heb 1:5-12"
+problem = "That Lapide applies «ungido» (v. 9) to Christ as man is true in his commentary on Hebrews, but the leaf has no passage and no binding for it."
+required_result = "Bind the passage and add it to the pack if a document will say it; otherwise leave the sentence out."
 
 [[advisories]]
 stage = "study-review"
@@ -162,3 +231,13 @@ severity = "advisory"
 location = "research/renderings.toml, rows jeronimo-hom-nav-verbo and ambrosio-fe-3-8-nacido"
 problem = "The study prints a better Spanish for these two quotations than the record proposes («fue hecho en favor nuestro»; «no existe el Hijo a causa de nosotros, sino nosotros a causa del Hijo»). The record still has «fue hecho por nosotros», which can be heard as «made by us», and «no es el Hijo por nosotros, sino nosotros por el Hijo». research/production-review.md says so and leaves it to the research stage. The synthesis and the homily draw their quotations from this file."
 required_result = "The two rows carry the Spanish that the study prints, so that the later documents quote the same words."
+
+[[observations]]
+stage = "research-review"
+location = "research/chronology-table.tex, row for Zach 9:9"
+note = "The row gives the span of the whole book, about 522-485 B.C. Its source, the Catholic Encyclopedia's «Zacharias», places chapters 9-14, where this verse stands, probably toward the end of the reign of Darius or the beginning of that of Xerxes (485 B.C.), and misprints the years of Darius as 520 and 522. The row is true as the date of the book. If a document dates the oracle itself, it should use the later date. A correction belongs to the shared chronology corpus."
+
+[[observations]]
+stage = "research-review"
+location = "research/review-dependencies.toml"
+note = "Two shared files that the record touches are not listed: the inventory of the Holy See's twenty-year term, which partly replaces the facsimile holding, and src/sources/commentary/held-passage-review.yaml, which some dispositions cite. No document depends on the omission."
