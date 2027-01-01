@@ -1,0 +1,2226 @@
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+
+# How this leaf's research used the reusable source library. Written on
+# 31 December 2026 by the research stage (iteration 0) of proper-study run
+# f3b01cd6d389e679. It goes with research/scope.md, research/interpretations.md
+# and research/renderings.toml.
+#
+# States say what this run did. `inspected`: the stated loci were read by this
+# stage, or by the context stage of the same run where the context says so.
+# `verified` is kept for what was read on a page image. "Read; nothing rests on
+# it" marks a text that was read and gives no statement of this guide. The
+# fingerprints were computed with the library's own function on the same day.
+#
+# Where a locus names a chapter or a page, the source is a text without a
+# passage record for that place.
+#
+# The source-registration stage of the same run (iteration 0, the same day)
+# made or took over the passages that research had asked for. It put them in the
+# place of nine whole-text bindings, of an English passage of Guéranger and of
+# seven earlier images of Torres Amat, and added the works that the library did
+# not hold. For those bindings `verified` means that the words were compared
+# with the page image. A passage from a web text stays at `inspected`, and its
+# context says so.
+#
+# The second research stage (iteration 1, the same day) answered the review. It
+# widened the loci of the Bible texts to the whole units, added the calendar and
+# rubric pages of the Missal, the acts of 1960 and Vilariño, the commentators on
+# the whole of Psalm 88 and on who the child of Isaiah is, and a row for every
+# witness that had been opened without being listed. "Checked and not used" marks
+# a text that was opened and gives no statement of this guide.
+#
+# The second source-registration stage (iteration 1, the same day) put a passage
+# in the place of three whole-text bindings: Jerome's short note on Psalm 88,
+# Quas primas, and Leo's Sermo 33.5. It added Jerome's note on Psalm 97 as the
+# last binding, so that no other binding changed its number, and it corrected
+# three contexts that said a text was read only in part.
+#
+# The same stage then compared the research, author by author, with the research
+# of the English counterpart (research/scope.md 11.3). It added bindings 288-294
+# and changed the contexts of seven others, because their texts are now used or
+# were read again on the page.
+#
+# English texts are bound only among those checked and not used.
+
+# The Mass
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+loci = ["PDF pp. 114-115, 365, 385 (the formulary, the Preface, the Communicantes)", "PDF p. 47 (Calendarium, January)", "PDF pp. 13, 15, 17 (Rubricae generales, nn. 67, 72, 91, 119)", "PDF pp. 26, 29-32 (Rubricae generales Missalis, nn. 384-386, 425-461, 474-501)", "PDF pp. 98, 101-103, 109-110, 116, 852-853 (Masses that share its texts)"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+context = "The 1962 formulary with its Preface and Communicantes, the calendar, and the rubrics of rank, season, colour, Creed and orations. Words, accents, citations and rubrics read on page images (propers/verified.md; research/context.md); the file equals the registered hash. Nn. 328, 341, 406, 416, 423 and 507-510 were read in the text layer alone."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-octava-nativitatis-domini-orations"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad151fd6834a6e8a4da1086807816a26804287a55ed8bb9fd7e2c59adb05d972"
+context = "Library passage of the orations, compared with the page. Its locus names the Secret alone."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.next-leads-3-octava-nativitatis-domini-postcommunion-20261023"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:54872444a61424acc627a10a62dd4829d14eb713628bdbc06f4b13923315b4d3"
+context = "Library passage of the Postcommunion, compared with the page."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.canon-communicantes"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:803b305495018d61db35a289b8675257e45088ad9353b5ceb49d56ff77d2b2f1"
+context = "Library passage of the Communicantes."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.sung-propers-sundays-and-feasts-of-the-lord"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:95ec5ad834c2276a97bef768eda2063d5e5a9f48ef4e89e869eaf58473685e95"
+context = "Library passage of the sung texts, compared with the page."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.ia-scan-pdf-9873693a"
+loci = ["printed pages of 1 January = PDF pp. 154-155"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:11fde86ecd5f8addfdc68c4cb278118f703a47704b35a8e5b415b311400fc070"
+context = "Printing of 1922 for the same Mass under its older title; differences in propers/verified.md. The file equals the registered hash."
+
+[[bindings]]
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+loci = ["PDF pp. 116-117"]
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+context = "Public-domain antecedent of the formulary, read on page images. The file equals the registered hash."
+
+[[bindings]]
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.octava-nativitatis-domini-orations"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:66393da14746d8edb3b2bedbdd6c24d09853c88eefcae77299806bfc092ce111"
+context = "Library passage of the same printing."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-collect"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9c4b45c488011abc428f7f6dd0915f79268f01e7922a3672ab33f8d45b1e65b3"
+context = "Projection behind the permitted row of the Collect."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-09-03.octava-nativitatis-domini-secret"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8fac9e21f77f1c21c66cca66b25a907e10db378197aafecbad5e5eb6a8054bb8"
+context = "Projection behind the permitted row of the Secret."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-10-23-next-leads-3.target-damage-octava-nativitatis-domini-postcommunion"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:086f53f92d7f25e9f70e097c2b54e370bb96a5920ae44901aa8ad613309d5736"
+context = "Projection behind the permitted row of the Postcommunion."
+
+[[bindings]]
+source_id = "passage.triptych.roman-1962-latin-proper-editorial-projection.editorial-projection-2026-12-23-sung-propers.sundays-and-feasts-of-the-lord"
+role = "rights-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:233e66c1ef9b0ecc94edd472985da30558834ccc9b12ee4d2e9407697fd16885"
+context = "Projection behind the permitted rows of the five sung texts."
+
+[[bindings]]
+source_id = "passage.icrsp-france.ordo.2026-12-16-web.2027-01-01"
+role = "currentness-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ed402aefc457a47e50efa1625383795855750115bcad97b1dc952a709c8d2d3d"
+context = "The day and its Mass in a calendar for 2027, as the context stage read it."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-variationes-calendario-christmas"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5ea051b8b738622e001741a6198a74560c4b9d28b975877055f695300571f288"
+context = "Acta Apostolicae Sedis 52 (1960), pp. 706-707: n. 6 a makes the octave day a day of the I class, and n. 12 a changes the name of the feast of the Circumcision to Octava Nativitatis Domini."
+
+[[bindings]]
+source_id = "passage.holy-see.acta-apostolicae-sedis.volume-52-1960.christmas-handbook-1962-hist-calendarium-christmas-entries"
+role = "official-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9b16c7e04b83fdad9deb0e823ee0e94b6104c0f57918969aaac44d2f6017d019"
+context = "Acta Apostolicae Sedis 52 (1960), p. 686: the new calendar prints Octava Nativitatis Domini, I cl."
+
+[[bindings]]
+source_id = "artifact.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.amadores-pdf-6b430b6f"
+loci = ["octava-nativitatis-domini/whole-mass"]
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:83cfef6ceddc668db9d968425a9ec7dd8cc28eec493b6b92ae25e748269945e3"
+context = "Vilariño prints this whole Mass in Spanish, pp. 163-164 (PDF pp. 165-166), under the title of the Circumcision. Read on the page images; the file equals the registered hash. A witness of 1923 to the older title, the names of the parts, and his own chants and readings, which have no passage. Nothing in a study may be prayed from him."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-octava-nativitatis-domini--main--collect--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dbed18551a3c6dc2985ddcfb020485b9e9912f35838586adc5d12ff3393e48b5"
+context = "Vilariño’s Spanish of the Collect. A historical text of 1923."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-octava-nativitatis-domini--main--secret--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:17c0a0510caa112e06816cf95c6b2ff036cd31f11f6ea2ef5688a91c24e8e327"
+context = "Vilariño’s Spanish of the Secret. A historical text of 1923."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-octava-nativitatis-domini--main--postcommunion--all--1"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f802271adeb76e5f1edb9d01543a277ac2246c57164bcd40cb687d5052b7fc63"
+context = "Vilariño’s Spanish of the Postcommunion. A historical text of 1923."
+
+[[bindings]]
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.preface-nativity-i"
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b78516ed8f19d89bdbcfeecca15c5b37f269903023b831acc489e574cf916cb1"
+context = "Vilariño’s Spanish of the Preface of the Nativity, printed with the first Mass of Christmas, pp. 155-156. A historical text of 1923."
+
+# The Bible
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+loci = ["Isa.7.1-25", "Isa.8.1-22", "Isa.9.1-21", "Isa.10.20-22"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+context = "Isaiah 7 to 9: the war under Ahaz, the child, and the oracle that follows. Clementine Vulgate, for the wording against the Missal and for the unit read whole (research/scope.md 3.1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+loci = ["Ps.88.1-53", "Ps.97.1-9"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+context = "Psalm 88 from its title to its blessing, and Psalm 97. Clementine Vulgate, for the wording against the Missal and for the unit read whole (research/scope.md 3.1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-63-titus-83aa7065"
+loci = ["Titus.1.1-16", "Titus.2.1-15", "Titus.3.1-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4434d1e24e43571b069936a7fced03afa045cd8a94182a5e992d0268cfcb2ac7"
+context = "The whole letter. Clementine Vulgate, for the wording against the Missal and for the unit read whole (research/scope.md 3.1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+loci = ["Heb.1.1-14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+context = "The whole chapter. Clementine Vulgate, for the wording against the Missal and for the unit read whole (research/scope.md 3.1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+loci = ["Luke.1.13-13", "Luke.1.26-38", "Luke.1.57-66", "Luke.2.1-40"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+context = "The annunciation, the naming of John, and the birth, the eighth day and the presentation of Jesus. Clementine Vulgate, for the wording against the Missal and for the unit read whole (research/scope.md 3.1)."
+
+[[bindings]]
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-01-genesis-aef47948"
+loci = ["Gen.17.1-27"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5df2123b7aac068d93661dfff80cc9cd65231a5056a1e8688ade8551d006da79"
+context = "Genesis 17 read whole: the covenant, the two new names, the eighth day and the son who is promised. It stands behind Lk 2:21."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+loci = ["Isa.7.13-16", "Isa.9.1-7"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+context = "Septuagint of Isaiah: the title Angel of great counsel, alone in the text of this edition, in its oracle."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+loci = ["Ps.88.1-53", "Ps.97.1-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+context = "Septuagint of the two psalms (research/scope.md 3 and 3.1). This file has no verse 48 of Ps 88."
+
+[[bindings]]
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg001.1st1k-grc1-be962fb9"
+loci = ["Gen.17.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5d5fe369602c702d90033d20e080a6c5df332e294004b8b2f419ec45be3ed0e4"
+context = "The Greek of Gen 17:14 names the eighth day again, where the Latin does not."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+loci = ["Isa.8.23", "Isa.9.1-6", "Isa.10.21-21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+context = "Hebrew of the oracle: the names, with no angel among them; mighty God said of God himself at 10:21; the tenses of the birth; and, in 9:6 (Vulgate 9:7), the verb that makes the throne firm in judgment and justice."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+loci = ["Ps.89.1-5", "Ps.89.12-15", "Ps.89.20-22", "Ps.89.28-30", "Ps.89.34-53", "Ps.98.1-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+context = "Hebrew of the psalm verses: the common noun salvation, the foundation of the throne, and the one root that ties God’s throne to David’s through the psalm."
+
+[[bindings]]
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-genesis-xml-0526e5c9"
+loci = ["Gen.17.14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8b79392914413b12b16ee9bb7531f7da09bce1cef5a19e681eb0c1f54d6ca05e"
+context = "The Hebrew of Gen 17:14 has no \"on the eighth day\" there."
+
+[[bindings]]
+source_id = "artifact.eberhard-nestle.novum-testamentum-graece-1904.biblicalhumanities-morph-csv-2026-09-05.biblicalhumanities-nestle1904-morph-tsv-3beee6ab"
+loci = ["Luke 1:26-38", "Luke 1:57-66", "Luke 2:1-40", "Titus 1:1-16", "Titus 2:1-15", "Titus 3:1-15", "Hebrews 1:1-14"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e77f87466c94d249a460714705823e9a3a484a8d03ac3b4659d67aa3ccbe02c2"
+context = "Greek New Testament, the units whole: the two words for appearing in Titus, the one article at Tit 2:13, and Luke 2:21 without the word child. Fetched; equal to the registered hash."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+loci = ["Isa.7.1-16", "Isa.8.1-22", "Isa.9.1-8", "Isa.10.20-22"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+context = "The setting of the oracle, and the oracle. Torres Amat, the public-domain Spanish study text. Only the appointed verses were compared with the scan. Spelling and italics are described in research/renderings.toml."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+loci = ["Ps.88.1-53", "Ps.97.1-9"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+context = "Both psalms whole. Torres Amat, the public-domain Spanish study text. Only the appointed verses were compared with the scan. Spelling and italics are described in research/renderings.toml."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-63-tito-f049bef5"
+loci = ["Titus.1.1-16", "Titus.2.1-15", "Titus.3.1-15"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8d28ff4508d8cf0b3c6d0829deb5bf312911c136cf17ca29199e05c5b744a77f"
+context = "The whole letter. Torres Amat, the public-domain Spanish study text. Only the appointed verses were compared with the scan. Spelling and italics are described in research/renderings.toml."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+loci = ["Heb.1.1-14"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+context = "The whole chapter. Torres Amat, the public-domain Spanish study text. Only the appointed verses were compared with the scan. Spelling and italics are described in research/renderings.toml."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+loci = ["Luke.1.26-38", "Luke.2.1-40"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+context = "The annunciation, the birth, the eighth day and the presentation. Torres Amat, the public-domain Spanish study text. Only the appointed verses were compared with the scan. Spelling and italics are described in research/renderings.toml."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-01-genesis-52830a88"
+loci = ["Gen.17.1-27"]
+role = "translation-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:708818f1b72c2182e1044126b26d04ffed6e645d0b6065a1c419941b48b6c763"
+context = "Torres Amat, Genesis 17 whole. Not compared with the scan; nothing is to be quoted from it before that."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0051-b772a393"
+loci = ["Ps.88.12", "Ps.88.15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:ece9fd2a6d3513d169113ef3e9ea7d9c8d44c000cb095426d390b8c1a160fb10"
+context = "Print of Ps 88, the original JPEG 2000: neither verse has italics. The JPEG that the service sends of this volume was blurred."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-3db145e7"
+loci = ["Ps.97.1"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:912700080b5e88310686aa05d52abb92fff3c02b060c96e6d2fe01d1460f4c58"
+context = "Print of the opening of Ps 97, the original JPEG 2000, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0055-427f9370"
+loci = ["Ps.97.2-4"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:47761d9289ae11138980086578d316cbb4e44bf152da739151a2ae837c0ec61e"
+context = "Print of Ps 97, the original JPEG 2000, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0176-ca462513"
+loci = ["Isa.9.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:1cb9dcc661f08d178c26527702654586a1e37bce1e6f8cbb0d34154f5a9dcb90"
+context = "Print of Is 9, the original JPEG 2000, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0075-624e2474"
+loci = ["Luke.2.21"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:4df5cc465994cebf6ae307e9178e084a853ebcea85daf7c62145a74a9eb056c0"
+context = "Print of Luke 2, a new delivery of the leaf, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0305-69292ccf"
+loci = ["Titus.2.11-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:bff007118b19e08decd35d636a9d22950e2ea2788ea19aab53a5b2c6dc32ba39"
+context = "Print of Titus 2, a new delivery of the leaf, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0309-8980f5ec"
+loci = ["Heb.1.1-2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:90ab73ccd681ffd5d0089bb9712cc17c1e4881c6144d098e60504cae2d6a8e7b"
+context = "Print of Hebrews 1, a new delivery of the leaf, for the italics."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-e214cebd"
+loci = ["Ps.88.12", "Ps.88.15", "Luke.2.21", "Titus.2.11-15"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:9dcd4fdeedf5ce2c58afc1f5e2edddb948ffa6860bb173f6b3c8f1e41b0fb7c0"
+context = "Collation of the transcription with the print for eight verses of this Mass: all agree. Ps 97 and Heb 1 are in the table of the next binding, Is 9:6 in the one after it."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-31bc07df"
+loci = ["Ps.97.1-4", "Heb.1.1-2"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:9f871c2cd565469ed491e73e06e3bb6d73c34b5900ac9f947923c46d69e44fc3"
+context = "Collation made for the Spanish guide to the third Mass of Christmas, which shares these verses."
+
+[[bindings]]
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-a4eb54a7"
+loci = ["Isa.9.6"]
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:6129f2bc97b3381805b16478c9d88b53f0d5938be60f93e9f069b384722710f8"
+context = "Earlier collation of the library, with a row for Isaiah 9:6."
+
+# Bernard
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f02f736a81e61cae52bd9aa6268b2cf1059146753f7219214accfce0cb17e67f"
+context = "Published Spanish, CC BY-SA 4.0. Sermon I whole: remedy and physician, what joins the rite and the name, our circumcision, the Angel of great counsel who names us."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-2-1-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c7eb1ecdcb20a0f417a289e23fbc1678824081a846a366933ab6f169f5a5f177"
+context = "Published Spanish, CC BY-SA 4.0. Sermon II.1-2: circumcision as measure and cure; the eighth day as hope of the kingdom."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-2-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ba0dc546c1394ab9234391e35bafcfd68631f03a409513fabd28bd21eae03bae"
+context = "Published Spanish, CC BY-SA 4.0. Sermon II.3: the blood, all for the elect; the name his from eternity."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-2-4-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b6336cd91daafc77ff7345b39e97b532b9fe08f1f5ea987db833343c76c8a231"
+context = "Published Spanish, CC BY-SA 4.0. Sermon II.4-5: the one name in the six names of Isaiah."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.nativity-4-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:10a273de21f7a99e71a2300c4f9cadd47d0ebcc08e303d86f7382f9db9a15def"
+context = "Published Spanish, CC BY-SA 4.0. For the Nativity: grace made manifest in a little child, glory to come, with Tit 2:11-13."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.epiphany-1-1-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:202a3495e01613b34ed55e261b4917863ed4d8872ef9c7bcdf1e8973eecc4c86"
+context = "Published Spanish, CC BY-SA 4.0. For the Epiphany: kindness that has appeared, with Tit 3:4, Is 9 and Heb 1:1. Bernard joins the child given to us with God’s speech in the prophets. Support, reading 2."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-3-3-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a0aaf8473af5741eb6ff1458a15fea414c43bf052557e62003345d41723274d1"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. The head and the members; the giver of the law under the law. Of § 4 only the sentence on the law is used (research/interpretations.md, reading 1)."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-3-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:329f28ea187a5c80522635a7fd3af7850facd911987a9708452a446b2efc94d5"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. The eighth day of a holy life is discretion. For his monks."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.advent-3-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5454e7ba4091974c1865ab0f1a78f9e48011e5d54e038a319fd92814a85b6837"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For Advent: three comings, and the seat of Ps 88:15 in the soul of the just."
+
+[[bindings]]
+source_id = "passage.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.88"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:d8685404604f070fd3c3822a334033cdd89f1f400508b205312ac1068dbb5c98"
+context = "Jerome’s short notes on the psalms, read on Morin’s pages. The whole note on Ps 88: David’s throne is promised for ever and history shows it destroyed; Christ is understood under David’s name; on v. 39, the Christ who was put off is awaited at the judgment. He has nothing on vv. 12 and 15."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-1.4"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:53fcfb344e3c36031ddb8e1c5a6144560cee892ab119d3b8349dbd6448e535b3"
+context = "Latin of the same place: the Angel of great counsel."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-2.2"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dae4cea01d06f3e5bf5c0aa8ddaa790594cde260072c4aee1d5618ea0890871d"
+context = "Latin of the same place: the eighth day."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-2.3"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:908a8438daded77620d05ca17fc46f20fb14293f9dec0e2e89eadd030a74f1d6"
+context = "Latin of the same place: the blood and the name."
+
+[[bindings]]
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-circumcisione-3.3"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:53d27ef3997a52e85bfd777662ff12398f16c35f16a579539378252e5cadbf9d"
+context = "Latin of the same place: the remedy of sinners."
+
+[[bindings]]
+source_id = "passage.bernard-of-clairvaux.homiliae-super-missus-est.1854-paris-migne-pl183.3.14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f111f29f1674eb8f6bef7a07ec69023a4bec067b47e31269521c261171b7d5e"
+context = "On Is 9:6 for the Annunciation: the Child given to us, to be imitated and offered. For the moral sense of reading 2."
+
+# Ambrose, Bede, Cyril and others on Luke 2:21
+
+[[bindings]]
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
+context = "II.55-57 in Latin. He answers the question about the child with the words of the Introit, and explains the eighth day."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.29"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bde74d6b18205032cec50cdd6b0e4986c9d1656001923699b1489463ef032cde"
+context = "On Genesis 17: the bodily sign remained until the truth came."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.79"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:84c655df716c3669f338580566cbcc17fdb22cb869159d36a02d97a2e8a05bba"
+context = "On Genesis 17: the eighth day is the day of the resurrection, since the Lord rose on a Sunday."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.2.81"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9393c0b42228c71bf5a373e3e55a21e41748e2ddf6181ba458872dc8102b23e2"
+context = "On Genesis 17: infancy and sin."
+
+[[bindings]]
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.i.10"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f7a499462e038540a40ac2cb380e64af10b5a81dfa0f73162e4fa976b1d8129c"
+context = "For the feast of the Circumcision: the remedy, baptism with its difference, the ages of the world, the daily circumcision, the name."
+
+[[bindings]]
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.i-lk-2.21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:819459ff6af2a00a9fb3ff559d49ead93c4109f380fc09351e56992883e0a2d4"
+context = "On the verse: not his own faults, but our nature to be renewed, now and on the last day; the eighth day; the name."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentary-on-luke.2026-sophia-scriptura-pg72-greek.luke-02-10-24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9246fdaa95e5e775c5de647b4f227a30a070524068edaa0f45164623a49ef6fd"
+context = "On the verse, in Greek: Lawgiver under the law, the name, the type, baptism. The last part of the printed text may be from a catena and nothing rests on it."
+
+[[bindings]]
+source_id = "passage.greek-catena-compilers.catena-in-lucam-codex-zacynthius.birmingham-greek-2-0-2020.scholium-081-4"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:301f69bf76277ca5e595f862eb52facde8cfcfa60e5ea37172b5fbd29da8a4b2"
+context = "Scholium with the same words of Cyril on Joshua and on the cutting away of defilement."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.enarratio-in-evangelium-lucae.1864-paris-pg123.luke-2.21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c113bdd2a176d0d6ae760f7452a9e76631c721cd52a9f175ab1aa89e1a53ac0d"
+context = "He fulfils the law to free us from its curse; against those who say he took flesh in appearance. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-epictetum.1857-migne-pg-26.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7394127ad2304245dff4bfc8a3c7f8cf983a7ea522856dc73ad9a8bfd918661b"
+context = "The body born of Mary, and not the Word turned into flesh, was circumcised on the eighth day."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.quaestiones-veteris-et-novi-testamenti.2026-sophia-scriptura-csel50-latin.q-050"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:735a597f997bc3ced95b4553198a3a902e1f1c512d9b511d2e4655f81214d36d"
+context = "Circumcision as the sign of the promised son. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-octo-circumcisiones"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:85e79edb64f7f32ec34b057b2b1ad4494384c63c3ac55b2de05613a6b4f36945"
+context = "Eight circumcisions in Scripture. Read; nothing drawn."
+
+[[bindings]]
+source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-nomen-jesus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ad368afa07edb6cb27c14ce86f954c26f6adcfaf6700fc83df83f8696e669662"
+context = "The name made known, with Ps 97:2, the Gradual verse; the name laid on the Son from eternity."
+
+[[bindings]]
+source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-causae-circumcisionis"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:53efede5e1349ecef263e1c3af31d10ad49b003e3af08a60961bb9397f107713"
+context = "Why he received it, and the eighth day of the resurrection."
+
+[[bindings]]
+source_id = "passage.albert-the-great.enarrationes-in-evangelium-lucae.1894-vives-borgnet-volume-22.luke-2.21-consummati-sunt"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6125e15f83d7c19f7bdcc31f9074d4d29e3255cd655c26b4badcfb5f7a83704d"
+context = "On the days fulfilled: the height of humility, charity and obedience that he reached at the circumcision. He quotes Is 9:6, Parvulus natus est nobis, on the way down. Support, reading 1."
+
+[[bindings]]
+source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n46-47"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:547158bd05834f4632a82e7da38ff1163ddb80d9b01cb0e75869eecca13ee096"
+context = "The name shows that he was not circumcised for need of healing. Support, reading 2."
+
+[[bindings]]
+source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n45"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a3c0448947e7cd353fa77b10c39aca4853b41598606b6381cabd14fc97493d24"
+context = "On the eighth day he began to shed his blood for us."
+
+[[bindings]]
+source_id = "passage.bonaventure.commentarius-in-evangelium-lucae.1895-quaracchi.luke-2.21-n48-49"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2466859b145a93ccee472efe6f23a757e472c500634408c467577795cb93e78c"
+context = "Eight ages; the eighth is the resurrection."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-2-verse-21"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a51bddac81805f2d01dc2740d7826502ce08688ce2fc9e62cd64905c9d9b45ca"
+context = "On the verse. Ecclesiastical writer; nothing rests on it."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d0684adfa05003b9bb09af79fa5a88bdcacdf2a99930b528074223fe2b74d9aa"
+context = "Summa theologiae III, q. 37, a. 1, corpus, on the circumcision."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:11541dd9f56edcaa4be3a798fb1f1313e8258257aaff96495767c0d98ce277cf"
+context = "Summa theologiae III, q. 37, a. 1, ad 1, on the circumcision."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f5eb51aaae8765aef3c07a7cf09b1cd1b61c653fbc66456fc5d7f96f1e16587c"
+context = "Summa theologiae III, q. 37, a. 1, ad 2, on the circumcision."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-1-reply-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3a1964b708eadc3e87eb29a8c6b81eab67c2257dd85eee232fa832c117cc4867"
+context = "Summa theologiae III, q. 37, a. 1, ad 3, on the circumcision."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:72949fbed1ab30d8a32a75214102ba82160a0eb7857221fddd8d10108d1e6bd8"
+context = "Summa theologiae III, q. 37, a. 2, corpus, on the name."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1841ab268d992b8b26335fc664f61b14c5746fea41722325398461c74dd5fcb0"
+context = "Summa theologiae III, q. 37, a. 2, ad 1, on the name."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4214200975c4786d54702ecba23305b99e7e799d57d1341634834cbf53747ee1"
+context = "Summa theologiae III, q. 37, a. 2, ad 2, on the name."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-2-reply-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:122d8d8cbbc5788cd8493cb25135449d3c893601960ed430eccaea52ff9c570c"
+context = "Summa theologiae III, q. 37, a. 2, ad 3, on the name."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-37-3-reply-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7423a8ff66d83d6f0e8aaa37ac26ae0cd892a7d5aea547179a63f2f3a6f3873f"
+context = "Summa theologiae III, q. 37, a. 3, ad 2: circumcised from vices, to stand in God's sight."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.iii-70-4-corpus"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:477544f6452f4d889e5ab51fe10261c14cdb81bf756554a9237e6bd2aada85bb"
+context = "Whether circumcision gave grace: by faith in the passion to come. Web text of the Corpus Thomisticum, not compared with a page."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.iii-70-4-reply-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ffafaf9b7b4e7d2a3828c666f4abfc216972aa3647afbe6e1aaaeb921ebbae1"
+context = "Original sin was taken away from the person; the bar to the kingdom, which lay on the whole nature, was removed by the passion. Web text, not compared with a page."
+
+# Isaiah 9:6 and the title
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1a64ea53c0c69ee3ef282d9c8f3b8777674e2cd65e030efc1c725599a414047c"
+context = "Published Spanish, CC BY-SA 4.0: six names in the Hebrew, his opinion of the Seventy, his sense of the title."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c0d36fd707ff5cf74d95774a074edf55f6599f2ee0dbcc2f775cbe46105ec972"
+context = "Latin of the same place."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-16"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e1b25bd9ef1391793b313237787bfb5bf873d119120b48e510740b169d7809de"
+context = "Jerome in published Spanish on Is 7:16: Hezekiah was thirty-one when Samaria fell. Used for the question who the child is."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4c967342bdc622fe932de07b2b517d7195cfb0153ec7886606fbbbf02f302f58"
+context = "Jerome on Is 7:14: the Hebrews think it is said of Hezekiah, son of Ahaz; by the reckoning of Kings he was nine years old when Ahaz began to reign. Optical text with faults. The same section has mocking words about the Jews: not to be quoted."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5f270891b2475b224da0d260ec56532f3c6d71d75225be951bf03a44aae10dc1"
+context = "Jerome in published Spanish on Is 9:1-2, with what Hebrews who believe in Christ say of the deportation of Zebulun and Naphtali. Used for the setting of the oracle."
+
+[[bindings]]
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5012d006b80c0a4f16198eb22302bc37ffe8bb3a636bff16bb06d2213bf68d0c"
+context = "Jerome on Is 9:3-5: the yoke is the devil’s, and joy is not full because of Israel, for whom Paul grieves. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:58d54dd85826fe78e947101fc1ea079a7dc31dff8637e0e5691d04e62aa7ffde"
+context = "Section 7: angel as messenger, and Lord of the angels."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20e07e952f4981a4b5312240a126bd899880ffacca61cf32e6168b1527d6328d"
+context = "Word and Angel of great counsel, followed by Heb 1:1-2."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-81"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:60f53df2a4c68caae3316fab1c6344b5ae791013a895efdb3adc5d65d85604fb"
+context = "He has the title above all because he announced the Father."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-philippians.1860-pg62-migne-reading-room.6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:31262f1cfbaddaf7079890e7529c944d544d0d83b8022a65f1011b402b119cee"
+context = "Tit 2:13 and the title together, to show that the Son is great."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e1ae21c679b9bdf5e3e07e48ba33b92d3102ae6be777ba8e46e114421db398ee"
+context = "On Is 9:5-7: the child, the Son and the shoulder. The Greek is a poor optical text: paraphrase only; the title is quoted from the page (the binding of the Migne text)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2f75811152a3f5a37ff7dcaca401113c19c9d68c4b10657f8d91be22d057f390"
+context = "On Is 9:5-7: the title: the counsel is the Father's. The Greek is a poor optical text: paraphrase only; the title is quoted from the page (the binding of the Migne text)."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.1859-migne-pg70.9.6-angel-of-great-counsel"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:28fcbe6b2c19b7af1103087bcba29407d8d64a2c6569dabec43ed91c6953f227"
+context = "Greek, from the page: the title of Is 9:6, and whose the counsel is. This text controls the wording of the binding before."
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.1845-migne-pl16.3.8.54-58"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:859bda71f178d0d211fde30bc9f7029d42157b698b704bbb3a38092fa4aae8ee"
+context = "Born and given; to us, that is, to those who believe. The clause stands in a list against Jews, Manichees and Marcionites, and he adds at once that in his mercy he was born for all."
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.1845-migne-pl16.3.7.53"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ffe2086193e5a26b3a05b903b9d007e39118850466323aa996657576f6320d08"
+context = "The government on his shoulders is the cross."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.de-trinitate.1845-migne-pl-10.4.23"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:537a299dce917e0624991d31648bbd7640192df991b913c8dd7835280b3d6d5a"
+context = "Latin, from the page. The angel who spoke to Hagar: called angel of God because he is the angel of great counsel."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.de-trinitate.1845-migne-pl-10.4.24"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:6bf715c4ca31d60b854526fa558b45ac59c4b90990d931985c220b7cb9ce41b3"
+context = "Latin, from the page. He who is God must not be believed to be an angel."
+
+[[bindings]]
+source_id = "passage.gregory-of-nyssa.contra-eunomium.1858-migne-pg-45.11-angel-of-great-counsel"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:0c401e4b2fe197f2ecef521b74f686d4fb65e0a9b7017833b043dcedf46221eb"
+context = "Greek, from the page. Isaiah’s title signifies the dispensation in his humanity; the Word is called angel because he makes the Father known."
+
+[[bindings]]
+source_id = "passage.basil-of-caesarea.enarratio-in-prophetam-isaiam.1888-garnier-migne-pg-30.226-angel-of-great-counsel"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:698cdebd329f37af39ccc58b53b0fd59398fdc388583c43ac868b32762ba27e6"
+context = "Greek, from the page. Printed under Basil’s name, and its authorship is disputed: cited as the commentary under Basil’s name, never as Basil."
+
+[[bindings]]
+source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ca7a4de10f0fc5fb5b398cdfa64f634addf69e7d749f7894a7b0a0e5da1f0480"
+context = "For the Theophany: the great counsel is the Father's, and the rule is on his shoulder because he is lifted up with the cross. Support, readings 1 and 2."
+
+[[bindings]]
+source_id = "passage.severian-of-gabala.in-cosmogoniam-homiliae.pta-grc1-2018.homilia-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:271e29fbcc4fe6efa431383dab4e69c0739d6027a97ecbfc75fd988bfb2df611"
+context = "Reads the longer Greek of the names and explains why the prophet adds them. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4fb1af54045ad4fda79e098680f740f0ac278adcf158987184aeb0b7a9cf1849"
+context = "The names; that Jews explain the oracle of Hezekiah, and two reasons why he holds otherwise; and why the Seventy kept silence about the names and put the title in their place."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bef76a179ddcf92b561a13a74d90373c36d03f67180dd47874eb06f11c9e8e65"
+context = "Aquinas on Is 9:1-5 by the letter: three Assyrian campaigns, and a promise of rescue to Judah under Sennacherib, before the Saviour is described."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-notes"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:dc1d7178606300bf939972dc05d5abf454d59723033d57d9933b7d50ce1519da"
+context = "Aquinas’s notes: four ways in which Christ is little, nine in which he is given, and what is laid on his shoulder. Checked and not used."
+
+[[bindings]]
+source_id = "passage.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.puer-natus-introit"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6001200c20c236a584c64ad7e78cd093858d2676a8445c033d337ca1d267ac7a"
+context = "On this Introit, as sung on Christmas Day, beside Jerome's version."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c1b3479a77a5b2a2663d7db8428b149bae1d00253ff60e0790e4fd9159aad295"
+context = "A sermon on the Passion: the government on his shoulder is the cross. Published Spanish, CC BY-SA 4.0."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.9-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20e722d00a2c4ace8ec03ae463a595bac95c15825eaf8b2ac07e95d204a60476"
+context = "On Is 9:4-7. Read; nothing rests on it."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentarius-in-isaiam.2026-sophia-scriptura-pg24-greek.9-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20d1b0a21762d3f4c4a6a794ecc2a6d66f52500da6c9429ea8c4d66f7c45f53a"
+context = "Eusebius on Is 9:1-2: the light of Christ’s preaching in Galilee. Checked and not used."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a8ef6895cca43938c3f68063d239f7739bb6b15057d7b1b6b59ef37ba262ddb"
+context = "Eusebius on Is 7:10-16: he recalls hearing one of the circumcision say that this was foretold of Hezekiah, and answers from the years of the kings."
+
+[[bindings]]
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-4-21"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6a88104d470409b42f84a5547a4957dcf19871f0d64944259fe3da4fdfd3e7f3"
+context = "Cyril on Is 7:13-16: who ever called Hezekiah Emmanuel? Optical text with faults. The paragraph is sharp in tone: only the question is used."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.eclogae-propheticae.2026-sophia-scriptura-gaisford-greek.4-7"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:af32f8c04b58705a5b4baeb07c277474e836736ece1be4b7b8bae776ee0124ed"
+context = "The title of the Seventy beside the names of the Hebrew, Aquila and Symmachus; the child is the Emmanuel of Is 7:14; and an objection he raises himself, that Jesus did not sit in body on David’s throne. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8ad0d6634c4048dd5e10874a830f3c033e588a719ded5eaa2b2dc06b32134a47"
+context = "On the names. Read; nothing rests on it."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fd567dd24f46c7dcf352093f25b3a904017326ec28e63d72432d7d7806a4fb0c"
+context = "Lapide on Is 9:1: the Assyrian campaigns are in the text, but the prophet does not stop there."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:01f05d2ebb15d96e402ba52ec7a56a278e9ad466f0c245bced7ebf4afb08db42"
+context = "Lapide on Is 9:7: Gabriel looked back to this verse (Lk 1:32); the zeal of the Lord is the love of mankind that Titus names. He cites Tit 2:11; the word stands at 3:4."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-wonderful"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:1143f987deeecb12ccfa676e3fcda1d02f7324a2a8d6a9cab49f97bf83870acf"
+context = "Lapide on the name Wonderful, with Bernard’s list. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-god-mighty"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ac5dacde5b82f598affa53065ee082d54d164ea976cbe01bc296b8275775dc9a"
+context = "Lapide on the names God and Mighty, against Luther. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-father-of-the-world-to-come"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb82ce04aad1b70fadf5f97f5a6aa8faaaf99477ee267d8541fa6dc9172eb34a"
+context = "Lapide on the name Father of the world to come. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-prince-of-peace"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:802390f81c39678acd6e3169de1cccbe05cb8c4c33f9e890485ed57a1900a9b8"
+context = "Lapide on the name Prince of peace. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-9-verse-6-government"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27ab807406ffd30306c84378eb569177c7e8d872d4b6432971605fe4bd981c55"
+context = "Lapide on the government laid on his shoulder, the cross. Checked and not used."
+
+[[bindings]]
+source_id = "passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-nombre-propio-p150"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fb69dd3401b47762c2572f5e407c3538f92ab1e8dc5bd3f8103c45cc1112755c"
+context = "Jesus as the proper name. Read for the setting."
+
+[[bindings]]
+source_id = "passage.luis-de-leon.de-los-nombres-de-cristo.onis-clasicos-castellanos-1914.jesus-los-nombres-de-isaias-pp168-170"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:29f62ebd60152f4a6c77423db0619437ca2e552d759378421f7834aaac74b903"
+context = "His own Spanish of Bernard on the names, from the page images of pp. 168-170."
+
+[[bindings]]
+source_id = "passage.john-cassian.de-incarnatione-domini-contra-nestorium.1888-petschenig-csel-17.2.3-angel-of-great-counsel"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:7d695048dd78e3823d5291ebc63f5483e1b809e2b4692d6f3a941a5e895c0b87"
+context = "II.3, on the title with the names after it. Ecclesiastical censures touch his teaching on grace, not this work; his row is in the author-standing register."
+
+[[bindings]]
+source_id = "passage.john-cassian.de-incarnatione-domini-contra-nestorium.1888-petschenig-csel-17.2.4-appeared"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:de921afe125a0e16ff89dc884b7632e2d024876c7bc806ee37b095a8a9641544"
+context = "II.4, on apparuit at Tit 2:11, with v. 13 of one person."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.1.55-last-days"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:73655a09e97abcc4dc3b15b14b02dd3582b4eca7a06c0fc3a83a2afe2847762a"
+context = "In Greek, from the page: Heb 1:1-4 speaks of the time when he became man, after the prophets, in the last days."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.1.55-better-than-the-angels"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:78ef799a8d33cc50fbf31703e5ad8c9522d495bea77cf9166abb2547bb2f2db1"
+context = "In Greek, from the page: better than the angels is not a comparison of like with like."
+
+# Psalms 97 and 88
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:17405831fa23f064fe2b57cd53ecb9cf421f73441a006f04660be008470e01e6"
+context = "Latin: the new song and the new man."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b802e7f840e822b3c402df7a303985485af46c9cd31874c64539d43c67e1ce5b"
+context = "Latin: salutare is Christ."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fc645dd8d49561c93f1fd70c1757e724ef808e957e5827bd0aa2a1ac27a2bc76"
+context = "Latin: Israel sees by faith, then by sight; he bought the whole."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20bd4e65c797172e1ce8dbc637af2beb06031474a4df988f5cf45510b7c29bca"
+context = "Latin: iubilate."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:561e4cd93addd0aa4a7cb9c798f0e9070a39a88ee2d5e3a6d95099543f5016d9"
+context = "Latin: the heavens are yours."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-15"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aa75c1e2dea27e24fe32ab949d1c3b96918d1503238cc20edf7b73983df94add"
+context = "Latin: justice and judgment appear at the end."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:194189247ad3d94ff0eb0b26e8e23ee88be9cfe77c33d78594de61e5760309e9"
+context = "Augustine on Ps 88:3: truth for the promises made to Israel, mercy for the nations, two walls at one cornerstone; God has not cast off his people."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-5"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:77d2955634ad36615bf4cc5f314017db452a44d7fae56e6a2d48edb219f0d17f"
+context = "Augustine on Ps 88:5: the seed of David is Christ and his members; he sits and reigns in us. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-i-28"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d9d3037b46e73bacde7ee50d4f3c45d838a3aa8e37e274f430c0db77c128c729"
+context = "Augustine on a later verse of the oath to David. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-6"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f15428173620aa1cf7f0608f5b0388cd29988dc468a235074db3cb23f6fae945"
+context = "Augustine on Ps 88:39-46: the promises and then their overthrow; God did this so that the promise should be looked for in another, Christ."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:370911aa185d35b73866582bc6b55d5f9cc06af6b012c8aac9f19770a91c0897"
+context = "Augustine on \"thou hast put off thy Christ\": put off, not taken away. The rest of the section is harsh polemic against the Jews and must not be quoted. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-8"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3df9cdbc3b7f821cf1cb364285b7c5754b3edb98ed94cc523f0c9ff47f56cab6"
+context = "Augustine on Ps 88:47: another kingdom in Christ, of whose reign there will be no end."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-11"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3597a008d15e7cf0f8a9a18ea8391f49d8d416dabecf4ecda347e6217fe9dfdd"
+context = "Augustine on Ps 88:50, where are thine ancient mercies. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-12"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bfe756ae5487dd6afbf9debf8b2980d6060280f6adbf131bce247a84ca015c1b"
+context = "Augustine on the reproach of the servants, Ps 88:51. Checked and not used."
+
+[[bindings]]
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.88-sermo-ii-13"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b71e1f2b156ea118cf30e99f53f9fd8367527fd3f0e9b0829441817ea3b019c6"
+context = "Augustine on Ps 88:52, the change of thy Christ. Checked and not used."
+
+[[bindings]]
+source_id = "passage.jerome.tractatus-in-psalmos.1897-morin-anecdota-maredsolana-3-2.97.1-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:8baa6c81e025563508fee33b0c7eab96f9877aa6112363e92d8f4ba8ff8eca9f"
+context = "Latin, from the pages of Morin, who gave these homilies to Jerome; the ascription is disputed. Ps 97:1-3: Notum fecit Dominus Iesum suum."
+
+[[bindings]]
+source_id = "artifact.jerome.tractatus-in-psalmos.2026-sophia-scriptura-morin-latin.read-page-html-3ce4a4b1"
+loci = ["Tractatus de psalmo XCVII"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e9db7e06ffebcad9e92a4a0b77c87fc0e4962c7172c848a4d452e17d4d813d81"
+context = "The rest of the homily on Ps 97, for verse 9. Web text, equal to the registered hash; verses 1-3 are bound from the pages of Morin. The ascription to Jerome is disputed."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b9a9a4a15fca8ea2d8af1ef7bc6ab49759130041832850a53149f682ef64def4"
+context = "On Ps 97:1-4. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-7"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:922c7e0df09b8d4e84729783fb38805784c1a0da045fb2844274914ce0177842"
+context = "On Ps 97:1-4. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-8"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b0cfd47582cb23c2f1bc98cfeebbaa84f2d03710112739b2ac268975563eabff"
+context = "On Ps 97:1-4. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8a617972f76639434e0074c50ac9343907cd102c658a80c55ab88ca857e631d9"
+context = "On Ps 97:1-4. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-10"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c94506542be1e1f3be4fd7793bbf6ffcc9720bc5468c434a65ec5f2068e00051"
+context = "On Ps 97:1-4. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-16"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bfccfb557ec35c814042843c173eef36374e6eb4271bea045d03c02a33670042"
+context = "On Ps 88: the heavens are Christ's, founder of the world. Ecclesiastical writer; supports."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-19"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f3e00e8efcaf899bf0ee9a17f29c129553d4854d1cd9d735b90e7ca48f072706"
+context = "On Ps 88: the two times in one verse. Ecclesiastical writer; supports."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-43"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:da9b2964157f7b245f9670c8f7ddf8e726d40c23dad45cfd9ed5c9bfab751de0"
+context = "Cassiodorus on Ps 88:39: how the lament can stand beside the praise; two answers, one of them Augustine’s."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:52cbe633ce5c548d72fe5448e9fcb2ca6adeb1b4b42de9e7e318b8be23860ee7"
+context = "Cassiodorus on Ps 88:2. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-33"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:33226d90fd0d58fcff10e6e5a17096e0e5d5582fd55421dc95ccb0d12ca006ec"
+context = "Cassiodorus on Ps 88:29. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-12-07.ps88-34"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:82840f919398281eebf463b74cec06fe402e094a390faf7c9a5b22083d798c19"
+context = "Cassiodorus on Ps 88:30: David’s seed is Christ; his throne, the power of the judgment to come. Checked and not used."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-97"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b12ae9f1869f07dbe509abbf61eed2e15f8dc6516771e9e99ff194eaa6c251a0"
+context = "The psalm foretells both appearings, more of the first; the victory cry. Ecclesiastical writer, censured (research/scope.md 6)."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-88-vv-1-19"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6e7373efcc1556a8fd43ce38122c473a79751579c91fca4c27ff28a79294a92f"
+context = "On Ps 88:12 and 15. Read; nothing rests on it."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-88-vv-20-38"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fff174819b4adc962af7980939186b87732170c1c9457879c86f12781413dacd"
+context = "Theodoret on the oath to David: he brings Heb 1:3-5 and Is 9:6-7 to it himself. Some lines are harsh about the Jews and are not to be quoted."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-88-vv-39-53"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3ae0654a3b9824655349275bf38bd7b32592ab11a87e21e93374141142d052d3"
+context = "Theodoret on the lament: Jeconiah and Zedekiah, the end of David’s kingdom, and a close in good hope."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-97"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4780826f0ceee9896106556306753bf11ec6b14b9802fea12c9defc65ea21e65"
+context = "Both appearings, more of the second. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-b"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2963c075c18de4947e4d27caf017f4f17aae05eb1d2addeb31ba3e75e423b572"
+context = "Ps 88:14-15 as praise of the Only-begotten, with the promises to David."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-c"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:b78439bf1bf509c7f5f445fd68eee36eda0c3f09232e0014d7d75a2cf5aa7e9f"
+context = "Aquila and Symmachus on the base of the throne."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-a"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eba1d2ad2faaeec0601fa69df9ba2af2cacf142eb279d9ea5dd42bb47cbd2a97"
+context = "Eusebius on Ps 88:1-6, read whole: the marvels are the promises to David, and the greatest is that after God’s oath the contrary seemed to happen. Checked and not used."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-d"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f01d77bfaf40861979e1857d61425b4a921d641e04aa75d7ebc69f176ad292f2"
+context = "Eusebius on Ps 88:27-40, read whole: the lasting throne is not a bodily one, and he brings the angel’s words to Mary. Checked and not used."
+
+[[bindings]]
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-88-e"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:49a30708ee3aa44b3f5ba39ef38ccdd5c0ba1079eef923f2ddbd559a7a546dea"
+context = "Eusebius on Ps 88:39-53: the sad things and the good are said of one and the same, Christ; without the fulfilment in the Saviour no hope would be left. He lays the Passion to the charge of the Jewish nation in one place: not to be quoted."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.88"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:405a9752dae0e0fe1bbe435807a9ad9ea9d7944f2775dd194119ac5a1f923b88"
+context = "The psalm is of Christ’s birth from David, his reign and his saving Passion; the angels’ word to the shepherds stands at v. 6; the angels are servants, he is Master of all. He has nothing on v. 15."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.97"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:45b4b81d5bab256f14084412d53cf2a867cb000ef2bcf8f56612bd4b3061a46a"
+context = "The psalm of the first coming."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.97"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8f177629215a27234faca1fcf89fd3d8b2a3e77006402bf83f752d3aaad6e8a9"
+context = "The right hand and arm are the Only-begotten; the nations saw. Read; it repeats what others carry."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.76"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:691fee933fe11871c672e4322d3976873db2419e5a1c80f63b53bfbf9ff88340"
+context = "Hesychius on Ps 76-88. The part on Ps 88 was read whole: nothing on vv. 12 and 15; on v. 27 he quotes Is 9:6. The part on Ps 78-87 was not read."
+
+[[bindings]]
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-isaiam.2026-sophia-scriptura-pg93-greek.6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:62b8e4dc8785449663b6b52696b53744b046cf471c44b24c9394d906b2636cbf"
+context = "Hesychius: a heading for Isaiah 9, on the calling of the nations and the birth of Christ. Checked and not used."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:ec9b0ce429b948c2fdbfcd47a233a1cf02e2b99262ae4b53a1ce9fa659ce77c0"
+context = "Latin, from the page. Ps 88:12: Lord of heaven and earth because he founded them."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:32501e50cec3ff910530c274b4bfb7bf8c9f86fe714d7c49e17eb561b5ced1c1"
+context = "Latin, from the page. The opening of explanation 14, on Ps 88:14-15."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-14-mercy-first"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:1d42a79e690dcc1aced8581ffa02c78db8fbe9dae43391094015318e4af3b0a8"
+context = "Latin, from the page. The end of explanation 14, on the words of Ps 88:15 that the Offertory sings: mercy goes before justice."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-title"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:bc6b79f0976bfddb9d434c2543d3a15e8672d0e3465219173bf67423c9aa91c5"
+context = "Latin, from the page. The argument of Ps 97: both comings of Christ."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-explanation-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:40432601e72081aea30e407e6b4ef2af1f401ae12cb8a7d5101c2aa638542b3e"
+context = "Latin, from the page. Ps 97:1."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-explanation-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:4d1e55cd48124d364b82b72b49b378c161a9df485ed5e3e444a7a46076d5eba2"
+context = "Latin, from the page. Ps 97:2."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-97-explanation-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:ddfca26a8a3b3ae63bfdb3de9ad83c3fddba42f8924a6b2dfdc87141d5bfe6cf"
+context = "Latin, from the page. Ps 97:3: all the ends of the earth."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-title"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ffc8441e3ac43df9ae6be2fe6ee9143446231bd8660793a45769b83ac68005f"
+context = "The argument of the psalm: the promise to David, its failure in his sons by the flesh, and the prayer of the captive people that it be fulfilled in Christ."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-4-5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:49dffc89c8fb0967cae890de946965b0d93d39d6c603f6f210833b598150af2c"
+context = "Bellarmine on Ps 88:4-5: the oath to David is Isaiah’s promise (Is 9:7) and Gabriel’s (Lk 1:32-33). One sentence says that the Jews are deluded: not to be quoted."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5e3a68c8a9cc6a5740699a677a7695e4b4b0d43563b0e818f2015539dc337828"
+context = "Bellarmine on Ps 88:27, Thou art my Father. Checked and not used."
+
+[[bindings]]
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-88-explanation-28"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2bc7a4528fe989a074a5c4ff76b959e2cb1d19a059e0b3bee18f88b3eee4fc68"
+context = "Bellarmine on Ps 88:29: David’s kingdom failed in Jechonias; Gabriel uttered the same promise."
+
+[[bindings]]
+source_id = "passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-title-349-a"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4f3a74357288d5f55bab183cc063d5de72587b2f452605836a9c10c8d85b836e"
+context = "Hebrew and Latin teachers agree that the psalm is of the lasting reign of David, fulfilled in the Messiah: the Jews await him, Catholics say that he has come, and he quotes Lk 1:32-33. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-04-05-349-f-k"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c39e6ac56d608cb6da93e76aad2fffb5622c5c56539e243171741dde08bb0df3"
+context = "Lyra on Ps 88:4-5: the promise hung on obedience, and the kingdom was broken off under Zedekiah."
+
+[[bindings]]
+source_id = "passage.nicholas-of-lyra.postilla-litteralis-super-totam-bibliam.1489-venice-locatellus.psalm-88-28-30-350-c-351-a"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d17889e3916af3f3ba8cf71359c6f160d28cb2fdd4fe42b832481a8276dac98c"
+context = "Lyra on Ps 88:28-30. Checked and not used."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:af817715f4c9c5220c15f1c2ba5c24bec2e02b52558a5dc5b94264f5045520d9"
+context = "Leo quotes Ps 97:2 for the calling of the nations. A sermon on the Nativity."
+
+# Titus and Hebrews
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-titus.1860-pg62-migne-reading-room.5"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ea0de014f390ce2a45c03df70e4c5f48ae372253f55e48995017996b2e7354e5"
+context = "On the Epistle: two appearings; the Son is the great God."
+
+[[bindings]]
+source_id = "passage.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.15.1-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7f7c2c5c86c2e879c82ba200764b0f4a55418c57ad58c73dc9688564cbd5bc2e"
+context = "Two comings, with Tit 2:11-13 quoted whole."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.2.12"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4e2c5392190e8c3bf55186efc02076821190e8051a7189cb9fcf96fe18c14a42"
+context = "Published Spanish, CC BY-SA 4.0. It prints «ha aparecido» where his Latin has illuxit."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.12"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bcca5397dc3dbc11658d09abac27884c69af2ff8370fc0d25e4794cf34d7d109"
+context = "Latin of the same place."
+
+[[bindings]]
+source_id = "passage.ambrosiaster.commentarius-in-epistolam-ad-titum.2026-sophia-scriptura-pl17-latin.2-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5da2e9020908d2968aa08ec9bbf513206aef3631952ac5b0619fcc0cf840289a"
+context = "Illuxit; and the glory of the Father seen in Christ the judge. Ecclesiastical writer. Optical text."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-titum.1929-marietti-volume-2.2-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fd3f16a800aac89394b6f90fcd716065e5fa8d86654b8666b6f10f0d7d7611d1"
+context = "On the Epistle: mercy once hidden, two ways of appearing, all the ends of the earth, the three adverbs, the coming of glory."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:460c174d6d1bea4379b6132eb27070bffe5adcf164e6224d5ad796985ac877c3"
+context = "On Tit 2:11. Ecclesiastical writer; he follows Chrysostom."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.13"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9926b181c016d0271f60b9a95f2d8af36f97801956540801b1cfbdf5fd6a6614"
+context = "On Tit 2:13. Ecclesiastical writer; he follows Chrysostom."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.14"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:50718e3e6e966bbb820a331a89af9dfe8740471a89a8df064d723602f9cf004b"
+context = "On Tit 2:14. Ecclesiastical writer; he follows Chrysostom."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-11"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02bbe8b9776b2a77f5126c3cf0e9955a3d2f610848aff2d9844af30ec76edf24"
+context = "Illuxit, like the sun; Erasmus on the great God, and the one Greek article. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:29dd5f556c0aacc3e43b0597cbb29f6b7f18ca24777f7fe986efcbc61293626e"
+context = "On the Alleluia: prophets and Son; why he says the last days."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.1-l1-two-speakings"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:36597de442a1e9ee08ccacf112d7a582a0b8801b35103b0826d00451cedaafa6"
+context = "On Heb 1:1-2: speech that promised and speech that makes good. Latin web text of the Corpus Thomisticum, not compared with a page."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-hebraeos.1864-paris-pg125.hebrews-1.1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:431e6c7e647bf865d33829f128d722a1ac4b9d97c523d26bd2cb0c1298049356"
+context = "He repeats Chrysostom. Ecclesiastical writer."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.hypothesis"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3ad47b97e425eac08073122b7673b7b007c4be18f5fbeef30aa6479695e95272"
+context = "Opening of his commentary, with Heb 1:1-3. Read; nothing rests on it."
+
+# Irenaeus, Hilary and Chrysologus, in open Spanish
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-10-2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:023b353916fa366839cd080eb0249b3d445b5bb066c701b93352cbd90356c483"
+context = "Published Spanish, CC BY-SA 4.0. Salvation, Saviour and saving power, with the Gradual verse Ps 97:2."
+
+[[bindings]]
+source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-16-3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3b66233c9b927df6f53e00f72abe079d077da560ea26aaab4c85c6fa15bf4472"
+context = "Published Spanish, CC BY-SA 4.0. The messenger of the great counsel of the Father."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-118-prologue"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e57a6f38020b5a1841f26ccf98789c08bc2755c26242068e9e5cb270f09dde60"
+context = "Published Spanish, CC BY-SA 4.0. The number eight and the circumcision of the Lord, who did not need it."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-143"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:62be12b7e6ec4647d58afa5b5d42d42ef767e9c1d635b97f4d6904018abff034"
+context = "Published Spanish, CC BY-SA 4.0. The paragraph on the new song of Ps 97: the resurrection."
+
+[[bindings]]
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-62"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4263b4e5dc4bff5c95e054c6cf8444c3c5407bd0193dd9b0432c85584a50833d"
+context = "Published Spanish, CC BY-SA 4.0. The last paragraph: Christ is God over all, with Tit 2:13."
+
+[[bindings]]
+source_id = "passage.peter-chrysologus.sermones.2026-sabbatismus-spanish.sermo-49-first-two-paragraphs"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aeead0a07f6dc71ca085b986771904c945154c0f7f2e589a3f68d894d8fcab37"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. On Mk 6:1, with Ps 88:12: the one who comes for us."
+
+# Leo
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.21.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5a4a36d739f48610faf20c596385ad92e99fd6b3ce715203161d0e01d78ecf6a"
+context = "For the Nativity: no one is shut out from this joy. Published Spanish, CC BY-SA 4.0."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.21.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de1ed9200148231d172d7ddbd7980e8cc1bcbc2c4b9393b5af0207e814241ca7"
+context = "For the Nativity: he who redeemed in mercy will judge in truth."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02408f021d03015fa373e95c33af9b54faf539bfbf6823e0c538aa695b2905e9"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Nativity: promised from the beginning, fulfilled at the end, to last without end."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:97ac1c817d186a65a21998ba8d3a5d38dfb6f9ab8ee73e6a894c4a2b557cdfa2"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Nativity: he came to take away our contagions and not to suffer them."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.4"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d1d3b874bcdcc1d03cb4fd1bf44f62702b7edeaa52852a115e0c4bf8841ca644"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Nativity: the circumcision among the things that hid his godhead."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.1"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0aa82405fa2ce84be46b4ff571e255f0a17964fd06ff77d74017943da1dcabc3"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Nativity: the last times. The words recall Heb 1:1-2, which he does not name."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.3"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:21a513bfee9bd1d2b0c1f80e744e2771a6be8929c8dd25321a0783009f1b94aa"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Nativity: the virginal conception and baptism."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.63.2"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:02488e2befb858456440e7b6a3902755e2393ee8664de8139516961e10c76585"
+context = "Published Spanish, CC BY-SA 4.0; the words come from the edition’s text and were not compared with a page. For the Passion: one faith justifies the saints of all times; circumcision is nothing."
+
+# Commentators on the Mass
+
+[[bindings]]
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-octava-nativitatis"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f17c2c7eb0f8a364f67b1c9cd938b42499a647efb84b59f14ab7da8f643ab233"
+context = "Sicard on this day: Christ's coming to us and ours to him."
+
+[[bindings]]
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-duo-festa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ee6a863af6b3526ed3f48e86cc90893756f7edb78f8c2d98403ddea31b69bbb7"
+context = "Sicard on this day: the two Masses and the three solemnities of the day."
+
+[[bindings]]
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-circumcisio"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a66a4d8708c7df4c6e253c0beff3680a0486c8eea53466b01a5ebed76cb66296"
+context = "Sicard on this day: the eighth day of grace and of glory; the pagan new year."
+
+[[bindings]]
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.7-nomen-jesus"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e4a97b5b041d0afb2ba80bd9bc6efd3c6ccfc468365d985c280095c85a9fea2a"
+context = "Sicard on this day: the name."
+
+[[bindings]]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.13-secunda-missa"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:42c237e7c9134d39763f31df8b66c1dee1a13a89e327df3d6266a1aa7ab0787e"
+context = "Durandus on the Christmas Introit. His chapter on this day, VI.15, is in the next four bindings."
+
+[[bindings]]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.4-5"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:ad02ea51bd81d4969977feeb2d699fceeb6b9cfdac043e0b15c6c82241150bc1"
+context = "Latin, from the page. Durandus on this day: the eighth day and the two circumcisions; what the rite gave."
+
+[[bindings]]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.12-13"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:023f9e8682406a18cc01f483e64a3e1b244a67107a32b18bfb3ec94363a2cc40"
+context = "Latin, from the page. Durandus on this day: why circumcision gave way to baptism."
+
+[[bindings]]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.14-15"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:9828c62016e522b87caea2d0f23c82d58159ef4c9cc5005e790fc465f64980f4"
+context = "Latin, from the page. Durandus on this day: what the octave signifies."
+
+[[bindings]]
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.16"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:c377279cbd06d09318481e6c9a9fb621bcc7d9b3f5b235ef26916fe38dd2ff34"
+context = "Latin, from the page. Durandus on this day: the two Masses, their texts, and the five things that make the day solemn."
+
+[[bindings]]
+source_id = "passage.bernold-of-constance.micrologus-de-ecclesiasticis-observationibus.latin-migne-pl-151.xxxix-octava-domini"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:de22849b4ba99b76024121d1c3b06ad3fdf523bfffd5980bc083611a453d70a3"
+context = "On this octave in Roman use: the Mass Vultum tuum, the Collect Deus qui salutis aeternae, the station at St Mary."
+
+[[bindings]]
+source_id = "passage.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.vol-ii-p-497"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:db3e0ca9d60366ab370064d27ca9e3959795761cfb6116195988ad9b26c6ef54"
+context = "Guéranger on the mysteries of the day, in his own French, from pp. 497-498."
+
+[[bindings]]
+source_id = "artifact.prosper-gueranger.the-liturgical-year.french-oudin-1911-volume-2.facsimile-8db940d0"
+loci = ["vol-ii-p-511", "vol-ii-p-512", "vol-ii-p-513", "vol-ii-p-514", "vol-ii-p-515", "vol-ii-p-516", "vol-ii-p-517"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:524a9cdc2b9c6670d692f367fa1399d2a7b8f85a75683ee78e816166353cf397"
+context = "Guéranger’s Mass of this day, in his own French, printed pp. 511-517 (PDF pp. 520-526), for the comparison of its elements (research/scope.md 7). The remarks on pp. 512-516 were read on page images, the rest in the text layer. Fetched; equal to the registered hash."
+
+[[bindings]]
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1933-marietti-volume-2-italian.facsimile-9f16b6b5"
+loci = ["Octave of the Nativity, printed pp. 187-189"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:7ec88380b55f078fc05b829e6496fa96fca91024bef74fc19b485b05aa54683b"
+context = "Schuster on this Mass in his own Italian. Fetched; equal to the registered hash. Rights unresolved: paraphrased."
+
+# What the Church teaches
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p122a3p3-sp-html-d3be7b4d"
+loci = ["527", "529"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:38f43ed9048320217bb3ea1c94c4ef21157bdf75e79901e9dd1967ba477bdc6b"
+context = "Catechism, official Spanish: the circumcision of Jesus, and his presentation in the temple. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-31-spanish-vatican-web.p122a4p1-sp-html-e06a9727"
+loci = ["580"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4619ba04dc07fef472451cd6440b4b085151cfe09a476b9c52b1014e9b25f574"
+context = "Catechism, official Spanish: the law that he alone could fulfil perfectly. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-31-spanish-vatican-web.p1s2c1p5-sp-html-0604d87c"
+loci = ["331"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e15376e62d7e739131a895bca969701f79315199537dc740ca56d7f06f9e6174"
+context = "Catechism, official Spanish: Christ is the centre of the world of the angels, and they are his. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p122a4p2-sp-html-b8fd3cb3"
+loci = ["597", "605"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6e0a8c0de77aeaae89dac5678ab79e7218155be4dd711325c376f5d68b847970"
+context = "Catechism, official Spanish: the Jews and the trial of Jesus; Christ died for all. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s2c2a2-sp-html-7f8895f7"
+loci = ["430", "432", "435", "439", "449"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fc8a3adf9e486e5244da4b32dcd6d7f7fa6f9acc627362f2df27f618172e9b97"
+context = "Catechism, official Spanish: the name of Jesus; many Jews saw in him the son of David; Tit 2:13. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s2c3a8-sp-html-1b06b27a"
+loci = ["712"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:f8a31961c896792b35f8c7262130f4854986e5f5f1a832eab1d6e39c1cd5c74f"
+context = "No. 712: Isaiah’s Book of Emmanuel shows the features of the awaited Messiah. Fetched; equal to the registered hash. Restricted: paraphrased."
+
+[[bindings]]
+source_id = "passage.pius-xi.quas-primas.2026-10-26-vatican-la.isaiah-9-6-7"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0f217d3cbbf7642f85cfde600bfb9d85c009ad926e184c18849ce98e50a668f5"
+context = "Pius XI, Quas primas (1925): among the prophets’ words on Christ as king he puts the oracle of Is 9:6-7 first. Latin checked against the Holy See’s web page and compared with the machine text of AAS 17, p. 596, not with an image of the page."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p1s2a3p1-sp-html-37a68eab"
+loci = ["465"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:a5bead3f55727d02c1140a43c3dfedc6d453cced85a520f7f08147a5f12c2bfb"
+context = "Catechism, official Spanish: Nicaea. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s1c2a1-sp-html-42948f1d"
+loci = ["65", "66"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:d90ff1f69c4e6c3d96d1987c88fa04970ab365ca92bf2965521772a9795555b4"
+context = "Catechism, official Spanish: the one Word; no new public revelation. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p123a9p3-sp-html-f4e05f98"
+loci = ["839", "840"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:347588c8e5f86276f830b8eca2bc9ab40201ca43f106e3bc8fde12caf4ca1996"
+context = "Catechism, official Spanish: the Church and the Jewish people. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p123a12-sp-html-0ece6713"
+loci = ["1041"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27f2354a430d52dc41b704513847c8511a49b5ea2a41414ad58b4fa4dda5a911"
+context = "Catechism, official Spanish: the judgment and the blessed hope. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-30-spanish-vatican-web.p2s1c2a1-sp-html-c812ca93"
+loci = ["1150"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:20ff5f73934ec9e3f95a7f02c02ec7c8fa1c496d05bc025e6f23f418a4ba0ea6"
+context = "Catechism, official Spanish: signs of the covenant. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p2s2c1a3-sp-html-276b605c"
+loci = ["1404"]
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:805761c911e3e54852b768f2cd1e3ce8b031625ca9d179d16d6b24afb53467b1"
+context = "Catechism, official Spanish: the Eucharist and the blessed hope. Fetched; equal to the registered hash. Rights restricted: paraphrased."
+
+[[bindings]]
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+loci = ["178", "301-302", "623-624", "780", "1310", "1348", "1523"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+context = "Searched for the words magni consilii and consilii Angel- (research/scope.md 13). The acts themselves are bound from printed pages. Rights restricted: nothing is quoted from it."
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.83"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:f5be5a259d9ede20748d6611f813459193384631ce86d2fd58cc8b097e261698"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. No. 178 in the present count. The gift of counsel and the title of the Introit."
+
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.148"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:fd4e0c44f5910b090af31d5bb6eb2e46744a27533098a2dd45358ebb8c17d3ec"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. Nos. 301-302 in the present count. Chalcedon."
+
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.318-319"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:332271873a496057eb3ba5429bb61d3d671aabb63d60eba68d0fae4020896d3e"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. Nos. 623-624 in the present count. Quiercy."
+
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.695"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:21f93bc14e5068e193c550246e989937154f34e8a9fe8c32dedab7fcb56ef217"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. No. 1310 in the present count. Florence, for the Armenians."
+
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.712"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:4b33a6117959ea7f513b6ef9ff81570df606fc4eebcade5d405ef14307f32a6c"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. No. 1348 in the present count. Florence, for the Jacobites."
+
+[[bindings]]
+source_id = "passage.denzinger.enchiridion-symbolorum.1911-freiburg-herder-bannwart-ed-11.795"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:0703f890de3ef759b29ef8ba7f1dfe77678f6cecf95d9348a1d546f8172c0afe"
+context = "Read on the page of the Enchiridion of 1911, in the public domain. No. 1523 in the present count. Trent, session VI, ch. 3."
+
+[[bindings]]
+source_id = "passage.gregory-ix.decretales.1879-friedberg-leipzig.3.42.3-circumcision-and-baptism"
+role = "reception"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:5b6ce6ffd61f18fb5dcd63c6c024ce8a5f456d8dc9dc55406093b6216b57cbef"
+context = "Innocent III, Maiores ecclesiae causas (DH 780), read on the page of Friedberg’s Decretals, because the Enchiridion of 1911 leaves out the sentences on circumcision."
+
+# Checked and not used
+#
+# Every witness below was opened. No statement of this guide rests on any of
+# them. The English texts are here for that reason alone.
+
+[[bindings]]
+source_id = "passage.ambrose.de-fide.1845-migne-pl16.4.1.6"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6ccc369a4c201db2bb54d736bc0b86123952e72f7b1cd6233b632efc340ad793"
+context = "Ambrose: the rule on his shoulders is the trophy of the cross, seen by the angels at the Ascension. Checked and not used."
+
+[[bindings]]
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.33.5"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:3836b9e169d8ff3af14612d315b50b6d44b7272bd5a46f7677f0d05758f99d65"
+context = "Leo for the Epiphany, Sermo 33.5, in published Spanish: he quotes Ps 97:2 for the calling of the nations, as in 29.3. Used with 29.3, reading 1, Gradual."
+
+[[bindings]]
+source_id = "passage.leo-the-great.epistula-28.feltoe-npnf2-12-1895-ccel.28.2-prophecy-and-flesh"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:526235705e1b9ab576e3f14b09ac9857b61709c1a3df581df9032944ce89323b"
+context = "Leo to Flavian, in English: Is 9:6, with the title, among the prophecies of a birth in the flesh. Checked and not used."
+
+[[bindings]]
+source_id = "passage.justin-martyr.first-apology.2026-12-24-anf-ccel.35"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:accef5ecadf9b921e42b6b8e3240774ccef02a5d7b3624a274405660c7d9a5f8"
+context = "Justin, in English: the government on his shoulders is the cross. Harsh words about the Jews stand beside it. Checked and not used."
+
+[[bindings]]
+source_id = "passage.ephrem-the-syrian.hymni-de-nativitate.npnf2-13-gwynn-1898.1-second-paragraph"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe21bf9e318bfc5dc31b767609472af72be4f4fd570790d5d4e506c8824c426e"
+context = "Ephrem, in English: his name was called Wonder. Checked and not used."
+
+[[bindings]]
+source_id = "passage.ephrem-the-syrian.hymni-de-nativitate.npnf2-13-gwynn-1898.13.3"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e1d889ba9dfa9ab6fe3d6c2ac550d01afeb1159a8a1796ce4d0b85dcceb74b60"
+context = "Ephrem, in English: the cross on his shoulders. Checked and not used."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.18"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:499ab4228e7368cd60720805ab7405c399838e8eff9c045b163c2ceb0c0526ae"
+context = "Athanasius to Marcellinus: Ps 88 is named among the psalms that recall what God did for the fathers. Checked and not used."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.25"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e27961064ba1559950fd1584e46ffad6876c310632603ab247989fc5ec490a9e"
+context = "Athanasius to Marcellinus: Ps 97 for one who wants to sing to the Lord. Checked and not used."
+
+[[bindings]]
+source_id = "passage.athanasius-of-alexandria.epistula-ad-marcellinum.2026-sophia-scriptura-pg27-greek.26"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5ddfeadb857995b3baba2c15eda52dd2a5b7efd5d5ac53d46423fdcd40eed3c5"
+context = "Athanasius to Marcellinus: Ps 97 among the psalms on the benefits of the Saviour’s sufferings. Checked and not used."
+
+[[bindings]]
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-titum.1864-migne-pg82-paris.hypothesis"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:0805c624e25e784123502dc0ed731b5b5c59eec8629ab8307c43c3968e9e78b4"
+context = "Theodoret’s preface to Titus: what the letter deals with. It does not explain 2:11-15. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-1"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:56e7768e9ad4c410225bccbd536723afb5632739464906f183372a118e950d97"
+context = "Lapide on Heb 1:1: how God spoke by the prophets. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-2"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:ce05d5c50e75200ebe0e022494d38f6f2740c82907bc86458d42256a11f82e49"
+context = "Lapide on Heb 1:2: the Son set against the prophets. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:fe171c6a2a88cb072eff70ff7c6b6241b30b1d1a2d3cbfc4732a2582c0a7a1ce"
+context = "Lapide on Tit 2:14: the people of his own, with Ex 19:5. Checked and not used."
+
+[[bindings]]
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-titum.lapide-org-latin.chapter-2-verse-15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e6db6997b85f101e4f1fcb93b4826c2e94d91a7ec1d669c88a5af73b5911089f"
+context = "Lapide on Tit 2:15: Titus’s authority. Checked and not used."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-spanish.2.15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:42944309a8525874d90b339ddbb2383c7a9d4f03c8109ded39136f3c879445da"
+context = "Jerome on Tit 2:15, in published Spanish: Titus’s authority. Checked and not used."
+
+[[bindings]]
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-titum.2026-sabbatismus-latin.2.15"
+role = "textual-control"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:c199cb76a63205b3155ecb36fd17a010b5acbc6a4ee3a1288fbe02b0600389a8"
+context = "The Latin of Jerome on Tit 2:15. Checked and not used."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.12"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9f7ea4366af4cb54de5c496c890f8f22a8dd2456617a275f47228cab5f6c62c7"
+context = "Theophylact on Tit 2:12. Checked and not used."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-titum.1864-paris-pg125.titus-2.15"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:bfa39f002ae8a93c05ffb0888bac01cb5ac0a133008e95cfbcf4ae9a279e92af"
+context = "Theophylact on Tit 2:15. Checked and not used."
+
+[[bindings]]
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-hebraeos.1864-paris-pg125.hebrews-1.2-heir"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:37cefbf40f0fbcf59725c33dcfc483b37ba1e839dc1ff1562c779b6d6298dbbb"
+context = "Theophylact on \"heir of all things\", Heb 1:2, which is not sung. Checked and not used."
+
+[[bindings]]
+source_id = "passage.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.02-21-21"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:e83a7146d7f0b3cfa996b49ca6b951369f212722bba4effc3f2791f11c791c7a"
+context = "The Catena on Lk 2:21, in English: extracts from Bede, Ambrose, Epiphanius, Origen, Athanasius and Cyril. Checked and not used."
+
+[[bindings]]
+source_id = "artifact.nicene-and-post-nicene-fathers.series-2-volume-4.new-york-1892.ia-djvu-text-ae54c8ba"
+loci = ["Athanasius, Contra Arianos I.55-59"]
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:5354531f039ee8d7dbd731740d8cca901f9a882e3c0e0590973d2786d408f7a7"
+context = "Athanasius, Contra Arianos I.55-59, in English. Read by the first research stage; the Greek of I.55, bound above, took its place. Checked and not used."
+
+[[bindings]]
+source_id = "passage.origen.homiliae-in-lucam.2026-sophia-scriptura-pl26-latin.14"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:2238f3df394925e3f21969aec254a3b4f2ae36c62ee2f2b8b8eadbb3fef16f0b"
+context = "Origen on Lk 2:21-24. Read whole. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1057"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4727707a2bbabdafd9d136ebc513b260db7b0cfe5efd1f6d7f6c3402a008df90"
+context = "Origen on the titles of the psalms, Ps 97 among them. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1551"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:eacd7300702e0c58ca58f60644b2a8408c4fb5817384f20dcc1e1ad4d8d6ab0b"
+context = "Origen on Ps 93-97; the unit breaks off in Ps 97:2. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.origen.selecta-in-psalmos.2026-sophia-scriptura-pg12-greek.1553"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8c86924eab116257f3fda99ece6e84b73c2ea6fb2210b2edc8b181cad8a1c3cd"
+context = "Origen on Ps 97-101; it opens in Ps 97:2. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-088"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:9a95a7bc3a732c2079b03ee682fab0b69fe88e8377d1cbb5e341cd1d08c8a308"
+context = "Didymus on Ps 88. Read in large part: he takes v. 12 of the Church, founded on Christ. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-097"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:89f8d2025dfefdcebfcf9770438e1050470f0cec11203b9ccbe1821f7528bad6"
+context = "Didymus on Ps 97:3-9: the ends of the earth are the nations that the Gospel reached. Censured in the register of authors. Checked and not used."
+
+[[bindings]]
+source_id = "passage.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.97"
+role = "context"
+states = ["cataloged", "acquired", "inspected", "verified"]
+verified_on = "2026-12-31"
+source_fingerprint = "sha256:31822e88e41732f5ee24d8821e50feb21ea21a7aaebce8a17aa04788c7e2b435"
+context = "Jerome’s short note on Ps 97, read on Morin’s page: neither this psalm nor the one before it has a title. He explains no verse of it there."
+
+[[bindings]]
+source_id = "passage.augustine.epistolae-ad-galatas-expositio.2026-09-05-wikisource-migne.30"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:aca90d170b8c217b91fb00ed059cfaefc3834f3572d9e51a28453ea843399046"
+context = "On Gal 4:4 with Lk 2:21: made under the law, because he was circumcised and the lawful victim was offered for him; he bore those works of the law to free those held by them. Reading 1."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-017"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:8679e8bddd7e0f996613b978b2c1feb889c6d168a8a958a052cdcd0f6ca1f195"
+context = "On John 5, with Tit 2:12-13 in his old Latin: the great fast is to keep from iniquity, and its wages are the blessed hope. Reading 3."
+
+[[bindings]]
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-030"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:024b6591649b59452eaaa688834afde061bec4d2f5cf743aa02d182f5b1b6c15"
+context = "On John 7:22-23: what the rite of the eighth day signifies, the knife of stone, and the resurrection that circumcises us. He speaks of the rite and not of Christ’s own circumcision. Reading 1."
+
+[[bindings]]
+source_id = "passage.ambrose.de-patriarchis.2014-leipzig-schenkl-csel-32-2.31"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:57e78f740ee6d75fa22d3e7cf21d2e7a0c7fff229d521f3b03cb4bcf82081921"
+context = "The rule on his shoulder: the power of the godhead over the body’s passion, or the cross that stands above the body. Reading 1, Introit."
+
+[[bindings]]
+source_id = "passage.ambrose.de-abraham.1845-migne-pl-14.1.77"
+role = "context"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:4cfe3113e442aaf01d2edfb74879ce95dbc4205d92ace9da90ef16ee73a4a776"
+context = "The ram that hung by its horns, and the rule on his shoulder: flesh raised from the earth by a higher power. Checked and not used."
+
+[[bindings]]
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxxi-circumcision-two-masses"
+role = "reception"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:27c992739b3b67103c2239668d19efab1313c08571b73b0dec71145752f55801"
+context = "John Beleth on this day: two Masses, Vultum tuum and Puer natus est nobis, with the Gospel of Lk 2:21."
+
+[[bindings]]
+source_id = "artifact.justin-martyr.dialogus-cum-tryphone.2026-sophia-scriptura-archambault-greek.complete-greek-json-65c836be"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+source_fingerprint = "sha256:6c792ea05d280f364509af65152917cabcfc0cdb9caf4990da04556f4bb98fb1"
+context = "Justin, Dialogus 41.4, 76.3 and 126.1, in Greek: the eighth day as a figure of the true circumcision, through him who rose on the first day; Isaiah’s Angel of great counsel, who alone taught openly what the Father had counselled for men. Web text, fetched; equal to the registered hash; not compared with a page. Support, readings 1 and 2."
+loci = ["41.4", "76.3", "126.1"]

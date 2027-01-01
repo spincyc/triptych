@@ -1,0 +1,258 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity"
+provider = "claude"
+run_id = "f3b01cd6d389e679"
+workflow = "proper-study"
+workflow_version = 26
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 19
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 1
+disposition = "PASS"
+run_id = "f3b01cd6d389e679"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "f3b01cd6d389e679"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "f3b01cd6d389e679"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "f3b01cd6d389e679"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-008"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, paragraph 4 (lines 22-24), paragraph 9 (lines 54 and 57-59), paragraph 10 (lines 65-67)"
+problem = "Three places are harder to follow on one hearing than the rest. (1) Bernard's two proofs are two sentences in a row that open on a subject clause: «Que no había cometido ningún pecado, dice, se ve por su edad…», «Y que tampoco había heredado el de Adán se sabe por su Padre…». The listener must hold the clause until the verb comes, at the point where the argument needs him most. (2) The report of the Preface keeps the build of the Latin, visibiliter Deum cognoscimus, per hunc … rapiamur: «conocemos a Dios de manera visible, y que por él, que se ha dejado ver, somos llevados a amar lo que no se ve». It sounds translated, and «por él» comes before the listener knows that the Son is meant. (3) In paragraph 9 «Dios no ha dejado de amar al pueblo que la recibió» follows the end of the old sign with no «pero», and «Dios lo llama también a él. Hable con el sacerdote» passes from «él» to an imperative for «usted»."
+required_result = "The same content in the order of speech. For example: «Jesús no había cometido ningún pecado, dice, y se ve por su edad: era un niño de ocho días. Tampoco había heredado el de Adán, porque su Padre es Dios y su madre es virgen.» For the Preface: «Dice también que en su Hijo hecho hombre vemos a Dios, y que él nos lleva a amar lo que no se ve.» In paragraph 9: «Pero Dios no ha dejado de amar al pueblo que la recibió», and «Dios también lo llama; que hable con el sacerdote.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-009"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, paragraphs 5 to 7 (lines 27-43) and paragraph 13 (lines 91-92)"
+problem = "The same two statements are made more often than the argument needs. That Jesus did not need the remedy is asked in paragraph 4, said in the first sentence of paragraph 5, said again in its last words («aunque a él no le hacía falta», line 31), and recalled in paragraph 13 (line 92). «Por nosotros» is heard six times in paragraphs 5 to 7. Paragraph 6 ends on «Nada de eso lo hizo por su propio bien, sino por el nuestro», which repeats in the negative the sentence just before it; without it nothing is lost. The recall in paragraph 13 is earned, because the Postcommunion itself speaks of a remedy. The others weaken it."
+required_result = "Each statement made once where it is argued and once where it returns. For example, paragraph 6 ends at «Por nosotros nació, por nosotros recibió la circuncisión y por nosotros murió.», and paragraph 5 ends at «…y el remedio lo recibió la cabeza, que es Cristo.» If the last sentence of paragraph 6 goes, the note's remark that the homily tells Bernard's single motive (II, 3) without naming him still fits the sentence that stays."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-010"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex, paragraph 13 (lines 89-93), with paragraph 12"
+problem = "Within five lines the listener hears that the Church asks Communion to cleanse us of guilt («que la comunión nos limpie de culpa») and that one must come to Communion already in the grace of God. Both are true, but the speech does not say how they stand together, nor does it tie «en gracia de Dios» to the confession it has just spoken of in paragraph 12. Someone with a grave sin may take the first sentence as leave to communicate without confessing. The last sentence is also impersonal («hay que acercarse»), where the exhortations around it speak to «ustedes»."
+required_result = "One plain sentence, spoken to the people, that joins Communion to the confession of paragraph 12. For example: «Por eso, acérquense a comulgar en gracia de Dios, y si alguno tiene un pecado grave, que se confiese antes.» No explanation of the prayer is needed beyond that."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-011"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex, lines 22-28, 49 and 55"
+problem = "Three small inaccuracies in the note. (1) «En ese comentario, y no en la homilía, está lo que se dice de la fe»: in the rest of the note «la homilía» is the present one (lines 1, 10, 32, 37, 53), so the sentence can be read as saying that this homily does not speak of faith, which it does in paragraph 3. Bede's homily is meant. In line 49 «en la misma homilía» is also Bede's, and three other authors stand between it and his title. (2) The decree of 1439 is reported without its «solum» (eam solum per passionem Christi dandam esse figurabant); the accepted study has it («solo por la pasión de Cristo había de darse»). (3) «San Ambrosio y san Bernardo reconocen en el niño circuncidado al del Introito»: what they cite is the verse of Isaiah from which the Introit comes, and Bede does the same in Homiliae I, 10 (puer qui natus est nobis, et filius qui datus est nobis), as the study's own list says."
+required_result = "For example: «Lo que la predicación dice de la fe está en ese comentario, y no en la homilía de Beda: …»; «…no causaban la gracia, sino que figuraban que solo por la pasión de Cristo había de darse»; «(san Ambrosio, san Beda y san Bernardo reconocen en el niño circuncidado al niño de Is 9, 6, de donde sale el Introito)»."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-01"
+severity = "advisory"
+location = "research/interpretations.md, reading 1, Controlling claim: 'The eighth day is the sign of that second renewal.'"
+problem = "The sentence follows Bede's commentary on Lk 2:21 and limits the eighth day to the renewal of the last day. Bede there gives it to both renewals: 'utraque hæc nostra ... et moderna et futura ... innovatio, et in ejus resurrectione præfigurata' (In Lucam I, PL 92). Difficulty 3 of the same reading says this rightly ('hold both, as Bede does'). An author who starts from the controlling claim could credit Bede with half of what he says."
+required_result = "The controlling claim says that for Bede the eighth day signifies both renewals, now and at the resurrection; or the narrower sentence is given to an author who holds it. Until then a study follows difficulty 3."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-02"
+severity = "advisory"
+location = "research/interpretations.md, reading 1, Difficulty 2: 'to show that his flesh is true (Theophylact, Aquinas)'"
+problem = "The list of reasons leaves out Bernard, who gives this one in so many words: «la circuncisión prueba la verdad de la humanidad asumida» (In Circumcisione I, in the passage bound as circumcision-1). The same list names him for three other reasons, so a reader may think that he does not give this one."
+required_result = "Bernard is added to the authors who say that the circumcision shows the truth of his flesh."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-03"
+severity = "advisory"
+location = "research/interpretations.md, reading 3, Offertory ('which for him only says the same again'); research/source-bindings.toml, Bellarmine on Ps 88"
+problem = "The remark is true: I read it on p. 96 of the volume, in the middle of explanation 14 ('hoc idem repetitur aliis verbis in sequenti versiculo') and in explanation 15 ('nihil enim est aliud, nisi repetitio illorum verborum'). But the two passages bound for explanation 14 hold its opening and its end, not these words, and nothing is bound for explanation 15. Only scope.md 11.2 gives the place."
+required_result = "The words are bound at their locus (explanation 14, middle, or explanation 15), or interpretations.md points to scope.md 11.2 for them. A study that does not use the remark needs nothing."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-04"
+severity = "advisory"
+location = "research/review-dependencies.toml, last comment: 'The chronology engine seals the corpus files it reads, so they are not listed.'"
+problem = "This is not so under the seal of this run (proper-study-v6), which takes the chronology record, its two TeX files and the sources that chronology.toml cites. The six corpus files that the computation opens (bindings, composition, events, gaps, orientation and profiles, under src/sources/chronology) are not among the sealed files. Nor are six sources of the reader's rows: Haydock on Ps 88 (Ethan), on the composition of Titus and of Hebrews; Lapide's argument to Titus; Catholic Encyclopedia articles 09420a and 12533a. The research fragment itself says that these need no declaration, so the author followed the instruction; the wording is older than the narrow seal. The generated rows are held to the corpus by the two --check commands, which pass."
+required_result = "Either the six corpus files and the six source records are declared, as several sibling Spanish guides declare the corpus files, or the comment says what is sealed and that the --check commands guard the rest. The mismatch between the research fragment and the v6 seal is for the workflow's maintainer."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-05"
+severity = "advisory"
+location = "research/scope.md, section 9, the lines on Ps 88:12, 15 and on Heb 1:1-2"
+problem = "The summary is narrower than the record it describes. It says that the setting of Psalm 88 'is the fall of Jerusalem'; the generated row, from Haydock, gives two proposals, a captive who laments the fall or David speaking as Ethan, and says that the dates are only for the fall. For Hebrews it gives 'about A.D. 63' alone, where the record has proposals from about 60 to 64; for Titus it does give the range."
+required_result = "Section 9 gives both proposals for Psalm 88 and the range for Hebrews. Prose that speaks of either follows the generated rows and not this summary."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-019"
+severity = "advisory"
+location = "sections/50-comparacion.tex L36-38"
+problem = "The comparison says that Chrysostom and Cyril of Jerusalem speak of the two comings 'aunque ellos parten de la Epístola'. This is true of Chrysostom (homily 5 on Titus). Cyril is explaining the article of the Creed on Christ's coming as judge, and brings Titus 2:11-13 as one of his proofs, as sections/40 L19-25 and sections/90 L35-36 say themselves."
+required_result = "Say what each one starts from. For example: «…es muy parecido a lo que dicen de las dos venidas Crisóstomo, que explica la Epístola, y Cirilo de Jerusalén, que explica el Credo y la cita como prueba; Beda parte del Evangelio.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-020"
+severity = "advisory"
+location = "sections/30-el-nombre.tex L140-147"
+problem = "The sentence in the block is not a remark of fray Luis. It is his translation of Bernard's own sentence in In Circumcisione II, 4 (in Sabbatismus: «Tienes, pues, en todos estos títulos al único Jesús; y de ningún modo podría llamarse ni ser Salvador si le faltara alguno de ellos»), as the note in renderings.toml records. The text does say that he translated the passage, but «Antes de explicar los títulos uno por uno, escribe:» and a credit to fray Luis alone let the reader take it for a second author's judgement."
+required_result = "Name the sentence as Bernard's in fray Luis's Spanish. For example: «Fray Luis de León, agustino español del siglo XVI, tradujo este pasaje en De los nombres de Cristo. La frase con que Bernardo reúne los títulos, antes de explicarlos uno por uno, suena así en su castellano:»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-021"
+severity = "advisory"
+location = "sections/40-la-gracia-y-la-gloria.tex L195"
+problem = "«San Agustín explicó cómo se pasa de una a otra»: after the Bellarmine quotation, 'una' and 'otra' can only be the first and the second coming. At Enarr. in Ps. 97, 3 Augustine explains how one passes from faith to sight («Videbimus per speciem, si nunc videamus per fidem»). He touches the last day only through 1 Jn 3:2. The link with the two comings is the study's, and the sentence gives it to him."
+required_result = "Let the sentence say what Augustine explains. For example: «San Agustín explicó cómo se llega de ver por la fe a ver cara a cara.» The link with the second coming can follow as the study's own."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-022"
+severity = "advisory"
+location = "sections/20-al-octavo-dia.tex L223-226, and the same words in research/renderings.toml, beda-lc-2-21-renovar"
+problem = "«la vejez de nuestra naturaleza, presente en él, había de renovarse» can be heard as saying that the old age, which is the age of sin, was present in Christ. Bede's words are «nostræ in se naturæ vetustatem docuit innovandam»: what is in him is our nature. The clause just before («que no las había») protects the sense, so no reader is led into error, but the phrase makes one stop."
+required_result = "Attach 'en él' to the nature or to the renewal. For example: «…sino que enseñó que en él había de renovarse lo viejo de nuestra naturaleza», with the same change in the record."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-023"
+severity = "advisory"
+location = "sections/40-la-gracia-y-la-gloria.tex L42, and the same words in research/renderings.toml, casiano-apparuit"
+problem = "«expresó el nacer de la nueva gracia y del nacimiento» is hard to follow in Spanish: a birth of the birth. Cassian's word is ortum, a rising, and his whole point is that apparuit is said of light."
+required_result = "Render ortum as the rising of a light. For example: «pues al decir “apareció” expresó el amanecer de la nueva gracia y del nacimiento, porque…», with the same change in the record."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-016"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/sintesis/10-comentario.tex lines 111 and 311; note in sections/sintesis/04-temas.tex lines 25-30"
+problem = "Two quotations of Bernard in the Sabbatismus translation print 'Is 9,5' for the verse that the study itself calls Is 9, 6 in the inventory, the themes and the references. The expansive study explains that Bibles with the Hebrew numbering call it Is 9, 5; the concise study has no such explanation, and its note speaks only of the numbering of the psalms. A reader who looks up the reference in a Torres Amat Bible finds the wrong verse."
+required_result = "The concise study says once that the two references are to the same verse, for example at the end of the note in the themes: «En las citas de san Bernardo, Is 9, 5 es este mismo versículo, según la numeración hebrea.» The quotations stay as they are."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-017"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/sintesis/01-inventario.tex line 4 (Colecta)"
+problem = "«La Iglesia pide notar que la Virgen intercede por nosotros» is awkward Spanish for the Collect's sentiamus: «notar» suggests noticing a detail. The themes page reports the same petition well («que sintamos que ella intercede por nosotros»), so the two pages also differ on one word of the prayer."
+required_result = "The inventory reports the petition in the words of the themes page, for example: «La Iglesia pide sentir que la Virgen intercede por nosotros.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-018"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/sintesis/04-temas.tex lines 80-81"
+problem = "«La circuncisión va en una oración subordinada, y la principal es la del nombre» uses «oración» as a term of grammar. Everywhere else in this study «oración» is a prayer of the Mass, and a parishioner may not know the school term. The observation itself is sound."
+required_result = "The same observation is made without the grammatical term, for example: «San Lucas menciona la circuncisión de paso; lo que cuenta es que le pusieron el nombre que el ángel había dicho a María antes de que concibiera.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-019"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/sintesis/04-temas.tex lines 12-16 and 53-106"
+problem = "The themes open with three questions and say that each gives a way to explain the Mass, but the walk through the texts that follows does not say where each question arises, and the reader meets them again only when the commentary begins. Jerome is the only Father whose reasoning is given (Is 9, 6 and Tit 2, 14); from the Gradual to the Postcommunion no Father is heard. The profile asks these pages to develop a thesis with the Fathers' reasoning. The walk is otherwise clear, full of textual detail and free of padding, and the first paragraph of the commentary answers the three questions, so the reader is not left without them."
+required_result = "The walk takes up each question once, at the text that raises it, and at least one Father's reason is given in the second half, moved from the commentary and not repeated there. For example, at the Gospel: «Aquí nacen las dos primeras preguntas: por qué se circuncida a un niño sin pecado, y quién es el que recibe ese nombre.» At the Epistle: «Pablo habla en una sola frase de lo que ya ha venido y de lo que se espera; de ahí sale la tercera pregunta.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-020"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/1962/es-us/propers/temporal/08-octave-of-the-nativity/sections/sintesis/10-comentario.tex lines 210-243 (El trono)"
+problem = "The section begins by saying that the Offertory changes more than any other text from one interpretation to another, and then does not say which answer belongs to which. Chrysologus and Bernard (the owner of heaven acts for others), the throne promised to David, and Bernard and Augustine on justice and judgment follow one another, and the reader has to assign them. The section «La luz y la salvación vista» does name the starting point of each answer."
+required_result = "Each of the three answers names its interpretation in a few words, for example: «Quien empieza por el rito se fija en el primer versículo.»; «Quien empieza por el nombre piensa en el trono de David.»; «Para quien espera entre las dos venidas, el trono se prepara ahora en el alma.» The attributions to the authors stay as they are."
