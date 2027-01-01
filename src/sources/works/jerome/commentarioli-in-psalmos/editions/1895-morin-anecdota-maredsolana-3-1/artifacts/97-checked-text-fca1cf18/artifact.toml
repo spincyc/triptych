@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.97-checked-text-fca1cf18"
+edition_id = "edition.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one short note of Jerome as Germain Morin printed it in 1895. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.ia-leaf-0100-8cce690a (sha256 8cce690a2b6c4574dedb36b582c5c81b8369e488ff51e854e818a34e58960b5d). The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "fca1cf18dec00f6eb3a7ca43ee12521394679e8ec19c4b9ff1a38ffe1491c632"
+byte_size = 74
+path = "src/sources/works/jerome/commentarioli-in-psalmos/editions/1895-morin-anecdota-maredsolana-3-1/artifacts/97-checked-text-fca1cf18/jerome-commentarioli-97.txt"
+derived_from = "artifact.jerome.commentarioli-in-psalmos.1895-morin-anecdota-maredsolana-3-1.ia-leaf-0100-8cce690a"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page. A unit that crosses a page is divided there. Keep the printed wording, spelling and punctuation. Join words divided at a line end, close the printer’s spaces before punctuation and inside quotation marks, and print the small capitals of the Hebrew word as capitals. Italics, line numbers, the apparatus and the notes are omitted."
+indexable = true
+encoding = "utf-8"

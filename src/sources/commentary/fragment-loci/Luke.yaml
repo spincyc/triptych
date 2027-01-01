@@ -18755,8 +18755,14 @@ fragments:
     first_verse: 29
     last_chapter: 1
     last_verse: 30
+  - token: Ps
+    first_chapter: 97
+    first_verse: 2
+    last_chapter: 97
+    last_verse: 2
   basis: The section quotes Gabriel’s promise, Mary’s song and the song of Zacharias, and says of each what it shows about
     the God who spoke to the fathers. It then explains the knowledge of salvation by John’s witness to the Lamb.
+    For the name of saving power it quotes Psalm 97:2.
   composition_date_unestablished: The work record has no composed year, and the retained ANF volume was not read for one.
 - passage_id: passage.ambrose.expositio-evangelii-secundum-lucam.latin-migne-corpus-corporum-web-2026-09-05.luke-4-44
   work_id: work.ambrose.expositio-evangelii-secundum-lucam
@@ -60288,17 +60294,21 @@ fragments:
     first_verse: 29
     last_chapter: 1
     last_verse: 30
-  basis: Both texts follow Gabriel’s promise of David’s throne with Mary’s praise of God’s fidelity to Abraham and
-    the canticle of Zacharias. John’s witness to the Lamb explains the promised knowledge of salvation and returns
-    at the close.
-  composition_date_unestablished: The work record has no composed year, and the retained ANF volume was not read for
-    one.
+  - token: Ps
+    first_chapter: 97
+    first_verse: 2
+    last_chapter: 97
+    last_verse: 2
+  basis: Both texts follow Gabriel’s promise of David’s throne with Mary’s praise of God’s fidelity to Abraham and the canticle
+    of Zacharias. John’s witness to the Lamb explains the promised knowledge of salvation and returns at the close. For
+    the names of the Saviour Irenaeus quotes Psalm 97:2, the Lord has made his saving known before the nations.
+  composition_date_unestablished: The work record has no composed year, and the retained ANF volume was not read for one.
   english_versions:
   - passage_id: passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.10.2
     coverage: whole
-    basis: Both texts follow Gabriel’s promise of David’s throne with Mary’s praise of God’s fidelity to Abraham and
-      the canticle of Zacharias. John’s witness to the Lamb explains the promised knowledge of salvation and returns
-      at the close.
+    basis: Both texts follow Gabriel’s promise of David’s throne with Mary’s praise of God’s fidelity to Abraham and the
+      canticle of Zacharias. John’s witness to the Lamb explains the promised knowledge of salvation and returns at the
+      close.
 - passage_id: passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-10-5
   work_id: work.irenaeus.adversus-haereses
   no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition identify
@@ -73113,3 +73123,112 @@ fragments:
   composition_date_unestablished: The heading in Feltoe’s translation gives the feast and the sermon’s place among those
     for it, and no year.
   constituent_of: edition.nicene-and-post-nicene-fathers.series-2-volume-12.new-york-1895
+- passage_id: passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.4-5
+  work_id: work.william-durandus.rationale-divinorum-officiorum
+  no_harvest_alias: No group in work-aliases.yaml names William Durandus or his Rationale divinorum officiorum.
+  composition_date_unestablished: The Lyon printing of the chapter gives no year of composition, and the work record establishes
+    none.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 21
+  basis: Rationale VI.15, articles 4 and 5, on the circumcision of Christ on the eighth day (Luke 2:21), by the command
+    of Leviticus 12. The eighth day stands for the age of those who rise. The two circumcisions are from sins now and from
+    all corruption then, and the old rite gave in its time remission of sins.
+  additional_extents:
+  - token: Lev
+    first_chapter: 12
+    first_verse: 3
+    last_chapter: 12
+    last_verse: 3
+- passage_id: passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.16
+  work_id: work.william-durandus.rationale-divinorum-officiorum
+  no_harvest_alias: No group in work-aliases.yaml names William Durandus or his Rationale divinorum officiorum.
+  composition_date_unestablished: The Lyon printing of the chapter gives no year of composition, and the work record establishes
+    none.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 21
+  basis: Rationale VI.15, article 16. Five things make the day solemn; the third is the giving of the new and saving name,
+    the fourth the first shedding of the blood of Christ and the fifth his circumcision, which are the matter of Luke 2:21.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.4
+  work_id: work.leo-the-great.sermones
+  no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This is a sermon on the Nativity.
+  composition_date_unestablished: The Spanish edition numbers the sermon and gives no year for it, and the work record establishes
+    none.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 2
+    first_verse: 12
+    last_chapter: 2
+    last_verse: 12
+  basis: Sermon 22.4. The enemy saw the child cry, saw him in swaddling clothes (Luke 2:12) and submitted to circumcision
+    (Luke 2:21, which Leo does not cite), and was deceived, because the power of the godhead was hidden under our weakness.
+  additional_extents:
+  - token: Luke
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 21
+- passage_id: passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-3-3-4
+  work_id: work.bernard-of-clairvaux.sermones-de-tempore
+  no_harvest_alias: The Bernard of Clairvaux group in work-aliases.yaml covers Homiliae super Missus est. Neither Sermones
+    de tempore nor this sermon appears in that group.
+  composition_date_unestablished: The Latin and Spanish headings in the Sabbatismus edition give no year for the sermon.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 21
+  basis: In Circumcisione III.3-4. Christ is made less than the angels a second time when he is circumcised (Luke 2:21)
+    and marked with the form of a sinner. The sentence of Genesis 17:14 cannot fall on him; the head takes for the members
+    a cure that it does not need, and he who gave the law submits to it (Galatians 4:4).
+  additional_extents:
+  - token: Gen
+    first_chapter: 17
+    first_verse: 14
+    last_chapter: 17
+    last_verse: 14
+  - token: Gal
+    first_chapter: 4
+    first_verse: 4
+    last_chapter: 4
+    last_verse: 4
+- passage_id: passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.circumcision-3-11
+  work_id: work.bernard-of-clairvaux.sermones-de-tempore
+  no_harvest_alias: The Bernard of Clairvaux group in work-aliases.yaml covers Homiliae super Missus est. Neither Sermones
+    de tempore nor this sermon appears in that group.
+  composition_date_unestablished: The Latin and Spanish headings in the Sabbatismus edition give no year for the sermon.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 2
+    first_verse: 21
+    last_chapter: 2
+    last_verse: 21
+  basis: In Circumcisione III.11. The eighth day on which the child is circumcised is discretion, mother of the virtues,
+    which cuts away excess.
+- passage_id: passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2
+  work_id: work.leo-the-great.sermones
+  no_harvest_alias: Leo’s reviewed harvest group is his sermons on the Lord’s Passion. This is his second sermon on the Nativity.
+  numbering: vulgate
+  extent:
+    token: Luke
+    first_chapter: 1
+    first_verse: 35
+    last_chapter: 1
+    last_verse: 35
+  basis: Leo, Sermon 22.2, in Spanish. The angel’s answer to Mary (Luke 1:35) bears witness that God himself is the author
+    of God’s birth in the flesh. That a virgin should conceive, bear and remain a virgin is foreign to human custom and rests
+    on divine power.
+  composition_date_unestablished: The Spanish edition gives the day of the sermon and no year.

@@ -358,12 +358,11 @@ fragments:
     of sanctification and the resurrection of the dead.'
 - passage_id: passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-16-3
   work_id: work.irenaeus.adversus-haereses
-  no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition
-    identify Irenaeus and the work.
+  no_harvest_alias: No harvested title group identifies Adversus haereses. The five books in the Spanish edition identify
+    Irenaeus and the work.
   text_date: 182
-  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the
-    episcopate of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is
-    undated.
+  text_date_basis: The ANF I introduction (retained OCR lines 37204–37206) dates the work to 182–188 during the episcopate
+    of Eleutherus. The ordering year is the beginning of the editors’ range. The individual section is undated.
   numbering: vulgate
   extent:
     token: Rom
@@ -371,9 +370,10 @@ fragments:
     first_verse: 1
     last_chapter: 1
     last_verse: 4
-  basis: Section 3.16.3 entire. Irenaeus takes Romans 1:1–4 with Romans 9:5 and Galatians 4:4–5 for one God and
-    one Jesus Christ, son of David by his birth from Mary and Son of God. He adds the angel’s words in Luke 1:32 and
-    the testimony raised up in Jacob, Psalm 77:5–7. Mark 1:1–2 and the other texts receive no extent.
+  basis: Section 3.16.3 entire. Irenaeus takes Romans 1:1–4 with Romans 9:5 and Galatians 4:4–5 for one God and one Jesus
+    Christ, son of David by his birth from Mary and Son of God. He adds the angel’s words in Luke 1:32 and the testimony
+    raised up in Jacob, Psalm 77:5–7. Mark 1:1–2 and the other texts receive no extent. He calls the one whom the prophets
+    announced Emmanuel, messenger of the Father’s great counsel, Isaiah 9:6 after the Septuagint.
   additional_extents:
   - token: Rom
     first_chapter: 9
@@ -395,6 +395,11 @@ fragments:
     first_verse: 5
     last_chapter: 77
     last_verse: 7
+  - token: Is
+    first_chapter: 9
+    first_verse: 6
+    last_chapter: 9
+    last_verse: 6
 - passage_id: passage.richard-challoner.new-testament-annotations.gutenberg-1581.rom-1-26
   work_id: work.richard-challoner.new-testament-annotations
   no_harvest_alias: The historic harvest lacks a Richard Challoner New Testament annotations title group.
@@ -41403,3 +41408,32 @@ fragments:
     God and do not waver, but know that he is able to do what he promised (Rom 4:20-21): the nations are his children by
     faith.'
   composition_date_unestablished: The Spanish edition gives the day of the sermon and no year.
+- passage_id: passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.15.12-13
+  work_id: work.william-durandus.rationale-divinorum-officiorum
+  no_harvest_alias: No group in work-aliases.yaml names William Durandus or his Rationale divinorum officiorum.
+  composition_date_unestablished: The Lyon printing of the chapter gives no year of composition, and the work record establishes
+    none.
+  numbering: vulgate
+  extent:
+    token: Rom
+    first_chapter: 4
+    first_verse: 11
+    last_chapter: 4
+    last_verse: 11
+  basis: Rationale VI.15, articles 12 and 13. Durandus gives four reasons why circumcision was changed into baptism and
+    ends them on the Apostle’s word that Abraham received circumcision only as a sign, Romans 4:11.
+- passage_id: passage.thomas-aquinas.summa-theologiae.2026-12-16-latin-corpus-thomisticum-baptism.iii-70-4-corpus
+  work_id: work.thomas-aquinas.summa-theologiae
+  no_harvest_alias: The alias table for Thomas Aquinas has no group for Summa theologiae or Summa theologica. The article
+    belongs to the Tertia pars of the Summa.
+  composition_date_unestablished: The Latin web text gives no date of composition for the article.
+  numbering: vulgate
+  extent:
+    token: Rom
+    first_chapter: 4
+    first_verse: 11
+    last_chapter: 4
+    last_verse: 11
+  basis: 'Summa theologiae III, q. 70, a. 4, the body. Circumcision gave grace in so far as it was a sign of faith in the
+    passion of Christ to come. Aquinas rests it on Romans 4:11: Abraham received the sign of circumcision, a seal of the
+    justice of faith, so that justice was signified as coming from faith and not from the sign.'

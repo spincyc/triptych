@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-1-l1-two-speakings-text-26052020"
+edition_id = "edition.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Thomas Aquinas’s thirteenth-century Latin is in the public domain in the United States. The extraction keeps the historical Latin only; Corpus Thomisticum’s navigation, markup, paragraph numbers and wrapper are excluded."
+rights_jurisdiction = "United States"
+provenance = "Derived on 31 December 2026 by the source-registration stage of the Claude es-US proper study of the 1962 Octave of the Nativity (run f3b01cd6d389e679) from the complete page, fetched again that day and equal to the registered SHA-256. No source wording was supplied by a model."
+retrieved = "2026-12-31"
+sha256 = "26052020b0c3498694aac8813b80d82c405dc14bd061dd01ec2eebaf718b96d7"
+byte_size = 2010
+path = "src/sources/works/thomas-aquinas/super-hebraeos/editions/2026-12-14-corpus-thomisticum/artifacts/che01-1-l1-two-speakings-text-26052020/super-hebraeos-1-l1-extracts.txt"
+derived_from = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+transformation = "Decode ISO-8859-1; take the P element titled Super Heb., cap. 1 l. 1; strip markup, decode entities and normalize whitespace; cut eight runs of whole sentences by script and write one to a line, each opened by a braced locator. The Latin wording is not altered. Between the fourth line and the fifth the analysis of what speech needs is left out."
+indexable = true
+encoding = "utf-8"
+notes = "MACHINE TEXT: this is the site’s electronic Latin and was not compared with a printed page. EXTRACTS from the lecture on Hebrews 1:1-2."
