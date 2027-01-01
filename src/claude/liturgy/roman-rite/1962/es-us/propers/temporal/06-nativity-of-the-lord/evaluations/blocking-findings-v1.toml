@@ -1,0 +1,164 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/06-nativity-of-the-lord"
+provider = "claude"
+run_id = "80b3458ad10f4b8c"
+workflow = "proper-study"
+workflow_version = 26
+stage = "study-review"
+iteration = 4
+disposition = "CHANGES_REQUIRED"
+standing = 2
+accepted_count = 0
+advisory_count = 8
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 0
+disposition = "PASS"
+run_id = "80b3458ad10f4b8c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 4
+disposition = "CHANGES_REQUIRED"
+run_id = "80b3458ad10f4b8c"
+workflow = "proper-study"
+workflow_version = 26
+standing = 2
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-032"
+severity = "blocking"
+location = "sections/20-dos-nacimientos.tex, line 76 (subsection «Del seno, antes del lucero, te engendré»)"
+problem = "After quoting Augustine on the Father's womb («De lo secreto, de lo oculto; de mí mismo, de mi sustancia»), the study explains the eternal birth in its own words: «El Hijo no fue hecho de otra cosa. Es de lo mismo que el Padre.» In ordinary Spanish that says that the Son was made, only not from something else. The Creed of these same Masses says the opposite with the same verb: genitum, non factum, consubstantialem Patri. Augustine's words at Enarrationes in Psalmos 109, 16 (Ex secreto, ex occulto; de meipso, de substantia mea) have no «made» in them. The sentence stands where the study teaches the birth from the Father, on which the first interpretation rests, half a page after Ambrose is shown answering the Arians. «Es de lo mismo que el Padre» is also too vague to carry the doctrine."
+required_result = "The explanation says that the Son was begotten and not made, and that he is of the same substance (or nature) as the Father, and no longer suggests that he was made. For example: «El Hijo no fue hecho. Fue engendrado, y es de la misma sustancia que el Padre.» The two sentences that follow, on the stars and on «antes del lucero», can stay."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-033"
+severity = "blocking"
+location = "sections/60-comparacion.tex, whole section (table, lines 5-10; paragraph, lines 12-16)"
+problem = "The three-document profile asks the expansive study to end with «a short comparison showing what the interpretations share and where their answers differ», and asks that the relation between complementary readings be explained concretely. The section never says what the four share, nor that they are compatible. The table sets four questions side by side. Its last column and the only paragraph of prose are about authors who disagree inside one interpretation (Ps 95, Ps 109), not about the four interpretations. No other section supplies it: the opening (lines 27-32) announces four subjects, and the scope appendix (lines 44-47) says only that the questions are the study's own. A parishioner who has read the same Introit, Secret and psalm verses explained four times is not told whether these are rival answers or one faith looked at from four questions. The reviewed research has the answer ready (research/interpretations.md, the table of questions under «Before the readings» and the lines after it: the four use the same texts and do not compete; who he is, how he is known, what passes between him and us, what follows for the world; and its «Comparison» section). The study leaves it out."
+required_result = "The section says in a few plain sentences what the four interpretations hold in common, that they do not contradict one another, and how their answers differ. Two to five sentences are enough, without a roll call of texts, and the last page of the section has room for them. For example: «Las cuatro interpretaciones confiesan lo mismo: el Hijo único de Dios ha nacido de María para salvarnos. Explican los mismos textos y no se contradicen; cada una hace otra pregunta. La primera pregunta quién es el niño; la segunda, cómo llegamos a conocerlo; la tercera, qué toma de nosotros y qué nos da; la cuarta, qué pide su llegada a un mundo que ya es suyo.» One text that receives different answers would make it concrete. The hermosura of Ps 92 is already in the study: the humanity he took (Rupert, first and fourth), the beauty put on for the Church in baptism (Ambrose, third), the garment of the victor (Bernard, fourth)."
+repair_target = "study"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-NAZIANZEN-38-4-LOCUS"
+severity = "advisory"
+location = "research/interpretations.md:602 (exchange, 'Section 3 has the feast given so that we may put off the old man'); research/scope.md:128 and 394; research/source-bindings.toml, binding 316 (loci and context); research/source-dispositions.toml, row of binding_index 316"
+problem = "The sentence on putting off the old man and putting on the new is in section 4 of Nazianzen's Oration 38, not section 3. PG 36:313-316, read on the page images, ends section 3 with the two names of the feast, Theophany and Birthday, and begins section 4 with 'Hoc festum nostrum est … deposito veteri homine'. The electronic text prints section 4 inside its unit 38.3 and marks it [4]. A reader sent to 38.3 would not find the words there."
+required_result = "The five places cite 38.4 (PG 36:315-316) for the old man put off, and keep 38.3 only for the names Theophany and Birthday. The binding may say that the file prints section 4 within its unit 38.3."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-AQUINAS-IS-9-2-STALE"
+severity = "advisory"
+location = "research/source-dispositions.toml, row of binding_index 319 ('His words on Is 9:2 have no passage'); research/scope.md:351 ('Read, and still without a passage: … and on Is 9:2')"
+problem = "Both statements are out of date. Binding 523, passage …1863-parma.isaiah-9-1-5, is admitted and gives Aquinas on Is 9:1-5 in the public-domain Parma text of 1863; its own row says so. The record therefore contradicts itself on whether his exposition of the dawn Introit's verse may be quoted."
+required_result = "Row 319 names binding 523 for Is 9:1-5 beside bindings 418 and 429, and scope.md:351 no longer lists Is 9:2 among the texts without a passage."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-VERBUM-TWO-SPANISH-WORDS"
+severity = "advisory"
+location = "research/renderings.toml:1075 (agustin-s-189-3-renacer) and 1135 (bernardo-cant-22-5-pastores)"
+problem = "These two own renderings put 'la Palabra' for Verbum. The other own renderings that translate it (lines 746, 1285 and 1355) have 'el Verbo', as do Torres Amat's John 1 and Vilariño's Preface, which the guide quotes. Line 1355 treats the same verses as line 1135. In line 1075 the feminine noun is then taken up by the masculine 'él'. A reader would meet two words for one name in the same argument."
+required_result = "Both renderings say 'el Verbo', with their pronouns and participles in agreement. The published Sabbatismus Spanish at line 617, which has 'La Palabra', stays as printed."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-DEPENDENCY-NOTE-SIX-EDGES"
+severity = "advisory"
+location = "research/review-dependencies.toml, header comment on the index of passage loci"
+problem = "The comment says that every admitted row rests on the declared fragment-loci files. Six admitted passages have their Catena entries in files that are not declared: Bernard, In vig. 5.4 (Ecclus.yaml); Leo 25.4 (Gal.yaml), 21.1 (Job.yaml) and 28.1 (Phil.yaml); Jerome on Mic 5:2 in Latin and in Spanish (Mich.yaml). Nothing controlling is missing, because the review inputs seal all 447 admitted edges themselves; only the sentence is wrong."
+required_result = "Either the five files are declared, or the comment says that the entries of these six passages stand in files outside the list and are sealed by the engine."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-034"
+severity = "advisory"
+location = "sections/60-comparacion.tex, table column «De qué textos parte», lines 7 and 9; paragraph, lines 14-16"
+problem = "Two rows do not describe the interpretations as they now stand. «La luz que se deja ver» is said to start from the Collects of night and dawn, the Preface and the day Alleluia. Section 30 opens on the night Collect, the dawn Introit, the day Gospel and the Preface, its first argument is on the dawn Introit, and the dispute listed in the same row (where Isaiah's light shone) is about that Introit; the dawn Collect comes only at line 164. In «El Rey viene a los suyos» the first dispute listed, which coming Ps 95 sings, belongs to the night Offertory, and the first argument is on the census of the night Gospel; the row names no text of the night. Lines 14-16 also give Augustine's hearing of the Virgin's womb only as a «quizá». That is exact for David as speaker (109, 16), but section 20 (lines 93-96) tells that in 92, 6 he takes «del seno» of the birth in the flesh with no «quizá»."
+required_result = "Each row names texts on which its interpretation and its listed dispute really rest: for the light, the night Collect, the dawn Introit, the day Gospel and the Preface; for the King, the Gospel and Offertory of the night beside those already named. The closing sentence either limits the «quizá» to David as speaker or adds that in another place Augustine hears both births in the verse."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-035"
+severity = "advisory"
+location = "sections/40-el-intercambio.tex, lines 134-137"
+problem = "«El Hijo se despojó de la majestad y del poder, pero no de la bondad» stands as a sentence of its own, with Bernard's name one sentence back. Heard alone, it says that the Son gave up his divine majesty and power, against line 15 of the same section («sigue siendo Dios»). Bernard is explaining Phil 2, 7, which he quotes: «se anonadó a sí mismo... pero se anonadó en majestad y poder, no en bondad y misericordia» (In Nativitate Domini I, 2). He goes on to speak of what was shown to men."
+required_result = "The sentence is plainly Bernard's and keeps its tie to Phil 2, 7, so that it speaks of the lowliness in which the Son came and not of a loss of his divinity. For example: «San Pablo escribe que el Hijo se anonadó tomando la forma de siervo (Flp 2, 7). Se anonadó, explica Bernardo, en la majestad y en el poder, pero no en la bondad, que es lo que podemos imitar.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-036"
+severity = "advisory"
+location = "sections/00-apertura.tex, lines 10 and 19-20; sections/20-dos-nacimientos.tex, lines 46-47 and 112-114; sections/30-la-luz-que-se-deja-ver.tex, lines 6-7; sections/50-el-rey-viene.tex, line 139"
+problem = "Isolated slips of Spanish and of reference, of different kinds. (1) 00, 19-20: «se oye lo que el Padre dijo a su Hijo: «...», como la tradujo... Torres Amat»: «la» has no feminine word to refer to. (2) 00, 10: «plegaria eucarística» is the name used in the later Missal; the same sentence then says «Canon». (3) 20, 112-114: «es otra que la de san Juan» and «la doctrina no cuelga del parecido» are not natural Spanish. (4) 20, 46-47: «otra frase de la Escritura, «Jesucristo es el mismo ayer y hoy»» is the only Scripture quotation of the passage without its place. (5) 30, 6-7: «la aurora canta... el día lee» makes the dawn and the day sing and read, where the study elsewhere says «la Misa de la aurora». (6) 50, 139: «Lo nuevo es que se siente en él un hombre» is first heard as «sentir»."
+required_result = "Each place reads as natural Spanish with a clear reference. For example: (1) «como lo tradujo»; (2) «el canto de alabanza que precede al Canon»; (3) «es distinta de la de san Juan» and «Pero la doctrina no depende de ese parecido»; (4) add (Hb 13, 8); (5) «la Misa de la aurora canta que... y en la del día se lee que...»; (6) «Lo nuevo es que ahora se sienta en él un hombre» or «que ocupe ese trono un hombre»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-037"
+severity = "advisory"
+location = "research/renderings.toml, rows jeronimo-hom-nav-verbo and ambrosio-fe-3-8-nacido"
+problem = "The study prints a better Spanish for these two quotations than the record proposes («fue hecho en favor nuestro»; «no existe el Hijo a causa de nosotros, sino nosotros a causa del Hijo»). The record still has «fue hecho por nosotros», which can be heard as «made by us», and «no es el Hijo por nosotros, sino nosotros por el Hijo». research/production-review.md says so and leaves it to the research stage. The synthesis and the homily draw their quotations from this file."
+required_result = "The two rows carry the Spanish that the study prints, so that the later documents quote the same words."
