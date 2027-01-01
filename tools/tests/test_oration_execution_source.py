@@ -33,8 +33,16 @@ class OrationExecutionSources(unittest.TestCase):
         entries = {self.owner.translation_record_identity(row, document): row for row in self.ledger['entries']}
         for native in self.ledger['execution_sources']:
             row = json.loads(native['record_json']); key = tuple(row['target'])
-            self.assertNotIn(key, entries)
-            self.assertTrue(any(a['mass'] == key[0] and a['proper'] == key[2] for a in self.ledger['untranslated']))
+            # The book's prayer is used for its petition only, so it never becomes
+            # the English of the whole prayer. Since 24 December each of the six
+            # has our own study English for that, made from the Latin.
+            whole = entries[key]; side, = whole['translations']
+            self.assertEqual(side['rights'], 'project-created')
+            self.assertTrue(whole['source_latin_sha256'] and whole['source_latin_passage_id'])
+            self.assertFalse({'source_id', 'source_text'} & set(whole))
+            self.assertNotEqual(side['text'], row['source_binding']['translations'][0]['text'])
+            self.assertNotIn(row['source_id'], json.dumps(whole, ensure_ascii=False))
+            self.assertFalse(any(a['mass'] == key[0] and a['proper'] == key[2] for a in self.ledger.get('untranslated', [])))
             self.assertEqual(row['source_binding']['translations'][0]['text'], self.sources[key]['source_text'])
             self.assertEqual(row['companion']['english_binding'], entries[tuple(row['companion']['target'])])
         self.assertEqual(execution.load_sources(self.calendar_root, 'roman-pre-1955', self.owner), {})
@@ -78,13 +86,18 @@ class OrationExecutionSources(unittest.TestCase):
 
     def test_production_read_missal_renderer_and_refusals(self):
         done=subprocess.run(['node',str(ROOT/'tools/tests/oration_execution_source.mjs'),str(ROOT)],capture_output=True,text=True)
-        self.assertEqual(done.returncode,0,done.stderr);self.assertGreaterEqual(json.loads(done.stdout)['rejected_controls'],28)
+        self.assertEqual(done.returncode,0,done.stderr)
+        # The release gate has refused changed hashes and private fields since
+        # 23 December, so the reader keeps the other 26 refusals.
+        self.assertGreaterEqual(json.loads(done.stdout)['rejected_controls'],26)
 
     def test_independent_public_release_gate(self):
         loader=importlib.machinery.SourceFileLoader('_execution_public_gate',str(ROOT/'tools/public-alpha'))
         spec=importlib.util.spec_from_loader(loader.name,loader);gate=importlib.util.module_from_spec(spec);sys.modules[spec.name]=gate;loader.exec_module(gate)
         payload=read_json('structure/propers/roman-1962.json', ROOT)
-        virtual=ROOT/'src/web/data/structure/propers/execution-source-fixture.json'
+        # The gate admits the registered Missal citations of this payload by its
+        # published path, so the fixture stands at that path.
+        virtual=ROOT/'src/web/data/structure/propers/roman-1962.json'
         original_read=Path.read_bytes
         def check(value):
             def read(path,*args,**kwargs):return json.dumps(value,ensure_ascii=False).encode()if path==virtual else original_read(path,*args,**kwargs)
@@ -104,7 +117,7 @@ class OrationExecutionSources(unittest.TestCase):
             elif change=='private-coverage':bad['execution_source_coverage']['private_field']='PRIVATE'
             with self.subTest(change=change),self.assertRaises(gate.ReleaseError):check(bad)
         catalog=read_json('structure/propers/catalog/roman-1962.json', ROOT)
-        catalog_path=ROOT/'src/web/data/structure/propers/catalog/execution-source-fixture.json'
+        catalog_path=ROOT/'src/web/data/structure/propers/catalog/roman-1962.json'
         def read_catalog(path,*args,**kwargs):return json.dumps(catalog,ensure_ascii=False).encode()if path==catalog_path else original_read(path,*args,**kwargs)
         with patch.object(Path,'read_bytes',read_catalog):
             gate.validate_liturgical_public_data(catalog_path)
