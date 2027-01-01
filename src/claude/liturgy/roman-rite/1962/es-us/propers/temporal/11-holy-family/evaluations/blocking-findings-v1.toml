@@ -50,99 +50,54 @@ run_id = "94eb685728f648aa"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 6
+standing = 1
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "94eb685728f648aa"
 workflow = "proper-study"
 workflow_version = 27
-standing = 6
+standing = 1
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
 
 [[findings]]
 stage = "research-review"
-id = "RES-001"
+id = "RES-010"
 severity = "blocking"
-location = "research/interpretations.md:197"
-problem = "The plan says of Bede in `one-thing-asked`: \"the psalm comes to him from the boy in the temple.\" It does not. In Homily I.12 (PL 94:64) the sentence with Psalm 26, \"Sequamur igitur iter humanæ conversationis ejus … si optamus habitare in domo ejus æterna\", closes his comment on the Lord's going up every year with his parents to the Passover: \"Quod ergo Dominus per omnes annos cum parentibus in Pascha Hierosolymam venit humanæ nimirum est humilitatis indicium.\" Only after it, and after the sentence on frequenting the present Church, does he turn to the boy among the teachers: \"Quod ipse duodenis in templo sedit …\". The third piece of the excerpt, on one majesty and one house, is a separate comment on \"in his quæ Patris mei sunt\". The `says` of `bede-homily-1-12-house` (research/source-pack.toml:772), \"follows the boy's way\", has the same fault, and its `limits` (773) do not warn of it. A writer would move Bede's comment from one verse to another."
-required_result = "Say where the psalm comes from, in both files. For the plan, for example: \"He is preaching on this Gospel. The Lord went up every year with his parents to the Passover, as the Law asked; from that Bede takes the psalm: if we want to live in his eternal house all our days, let us follow his human way and frequent the house of the present Church. Later, on 'my Father's business', he adds that the Father and the Son have one majesty and so one house.\" In the pack, replace \"the boy's way\" with the Lord's human way, shown in his yearly journey with his parents, and say in `limits` that the last piece is on Lk 2:49."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/interpretations.md:211"
-problem = "The Difficulty of `one-thing-asked` sets the homily on Psalm 83 beside Jerome on Isaiah 54 as taking the psalm's tents for this life's, \"against Augustine\". Jerome on Isaiah 54 does. The homily does not. The sentence just before the excerpt `psalm-83-homily-5` reads: \"sic ergo tabernacula et atria et domus non sunt in humili ista terra, sed in excelso, hoc est in regnis caelorum\" (Morin III.2, p. 88), and on verse 2 it explains the tents by the \"aeterna tabernacula\" of Lk 16:9. For this homilist one is still on the way in the tent, but the tent is in heaven. So on where the tents are he stands with Augustine. The plan's own Support paragraph uses him in that sense, and the two sentences cannot both be printed. The `limits` of `psalm-83-homily-5` (research/source-pack.toml:812) warn only of the disputed ascription."
-required_result = "Leave Jerome on Isaiah 54 as the one contrary voice. For example: \"Jerome, on Isaiah 54, takes the psalm's tents as this life's (`jerome-isaiah-54`), against Augustine; both end at the house that does not move. The homily on Psalm 83 puts tents, courts and house all in heaven, and says that only in the house does one dwell (`psalm-83-homily-5`).\" Add to that passage's `limits` that the homily places the tent and the court in heaven, and is not to be given as saying that the tent is this life."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/interpretations.md:213"
-problem = "To the question \"must one despise the home?\" the plan answers with Augustine: \"'If you have your own house, you are poor' is said of trust, not of walls: the nest is made for a time, and good works are done in it.\" Neither half is his. In En. 83, 8 he compares a house of one's own, where thieves are feared, with God's house, which all have and each has whole; he does not speak of trust. In 83, 7 the nest is not the household: it is the faith and the Church, in which alone good works live (\"In ista fide pone pullos tuos; in isto nido operare opera tua\", then \"Altaria tua\"), and he says that pagans and heretics who do such works have found no nest. The sentence is not marked Editorial, so by the plan's own rule a writer will give Augustine a defence of the earthly home that he does not make."
-required_result = "Separate what Augustine says from what the study infers. For example: \"Second: must one despise the home? Augustine says 'If you have your own house, you are poor' of a house where thieves are feared, beside God's house, which each has whole (`augustine-psalm-83-8`). The heart flies to God while the hands do good works here, within the faith of the Church (`augustine-psalm-83-7`). That this leaves the Christian home its worth is **Editorial**; his nest is the Church, not a household.\" Say the last point in the `limits` of `augustine-psalm-83-7` (research/source-pack.toml:748)."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/interpretations.md:70"
-problem = "The claim of `two-fathers` is that both are rightly called his parents because the marriage was true and he is its child, and line 92 says of Augustine and Aquinas, \"They agree on the claim.\" On that last step Aquinas does not commit himself. In III, 28, 1 ad 1 he gives two answers joined by \"vel\". The first is that Joseph was not truly father but was thought so, to guard Mary's name; he takes it from Bede (\"sicut Beda dicit, super Luc.\", words that the excerpt leaves out). Only the second, \"sicut Augustinus dicit\", is the bond of the marriage. In III, 29, 2 he draws no conclusion about the name, as the pack's own `limits` say. The plan reports the two answers at lines 89-90 and then overrides them. research/scope.md:148 refuses Bede as a carrier because he \"gives both answers about the name\"; Aquinas repeats those same two answers. As it stands the full claim has one carrying author."
-required_result = "Word the claim as what both do argue, and give the last step to its owner. Both hold that God alone begot Christ (III, 28, 1), that the marriage was true by the union of souls, and that Christ is its child, in whom its good was fulfilled (III, 29, 2; De nuptiis I). For example: \"**Claim.** God alone begot Christ; and the marriage of Mary and Joseph was a true one, made by the union of their souls, with him for its child.\" Then: \"They agree on the claim. That both are therefore rightly called his parents is Augustine's; Aquinas reports it as the second of two answers, after Bede's that Joseph was only thought to be father, and does not choose.\" Put Bede's name in the `says` or `limits` of `aquinas-st3-28-1-ad-1` (research/source-pack.toml:340-341), and correct the reason in scope.md:147-149."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-005"
-severity = "blocking"
-location = "research/source-pack.toml:183"
-problem = "In `bernard-song-19-7` the study's own Spanish gives \"non acquiescentibus parentibus ejus\" as \"como sus padres no lo comprendían\". Bernard says that his parents did not agree, not that they did not understand. The Spanish puts Luke 2:50 into his mouth and loses his point: the boy gave way to parents who did not assent to his staying, as the young monks should give way to their elders. The passage is there to be quoted."
-required_result = "Translate what he says, for example: \"como sus padres no asentían\" or \"como sus padres no consentían en ello\"."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-006"
-severity = "blocking"
-location = "research/scope.md:98"
-problem = "The search table says of Isaiah 45:15, \"Jerome direct; others while explaining other texts.\" That is not so. Of the 11 works that the same search lists, three others explain the verse itself and are held: Cyril of Alexandria, In Isaiam IV.2 on 45:14-16 (PG 70), who gives \"you are God, and we did not know\" to the repentant nations and says that they call the incarnate one Saviour of Israel; Aquinas, Super Isaiam, on 45:14-15; and Cornelius, whom the pack itself quotes on this verse. Eusebius quotes it in his running comment on 45:12-16 (PG 24). Cyril's comment was in the English guide's record and in this leaf's earlier one, and the section on leads does not say that it was dropped. A study that follows the table will say that Jerome alone among the Fathers explains the Alleluia's verse."
-required_result = "Correct the cell, for example: \"Jerome, Cyril of Alexandria, Aquinas and Cornelius direct; Cyril reads the Greek, which has no 'hidden'. Hilary and others while explaining other texts.\" The two negative results beside it may stay. Name Cyril on Isaiah 45 under \"Read but not used\", or say that he was not read for this version."
+location = "research/interpretations.md:104"
+problem = "The claim of `two-fathers` now ends at the true marriage of Mary and Joseph, so its strongest difficulty is the voice that denies the marriage. The plan does not report it. Of Bernard it says only that Joseph \"earned the name and not the reality\", meaning the name of father, and the `says` of `bernard-missus-2-15` (research/source-pack.toml:417) stops at the same point. But the excerpt itself goes on: \"Nec vir ergo matris, nec filii pater exstitit\", «No fue, pues, ni esposo de la madre ni padre del hijo», though for a time he was called and thought both. Just before, Bernard says that the evangelist writes *vir* \"non quia maritus, sed quod homo virtutis erat\", and at the head of the same argument that Mary was \"desponsata ... non nuptura\". He contradicts the claim and not only the name. Jerome's \"custos potius fuit, quam maritus\" (`jerome-helvidius-19`) is reported, but the only answer given, \"what he denies is a begetting\", does not meet it. Aquinas saw that it bears on the marriage: it is his first objection in the very article that carries the claim (III, 29, 2), and his reply is not in the pack. \"Saints deny it\" also no longer says what is denied. An author who follows this will tell readers that the dissent is about the word \"father\", while the passage he quotes from Bernard says that Joseph was not Mary's husband. The first review passed this paragraph when the claim still turned on the name of parents; the narrower claim puts its whole weight here."
+required_result = "Separate the two points and face the second. For example: \"**Difficulty.** Two things are denied. *The name of father:* [Jerome 4, Bernard, Albert, as now]. *The marriage itself:* Bernard says that Joseph was neither the mother's husband nor the child's father, though for a time he was called both (`bernard-missus-2-15`); Jerome calls him guardian more than husband (`jerome-helvidius-19`). Aquinas takes Jerome's words as an objection and answers that 'husband' there means a consummated marriage (III, 29, 2 ad 1), and Jerome himself speaks in the same place of a 'virginal marriage'. Bernard remains a contrary voice, and is to be printed as one.\" In the pack, let the `says` of `bernard-missus-2-15` report both denials and its `limits` warn that he is against the claim itself; give `jerome-helvidius-19` a `limits` with Aquinas's answer and \"ex virginali conjugio\"; and add Aquinas's reply as a passage. The library already holds it, verified: `passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-29-2-reply-1`. It has no binding in this leaf now, so source registration must bind it."
 repair_target = "research"
 
 [[advisories]]
 stage = "research-review"
-id = "RES-007"
+id = "RES-011"
 severity = "advisory"
-location = "research/source-pack.toml:534"
-problem = "Several short statements say a little more than the excerpt beside them. (1) `aquinas-john-1-31`, `says`: \"what grew at Nazareth\"; Aquinas does not name Nazareth, and the plan keeps the join of this verse with Nazareth for Schuster. (2) `chrysostom-colossians-9`, `says` (line 927): \"at home\"; he says that heads of households above all are to read the Scriptures. (3) `aquinas-colossians-3` (line 901): the first sentence is the Gloss's as he cites it (\"secundum Glossam\", cut off). (4) `augustine-harmony-2`, `says` (line 314), and interpretations.md:83-84: \"much more the child of his own wife\" rests on words that stand after the cut. (5) interpretations.md:77-79 cites `augustine-s51-19-20` for Mary's putting her husband first; the words are in `augustine-s51-30`. (6) interpretations.md:149-150: that the Word has no age rests on the sentence before the cut of `athanasius-arians-3-52`."
-required_result = "Trim the first two, name the Gloss in `limits` of the third, cite `augustine-s51-30` in the fifth, and lengthen the excerpts of the fourth and sixth or say in `limits` that the step stands just outside them."
+location = "research/source-pack.toml:764"
+problem = "Two places in Bede's homily I.12, the homily already bound, speak to the plan more directly than what is kept, and no record mentions them (PL 94:67). On Lk 2:52: \"non quidem ipse sapientior ex tempore existendo ... sed eamdem qua plenus erat sapientiam cæteris ex tempore paulatim demonstrando\". This is the second half of the claim of `hidden-king`, from a Father, on this Gospel. On Mary who kept the words: \"Si enim ... in futuri beatitudine sæculi habitare in domo Domini, ac perpetuo illum laudare desideramus, oportet ... frequentando videlicet Ecclesiæ limina\". This is the whole claim of `one-thing-asked` in one sentence, praise included."
+required_result = "Add both as passages: the first as support in `hidden-king` (he does not say \"hidden\" there), the second beside `bede-homily-1-12-house`. Say that in the second he returns to the psalms' words from Lk 2:51, so that the `limits` on Lk 2:41-42 covers the first excerpt only."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-008"
+id = "RES-012"
 severity = "advisory"
-location = "research/scope.md:149"
-problem = "The leads section says that in `hidden-king` \"only those carry who say that what lay hidden came to be known without increase of the divine wisdom\". The plan rightly says otherwise: Jerome says nothing of growth in these passages, and Athanasius does not say \"hidden\". Bernard and Aquinas alone carry the whole claim, which is enough."
-required_result = "Say so: \"Bernard and Aquinas carry the whole claim; Jerome carries the hiding, and Athanasius the showing without increase.\""
+location = "research/interpretations.md:170"
+problem = "Two short statements can lead a writer a little too far. (1) \"That answer is Athanasius's and the Church's\" follows three things: a human knowledge that grew, the full knowledge of what he came to reveal (`ccc-474`), and the boy's awareness at twelve (`novo-millennio-ineunte-24`). In `athanasius-arians-3-52` Athanasius says only that what is human grew in Wisdom. (2) Line 200 says that Bede preaches \"on this Gospel\" and that the Lord went up \"every year\". That is Lk 2:41; the Gospel of this Mass begins at 2:42 and has only \"secundum consuetudinem diei festi\"."
+required_result = "(1) Say that the growth of what is human is Athanasius's and the Church's, and the other two are the Church's. (2) Add to the `limits` of `bede-homily-1-12-house` that verse 41 is not read in this Mass."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-009"
+id = "RES-013"
 severity = "advisory"
-location = "research/renderings.toml:458"
-problem = "Two rows lag behind the pack: `aquinas-st3-28-1` still names the whole text of III, 27-39 as its original, where the pack names the passage of III, 28, 1; and `rites-1921-whole-church` lacks the pages that the pack gives, AAS 13:543-544."
-required_result = "Bring both rows into line with the pack."
+location = "research/source-bindings.toml:458"
+problem = "Two notes lag behind the corrected records, as the author of the research reported. The note on Bede's homily says that he goes \"from the temple to the eternal house, in the words of Ps 26:4\"; he starts from the yearly journey. The note at line 533 says that the whole text of *Summa* III, 27-39 is \"the original that research/renderings.toml names\" for III, 28, 1; renderings.toml now names the passage."
+required_result = "Correct the first note, and correct the second or drop that binding. No document depends on either."
