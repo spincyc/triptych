@@ -50,12 +50,12 @@ run_id = "b3a8d52bffb223d5"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 5
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 18
-observation_count = 1
+observation_count = 2
 
 [[stages]]
 stage = "homily-review"
@@ -71,15 +71,15 @@ observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "b3a8d52bffb223d5"
 workflow = "proper-study"
 workflow_version = 27
-standing = 5
+standing = 0
 accepted_count = 0
 advisory_count = 4
-observation_count = 1
+observation_count = 2
 
 [[stages]]
 stage = "study-review"
@@ -104,51 +104,6 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-01"
-severity = "blocking"
-location = "research/interpretations.md:65"
-problem = "«Is the name eternal or given?» gives Bernard a thought that is only Albert's: 'Bernard and Albert: the Father gave it in begetting the Saviour.' Albert says it (source-pack alberto-nombre: 'Cum enim eum Salvatorem genuit, nomen Jesus imposuit'). Bernard, In Circumcisione II.3 (bernardo-circ-2-3), says something else: «Llamado, sí, no impuesto: porque este nombre es suyo desde la eternidad. De su propia naturaleza le viene ser Salvador; este nombre le es innato, no puesto por criatura humana o angélica.» He names no giving by the Father. Line 51 of the same file ('not given the name by anyone') also goes past his words, which exclude a human or angelic creature."
-required_result = "Give each author his own clause. Albert: the Father gave the name from eternity when he begot him as Saviour. Bernard: the name is his from eternity and by nature, called and not imposed, and set on him by no human or angelic creature. Correct line 65, and line 51 to the same measure. Aquinas's clause and the Chalcedon sentence can stay."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-02"
-severity = "blocking"
-location = "research/interpretations.md:85"
-problem = "Isaiah 52 is called 'the source of the Gradual's words'; research/source-pack.toml:981 (limits of tomas-tit-2) says 'Is 52:10, the source of the psalm's words'. No source is given for either. The Missal takes the Gradual from Ps 97:3-4 and 2, and Augustine's text of the psalm already reads 'Viderunt omnes fines terrae' (agustin-sal-97-3). Aquinas only quotes the verse, in the future tense ('videbunt'), and says nothing of the psalm. That the psalm depends on Isaiah is a judgement on its date, which the record itself leaves open (Ps 97: David, disputed; composition before about 165 B.C.)."
-required_result = "In both places say only that Aquinas quotes Is 52:10, whose words are nearly those of Ps 97:3, which the Gradual and the Communion sing. Name no source or dependence."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-03"
-severity = "blocking"
-location = "research/source-pack.toml:568"
-problem = "The cut in crisostomo-jn-15 makes Chrysostom give a reason that he does not give. The Spanish runs «por eso se le llama Verbo y también Ángel del gran designio. ... pues Dios nos ha hablado, ya no por medio de profetas, sino por medio del Hijo», and research/interpretations.md:49 repeats it ('so he is called Word and Angel of great counsel, since God has spoken no longer by prophets but by the Son'). In the Greek the reason for the title stands before it and is left out: the word «exegesato» shows the greater clearness of the teaching (Ἡ τοίνυν ἐξήγησις ἐνταῦθα τὸ σαφέστερον τῆς διδασκαλίας δηλοῖ). The words of Heb 1 are a genitive absolute in the next sentence, which is an exhortation: Ἐπεὶ οὖν καὶ μείζονος καὶ τελειοτέρας κατηξιώθημεν τῆς διδασκαλίας ... πολλῷ μείζονα ... πολιτείαν ἐπιδειξώμεθα. The entry's own says, and the row crisostomo-jn-15-mensajero in renderings.toml, have it right."
-required_result = "Quote the clause that gives the reason, and give the words of Heb 1 in their own sentence, without «pues». For example: «Dar a conocer» indica aquí, pues, la mayor claridad de la enseñanza; por eso se le llama Verbo y también Ángel del gran designio. Puesto que hemos sido hallados dignos de una enseñanza mayor y más perfecta, habiéndonos hablado Dios, ya no por medio de profetas, sino por medio del Hijo, en estos últimos días, mostremos una conducta mucho mayor. Extend original to match, and correct interpretations.md:49: the title because the teaching is clearer; then, in the next sentence, the words of the Alleluia."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-04"
-severity = "blocking"
-location = "research/scope.md:64"
-problem = "The row 'Councils and popes' says of published Spanish 'None is bound or was sought' and orders an own translation. The rule for Spanish guides is the reverse: for the magisterium look first to the Holy See's Spanish (guidance/liturgy/postconciliar-propers.md, Quotations; guidance/editorial/spanish.md, Quotations and links), and translate only where there is none. For Quas primas the library already holds it: artifact.pius-xi.quas-primas.2026-10-26-vatican-es.html-0cc870c7. I fetched that page; it equals the registered hash, and no. 8 reads «A este testimonio se añaden otros, aún más copiosos, de los profetas, y principalmente el conocidísimo de Isaías: Nos ha nacido un Párvulo y se nos ha dado un Hijo...». source-pack.toml:824 (pio-xi-quas-primas) has an own rendering instead. For Quiercy (quiercy-853) the Catechism's Spanish, n. 605, already bound here, prints the canon's first clause: «no hay, ni hubo ni habrá hombre alguno por quien no haya padecido Cristo»."
-required_result = "Look for the Holy See's Spanish of each magisterial text in the pack, and say in scope.md which has one and which has none. Put the Holy See's Spanish of Quas primas, no. 8, in place of the own rendering, with its source and its restricted rights (paraphrase, or a short quotation if the rights record allows it), and bind it. Use the Catechism's Spanish for the clause of Quiercy. See whether the Catechism also gives the definition of Chalcedon (n. 467, not opened in this review). Keep an own translation only where no Spanish was found."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-05"
-severity = "blocking"
-location = "research/source-pack.toml:268"
-problem = "The limits of bernardo-circ-1-3-4 say: 'This is the one place where he uses the Introit's own title.' It is not. The same Sabbatismus text has it twice more: In Vigilia Nativitatis VI.8 (line 90 of the artifact spanish-3f8a92f0), «al nacer el Ángel del gran consejo, un ángel anunció la buena nueva de una gran alegría», and In Resurrectione III.4 (line 438; passage resurrection-3-4), «mira lo que hizo el ángel del gran consejo (Is 9,5)». The first gives the title to the newborn Child himself. Read with 'The name is given to us here, not to the Child', the sentence would let a study say that Bernard never calls the Child by the Introit's title."
-required_result = "Strike the sentence, or limit it to the sermons on the Circumcision. If reading 2 is to use the sermon of the Vigil, add that passage to the pack; that is not required."
-repair_target = "research"
 
 [[advisories]]
 stage = "homily-review"
@@ -184,35 +139,35 @@ required_result = "For example: «Lo que la predicación dice de la fe está en 
 
 [[advisories]]
 stage = "research-review"
-id = "RES-06"
+id = "RES-10"
 severity = "advisory"
 location = "research/interpretations.md:98"
-problem = "'He does not speak there of the second coming' is too flat. Just after the words quoted Augustine goes on to the vision face to face and quotes 1 Jn 3:2, 'cum apparuerit, similes ei erimus; quoniam videbimus eum sicuti est' (Enarratio in Ps 97, 3). The same statement is in source-pack.toml:942 (agustin-sal-97-3) and renderings.toml:592 (agustin-sal-97-fe-y-vision)."
-required_result = "Say that he speaks of the vision to come, with 1 Jn 3:2, on the name Israel in the half-verse not sung, and that he does not tie it to Viderunt or to Titus."
+problem = "The line says that Augustine, In Ps. 97, 3, ties \"by faith, then by sight\" not to viderunt. That is true only of the vision to come. After it he asks who this Israel is, the one who sees God and now sees by faith, and answers with the sung verse: «Quis est iste Israel? Ne forte unam gentem cogites Judaeorum, audi quod sequitur: \"Viderunt omnes fines terrae salutare Dei nostri.\"» The quotation in source-pack.toml (agustin-sal-97-3, lines 934-945) leaves that sentence out at its second cut; its limits, and renderings.toml:593 (\"Not said of Viderunt\"), repeat the negative. A study would then deny Augustine a step that he takes."
+required_result = "Put the sentence into the pack's original, with a Spanish such as: «¿Quién es este Israel? Para que no pienses acaso en la sola nación de los judíos, oye lo que sigue: “Todos los confines de la tierra han visto la salvación de nuestro Dios”». In the three places limit the negative to what is true: he does not join the vision to come with viderunt, and he does not name Titus; but he does explain by viderunt who Israel is, all the ends of the earth."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-07"
+id = "RES-11"
 severity = "advisory"
-location = "research/source-pack.toml:657"
-problem = "ambrosio-fe-3-8 says 'He was born for all'. The limits do not warn that two sentences later (De fide III.8.58) Ambrose restricts it: 'Sicut ergo puer non omnibus natus est, sed fidelibus'."
-required_result = "Add to limits that he says both: born for all by his mercy, and, because of unbelief, not for all but for the faithful."
+location = "research/source-pack.toml:216"
+problem = "cirilo-lc-octavo: `says` has \"done above all in baptism\", but the sentence that says so falls in the cut: «Τελεῖσθαι δέ φαμεν τὴν ἐν πνεύματι περιτομὴν ἐν καιρῷ μάλιστα τοῦ ἁγίου βαπτίσματος». The quoted words speak only of crossing the Jordan. The claim is true, but a writer who works from the pack cannot see its words."
+required_result = "Add the sentence to `original`, and to the Spanish, for example: «Decimos que la circuncisión en el Espíritu se cumple sobre todo en el momento del santo bautismo»."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-08"
+id = "RES-12"
 severity = "advisory"
-location = "research/source-pack.toml:146"
-problem = "The says of beda-hom-octava rests on a sentence that original leaves out: 'Quod desideratissimum tempus cœlestis introitus illa dies octava, qua circumcisio celebratur, indicat.' The words quoted do not themselves tie the day of the circumcision to the eighth age."
-required_result = "Add that sentence and its Spanish, or say in limits that it is left out."
+location = "research/source-pack.toml:603"
+problem = "niseno-eunomio: the first quoted sentence (our word is the messenger of the mind, and so the true Word is called angel) is said of the angel who speaks to Moses as He Who Is. Gregory turns to Isaiah only some lines later («Εἰ δὲ καὶ τὸν Ἡσαΐαν προβάλλοιτο»), and there his point is the dispensation in our humanity. The limits do not say so, and a study could print the first sentence as his comment on the title of the Introit."
+required_result = "Say in the limits that the first sentence is on the angel of Moses, that only the second is on Isaiah 9, and that the third sums up the titles together."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-09"
+id = "RES-13"
 severity = "advisory"
-location = "research/renderings.toml:32"
-problem = "Small leftovers of the condensing. renderings.toml:32 sends to scope.md 5 for Vilariño and the published Spanish, now in section 3; renderings.toml:442 sends to 'interpretations.md, reading 2, no. 1', a numbering that is gone. The Spanish of pio-xi-quas-primas lacks its closing ». The limits of agustin-sal-97-3 lay 'Isaael' on the print, but the text read is a web transcription. context.md:12 says that the es-US calendar text has the same words as the title; it has «Día de la octava de la Natividad del Señor»."
-required_result = "Correct them when these files are next opened. The title itself is sound."
+location = "research/renderings.toml:25"
+problem = "The header says that the one row from Luis de León \"is not a translation: it is his own Spanish\". The note of that row, and scope.md:101, say rightly that he translates there a sentence of Bernard, In Circumcisione II, 5. A reader of the header alone would credit Luis with the thought."
+required_result = "Make the header agree with the row: an old Spanish translation of Bernard's sentence by Luis de León, in the public domain; cite Bernard, with Luis as translator."
 
 [[advisories]]
 stage = "study-review"
@@ -296,5 +251,10 @@ required_result = "Each of the three answers names its interpretation in a few w
 
 [[observations]]
 stage = "research-review"
-location = "research/chronology-table.tex"
-note = "The printed table takes its wording in English from the shared corpus, as scope.md section 7 says. A Spanish guide will print English rows until the corpus has Spanish."
+location = "research/scope.md:67"
+note = "\"All 108 pages\" of the Spanish Catechism leaves out the prologue (nn. 1-25), the apostolic constitution and the letter, which the index also links. I fetched the prologue: it names Trent once, as a model for catechesis, and quotes none of the texts sought, so the result stands. The other two were not opened."
+
+[[observations]]
+stage = "research-review"
+location = "research/source-pack.toml:603"
+note = "The sections are older than this pack and were not read here. As the author's notes say, author-study should check them for Bernard and Albert on the name, Chrysostom on John 1:18, and Is 52:10 beside Ps 97:3."
