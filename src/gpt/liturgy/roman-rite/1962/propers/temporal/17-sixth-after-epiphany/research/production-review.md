@@ -81,3 +81,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Chrysostom observes that people who heard of the Thessalonians’ courage speak before the eyewitnesses can. The preacher now asks the listener to imagine one of them telling Paul himself. The note identifies the scene as imagined. The whole batch in Matthew 13:33 has been leavened, so even the man we might pass by on our way to Paul can be leaven for someone else.
 
 Preflight counted 1,381 spoken words and 140 words in the note. At 120–130 words per minute, delivery would take about 10.6–11.5 minutes. Read the converted homily as if aloud, without timing it, and inspected the note and references. The refresh, source check, content preflight, passage check and conversion passed. Compared all 24 worksheet entries with the three passages from Chrysostom and the appointed texts. Independent review and print layout remain separate.
+
+## Author-study, iteration 2 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Compared 1 Thessalonians 1:8–10 with Chrysostom’s Homily II on verses 8–9. People who knew the story by report told it before the eyewitnesses could. The opening, commentary, comparison with the martyrs and imagined visit leave the audience of that first report open. The example following Jason’s arrest is now explicitly a supposition about our own hospitality. Neither Acts 17:5–10 nor Chrysostom’s Homily I on 1:3 says what Paul could see.
+
+Preflight counted 6,899 words of exposition. Read all 26 worksheet entries against the 18 passages. The document refresh, source check, content preflight, passage check and web conversion passed. Inspected the revised paragraphs in the conversion. Independent review and print layout remain separate.
