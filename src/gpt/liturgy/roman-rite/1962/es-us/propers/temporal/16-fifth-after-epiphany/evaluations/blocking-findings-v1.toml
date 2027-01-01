@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "8c1dd6f3962770d5"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 3
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
@@ -80,6 +80,45 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "8c1dd6f3962770d5"
+workflow = "proper-study"
+workflow_version = 27
+standing = 3
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/concise/01-inventory.tex:3"
+problem = "Bajo «Lo que dice», «Los ángeles adoran a Dios» convierte en noticia la invitación del Introito, «Adorate Deum, omnes Angeli eius» (Misal, n. 326). Que Sion oyó que los ángeles adoran al Señor es ya la respuesta de san Agustín a la pregunta por lo que oyó. El ensayo y el estudio distinguen ambas cosas."
+required_result = "Conservar el destinatario y la invitación en la fila del Introito. Por ejemplo, «Se invita a los ángeles a adorar a Dios. Sion se alegra»."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "blocking"
+location = "sections/concise/10-commentary.tex:83"
+problem = "«Cuando llega Pedro […] el Espíritu Santo los llena» sitúa el don en la llegada. En Hch 10, 24–25. 34. 44–48, Pedro entra, conversa y predica. El Espíritu desciende mientras habla. Agustín, sobre el Salmo 96, 13, cuenta la llegada y luego destaca la anterioridad del don al bautismo. El estudio también separa los dos momentos."
+required_result = "Separar la llegada de la venida del Espíritu y conservar la referencia al bautismo. Por ejemplo, «Pedro llega a casa de Cornelio. Antes de que Cornelio y los suyos se bauticen, el Espíritu Santo los llena y empiezan a hablar en lenguas»."
+repair_target = "synthesis"
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-003"
+severity = "blocking"
+location = "sections/concise/10-commentary.tex:125"
+problem = "Al atribuir a Beda «necesitados de todos sus dones», el resumen hace que «todos» cuantifique los dones. En «illius per omnia indigere muneribus» (Comentario a Lucas II, 4, 22), «per omnia» indica en qué necesitan de sus dones. El estudio conserva «en todo»."
+required_result = "Restituir el alcance de la expresión de Beda. Por ejemplo, «Hasta se reconocieron pobres, ciegos, cautivos y quebrantados, y vieron que en todo necesitaban los dones de Jesús»."
+repair_target = "synthesis"
 
 [[advisories]]
 stage = "research-review"

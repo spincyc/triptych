@@ -49,3 +49,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del s
 Escribí la síntesis de 3644 palabras (59 en los cuatro sentidos, 888 en el recorrido de la Misa y 2697 en la comparación). Comparé las dos interpretaciones a partir de la reconciliación de dos hermanos. El comentario trata los once textos ya declarados. La coincidencia verbal con el estudio extenso fue del 0,5 %.
 
 Leí las 28 entradas de la hoja de cotejo frente a los 18 pasajes. Para el sermón 73, apartado 1, y el comentario al Salmo 117, apartados 11–12, leí el latín de Augustinus.it conservado en la investigación. Ambos se exponen en estilo indirecto, al igual que la homilía XLVI sobre Mateo. Las cinco citas proceden de las versiones propias del latín y del griego. Corregí el título de la edición, la redacción del apéndice y la referencia al Misal. Pasaron los controles de contenido y la conversión web. Comprobé las tablas, citas y correcciones en la versión convertida. No se preparó una edición impresa.
+
+## derive-synthesis · iteración 1
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del servidor y demás parámetros no expuestos.
+
+Revisé la síntesis de 3650 palabras (59 en los cuatro sentidos, 888 en el recorrido de la Misa y 2703 en la comparación). En el cuadro inicial restituí la invitación del Introito a los ángeles. En el comentario distinguí la llegada de Pedro del don del Espíritu Santo antes del bautismo, según Agustín sobre el Salmo 96, 13 y Hch 10, 24–48. En Beda sobre Lc 4, 22, precisé que los nazarenos reconocían necesitar en todo los dones de Jesús.
+
+Cotejé las 28 entradas de la hoja con los 18 pasajes. Para el sermón 73, apartado 1, y el comentario al Salmo 117, apartados 11–12, leí el latín de Augustinus.it conservado en la investigación. Pasaron los controles de contenido y la conversión web. Comprobé las tres correcciones en la versión convertida. No se preparó una edición impresa.
