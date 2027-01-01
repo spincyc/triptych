@@ -145,7 +145,9 @@ with tool.held_repository_inputs():
     assert offered, "the repository manifest offers no editions"
     assert "knox" not in offered, offered
     real_files = tool.web_data_files()
-    assert tool.data_root_edition_ids(real_files) == offered
+    # The Bibles are packed apart from the copied files; the data root is both.
+    real_packs = tool.bible_book_pack_sources()
+    assert tool.data_root_edition_ids([*real_files, *real_packs]) == offered
 
     # Original browser assets and separately owned Bible fragments bind raw
     # source bytes. Make-built browser-data stages bind their canonical driver
@@ -306,8 +308,9 @@ for edition in ("offered", "licensed"):
     )
 
 files = tool.web_data_files()
-assert tool.data_root_edition_ids(files) == {"offered"}, sorted(files)
-assert not any("licensed" in path for path in files), sorted(files)
+packs = tool.bible_book_pack_sources()
+assert tool.data_root_edition_ids([*files, *packs]) == {"offered"}, sorted([*files, *packs])
+assert not any("licensed" in path for path in (*files, *packs)), sorted([*files, *packs])
 bound_sources = tool.site_source_paths()
 copied_sources = {
     path.relative_to(tool.ROOT).as_posix()
