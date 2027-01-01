@@ -19,3 +19,11 @@ GPT-6 en Codex, esfuerzo alto según el encargo. Los demás parámetros no está
 Vinculé 55 fuentes ya registradas. Los 26 pasajes y los ocho bloques de Torres Amat conservaron sus identificadores. Comparé 25 extractos con el texto electrónico y el de Schuster con las imágenes de las pp. 416–417. Verifiqué las sumas y el tamaño de las siete imágenes de Torres Amat y de las seis tablas de cotejo y corrección. En las tablas solo encontré una entrada para estos versos, la del Sal 96,1. La cursiva corresponde al título omitido.
 
 De las 57 decisiones, 11 remiten a pasajes ya incorporados a la colección de comentarios. Quedaron pendientes tres pasajes latinos de Agustín, dos de la versión de Prevost y uno de Schuster. Las otras 40 documentan los textos, sus antecedentes o la cronología. Para los testimonios cronológicos sin texto local utilicé las fichas del corpus. Ninguna versión inglesa sirve como texto para citar en español.
+
+## author-study · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0. Esfuerzo alto según el encargo. Revisión del servidor y demás parámetros no expuestos.
+
+Redacté el estudio, con 6948 palabras de exposición según el recuento de contenido. Incluí los once textos latinos y los ocho pasajes de Torres Amat, expliqué los textos por separado y desarrollé las dos interpretaciones de la levadura. La comparación vuelve a la hospitalidad de Jasón. Preparé los componentes, la publicación, la declaración de la edición web y los metadatos de generación.
+
+Revisé la hoja de citas y las frases corregidas frente a sus pasajes. La versión final tiene 87 marcas, 26 pasajes y 29 notas. Para el contexto inmediato de los versículos y los ecos del Santo comprobé también los lugares de la Vulgata clementina indicados en la investigación. Las versiones inglesas de los comentaristas se usaron solo en estilo indirecto. Pasaron las comprobaciones de contenido y la conversión web. Revisé la presentación de los textos y las dos interpretaciones en la conversión. No se preparó una edición impresa.
