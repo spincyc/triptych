@@ -47,3 +47,9 @@ The refresh, source check, content preflight, source pack check and web conversi
 GPT-6 via Codex, high effort per packet, other settings unexposed. I wrote the homily and source note and declared the four texts used. In Matthew 8:7–8 the offer to visit comes before the centurion mentions his roof. The rest of his sentence reveals how fully he trusts Jesus. The invitation asks listeners to hear out someone requesting prayers for a sick person.
 
 Preflight counted 1,349 spoken words and a 122-word note. At 115–125 words a minute the speech would take about 10.8–11.7 minutes. I read it as if aloud and did not time a delivery. Refresh, source checks, content preflight, source pack check and web conversion passed. I read the 18 worksheet entries against the appointed texts and eight commentary passages, checked the revisions and inspected the converted page. No print or independent review was done at this stage.
+
+## Derive-homily, iteration 1
+
+gpt-6.3-astra via OpenAI Codex CLI 0.180.0, high effort per packet, server revision and other settings unexposed. I checked Matthew 8:7–8 against Augustine's Sermon 62 §1. The homily now goes straight to the centurion's reply, leaving out the fear Augustine ascribes to him. In the same sentence in which he calls himself unworthy of a visit, the officer trusts a word from Jesus to heal his servant.
+
+Refresh, source checks, content preflight, source pack check and web conversion passed. I compared all 18 worksheet entries with the appointed texts and eight commentary passages and read the converted homily as if aloud. Preflight counted 1,338 spoken words and a 122-word note. At 115–125 words per minute, delivery would take about 10.7–11.6 minutes. I did no timed delivery, print check or independent review.
