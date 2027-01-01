@@ -66,3 +66,25 @@ with held texts. The earlier visual check of Guéranger stands. Both
 chronology commands found the records current. Reviewed the rows against
 their passages and rechecked Maas on the fig tree and his era conversion.
 No appointments, dates or source identities changed.
+
+## Author-study, iteration 0
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Wrote the expansive study, the component and
+publication records, the web declaration and generation metadata. The
+study contains 7,043 words of exposition by the preflight count. Printed
+the eleven texts from the collation with their historical English
+witnesses and explained them in order. The two interpretations consider
+Christ's power while asleep and the injured Christian's recollection of
+his forgiveness. The bedside and quarrel examples are applications.
+
+Checked the biblical contexts in the registered Challoner text. Read the
+worksheet against the fifteen passages, clarified the account of the
+Son's birth and Chrysostom's alternatives, and rechecked the revised
+reports. The final worksheet has 31 entries and no unmarked notes. The
+source check, content preflight, passage check and web conversion passed.
+Inspected the converted opening and headings, including all eleven
+anchors. The historical collation and rights evidence rest on the
+research and registration above. No print or independent review here.
+The concise and homily authors should narrow their declared coverage
+to the texts their respective arguments use.

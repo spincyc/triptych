@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "The Fourth Sunday after Epiphany Resumed"
+
+[document.main]
+pdftitle = "The Fourth Sunday after the Epiphany Resumed after Pentecost · 1962 Roman Missal · Expansive Study"
+pdfsubject = "The cry from the depths and the disciples who wake Jesus in the storm."
+title = "The Fourth Sunday after the Epiphany Resumed after Pentecost"
+subtitle = "Dominica quarta quae superfuit post Epiphaniam"
+source-line = "1962 Roman Missal · Second class · Expansive study"
+occasion-line = "What it means to wake Christ"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "commentary" },
+  { component = "sleeping" },
+  { component = "revenge" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
