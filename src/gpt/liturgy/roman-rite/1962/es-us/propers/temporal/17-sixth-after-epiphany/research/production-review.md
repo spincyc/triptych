@@ -85,3 +85,11 @@ El estudio tiene 7076 palabras de exposición. Revisé las 91 entradas de la hoj
 gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
 
 Cotejé Sal 101 (102), 16 con el impreso de Torres Amat (AI158, hoja 0056, col. 73). Restituí la cursiva de «*respetarán*» en el comentario y comprobé que la versión web la conserva tanto allí como en el Gradual. Revisé las 91 entradas de la hoja de citas y sus 27 pasajes. Pasaron los controles de contenido y fuentes y la conversión web. El estudio conserva sus 7076 palabras de exposición. No se preparó una edición impresa.
+
+## derive-synthesis · iteración 0 · revisión de 1 Tes 1, 8-9 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Revisé el cuadro de los propios, los cuatro sentidos, la exposición inicial, la comparación y las referencias. El latín de la Epístola indica de quiénes se habla. En Crisóstomo los ausentes se adelantan a contar lo que habrían oído de los enviados. Tanto en el griego como en la versión latina queda sin precisar a quién se lo cuentan. Distinguí a los oyentes de Jesús en las parábolas y aclaré quién corrió peligro al hospedar a Pablo. Los ocho pasajes del registro de versiones son de Torres Amat. Los comentarios de los Padres se exponen en estilo indirecto.
+
+La síntesis tiene 3753 palabras, 62 en los cuatro sentidos, 855 en la exposición inicial y 2836 en la comparación. Coincide con el estudio en un 0,7 %. Revisé las 57 entradas de la hoja de citas, con 25 pasajes y 20 notas, y los últimos retoques en la versión web. La conversión y las comprobaciones de contenido y fuentes pasaron. No se preparó una edición impresa.

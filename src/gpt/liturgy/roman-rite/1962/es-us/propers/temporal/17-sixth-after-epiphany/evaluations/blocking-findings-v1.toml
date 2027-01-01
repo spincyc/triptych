@@ -50,9 +50,9 @@ run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
@@ -83,12 +83,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -104,15 +104,6 @@ standing = 0
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/20-commentary.tex:57"
-problem = "Al citar «respetarán» se pierde la cursiva con que Torres Amat distingue el verbo que añadió en Sal 101 (102), 16. Precisamente esa distinción explica la frase. En el impreso (AI158, hoja 0056, col. 73) y en sections/10-appointed-text.tex:80 el verbo está en cursiva, pero en la cita del comentario y en la página convertida está en redonda. La edición española exige conservar la cursiva de los suplementos al citarlos."
-required_result = "Conservar el texto del Gradual y poner también en cursiva el verbo citado en el comentario. «La versión de Torres Amat añade en cursiva “\\textit{respetarán}” al llegar a los reyes». En el texto sin comillas exteriores, usar «\\textit{respetarán}»."
-repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
