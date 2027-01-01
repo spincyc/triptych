@@ -50,11 +50,11 @@ run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 3
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,47 +71,12 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
-standing = 3
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/40-enemigo.tex:58"
-problem = "«Da dos razones» cierra la respuesta de Agustín donde se interrumpe el extracto aug-praise. En el Sal 43 (44), § 9, después de la liberación y del reino perpetuo sigue un tercer «quia», «quia complebitur in nobis», con la promesa del Sal 83 (84), 5 sobre la alabanza de quienes habitan en la casa del Señor. El pasaje registrado 43.9 contiene la frase entera. El extracto sostiene las dos afirmaciones seleccionadas, pero no ese recuento."
-required_result = "Conservar el contraste de tiempos sin presentar como exhaustiva la selección. Por ejemplo, «Al explicar por qué nos gloriaremos en Dios y confesaremos su nombre, Agustín vuelve a combinar el pasado y el futuro. Dios nos ha librado de todos los que nos afligen y nos dará un reino perpetuo»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/20-comentario.tex:12"
-problem = "«En latín se oye dos veces la palabra captivitatem» cuenta las apariciones impresas en la p. 418 como si fueran las que se oyen. La antífona y el versículo dicen la palabra una vez cada uno, y vuelve a oírse en la repetición de la antífona después del Gloria Patri (Rubricae generales Missalis romani, n.º 427, y sections/10-textos.tex:12)."
-required_result = "Precisar dónde se oye la palabra común a ambas voces. Por ejemplo, «Tanto en la antífona como en el versículo del salmo se oye la palabra latina captivitatem, el cautiverio. Cambia la persona que habla». Mantener después la repetición de la antífona."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/10-textos.tex:69, sections/20-comentario.tex:29 y 98"
-problem = "Los bloques reproducen las cursivas de Torres Amat, pero al citar en el comentario las adiciones «Gentiles», «(los Judíos)», «que se pase» y «sin falta» se pierden las cuatro cursivas. En Rom 12, 19 incluso se dice que las palabras van en cursiva mientras se muestran en redonda. Las hojas AI159 0021, 0201 y 0063 confirman la distinción tipográfica."
-required_result = "Conservar las cursivas dentro de las comillas. En el Evangelio se leería «En los versículos 11 y 12 las precisiones “\\textit{Gentiles}” y “\\textit{(los Judíos)}” son del traductor». En la Epístola, «Torres Amat añade en cursiva “\\textit{que se pase}”». Aplicar lo mismo a «\\textit{sin falta}»."
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-004"
-severity = "advisory"
-location = "sections/30-palabra.tex:30"
-problem = "«Al que suponen a punto de expirar» puede dar la impresión de que la cercanía de la muerte era conjetura de los otros intérpretes. En la homilía XXVI, inmediatamente después de recoger su argumento, Crisóstomo remite a Lucas para ese dato. Lo que discute es la razón para dejar al criado en casa."
-required_result = "Se puede evitar la ambigüedad sin añadir otro relato. Por ejemplo, «A juicio de esos intérpretes, habría sido imposible llevar en brazos a un enfermo en tal estado. Crisóstomo da otra razón»."
