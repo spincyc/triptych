@@ -11,3 +11,11 @@ Prepared two arguments about the leaven, one on the spread of faith among oppone
 Generated the chronology and both TeX files. Compared all 17 rows for the seven scriptural units with the passages and corpus evidence. The dates for the letter concern its composition. Psalm occasions remain open, and the dates proposed for the Gospel scenes are distinct from the dates of writing. No shared chronology change was needed.
 
 Cummiskey’s prayers and Challoner’s biblical verses require their separate attributions. The Communion shortens and alters Luke. Keep the Joseph question in biblical context. Registration and independent review remain for their assigned stages.
+
+## Source registration, iteration 0 · 2027-01-01
+
+GPT-6, Codex, high effort per packet. Other settings unexposed.
+
+Bound 46 existing witnesses. The three Missal scans and the 440-page English volume of Schuster matched their registered hashes. Compared 17 excerpts with registered texts and Schuster’s paired remarks with the images of pp. 416–417. The three excerpts on Matthew now name Chrysostom’s constituent work within NPNF I.10. The wording and line references stand.
+
+The 47 dispositions identify 14 passages already in the shared commentary, including the Greek control for 1 Thess 1:3. The two Matthew homilies in English and Schuster’s treatment of both lessons await separate passage and date checks for that corpus. Chronology uses the registered evidence, including the retained article texts derived from the dated web deliveries. The restricted Psalms extract and the print witnesses cited through the chronology records were not independently reopened here.

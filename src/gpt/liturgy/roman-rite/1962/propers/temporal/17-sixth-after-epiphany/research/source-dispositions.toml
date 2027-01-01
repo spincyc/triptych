@@ -1,0 +1,541 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "missal"
+binding_index = 1
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "RG 9–18, 91 and RGMR 298, Dominica sexta post Epiphaniam, pp. 48–49, nos. 336–345 (PDF 129–130), between nos. 335 and 346, Praefatio de SS. Trinitate, p. 293, no. 1082 (PDF 374)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Missal appoints the texts and governs their use."
+binding_sha256 = "6efe99146e2cfeb8d81c95ed5619c9a852d61e8bc1a10a04ce52f23015ef7589"
+
+[[sources]]
+id = "missal-prayers"
+binding_index = 2
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-6-orations"
+source_fingerprint = "sha256:af7f359b50542247a3d1b9494bc9631ebe63b42557f976a0cf1fb570d37d7907"
+locus = "Collect at printed p. 48, no. 337; artifact PDF p. 129; Secret at printed p. 49, no. 343; artifact PDF p. 130; Postcommunion at printed p. 49, no. 345; artifact PDF p. 130"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "These are the proper prayers of the Mass."
+binding_sha256 = "568bd2b5cc646c13c7bef547dc57b69cc54509478006a8f562cadb20a508dfd5"
+
+[[sources]]
+id = "pustet"
+binding_index = 3
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Contra persecutores Ecclesiae, p. 2 (PDF 88), Dominica sexta post Epiphaniam, pp. 44–45 (PDF 130–131), Trinity Preface, pp. 239–240 (PDF 325–326)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The 1862 printing documents preexisting Latin wording."
+binding_sha256 = "1595d3ad57775f3fbf77c3a65a8b386fe7f79b117c58039134ed7793a636d3c5"
+
+[[sources]]
+id = "cummiskey-scan"
+binding_index = 4
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ia-scan-pdf"
+source_fingerprint = "sha256:acbf74df2947911ea8c0a461b80cd025f440b94dad8a5be1829a6a50971c1655"
+locus = "VI. Sunday after Epiphany, printed pp. 102 and 101, and Prefaces, pp. xxvii–xxix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A historical hand missal supplies English wording and earlier Latin evidence."
+binding_sha256 = "af64280554ff246a74780ff0ea1c7135a99326613053aeb7194358acf78a8f14"
+
+[[sources]]
+id = "cummiskey-orations"
+binding_index = 5
+source_id = "passage.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.epiph-06"
+source_fingerprint = "sha256:92438867cf998dba654b463f5357e175c3fa8e6abce7ebb2c988677ec6ba28a5"
+locus = "VI. Sunday after Epiphany, Collect, Secret and Postcommunion, transcription lines 50–52"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The three prayers form one sequence in the transcription."
+binding_sha256 = "04426d37f03de5b9f0bc4ff1df2f5a80b132625d74f9acaf84a77d7e4405f3b1"
+
+[[sources]]
+id = "cummiskey-dialogue"
+binding_index = 6
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.ordinarium-oblatio-en"
+source_fingerprint = "sha256:f8a1559f637999bed2fe05cdbbc842c4093fd4a022bad417a76077dfd512e839"
+locus = "Oblation, p. xxvii, entries 57 and 59"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "These are the responses of the Ordinary."
+binding_sha256 = "c16d67c87b8b63e9bf17ac3fbe504a6d2774ff867c39171ad6110b2f75553429"
+
+[[sources]]
+id = "cummiskey-preface"
+binding_index = 7
+source_id = "artifact.eugene-cummiskey.roman-missal-english-laity.philadelphia-1861.praefationes-en"
+source_fingerprint = "sha256:228733d9248988b0eb27e84b159ee4053384eb72863134056c1c9ed115f753b5"
+locus = "Prefaces, pp. xxviii–xxix, entries 3, 6 and 4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The texts establish the English form of the Preface and acclamation."
+binding_sha256 = "6baeb511f0304e4e0e67766891bc423a308de3f5ae9c6d1edaaf93a7fa793e59"
+
+[[sources]]
+id = "challoner-psalms"
+binding_index = 8
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.77.1-72, Ps.96.1-12, Ps.101.1-29, Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "148870a3bfab355fb7a4752093edc8b8193dd4ad80875d68c7a2479fe1046ccc"
+
+[[sources]]
+id = "challoner-thessalonians"
+binding_index = 9
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-59-1-thessalonians-bb539aec"
+source_fingerprint = "sha256:b4f496f1e9861b8f0047384d8644aca309128704d4d819ae3d52b9600955a61f"
+locus = "1Thess.1.1-5.28"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "a74e1a663dd5d7b1a9870c2dccddec65b1e4ec311e22f27089c6e019bfd0bb1c"
+
+[[sources]]
+id = "challoner-matthew"
+binding_index = 10
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.13.1-58, Matt.21.1-17, Matt.22.37"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "d1477dbf77a7a980cb7e143133cc7b0b18b63a74be23b8108d9e2f14d7cc4780"
+
+[[sources]]
+id = "challoner-luke"
+binding_index = 11
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.4.1-44"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "011e8f5f59b0c0c444696247ba111679fdba73f193351521cdcc99a798520c14"
+
+[[sources]]
+id = "challoner-isaiah"
+binding_index = 12
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-27-isaias-7c9a1228"
+source_fingerprint = "sha256:41639d5457be3a0a6446fe59d3c59c7561aacfef7bc43089f650a7353452bbf8"
+locus = "Is.6.1-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "72fa8f151d0b0686df49d710c20ef1204352f50d970cd64f9cee51133ef14a48"
+
+[[sources]]
+id = "challoner-acts"
+binding_index = 13
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-51-acts-73f7a420"
+source_fingerprint = "sha256:dd87be0f13bd98112feedd55e3532a9a4dcbbfe28dee45371197dbc842acd2da"
+locus = "Acts.17.1-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Challoner verse table supplies biblical wording and context."
+binding_sha256 = "f027e0df08c6036159ed9f9d050a1e83820a05b4e04b5132b1aa1c4d05709e1f"
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 14
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.77.2, Ps.96.1, Ps.96.7-8, Ps.101.16-17, Ps.117.16-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text supplies the Latin biblical comparison."
+binding_sha256 = "54b59735fb44969c491a80bb7ea9acd73c7993771b0cab1d25944e2e42857642"
+
+[[sources]]
+id = "clementine-thessalonians"
+binding_index = 15
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-59-1-thessalonians-d9f2bcea"
+source_fingerprint = "sha256:63f2390fac4a914ca715793f350af5a3465541fb51221869c18d8417916cd164"
+locus = "1Thess.1.1-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text supplies the Latin biblical comparison."
+binding_sha256 = "a52133d5429e5e807610df54ed5fb2e9f721737be51411568d44a4beb6ab28d6"
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 16
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.13.31-35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text supplies the Latin biblical comparison."
+binding_sha256 = "566f35213bb716e789024c25b1719a65c2149373eccb33d74a523bb03468ca83"
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 17
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine text supplies the Latin biblical comparison."
+binding_sha256 = "07bd0187d8001cfefb5798de501a4c67559bc8b642735e7678876d190203cbd6"
+
+[[sources]]
+id = "aug-angels"
+binding_index = 18
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-10"
+source_fingerprint = "sha256:87d349ad8268ab5d4194cedd577ef76ffc3de3eb84cd7406ea35247028736c48"
+locus = "Ps 96 (97), §10, on v. 7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Augustine."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-10"]
+binding_sha256 = "3db747fe862ace1a915fb14468d18190ac9bcafc593e1e0b4293888d15d430c1"
+
+[[sources]]
+id = "aug-sion"
+binding_index = 19
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"
+source_fingerprint = "sha256:58fa8c0fde4cb03b68490c740a655feb9a19ebe1b2148188a176c02c9ce818ff"
+locus = "Ps 96 (97), §11, on v. 8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Augustine."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"]
+binding_sha256 = "aedb57923f56c353dae2588675220e1989e230595fe3d513c239933c7bd89fa4"
+
+[[sources]]
+id = "aug-isles"
+binding_index = 20
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"
+source_fingerprint = "sha256:077f8c696b5bcf6d2f9bced3ce0f9e116f7e8515541faf7391adb2246ea506dd"
+locus = "Ps 96 (97), §3, on v. 1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Augustine."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"]
+binding_sha256 = "f8f036ff3f36a0420a668519050d14137389ce59d396c9a3f99d7d50ce71a150"
+
+[[sources]]
+id = "chrys-love"
+binding_index = 21
+source_id = "passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.1.1thess-1.1-3"
+source_fingerprint = "sha256:74e6e9bde9ad91f2fa06618e4b7f93dd69a5b47e3da8c07e415bf1545ea187c8"
+locus = "Homily I on 1 Thess 1:3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from John Chrysostom."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.1.1thess-1.1-3"]
+binding_sha256 = "de8d6a8ba98024833d6f1b2b1432c12820278aeb108aa05bea7904b8dcb80c74"
+
+[[sources]]
+id = "chrys-joy"
+binding_index = 22
+source_id = "passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.1.1thess-1.4-6"
+source_fingerprint = "sha256:e072e229ac9fcf353885a49108cff086a5e6c73c605a268b01501d3ddc224995"
+locus = "Homily I on 1 Thess 1:6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from John Chrysostom."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.1.1thess-1.4-6"]
+binding_sha256 = "a8c61ef0fb76faedf939fee3848ed6f351b8b65735f5ad21093f5a3544c48e05"
+
+[[sources]]
+id = "chrys-report"
+binding_index = 23
+source_id = "passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.2.1thess-1.8-10"
+source_fingerprint = "sha256:ed84d7554cdc9f57333a216e09f1421355870419ee531070e56d5fbff62c7a58"
+locus = "Homily II on 1 Thess 1:8–10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from John Chrysostom."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.ccel-web-2026-09-05.2.1thess-1.8-10"]
+binding_sha256 = "78bc5d8ba7cf76dab26c00d09d11f51e9cdfa619052f3cf5ea13d887c4185dc0"
+
+[[sources]]
+id = "bell-nations"
+binding_index = 24
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-15"
+source_fingerprint = "sha256:db61b2e63b76055086d044af985f4d9747272337dc2bbd4afe000e0ae889f84f"
+locus = "Ps 101 (102), explanation 15 on Vulgate v. 16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Robert Bellarmine."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-15"]
+binding_sha256 = "1513a3adeef1d5cae893946336bd905116126789f3c63e1272a25ed005925489"
+
+[[sources]]
+id = "bell-building"
+binding_index = 25
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"
+source_fingerprint = "sha256:36f5f0dd4890f1b4911e750cad736970b6b91710ce7ea5bb4a261d32536ae248"
+locus = "Ps 101 (102), explanation 16 on Vulgate v. 17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Robert Bellarmine."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"]
+binding_sha256 = "d3bfc3072e3c0999cf8e14d9540b1a9bd918d56652b49b9e498694de488abdc5"
+
+[[sources]]
+id = "aug-leaven"
+binding_index = 26
+source_id = "passage.augustine.quaestiones-euangeliorum.latin-migne-corpus-corporum-wikisource-web-2026-09-05.1-12"
+source_fingerprint = "sha256:b6c1e298cf7f0ff491bd2a94f9aba523f4014ad618df671d480798f1206974c0"
+locus = "I.12 on Mt 13:33, Migne text as transcribed in Wikisource"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Augustine."
+passage_ids = ["passage.augustine.quaestiones-euangeliorum.latin-migne-corpus-corporum-wikisource-web-2026-09-05.1-12"]
+binding_sha256 = "97aff37e8c847c821079e02aaeb2fe10eefca08f23aced6d53a747f3efb4f323"
+
+[[sources]]
+id = "bell-hidden"
+binding_index = 27
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-77-explanation-2"
+source_fingerprint = "sha256:b31223fd996a993fb4aa5e361ed1d48d2396009efe62fe1419ff0acc8de57849"
+locus = "Ps 77 (78), explanation 2 on Mt 13:35"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Robert Bellarmine."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-77-explanation-2"]
+binding_sha256 = "e76e07c33cb72a16e93dad8e0f4b8fde8dd54416ab32917b7ab2c2adc9d30509"
+
+[[sources]]
+id = "aug-survival"
+binding_index = 28
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"
+source_fingerprint = "sha256:2dbb5c01f279cd4bf9e6451a7bebb960564a619a198d1b8c2f9d5fa86948e37a"
+locus = "Ps 117 (118), §§10–11 on vv. 16–17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Augustine."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"]
+binding_sha256 = "8a47538c717d52f758828923b2bfe764e2f3da05de24db486d5a47efdde3f66d"
+
+[[sources]]
+id = "bede-wonder"
+binding_index = 29
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"
+source_fingerprint = "sha256:77ef2191f1e8001a08ab919059a4e2f685451968d860a5e4598cdbb0a13e79f2"
+locus = "II on Lk 4:22, PL 92, col. 375A–C"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Bede."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"]
+binding_sha256 = "c762d1aa1208305d33b0cf477a5705d2d9a8aee5cf44077c1568a64f17d52d94"
+
+[[sources]]
+id = "bell-heart"
+binding_index = 30
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-10"
+source_fingerprint = "sha256:910bda272dedc18eb32b14e86e62f182c8bff36c34abd917698494bb48c0d2e7"
+locus = "Ps 96 (97), explanation 10 on v. 10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary already includes this verified passage from Robert Bellarmine."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-96-explanation-10"]
+binding_sha256 = "7d4ba3e11623623ac0146c6eb08a8d18af9e73f63c6e5f378a71082b2452582e"
+
+[[sources]]
+id = "chrys-greek"
+binding_index = 31
+source_id = "passage.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.homily-1"
+source_fingerprint = "sha256:5b4bfdcd729129d48c4053a87aadd921bc9c1813a625e42f3e9a08370314605a"
+locus = "PG 62, Homily I on First Thessalonians, opening lemma at 1:3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary includes the Greek homily in which Chrysostom expounds the verse."
+passage_ids = ["passage.john-chrysostom.homilies-on-first-thessalonians.1860-migne-pg62.homily-1"]
+binding_sha256 = "2bef8f4e8f1360ab7893bffc27c4aaa1c3c158b9c026a8de675543d648805dce"
+
+[[sources]]
+id = "chrys-mixing"
+binding_index = 32
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "Homily XLVI.2, NPNF I.10, lines 27203–27267"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English segment contains the seed and leaven together. The joint selection needs a checked passage with its own bounds and a date for the homily."
+missing_criteria = ["verified-passage", "composition-date"]
+scripture_extents = [{ token = "Matt", first_chapter = 13, first_verse = 31, last_chapter = 13, last_verse = 33 }]
+binding_sha256 = "686f0b133bcb4df505094ef03005cd2bbda92e7ede3de3d02af6e81447c30afc"
+
+[[sources]]
+id = "chrys-inquiry"
+binding_index = 32
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "Homily XLVII.1, NPNF I.10, lines 27494–27505"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The discussion of inquiry opens a separate homily. Its English excerpt needs a verified selection and a date independent of the translation."
+missing_criteria = ["verified-passage", "composition-date"]
+scripture_extents = [{ token = "Matt", first_chapter = 13, first_verse = 34, last_chapter = 13, last_verse = 35 }]
+binding_sha256 = "686f0b133bcb4df505094ef03005cd2bbda92e7ede3de3d02af6e81447c30afc"
+
+[[sources]]
+id = "schuster-lessons"
+binding_index = 33
+source_id = "artifact.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.ia-original-volume-1-13aa55ad"
+source_fingerprint = "sha256:ebc4de4527c14f714355a5f72f7075cc3e57cb1471b9effa4350c1238a8bbd12"
+locus = "Vol. I, Sixth Sunday after the Epiphany, pp. 416–417 (PDF 432–433)"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "The paired comments occupy separate paragraphs. A shared passage needs both page selections verified together and the date of Schuster’s text distinguished from that of the English printing."
+missing_criteria = ["verified-passage", "composition-date"]
+scripture_extents = [{ token = "1Thess", first_chapter = 1, first_verse = 2, last_chapter = 1, last_verse = 10 }, { token = "Matt", first_chapter = 13, first_verse = 31, last_chapter = 13, last_verse = 35 }]
+binding_sha256 = "138959856fb5c773445f1c58a82a682a7185c2916002e2a1e1ff0d8249798e9f"
+
+[[sources]]
+id = "jacquier"
+binding_index = 34
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef-article-text"
+source_fingerprint = "sha256:a5698ebe70292d9dc1c32df2c8cc440778cb8d0dc2f840f11d127482a4c4d5dd"
+locus = "Gospel of St. Matthew, date and place of composition, line 201"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "116f4e001887e7373cf05d06708e752daac17060e94673c4f269e374c05af070"
+
+[[sources]]
+id = "prat"
+binding_index = 35
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8-article-text"
+source_fingerprint = "sha256:83263e9b6b864dbc2776538285f276ac7740d8e39098d077148ce421ca998f4f"
+locus = "St. Paul, chronology, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "eb09527c43a7a6be324b8a6d7c0785405fd6e017ae8c645b5f719ea7eae8a02a"
+
+[[sources]]
+id = "durand"
+binding_index = 36
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c-article-text"
+source_fingerprint = "sha256:0a5a9e3b92db7d3a9953343ff8b1a04ec7baa2a01adbf31eadc28dc4e8f410d4"
+locus = "The New Testament, lines 29 and 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "636e0cf5d08cac9478c794fd114eb93ac822ff803c7594384368f77d116bd3f5"
+
+[[sources]]
+id = "drum"
+binding_index = 37
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14629d-95947a74-article-text"
+source_fingerprint = "sha256:c23fb1182ab25945ac990b602a3ddafb78fabddc69937a57e2c8c299a7c2019d"
+locus = "Epistles to the Thessalonians, time and place, line 45"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "a1ce83b5201c7a1c2e58d89477b897e14ef8b55c8370d0c7fc3715493b88adb6"
+
+[[sources]]
+id = "howlett"
+binding_index = 38
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04-article-text"
+source_fingerprint = "sha256:f8dd64daaeb2a33bcb9843f89a3b9572d7dda801f56a3c8092c534c536cc7eed"
+locus = "Biblical Chronology, line 191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "6d145b49639f26f07563170544fe4f269059641dab122fa5a66df2b77b1fb525"
+
+[[sources]]
+id = "gerard"
+binding_index = 39
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b-article-text"
+source_fingerprint = "sha256:f05c8e31ca06decdffb3ed7f5260eb25a1908d50ba9984368d7937e7044f6edf"
+locus = "General Chronology, line 33"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "c1ff6a5769d8015be2f9ec3caad47614f2a39e2e2b1bb7695a33bd054a5327dc"
+
+[[sources]]
+id = "corbett-article"
+binding_index = 40
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, opening paragraph, line 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "eab87bc9fcf401da531db737d2bb5745d7e2a3ba6a98e487ffd87ddfdd02b6b5"
+
+[[sources]]
+id = "maas-article"
+binding_index = 41
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+locus = "Chronology of the Life of Jesus Christ, Third Journey, lines 101–102"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The article supplies historical chronology for the date table."
+binding_sha256 = "4f23f53f366819418f86835f2b1bec73c0c772efd67f8bfe107922af83e1b4bd"
+
+[[sources]]
+id = "corbett-print"
+binding_index = 42
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "article 'David, King,' printed p. 642, opening paragraph"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology corpus uses this evidence for dates only."
+binding_sha256 = "bdfc69f88607bb5a25596cdbb70456c4f5336349f5b9dd4c58985d566e62f671"
+
+[[sources]]
+id = "maas-print"
+binding_index = 43
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five"
+source_fingerprint = "sha256:8e714d5f9db2e08f54da02b78a55723bf92afcbc30370a1d564e5a055158c41b"
+locus = "article 'Jesus Christ,' III.B.3, printed pp. 378 and 380: chronological calibration and Third and Fifth Journeys"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology corpus uses this evidence for dates only."
+binding_sha256 = "e1ce6c8447f8707b9639ae573b9c8e91c3b4836bae0df7212e01cdd711fd698d"
+
+[[sources]]
+id = "commission"
+binding_index = 44
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "responsa-i-ix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology corpus uses this evidence for dates only."
+binding_sha256 = "59995fc2ec50d2a1694740788d94bba59ec0e66a9ac4e0c5e26caf59bbcb9847"
+
+[[sources]]
+id = "psalter-introduction"
+binding_index = 45
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+locus = "Psalms introduction"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology corpus uses this evidence for dates only."
+binding_sha256 = "050320f1610c27ea4e7e38a6918f8f2710fa688a510c88da39123905f6d21007"
+
+[[sources]]
+id = "psalter-extract"
+binding_index = 46
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "Psalms introduction, paragraph on dating"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The chronology corpus uses this evidence for dates only."
+binding_sha256 = "075c9f45a09a8468abcfa729702778079f4f3dfb1e1199374076c0610ba648cf"
