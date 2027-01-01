@@ -212,3 +212,28 @@ the author to the use of a similar family setting in other guides.
 The revision follows two friends at a parish supper and retains
 the single invitation at Communion.
 The second homily review accepted the revision.
+
+## Fourth Sunday after the Epiphany, U.S. Spanish
+
+1962, 15 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/evaluations/proper-study-results/a471bd9dfc51dcd9/record.md) · accepted
+
+The first research review accepted the texts, rubrics and sources.
+For the date of Romans and the 1912 decision on Luke the reviewer
+used verified records without reopening every facsimile.
+
+The first study review clarified the subjects of Chrysostom’s
+comment on the crowd and Bellarmine’s explanation of glory. The
+revision distinguishes the invitations and the petition in the
+chants and prayers from events reported, restores the italics in
+Torres Amat and gives the four senses their own headings.
+The second review accepted all six corrections.
+
+The concise study passed with two suggestions. Bellarmine already
+sees the prophecy about the nations as fulfilled. At Luke 4:22 the
+Latin speaks of testimony where Torres Amat has *elogios*. The
+expansive study explains the difference. I told the homily author
+which family setting had already appeared twice in the series.
+
+The homily passed on first reading. The reviewer suggested making
+clear that Chrysostom corrects his own phrasing as he explains Paul.

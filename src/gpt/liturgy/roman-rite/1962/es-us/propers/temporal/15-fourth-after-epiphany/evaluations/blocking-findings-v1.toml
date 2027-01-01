@@ -49,12 +49,24 @@ provider = "gpt"
 run_id = "a471bd9dfc51dcd9"
 workflow = "proper-study"
 workflow_version = 27
-stage = "synthesis-review"
+stage = "homily-review"
 iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 3
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a471bd9dfc51dcd9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -92,6 +104,14 @@ standing = 0
 accepted_count = 0
 advisory_count = 2
 observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-001"
+severity = "advisory"
+location = "sections/homily/10-body.tex:57"
+problem = "Después de «Dice que san Pablo no quiere que la paguemos nunca», «Enseguida se corrige. Quiere que la paguemos siempre» deja por un instante la duda de quién se corrige. El «μᾶλλον δὲ» es de Crisóstomo al explicar lo que quiere Pablo. El sentido de la deuda queda claro."
+required_result = "Nombrar a cada uno al cambiar de sujeto. «Enseguida se corrige el propio Crisóstomo. Lo que quiere san Pablo es que la paguemos siempre, sin que jamás quede saldada»."
 
 [[advisories]]
 stage = "synthesis-review"

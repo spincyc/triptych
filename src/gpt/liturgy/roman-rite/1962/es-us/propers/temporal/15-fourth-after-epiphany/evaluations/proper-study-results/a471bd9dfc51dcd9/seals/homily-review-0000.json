@@ -1,0 +1,177 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": [
+          "research/context.md",
+          "research/scope.md",
+          "research/source-bindings.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Augustine of Hippo",
+          "Robert Bellarmine",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "sleeper"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeper",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "obedience"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "obedience",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/homily.tex": "7e1920059d7c8f08b9dd2d0054902252a7289888031646b2391abedaa2b189e8",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/context.md": "0582a7cbd7f5aaf35b2896e4306c99999a97d61fab5ef861b50f17e7cc6a9bdc",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/interpretations.md": "1f62ee4cf92c3a22fcec371f6073aea7ac17074354306b2721ea269b0ba5c45e",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/scope.md": "20f7397b01e508ad8d4eccfaab0a5bc26cfd86e4a159ebb2a83b9b73ea93325a",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/source-bindings.toml": "aa9743e808f476b345da337b59867d968441b6fb2a5457be9662396e579567d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/source-pack.toml": "f9e82230d940c1da51490415925183f74e80ee388d650578b83422b55db63f3e",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/sections/homily/10-body.tex": "719fbae6ae26a82feb5b57068b592565b3899fbb1ac47473b976d0c608001489",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/sections/homily/90-apparatus.tex": "f727cddcca0d27fa741fa85c6591b6b3acf3c4fb0e0bf76aa1d6fc1cb6bd3d50"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "a471bd9dfc51dcd9",
+          "d2d6d372a65e8e61816ed93c2027df58dfcf253c",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/a471bd9dfc51dcd9/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany-homily.md": "45edd64e07c5991c227ebe5490ac618247b066091d48a104c770b93e278b8492"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

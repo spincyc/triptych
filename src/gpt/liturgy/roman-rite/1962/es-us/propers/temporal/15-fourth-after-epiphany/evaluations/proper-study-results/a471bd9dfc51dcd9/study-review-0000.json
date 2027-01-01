@@ -1,0 +1,60 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-sleeper.tex:38\u201341",
+      "problem": "El \u00fanico antecedente para \u00abven\u00bb, \u00abse les revela\u00bb y \u00ablos acompa\u00f1a\u00bb son los disc\u00edpulos de la frase anterior. Al final de la Homil\u00eda sobre Mateo 28, 1, Cris\u00f3stomo distingue a los disc\u00edpulos de las multitudes (\u03bf\u1f31 \u1f44\u03c7\u03bb\u03bf\u03b9), a las que atribuye la pregunta sobre ese hombre. En 28, 2 vuelve a nombrar a las multitudes y contrapone su juicio al grito de los demonios. El pasaje abreviado deja fuera esa precisi\u00f3n. Mateo tampoco narra que el grupo de testigos desembarcara y oyera a los demonios.",
+      "repair_target": "study",
+      "required_result": "Conservar el contraste del predicador sin atribuir ese recorrido a los disc\u00edpulos. Por ejemplo, \u00abPara Cris\u00f3stomo, el sue\u00f1o de Jes\u00fas mostraba al hombre y la calma del mar revelaba a Dios. El predicador sigue el relato hasta la otra orilla. All\u00ed los demonios gritan lo que el mar hab\u00eda proclamado al quedarse en calma. Llaman a Jes\u00fas Hijo de Dios\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-each-element.tex:37",
+      "problem": "Despu\u00e9s de se\u00f1alar el cambio de gloria a majestad en el v. 17, \u00abal comentar la gloria\u00bb hace recaer sobre esa segunda menci\u00f3n la explicaci\u00f3n de Belarmino. En la columna izquierda de Viv\u00e8s II, p. 182, \u00abgloriam tuam, id est, majestatem tuam\u00bb explica lo que temer\u00e1n los reyes en el v. 16. Al comentar el v. 17 distingue la humildad al edificar Si\u00f3n de la gloria al juzgar.",
+      "repair_target": "study",
+      "required_result": "Identificar el vers\u00edculo de cada afirmaci\u00f3n. Por ejemplo, \u00abAl explicar la gloria que temer\u00e1n los reyes en el vers\u00edculo 16, san Roberto Belarmino habla de la majestad de Cristo. En el vers\u00edculo siguiente la Vulgata clementina vuelve a decir gloria, donde el Gradual dice majestad\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/00-opening.tex:17,21,27; sections/40-obedience.tex:60",
+      "problem": "La columna \u00abLo que dice\u00bb convierte en hechos las exhortaciones del Introito y del Aleluya y la petici\u00f3n de la Poscomuni\u00f3n. Adorate se dirige a los \u00e1ngeles, exsultet y laetentur invitan al j\u00fabilo. En el n.\u00ba 325, munera tua es el sujeto de expediant e instaurent, y caelestibus alimentis indica el medio. Tambi\u00e9n al final de la segunda interpretaci\u00f3n \u00abhemos pedido ... que el alimento del cielo nos renueve\u00bb cambia el sujeto que el propio estudio ha explicado con precisi\u00f3n.",
+      "repair_target": "study",
+      "required_result": "Mantener en la tabla y en la aplicaci\u00f3n el modo y el sujeto de cada texto. Por ejemplo, \u00abSe invita a los \u00e1ngeles a adorar a Dios y Si\u00f3n se alegra\u00bb, \u00abSe invita a la tierra y a las islas a celebrar el reinado del Se\u00f1or\u00bb y \u00abPedimos que los dones de Dios nos renueven con el alimento del cielo\u00bb. En la aplicaci\u00f3n, \u00abHemos pedido tambi\u00e9n que esos dones nos renueven siempre con el alimento del cielo\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/20-each-element.tex:24,35,56",
+      "problem": "Las citas breves de Torres Amat \u00absiempre\u00bb, \u00abrespetar\u00e1n\u00bb y \u00abque se apaciguaran\u00bb pierden en la exposici\u00f3n las cursivas de los suplementos. Las tres figuran en cursiva en las columnas IV, 233, III, 73 y IV, 12 y se conservan bien en los bloques iniciales. Dos frases incluso anuncian unas cursivas que no se ven en la cita que sigue.",
+      "repair_target": "study",
+      "required_result": "Mantener la cursiva dentro de las comillas en las tres citas, \u00ab\\textit{siempre}\u00bb, \u00ab\\textit{respetar\u00e1n}\u00bb y \u00ab\\textit{que se apaciguaran}\u00bb. El \u00absiempre\u00bb que explica el lat\u00edn semper en la Secreta es otro caso.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/30-sleeper.tex:74; sections/40-obedience.tex:62",
+      "problem": "En la p\u00e1gina convertida los cuatro sentidos de cada interpretaci\u00f3n quedan dentro del \u00faltimo apartado, \u00abEl temor de los reyes\u00bb y \u00abDe qu\u00e9 victoria damos gracias\u00bb. Los dos bloques resumen toda la interpretaci\u00f3n y el lector los encuentra subordinados a un solo paso.",
+      "repair_target": "study",
+      "required_result": "Dar a cada bloque un encabezado del mismo nivel que los otros apartados de su interpretaci\u00f3n, por ejemplo \u00abLos cuatro sentidos de la adoraci\u00f3n del Se\u00f1or del mar\u00bb y \u00abLos cuatro sentidos de la obediencia al Se\u00f1or\u00bb. Conservar las cuatro etiquetas y comprobar la jerarqu\u00eda en la p\u00e1gina convertida.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-006",
+      "location": "sections/50-comparison.tex:1\u20132",
+      "problem": "\u00abDos motivos para despertar a Jes\u00fas\u00bb promete dos razones para despertarlo. La primera conclusi\u00f3n es precisamente que no hac\u00eda falta despertarlo para que pudiera salvarlos. La segunda trata de lo que significa dejarlo dormir en el coraz\u00f3n.",
+      "required_result": "Ajustar el t\u00edtulo y la cabecera a la comparaci\u00f3n que sigue, por ejemplo \u00ab\u00bfQu\u00e9 pasar\u00eda si lo dej\u00e1ramos dormir?\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/a471bd9dfc51dcd9/seals/study-review-0000.json",
+    "sha256": "d7b2dabfb58c32a5f4e840f29d7681803836a8b4c7d3b6c7b96e52a1166ed698"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina convertida completa, las 33 entradas de la hoja con sus 15 pasajes y las afirmaciones sin nota. Cotej\u00e9 las once partes con el texto verificado y las pp. 46\u201347 y 293 del Misal de 1962, los vers\u00edculos con Torres Amat y la Clementina, las cursivas con las seis p\u00e1ginas de Torres Amat y las dos traducciones propias con el griego y el lat\u00edn. Consult\u00e9 en contexto las dos homil\u00edas de Cris\u00f3stomo, los salmos y el serm\u00f3n de Agust\u00edn, a Lapide, la p. 182 de Belarmino y las pp. 580\u2013582 de Gu\u00e9ranger. No repet\u00ed el cotejo de Pustet, la reconstrucci\u00f3n de las fechas del ap\u00e9ndice ni la comprobaci\u00f3n en l\u00ednea de los enlaces. \u00bfPor qu\u00e9 reprocha Jes\u00fas su poca fe a quienes conf\u00edan en \u00e9l hasta el punto de despertarlo? Porque todav\u00eda ignoran que el Creador puede mandar al mar aun dormido y merece ya la adoraci\u00f3n de los \u00e1ngeles. En la Homil\u00eda sobre Mateo 28, 1, la objeci\u00f3n y la distinci\u00f3n entre despierto y dormido est\u00e1n bien explicadas, y las islas y los \u00e1ngeles de Agust\u00edn muestran c\u00f3mo adorar al Se\u00f1or en medio del peligro, aunque se pierde la distinci\u00f3n entre los disc\u00edpulos y las multitudes al pasar del apartado 1 al 2. \u00bfQu\u00e9 debe hacer quien oye el mandato de amar despu\u00e9s de haber sido calumniado? Le toca recordar al Crucificado, desistir de la venganza y procurar el bien que sigue debiendo al ofensor. En el Serm\u00f3n 63, 2\u20133, PL 38, cols. 424\u2013425, la distinci\u00f3n entre ira y naufragio, la lectura cedens y la posibilidad de morir antes de vengarse est\u00e1n bien ense\u00f1adas, y la Homil\u00eda sobre Romanos 23 explica por qu\u00e9 abstenerse del mal no salda esa deuda. Ambas interpretaciones se sostienen y se distinguen. Hacen falta correcciones de atribuci\u00f3n, fidelidad textual y presentaci\u00f3n antes de pasar a la s\u00edntesis."
+}
