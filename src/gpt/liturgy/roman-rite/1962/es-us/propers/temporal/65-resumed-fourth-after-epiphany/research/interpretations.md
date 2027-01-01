@@ -1,0 +1,41 @@
+# ¿A quién hace falta despertar?
+
+Dos veces pide la Iglesia que la escuchen desde lo hondo. Entre el Aleluya y el Ofertorio escucha lo que pasó cuando los discípulos pidieron auxilio. *Domine, salva nos, perimus*. La primera palabra que reciben es una pregunta sobre su miedo y su poca fe. ¿Qué hemos de aprender de ellos al volver a pedir ayuda?
+
+Las relaciones entre partes de la misa que se proponen aquí son del estudio. Cada nombre entre acentos graves remite a las palabras del autor en el expediente de pasajes.
+
+## sleeping
+
+**¿Hace falta despertarlo para que pueda salvarnos?** Cabe pedir con toda el alma un auxilio concreto mientras el Señor parece desentenderse de nosotros. El poder que invocamos ya lo tiene mientras duerme.
+
+**San Juan Crisóstomo, Homilía XXVIII sobre Mateo.** ¿Por qué corren peligro precisamente quienes se han embarcado con él? Haber sido elegidos entre tantos puede envanecerlos. En la barca aprenden a llevar con modestia la distinción y con ánimo el peligro (`disciplina`). Ver sanar a otro deja pendiente una lección. Ahora tienen que reconocer que su propia vida está en peligro. La intensidad de su alarma les grabará en la memoria la grandeza del rescate (`peligro`).
+
+Antes de poner en calma el agua, Jesús se ocupa de la agitación de sus almas. Aquí el predicador deja hablar a quien defiende a los discípulos. ¿Acaso acercarse a despertarlo es cobardía o falta de fe? Precisamente en ese gesto ve Crisóstomo lo que les falta por aprender. Conocen el poder de Jesús despierto. Todavía desconocen lo que puede hacer dormido (`despertarlo`). A la pregunta final sobre quién es, el sueño responde por su humanidad y la bonanza por su divinidad. Moisés extendió la vara. A Jesús le basta dar una orden a su criatura (`creador`).
+
+**San Roberto Belarmino, Sal 129 (130).** El hombre que grita desde un pozo tiene lejos al que puede oírlo. ¿Qué distancia habrá respecto de Dios, que está en todas partes? El pecado nos hace desemejantes a él. En el plural latino *profundis* encuentra dos honduras, la miseria y el conocimiento que de ella alcanza el corazón (`profundidades`). Prosigue hasta donde el salmo pide oídos atentos, más allá de ambos cantos. Bien puede llegarle un grito al oído a quien tiene el pensamiento en otra parte. Dios siempre oye. Cuando deja sin conceder lo pedido, parece distraído. Pedir su atención es pedir que conceda lo solicitado (`escuchar`). Belarmino explica así qué puede pedir con fe el que ya sabe lo que les faltaba saber a los discípulos.
+
+**Al recorrer la misa.** El Introito promete que Dios escuchará a unos desterrados que aún deben edificar casas lejos de su tierra. La Colecta incluye la salud corporal. Incluso después de oír cómo se calmaron las olas vuelve el grito en el Ofertorio, que repite su comienzo. Quien ha descubierto el poder de Cristo sigue necesitado de ayuda. El Prefacio ilumina la pregunta que quedó en la barca. A la luz de san Agustín (`trinidad`), la igualdad en la única divinidad y la acción inseparable dejan en pie la distinción de personas. Es el Hijo quien nació de María y duerme aquí.
+
+**Dificultad.** La Comunión pone en labios de Cristo una promesa que abarca cuanto pidamos. Los discípulos salieron vivos. También hay enfermos que piden la salud con fe y mueren. Conservar el alcance corporal de la petición y el peso de esa pérdida. La fe del doliente no se mide por su curación. En el salmo del Gradual la victoria da paso a la derrota aun de quienes recuerdan la alianza. San Agustín observa el paso del pasado al futuro. La liberación futura es tan cierta que puede cantarse ya como cumplida (`certeza`). La alabanza se prolongará en la casa de Dios por los siglos (`alabanza`). La promesa abre este horizonte sin fijar plazos para cada alivio. Dom Guéranger aporta un caso más acotado. La voluntad puede seguir unida a Dios en plena tentación. En tal caso ya goza de la protección de aquel a quien suplica (`victoria`). Esto no explica cada pérdida.
+
+**Cuatro sentidos.** En la letra, Jesús oye a sus discípulos, los interroga y calma de veras el mar. En la alegoría, quien duerme como hombre es el Señor de la creación del que vive la Iglesia en su nave (`nave`). En la vida moral, pedir lo que hace falta y perseverar cuando nada parece cambiar. En la esperanza última, la salvación alcanza su plenitud en la alabanza perpetua en su casa.
+
+## revenge
+
+**¿Qué ocurre si uno consigue precisamente lo que pedía y naufraga?** Quien quiere desquitarse necesita despertar en su corazón el recuerdo del perdón de Cristo y descubrir qué bien sigue debiendo al ofensor.
+
+**San Agustín, Sermón 63.** Cristo habita en los corazones por la fe. Cuando la fe vela, Cristo vela en nosotros. La nave figura a la Iglesia y cada uno navega en su propio corazón (`nave`). El insulto hace de viento y la ira de ola. Ya peligra la nave. El náufrago es el que se vengó, cediendo al mal ajeno. Olvidó a Cristo. Despertarlo consiste en recordar su palabra cuando lo crucificaban. Pidió al Padre que los perdonara (`agravio`). El mar que oyó al Creador se vuelve ejemplo para el oyente (`obedecer`). Si vuelve a levantarse el viento, aún podemos despertar a Cristo y llegar a la patria (`patria`).
+
+**San Juan Crisóstomo, Homilía XXIII sobre Romanos.** Los impuestos mencionados antes de la lectura se saldan. El amor sigue debiéndose después de cada pago porque somos miembros unos de otros. Si falta, el cuerpo se desgarra. Al final de la Epístola lee juntas dos afirmaciones de Pablo. El amor se abstiene del mal y cumple la ley obrando el bien (`deuda`). Aun recuperada la serenidad, queda por hacer el bien que el hermano puede reclamar.
+
+**San Beda, Exposición de Marcos.** A la promesa de Mc 11, 24 sigue la orden de perdonar al orar. Es al comentar ese versículo siguiente cuando Beda distingue a los suplicantes (`suplicantes`). Una fe perfecta que obra por la caridad puede mover montes espirituales. El que aún no ha llegado tan alto puede pedir confiadamente perdón para entrar en la vida eterna, si él mismo perdona. La Comunión llega así a quien exceptuaría del amor a un solo vecino.
+
+**Al recorrer la misa.** La liberación de Jacob adquiere en Agustín una dimensión interior a la luz del versículo siguiente, sobre el perdón (`jacob`). A la hora del Ofertorio, quien pedía socorro contra el ofensor puede clamar también por lo que quiso hacerle. En el Sal 129 (130) Agustín pasa de Jonás al pecador. La esperanza de este descansa en la propiciación del v. 4, que identifica con el sacrificio y la sangre inocente derramada por los culpables (`sacrificio`). Belarmino admite la doctrina, aunque entiende aquí la facilidad con que Dios perdona al arrepentido, pues el salmo reserva para el final el precio del rescate (`perdon`). Siguiendo a Agustín se entiende mejor qué fragilidad necesita purificación y defensa ante el altar en la Secreta. Entre los placeres terrenos de la Poscomunión cabe el gusto de desquitarse. Esta aplicación es nuestra. PL 38 dice *cedens* en el sermón. El alimento del cielo sostiene la tarea de procurar el bien del prójimo.
+
+**Dificultad.** Agustín manda hacer lo que Crisóstomo acaba de cuestionar. Uno se dirige al bautizado que olvidó una palabra ya escuchada. El otro mide lo que aún ignoraban los discípulos acerca del que dormía. El ejemplo de Guéranger (`victoria`) distingue además el ímpetu de la tentación del consentimiento en la venganza. La ofensa puede requerir hablar claramente y poner a salvo a quien peligra. Lv 19, 17-18 manda corregir al hermano justo antes de prohibir la venganza.
+
+**Cuatro sentidos.** En la letra, el mar obedece y Pablo excluye el daño al prójimo. En la alegoría, la Iglesia navega y Cristo crucificado habita por la fe en sus miembros. En la vida moral, antes de responder al insulto, recordar su perdón y elegir el bien que aún se debe. En la esperanza última, la patria de Agustín y la vida eterna que espera el suplicante de Beda.
+
+## Comparación
+
+El primero teme que Cristo no advierta su necesidad. El segundo ha dejado de atender a lo que Cristo le dijo. El primero puede estar orando con fe aunque siga temblando. El segundo puede sentirse muy satisfecho de haber devuelto el golpe. En una misma persona pueden concurrir la necesidad de seguir pidiendo ayuda y el deber de cambiar lo que desea para el otro.

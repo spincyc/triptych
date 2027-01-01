@@ -106,3 +106,20 @@ and the records for protected texts (64 marks, 28 passages and 58
 notes, none unmarked). I checked on the converted page that each
 interpretation's four senses have their own subsection. The earlier
 limits on the U.S. sample and print comparison remain.
+
+## Derive-synthesis, iteration 0
+
+GPT-6 via Codex, high effort per packet, other settings unexposed.
+On January 1, 2027 I wrote the concise study and its inventory,
+four senses, appendix and references. I compared adoption and the
+healing of sight at John 1:12–14, Wisdom's dwelling in Jacob, Paul's
+prayer and Communion. I updated the concise components and refreshed
+the entrypoint and date page.
+
+Content and source checks passed. Preflight counted 3,766 words
+(81 in the overview, 896 in the essay and 2,789 in the comparison),
+with 0.3% overlap. I read the worksheet against the passages and
+the records for protected texts. It has 42 entries, 22 passages
+and 41 notes, none unmarked. I checked the converted opening tables,
+headings and notes. The U.S. sample ends after Sirach. The remaining
+verse divisions follow the Latin order. No print layout was tested.

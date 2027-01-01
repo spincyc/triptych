@@ -88,7 +88,7 @@ references = ["research/context.md", "research/scope.md", "research/source-bindi
 
 [[components]]
 key = "concise-inventory"
-path = "sections/synthesis-01-inventory.tex"
+path = "sections/concise/01-inventory.tex"
 kind = "front-matter"
 modes = ["synthesis"]
 element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
@@ -97,7 +97,7 @@ references = ["research/context.md"]
 
 [[components]]
 key = "concise-overview"
-path = "sections/synthesis-02-overview.tex"
+path = "sections/concise/02-overview.tex"
 kind = "front-matter"
 modes = ["synthesis"]
 element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "communion", "after-communion"]
@@ -115,25 +115,25 @@ references = ["research/chronology-annotations.tex", "research/chronology-table.
 
 [[components]]
 key = "concise-themes"
-path = "sections/synthesis-04-themes.tex"
+path = "sections/concise/04-themes.tex"
 kind = "front-matter"
 modes = ["synthesis"]
-element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "communion", "after-communion"]
+element_keys = ["entrance", "collect", "first-reading", "psalm", "word-response", "alleluia-response", "second-reading", "acclamation", "gospel-long", "gospel-short", "christmas-intercession", "offerings", "preface-i", "preface-ii", "preface-iii", "communion", "after-communion", "nativity-blessing"]
 depends_on = []
-references = ["research/interpretations.md"]
+references = ["research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-commentary"
-path = "sections/synthesis-05-commentary.tex"
+path = "sections/concise/05-commentary.tex"
 kind = "integrated-commentary"
 modes = ["synthesis"]
-element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "communion", "after-communion"]
+element_keys = ["first-reading", "psalm", "second-reading", "gospel-long", "gospel-short", "preface-iii", "communion", "after-communion"]
 depends_on = []
 references = ["research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-apparatus"
-path = "sections/synthesis-90-apparatus.tex"
+path = "sections/concise/90-apparatus.tex"
 kind = "terminal-apparatus"
 modes = ["synthesis"]
 element_keys = []
