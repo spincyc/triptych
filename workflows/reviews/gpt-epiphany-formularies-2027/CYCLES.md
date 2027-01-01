@@ -302,3 +302,36 @@ for their mother.
 The first homily review asked where the centurion gives the
 order to his servant. Matthew 8:9 gives no location.
 The second review accepted the sentence without the location.
+
+## Fifth Sunday after the Epiphany, U.S. Spanish
+
+1962, 16 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/evaluations/proper-study-results/8c1dd6f3962770d5/record.md) · accepted
+
+The first research review accepted the texts and evidence. The
+reviewer used registered transcriptions for Vilariño and part of
+the supporting chronology. The Latin passage from Bellarmine now
+includes the reference to Isaiah 53 in the Vivès edition.
+
+The study review reopened the evidence for Chrysostom’s call to
+vigilance. It also distinguished Augustine’s address to the good
+from an assertion about how the listeners regarded themselves.
+The revision restored the comparison with the sower. The research
+review accepted the argument and noted that one auxiliary reference
+to Prevost records a shorter span than the one compared. The scope
+gives the full span and the Greek supplies the argument.
+
+The revised study follows Augustine as he turns from the weeds
+to the Christians already living well. It includes the comparison
+with the sower and distinguishes the reasons to spare the wheat.
+The second study review accepted the four changes and suggested
+including Augustine’s transition in the collection of excerpts too.
+
+The first concise review distinguished an invitation to the angels
+from a report of what they did. It asked for the point at which
+the Spirit descends in Acts 10 and the force of *per omnia* when
+Bede describes our need for God’s gifts.
+The second review found all three corrected.
+
+The homily passed on first reading. Its reviewer assessed the
+pace from the text without a timed delivery.

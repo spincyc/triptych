@@ -1,0 +1,37 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/01-inventory.tex:3",
+      "problem": "Bajo \u00abLo que dice\u00bb, \u00abLos \u00e1ngeles adoran a Dios\u00bb convierte en noticia la invitaci\u00f3n del Introito, \u00abAdorate Deum, omnes Angeli eius\u00bb (Misal, n. 326). Que Sion oy\u00f3 que los \u00e1ngeles adoran al Se\u00f1or es ya la respuesta de san Agust\u00edn a la pregunta por lo que oy\u00f3. El ensayo y el estudio distinguen ambas cosas.",
+      "repair_target": "synthesis",
+      "required_result": "Conservar el destinatario y la invitaci\u00f3n en la fila del Introito. Por ejemplo, \u00abSe invita a los \u00e1ngeles a adorar a Dios. Sion se alegra\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/10-commentary.tex:83",
+      "problem": "\u00abCuando llega Pedro [\u2026] el Esp\u00edritu Santo los llena\u00bb sit\u00faa el don en la llegada. En Hch 10, 24\u201325. 34. 44\u201348, Pedro entra, conversa y predica. El Esp\u00edritu desciende mientras habla. Agust\u00edn, sobre el Salmo 96, 13, cuenta la llegada y luego destaca la anterioridad del don al bautismo. El estudio tambi\u00e9n separa los dos momentos.",
+      "repair_target": "synthesis",
+      "required_result": "Separar la llegada de la venida del Esp\u00edritu y conservar la referencia al bautismo. Por ejemplo, \u00abPedro llega a casa de Cornelio. Antes de que Cornelio y los suyos se bauticen, el Esp\u00edritu Santo los llena y empiezan a hablar en lenguas\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-003",
+      "location": "sections/concise/10-commentary.tex:125",
+      "problem": "Al atribuir a Beda \u00abnecesitados de todos sus dones\u00bb, el resumen hace que \u00abtodos\u00bb cuantifique los dones. En \u00abillius per omnia indigere muneribus\u00bb (Comentario a Lucas II, 4, 22), \u00abper omnia\u00bb indica en qu\u00e9 necesitan de sus dones. El estudio conserva \u00aben todo\u00bb.",
+      "repair_target": "synthesis",
+      "required_result": "Restituir el alcance de la expresi\u00f3n de Beda. Por ejemplo, \u00abHasta se reconocieron pobres, ciegos, cautivos y quebrantados, y vieron que en todo necesitaban los dones de Jes\u00fas\u00bb.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 19,
+    "path": "build/tpt-runs/8c1dd6f3962770d5/seals/synthesis-review-0000.json",
+    "sha256": "b930b9091ec017861739035189173149495221e75bd6d1281a7603c161600442"
+  },
+  "stage": "synthesis-review",
+  "summary": "Le\u00edda por s\u00ed sola, la s\u00edntesis da dos respuestas compatibles a la pregunta por el tiempo que queda hasta la siega. Cristo protege el trigo de nuestra impaciencia. Podr\u00edamos llevarnos por delante a un inocente o impedir que se convierta quien hoy es ciza\u00f1a. Cristo tambi\u00e9n nos hace maestros unos de otros por el canto. Pablo encarga ense\u00f1arse con salmos a los mismos hermanos que tienen que perdonarse. Renunciar a la venganza deja pendiente la alegr\u00eda de recibir la palabra de Cristo de labios de quien nos ofendi\u00f3. En la tabla, Mt 13, 24\u201330 remite a la ense\u00f1anza de Jes\u00fas en par\u00e1bolas junto al mar de Galilea, a\u00f1o 27 d. C., por c\u00e1lculo seg\u00fan Maas. Le\u00ed la p\u00e1gina convertida, cotej\u00e9 sus once partes sin opciones y los cuatro sentidos con el estudio y el texto latino registrado, y las 28 entradas de la hoja con los pasajes y su contexto en griego y lat\u00edn. Comprob\u00e9 las dos citas de Torres Amat y las cinco versiones propias. No repet\u00ed el cotejo de los facs\u00edmiles b\u00edblicos ni el c\u00e1lculo cronol\u00f3gico. Hace falta corregir tres cambios de sentido al abreviar."
+}

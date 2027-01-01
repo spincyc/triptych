@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 8c1dd6f3962770d5
+COMMIT: ffa7134bc872caed9c05246c8036aa250f2b9137
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t16es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/30-spare-the-wheat.tex:14\u201322","problem":"\u00abLa otra raz\u00f3n\u00bb, \u00abla segunda raz\u00f3n\u00bb y \u00abla primera\u00bb pueden confundirse con el par de razones que Cris\u00f3stomo enumera expresamente en la homil\u00eda XLVI, 1, para esperar, a saber, evitar el da\u00f1o al trigo y la certeza del castigo si persiste el mal. Las dos posibilidades que el estudio expone con acierto son dos explicaciones de qui\u00e9n es el trigo en peligro.","required_result":"Distinguir esas posibilidades en los dos lugares. \u00abCris\u00f3stomo propone otra manera de entender qu\u00e9 trigo se perder\u00eda\u00bb. Al cierre, \u00abEl trigo en peligro puede ser el santo que morir\u00eda con el culpable o el mismo culpable si llega a convertirse\u00bb.","severity":"advisory"},{"id":"STU-004","location":"sections/90-apparatus.tex:3","problem":"\u00abAl domingo que cae antes de Septuag\u00e9sima\u00bb se puede entender como el domingo inmediatamente anterior. Tambi\u00e9n puede haber un sexto domingo despu\u00e9s de Epifan\u00eda.","required_result":"Expresar la condici\u00f3n tal como figura en research/context.md. \u00abEsta Misa se celebra si el quinto domingo despu\u00e9s de Epifan\u00eda cae antes de Septuag\u00e9sima y no prevalece otra celebraci\u00f3n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

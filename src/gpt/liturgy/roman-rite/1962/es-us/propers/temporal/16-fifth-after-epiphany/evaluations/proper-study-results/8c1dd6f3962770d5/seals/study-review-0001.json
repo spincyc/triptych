@@ -1,0 +1,318 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "opening",
+        "kind": "front-matter",
+        "path": "sections/00-opening.tex",
+        "references": [
+          "research/scope.md",
+          "propers/verified.md"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "appointed-texts",
+        "kind": "appointed-text",
+        "path": "sections/10-appointed-texts.tex",
+        "references": [
+          "research/scope.md",
+          "propers/verified.md"
+        ]
+      },
+      {
+        "depends_on": [
+          "appointed-texts"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "each-element",
+        "kind": "proper-treatment",
+        "path": "sections/20-each-element.tex",
+        "references": [
+          "propers/verified.md",
+          "research/scope.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "spare-the-wheat",
+        "kind": "interpretive-lane",
+        "path": "sections/30-spare-the-wheat.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "each-element"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "teach-in-song",
+        "kind": "interpretive-lane",
+        "path": "sections/40-teach-in-song.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "spare-the-wheat",
+          "teach-in-song"
+        ],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "offertory"
+        ],
+        "key": "comparison",
+        "kind": "front-matter",
+        "path": "sections/50-comparison.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "communion"
+        ],
+        "key": "historical-appendix",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location.tex",
+        "references": [
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "study-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/90-apparatus.tex",
+        "references": [
+          "research/context.md",
+          "research/scope.md",
+          "research/source-bindings.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "spare-the-wheat"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "spare-the-wheat",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Thomas Aquinas",
+          "Robert Bellarmine",
+          "Bede"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "teach-in-song"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "teach-in-song",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/generated/scriptural-date-location.tex": "d6f39aa1d72b8eea4985a3c2b49aa9d2ee5d208b3dc37a9e54940be0584966b9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/main.tex": "858088b40dd0801c3ede034d89cbf12fad88db3cdeb156355d46d6142944e23e",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/propers/verified.md": "b84c5941ff9e19bbb1d5a2ef1072f6dc5c99f899906add9f978da044f52ad5d1",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/chronology-annotations.tex": "54c5d163450c36bb111d5cdb403b25f79e84b200cdf03b885569887934481471",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/chronology-table.tex": "7ef8e235ac66d9907530ca79bda5fbf79d997fe31fc7a4c7b5e6fdf7edc0367d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/chronology.toml": "d58b6fb1f9741246dc8985f5245d5deb92e4cf3be868cdb8dd030ec2c58fc750",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/context.md": "6836d921b231c631dee8db3f5db033716c98120491bbf226f8100ec948c4dbbf",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/interpretations.md": "f828bff5aa6538f801039be05f760809245f1e3b9fd15a2db0f14681a8be2be5",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/scope.md": "358d51cedfeb15c9ba4f591e9bb3dc0655fafe5d622aa14e07cdb194f1d0045f",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/source-bindings.toml": "c9a4b92330275becc1d030f84ccef9c968e83976823ade15e116a192172e9db7",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/source-pack.toml": "54c397f595459818c5175fb7dfbea7c77f1a3b76e600f7c4d20ed0b328c8d1f9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/00-opening.tex": "3e0f82dfeb80a4af3410ecafca8886caa7bb8f90bb4a69e171a70611810804b9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/10-appointed-texts.tex": "9f411449db40fe911176ddc9d466d439bf31c7ef3f0df3538479226c2483ba04",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/20-each-element.tex": "d719fba67ef5a9f972c15df35efe132d494b0faecb473b4a85f239fc26ec6eea",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/30-spare-the-wheat.tex": "0678b9c3f773c47c4c11bf2746f338e8baeb40f20830b8149a8933452b7aafca",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/40-teach-in-song.tex": "6b295bf654e99e7a71e916c915c4380f56f5e6208910404da1a301bbb1edb249",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/50-comparison.tex": "7a686ebce265689c77942b88193e4a5c4e482b63d980625bae7a2cf98d497bbe",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/sections/90-apparatus.tex": "7bf27d96e2b1374b2619a3202535a1cfa34ec0156a8a840de7df0291687da982"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "8c1dd6f3962770d5",
+          "ffa7134bc872caed9c05246c8036aa250f2b9137",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/8c1dd6f3962770d5/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany.md": "1a2506923ae7de447b95b48805c482a6bcf5fd0f72ef500e1b1696ca9b245076"
+  },
+  "provider": "gpt",
+  "review": "study",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

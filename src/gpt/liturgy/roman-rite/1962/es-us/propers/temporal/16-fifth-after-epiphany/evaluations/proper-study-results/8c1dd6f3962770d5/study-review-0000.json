@@ -1,0 +1,43 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "research/source-pack.toml:47\u201350 (chrys-sleep), research/interpretations.md:13, sections/30-spare-the-wheat.tex:8\u201311",
+      "problem": "El recorte salta del parecido de las semillas a \u00ab\u1f65\u03c3\u03c4\u03b5 \u03b4\u03b9\u03b7\u03bd\u03b5\u03ba\u03bf\u1fe6\u03c2 \u03c6\u03c5\u03bb\u03b1\u03ba\u1fc6\u03c2 \u03b4\u03b5\u1fd6\u00bb y el resumen atribuye la recomendaci\u00f3n de vigilar al parecido. El estudio reproduce ese enlace. En la homil\u00eda XLVI sobre Mateo, 1, el parecido explica por qu\u00e9 Jes\u00fas habla de ciza\u00f1a y c\u00f3mo se disfraza el error. Para concluir que hay que velar siempre, Cris\u00f3stomo compara los peligros de la primera par\u00e1bola con el sue\u00f1o de esta (\u00ab\u03b4\u03b9\u1f70 \u03c4\u03bf\u1fe6 \u1f55\u03c0\u03bd\u03bf\u03c5 \u1f21 \u1f00\u03c0\u03ce\u03bb\u03b5\u03b9\u03b1 \u03b3\u03af\u03bd\u03b5\u03c4\u03b1\u03b9\u00bb). Aun despu\u00e9s de que el grano haya echado ra\u00edces puede perderse la cosecha. V\u00e9anse Field, primera unidad, l\u00ednea 210, y el paralelo de Prevost, l\u00edneas 27086\u201327119.",
+      "repair_target": "research",
+      "required_result": "Restituir en el pasaje y su resumen la premisa que precede a la conclusi\u00f3n sobre la vigilancia y distinguir los dos motivos en la explicaci\u00f3n. Por ejemplo, \u00abLa ciza\u00f1a se parece al trigo como el error se parece a la verdad que imita. Al explicar por qu\u00e9 hay que velar siempre, Cris\u00f3stomo se fija en cu\u00e1ndo lleg\u00f3 el enemigo. La semilla hab\u00eda escapado de los peligros de la primera par\u00e1bola y todav\u00eda pod\u00eda perderse la cosecha mientras los hombres dorm\u00edan\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-spare-the-wheat.tex:39",
+      "problem": "\u00abA quienes se tienen por buenos\u00bb convierte en una apreciaci\u00f3n de los oyentes lo que Agust\u00edn afirma de ellos. Tras hablar a la ciza\u00f1a dice \u00abIdeo et triticum alloquor\u00bb y se dirige a \u00abchristiani, qui bene vivitis\u00bb (Serm\u00f3n 73, 3\u20134, PL 38, col. 471). Solo despu\u00e9s llega la advertencia paulina al que cree estar de pie. La diferencia afecta al argumento, pues el que de veras vive bien a\u00fan puede equivocarse y caer.",
+      "repair_target": "study",
+      "required_result": "Conservar el cambio de destinatario y dejar la advertencia de 1 Co 10, 12 en su lugar. \u00abDespu\u00e9s de hablar a la ciza\u00f1a, Agust\u00edn se dirige al trigo, a los cristianos que viven bien. Cuando se compara con los criados, se incluye tambi\u00e9n \u00e9l\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/30-spare-the-wheat.tex:14\u201322",
+      "problem": "\u00abLa otra raz\u00f3n\u00bb, \u00abla segunda raz\u00f3n\u00bb y \u00abla primera\u00bb pueden confundirse con el par de razones que Cris\u00f3stomo enumera expresamente en la homil\u00eda XLVI, 1, para esperar, a saber, evitar el da\u00f1o al trigo y la certeza del castigo si persiste el mal. Las dos posibilidades que el estudio expone con acierto son dos explicaciones de qui\u00e9n es el trigo en peligro.",
+      "required_result": "Distinguir esas posibilidades en los dos lugares. \u00abCris\u00f3stomo propone otra manera de entender qu\u00e9 trigo se perder\u00eda\u00bb. Al cierre, \u00abEl trigo en peligro puede ser el santo que morir\u00eda con el culpable o el mismo culpable si llega a convertirse\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/90-apparatus.tex:3",
+      "problem": "\u00abAl domingo que cae antes de Septuag\u00e9sima\u00bb se puede entender como el domingo inmediatamente anterior. Tambi\u00e9n puede haber un sexto domingo despu\u00e9s de Epifan\u00eda.",
+      "required_result": "Expresar la condici\u00f3n tal como figura en research/context.md. \u00abEsta Misa se celebra si el quinto domingo despu\u00e9s de Epifan\u00eda cae antes de Septuag\u00e9sima y no prevalece otra celebraci\u00f3n\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/8c1dd6f3962770d5/seals/study-review-0000.json",
+    "sha256": "e54c4fdd1338687e98f7cfb0f551d0c08d2db82ed9ec7fc32c0c338577cf1d09"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina convertida completa y contrast\u00e9 las 38 entradas de la hoja con los 18 pasajes, incluido el contexto griego y latino. Compar\u00e9 los once textos con el cotejo, las p\u00e1ginas del Misal de 1962, la Vulgata, las transcripciones y l\u00e1minas de Torres Amat y las tres oraciones registradas de Vilari\u00f1o. Se conservan las cursivas, los avisos, las atribuciones y los l\u00edmites de las lecturas. No repet\u00ed el cotejo hist\u00f3rico completo con Pustet ni la investigaci\u00f3n de las fechas del ap\u00e9ndice. \u00bfPor qu\u00e9 impide el due\u00f1o arrancar la ciza\u00f1a aun cuando los criados aciertan a reconocerla? Cristo protege el trigo que pueden destruir y deja tiempo para que aun el culpable se convierta. En la homil\u00eda XLVI sobre Mateo, 1, Cris\u00f3stomo explica qui\u00e9n podr\u00eda morir bajo las armas y qu\u00e9 coacci\u00f3n distingue de la matanza. El estudio ense\u00f1a esa distinci\u00f3n, pero cambia el fundamento de la vigilancia, y al pasar al Serm\u00f3n 73, 3\u20134, de Agust\u00edn cambia a los destinatarios de la advertencia. \u00bfDe qu\u00e9 pueden alegrarse juntos antes de la siega dos hermanos que a\u00fan tienen que perdonarse? Cristo los re\u00fane en un cuerpo donde pueden alegrarse del bien que el otro recibe de Dios y ense\u00f1arse a cantar su alabanza. La explicaci\u00f3n de Agust\u00edn sobre el Sal 96 (97), 12\u201313, justifica el paso de la adoraci\u00f3n del \u00e1ngel a la noticia que alegra a Judea, y la homil\u00eda IX de Cris\u00f3stomo sobre Colosenses, 1\u20132, muestra c\u00f3mo quien aprendi\u00f3 puede ense\u00f1ar en casa y por qu\u00e9 cantar alivia el esfuerzo. La segunda interpretaci\u00f3n desarrolla bien ambos razonamientos y distingue la aplicaci\u00f3n al ni\u00f1o. Las dos interpretaciones y sus cuatro sentidos son distintos. Se requieren correcciones de atribuci\u00f3n en la primera."
+}
