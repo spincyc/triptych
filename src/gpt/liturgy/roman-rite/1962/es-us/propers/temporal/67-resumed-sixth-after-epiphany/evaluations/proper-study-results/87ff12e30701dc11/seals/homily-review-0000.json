@@ -1,0 +1,173 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "offertory"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/source-pack.toml",
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-bindings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Thomas Aquinas",
+          "Augustine of Hippo",
+          "Ildefonso Schuster"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Thomas Aquinas"
+        ],
+        "component_keys": [
+          "word-received-in-trial"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gradual",
+          "gospel",
+          "offertory"
+        ],
+        "key": "word-received-in-trial",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/scope.md",
+          "research/interpretations.md"
+        ]
+      },
+      {
+        "authors": [
+          "Jerome",
+          "Augustine of Hippo",
+          "Robert Bellarmine",
+          "Bede"
+        ],
+        "carrying_authors": [
+          "Jerome",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "whole-person-and-desire"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "whole-person-and-desire",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/scope.md",
+          "research/interpretations.md"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/homily.tex": "d8178b6781ff8ffde13aff9e06c0e47d2adb671a023c1125b3dfc84427811102",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/interpretations.md": "e33f67d37d7037e1a4ca7c653dfaecb54c72856a2413c5eb870f09d38e91b439",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/scope.md": "5496f06dff861f2fefae92dba7b548a16f0325bb466799218b4a1c70e2ab834a",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/source-bindings.toml": "bef5c72d41ea7ac45747655e02167697e3f65c888b3ce56facfa89fa59f3a7c9",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/source-pack.toml": "2b3ad1b6db1d38fa36de4f331c064257a2fedd3c2988d16ee4fd3727f46c6d8c",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/sections/homily/10-body.tex": "3301d76900af1281ca3629ccfff85a4228bb651535301d7931ea9ce5eb49127e",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/sections/homily/90-apparatus.tex": "cd015adaf9551f6bd091be5bf4096e77fb4443d375f539b9c5d1609d898348ca"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "87ff12e30701dc11",
+          "176983656a864e8fbe5ea2f717fbf5d17a871923",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/87ff12e30701dc11/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany-homily.md": "27d6e9415f6df94c12a42f9a70d1387160e01f0a4c3b63ebb43eff34bbad1566"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

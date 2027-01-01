@@ -1,0 +1,268 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 87ff12e30701dc11
+COMMIT: 176983656a864e8fbe5ea2f717fbf5d17a871923
+STAGE: source-registration
+ITERATION: 1
+EXECUTION: single
+EFFORT: high
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t67es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: [{"id":"RES-003","location":"research/source-bindings.toml:9\u201311,257, research/source-dispositions.toml:11","problem":"Los contextos de dos vinculaciones afirman m\u00e1s de lo que sostienen los lugares se\u00f1alados. Ning\u00fan lugar vinculado al Misal establece el Gloria. La ficha de Schuster I tambi\u00e9n pone en boca del autor el enlace entre los dos comentarios separados por el cambio de lectura.","repair_target":"registration","required_result":"Ajustar las dos vinculaciones a las fuentes de las que dependa la investigaci\u00f3n corregida y actualizar sus decisiones. Para el Gloria, si se mantiene, registrar RGMR 431 a y el testimonio de RGBR 237 b. El extracto navide\u00f1o del n. 237 solo conserva el inicio y los incisos c, d, e y g. Para Schuster I, distinguir la difusi\u00f3n de la fe en la p. 416 y la ense\u00f1anza de las par\u00e1bolas en la p. 417.","severity":"blocking"}]
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/source-pack.toml:393 (sch-ofrenda)","problem":"\u00abEl verso repetido del Aleluya pide humildad\u00bb puede hacer pensar que el canto pide ese don. La petici\u00f3n del salmo es que Dios escuche. La humildad acompa\u00f1a a los dones en la explicaci\u00f3n de Schuster III, p. 188.","required_result":"Aclarar el sujeto, por ejemplo, \u00abAl comentar el Ofertorio, Schuster exhorta a presentar con humildad los dones que hemos recibido de Dios\u00bb.","severity":"advisory"},{"id":"RES-005","location":"research/scope.md:15","problem":"La identificaci\u00f3n abreviada \u00abFlp 3 y Mt 9\u00bb deja fuera el final de la lectura de Schuster III, p. 186, que contin\u00faa en Flp 4.","required_result":"Precisar los l\u00edmites de esas lecturas distintas seg\u00fan las pp. 186\u2013187, \u00abFlp 3,17\u20134,3 y Mt 9,18-26\u00bb.","severity":"advisory"}]
+
+
+--- FRAGMENT: proper-study/brief.md ---
+# Your task
+
+You are one worker in the making of a guide to one Mass. The guide is three
+documents: an expansive study, a concise study and a homily. This packet is
+your whole instruction. The header above states the facts of this run. The
+sections below give the form of your result, what every stage shares, and your
+own stage's work.
+
+Where the packet writes a header's name in angle brackets, such as `<RUN_ID>`
+or `<STAGE>`, use its value; `<version>` is the number in `WORKFLOW`.
+`DOCUMENT_ROOT` is the leaf, the directory that holds everything about this
+Mass. Names such as `research/scope.md` and `sections/` are inside it. Paths
+that begin with `guidance/`, `scripts/`, `src/`, `tools/`, `workflows/`,
+`library/`, `es/` or `build/` start at the repository root, where every command
+runs. `ARGS` gives the requested date, the homily's audience, the language, and
+an earlier research dossier if there is one.
+
+- Read in full the guidance files this packet tells you to read. They were
+  chosen for this task and are the whole of its reading list.
+- Keep downloads, drafts and tool output in
+  `build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/`.
+- Change only the files your stage owns. Others may be working in the same
+  checkout, and the driver makes the commits.
+- Do the whole stage yourself, without sub-agents: the run records one worker
+  for each packet.
+- Write that something was read, checked or verified only when you did it, or
+  when the record you cite says who did.
+- Leave machine paths, user names and session identifiers out of the leaf.
+
+--- FRAGMENT: proper-study/result-author.md ---
+# Your result
+
+Write one JSON object to the path the driver gives you.
+
+```json
+{
+  "stage": "<STAGE>",
+  "iteration": 0,
+  "disposition": "PASS",
+  "summary": "One or two sentences: what you did, and what you did with each carried finding.",
+  "notes": "Optional: what a later worker needs to know and the leaf does not say.",
+  "finding_dispositions": [
+    {"id": "STU-003", "outcome": "repaired"},
+    {"id": "STU-007", "outcome": "not-repaired", "note": "What stopped you."}
+  ]
+}
+```
+
+- `stage` and `iteration` repeat the header exactly; `iteration` is a number.
+- `PASS` means the stage's work is done. `BLOCKED` means it cannot be done:
+  `summary` says what is missing, and the run stops.
+
+## Findings you were given
+
+| Header | Repair it | List it in `finding_dispositions` |
+| --- | --- | --- |
+| `PRIOR_FINDINGS` | yes | every id, exactly once, copied exactly |
+| `CARRIED_FINDINGS` | yes | never; report it in `summary` |
+| `ADVISORY_FINDINGS` | where you are already editing | never |
+
+When `PRIOR_FINDINGS` is empty, leave `finding_dispositions` out. `outcome` is
+`repaired` or `not-repaired`. If you are unsure that a repair worked, report
+`not-repaired` with a note: it costs you nothing, and only you can tell the run
+that a repair is failing.
+
+Repair the cause wherever it occurs, not only at the line cited, and leave sound
+work as it stands. Compare each sentence you change with its source again.
+
+## When the evidence does not support the plan
+
+Write what it does support: narrow the claim, rest it on another passage, or
+leave the point out. Files that an earlier stage owns stay as they are. If one
+of them is wrong, say which and why in `notes`: the next reviewer reads it and
+can send the file back.
+
+## Record of the work
+
+Add an entry for this stage and iteration to `research/production-review.md`:
+the model and effort you run at, what you wrote or changed, any word count your
+stage asks for, and limits a later worker should know. If
+`generation-metadata.tex` exists, add one line to it as well:
+
+```tex
+\AIModelContribution{<model id>}{<settings you can see; unexposed: the rest>}{<harness; stage and iteration; what you wrote>}
+```
+
+The engine refuses a result that breaks these rules and changes nothing.
+Correct it and submit it again.
+
+--- FRAGMENT: proper-study/contract.md ---
+# The guide
+
+Triptych publishes this guide for adult Catholics who want to understand the Mass
+they are going to hear. The expansive study (`main.tex`) explains every text of the
+Mass and argues two to five interpretations of the whole from the Fathers and saints.
+The concise study (`synthesis.tex`) compares those interpretations for a reader with
+half an hour. The homily (`homily.tex`) works out one argument for the audience named
+in `ARGS`.
+
+A good guide lets its reader see what the texts say, what the Fathers and saints found
+puzzling in them, and how they answered. Every claim in it can be followed back to words
+that someone read.
+
+## What the leaf holds
+
+| File | What it is |
+| --- | --- |
+| `research/context.md` | which Mass this is: edition, date and options |
+| `research/scope.md` | its texts in order, what was searched, and what may be printed |
+| `propers/verified.md` | the appointed texts, collated |
+| `research/source-pack.toml` | the passages the documents rely on, in their own words |
+| `research/interpretations.md` | the plan of the interpretations |
+| `research/source-bindings.toml`, `research/source-dispositions.toml` | the registered sources this leaf uses |
+| `publication.toml`, `proper-components.toml` | what the documents are made of |
+| `sections/` | their prose |
+| the three entrypoints, `generated/` | written by `tools/tpt document-types refresh`, never by hand |
+
+Print an appointed text only in a wording `research/scope.md` allows. Describe one it
+withholds, without translating or closely paraphrasing it.
+
+--- FRAGMENT: proper-study/source-registration.md ---
+# Register the sources the guide relies on
+
+Make every source behind this guide permanent and findable, so that a reader or
+a later author can go from a sentence to the exact words. That means the sources
+of the passages in `research/source-pack.toml`, the books that establish the
+appointed texts, and whatever settled a date or a right. Sources listed in
+`research/scope.md` under "Read but not used" wait for a later library pass.
+
+Read `guidance/liturgy/propers-three-documents.md` and `guidance/sources.md`. You own `research/source-bindings.toml`,
+`research/source-dispositions.toml`, the `source_id` of each passage in the pack,
+and the records you add under `src/sources/`.
+
+## Register and bind
+
+1. Look for an existing record first, under the author's other names and in the
+   volumes that contain the work.
+2. For a new one, work from the `retrievals.md` files in
+   `build/tpt-runs/<RUN_ID>/artifacts/research-*/`. Check each hash and extent
+   against the bytes. Keep lawful files of reasonable size. Otherwise record why
+   the source is `remote`, `restricted` or `unavailable`; a source whose text may
+   not be kept is still registered by identity and hash.
+3. Bind each source, as below, with the fingerprint that
+   `tools/source-library fingerprint <source_id>` prints.
+4. Fill in `source_id` for each passage. Correct a locus or a misread word that
+   the bytes settle. If a passage is not in its source at all, say so in `notes`.
+
+```toml
+schema = 2
+record_type = "bindings"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany"
+
+[[bindings]]
+source_id = "<the most exact record: passage, artifact or edition>"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]      # only what was done; "verified" also needs verified_on
+context = "<what was read there, and what it supports or settles>"
+source_fingerprint = "<sha256:...>"
+loci = ["<place read>"]
+```
+
+`role` is one of `direct-witness` (an author the guide reports), `textual-control`,
+`official-control` (the Missal, the rubrics or the calendar), `translation-control`,
+`currentness-control`, `rights-control`, `context`, `reception`, `analogue`,
+`bibliographic`, `corpus-boundary`, `negative-search` and `lead`.
+
+## Say what each binding is for the shared commentary
+
+Every binding needs at least one row in `research/source-dispositions.toml`.
+Deferring a commentary passage is an ordinary outcome; the row is the queue for a
+later pass.
+
+```toml
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "<unique kebab-case key>"
+binding_index = 1                  # counted from 1
+binding_sha256 = "<from binding-digests>"
+source_id = "<that binding's source_id>"
+source_fingerprint = "<that binding's fingerprint>"
+locus = "<the place read, in the author's own numbering>"
+relationship = "direct-exegesis"   # or analogue, doctrinal-illumination, liturgical-commentary
+disposition = "deferred"
+reason = "<why>"
+missing_criteria = ["<the check still needed>"]
+scripture_extents = [{ token = "Gen", first_chapter = 1, first_verse = 3, last_chapter = 1, last_verse = 5 }]
+```
+
+| `disposition` | For | Fields that differ |
+| --- | --- | --- |
+| `deferred` | a commentary passage not yet ready for the shared corpus | as above; `scripture_extents` is the Scripture the author expounds, in Vulgate numbering, or `[]` with `"scripture-extent"` among the missing criteria |
+| `rejected` | one that fails a criterion | as `deferred` |
+| `admitted` | one already in the shared corpus, or whose extent, attribution, edition, wording, rights and date are all established | `passage_ids = ["passage...."]` in place of the last two fields; read `guidance/catena.md` before admitting a new one |
+| `not-commentary` | a Missal, Bible, calendar or rights source | `relationship = "not-commentary"`, without the last two fields |
+| `lead` | a catalogued work nobody has opened, bound with `role = "lead"` | `relationship = "lead"`, without fingerprint or the last two fields |
+
+## Check
+
+```sh
+python3 scripts/_proper_study.py binding-digests --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+tools/source-library validate --bindings src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/source-bindings.toml
+python3 scripts/_proper_study.py source-dispositions --mode source --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+python3 scripts/_source_pack.py check --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany --phase research
+```
+
+After your last edit, run `tools/source-library validate` once for the whole
+library. No other check of the whole repository belongs here: those run after the
+documents are accepted.
+
+--- FRAGMENT: proper-study/contract-es.md ---
+# The Spanish edition
+
+`ARGS.language` is `es-US`: this leaf is a Spanish guide for Hispanic Catholics in the
+United States, written in Spanish from its own research. Where this packet says English
+for the language of the guide or its study translation, read Spanish. Where it says
+Douay–Rheims, read the Torres Amat Bible.
+
+Read also the section "Published text in Spanish (es-US)" in
+`guidance/liturgy/postconciliar-propers.md`. It holds the rules both rites share. For a
+1962 leaf, read the section of the same name in `guidance/liturgy/roman-1962-propers.md`
+too, which says what differs.
+
+The counterpart is this provider's English guide to the same Mass. This command names it
+and prints the structure that both share:
+
+```sh
+python3 scripts/_proper_study.py handoff --provider gpt --document liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+```
+
+Keep the same component keys and kinds in the same regions and order, the same
+interpretations and the same element keys. The counterpart's research records are leads, to
+be checked again at their sources. Leave its `sections/` and entrypoints unopened, so that
+the Spanish is written and judged as Spanish.
+
+`research/renderings.toml` records the witness behind each block quotation.
+
+--- FRAGMENT: proper-study/source-registration-es.md ---
+# Spanish sources
+
+Register every witness that `research/renderings.toml` names: a published Spanish translation
+with its translator, edition, language `es`, rights and `rights_jurisdiction`, and the
+original behind each version of the guide's own. Every `source_id` and `original_source_id`
+there resolves in the library before you return.
+
+Use the records that exist: the Torres Amat edition with its verse texts and collation
+artifacts, the 1962 *Missale Romanum* witnesses, and the passages of the USCCB calendar for
+the year. An English web transcription is no witness for a Spanish guide. Where a third
+party's text is tracked, keep the attribution its licence requires in `THIRD_PARTY.md`.

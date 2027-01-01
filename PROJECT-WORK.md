@@ -33,14 +33,12 @@ unverified.
 The [review history](workflows/reviews/gpt-epiphany-formularies-2027/CYCLES.md)
 links each completed guide to its evidence and decisions. The
 [delivery register](promised-deliverables.toml) tracks the three
-reader pages per edition. All sixteen research drafts are in place.
-The seven English studies and the Spanish studies of 66–67 have
-passed independent review of both the research and the expansive
-study. The remaining seven Spanish editions now have
-[research dossiers](workflows/handoffs/gpt-epiphany-formularies-2027).
-The catalogs distinguish the four possible resumptions and cite
-the rubrics. The winter guide belongs in row 16. The resumed guide
-remains in row 66.
+reader pages per edition. The
+[research dossiers](workflows/handoffs/gpt-epiphany-formularies-2027)
+identify sources and the corresponding English sections for the
+Spanish authors. The catalogs distinguish the four possible
+resumptions and cite the rubrics. The winter Fifth Sunday belongs
+in row 16. The resumed Fifth Sunday belongs in row 66.
 
 **Author instructions.** Version 27 of the proper-study workflow asks
 for the harness and visible settings but omits the qualifier syntax
@@ -69,15 +67,17 @@ in the Spanish version of the table. Its labels belong to
 `scripts/_proper_chronology.py`. The common evidence rows stay in
 their original language.
 
-**Homilies read in sequence.** Several independently written English
-homilies begin with siblings caring for their mother. The Nativity
-homily asks whether a gift to another takes anything away from us.
-The winter Fourth asks whose work we let others credit to us. The
-winter Fifth asks what harm we may do in the act of correcting an
-injustice. A writer can see the other openings only with information
-from outside the single guide. In the next workflow revision let
-authors check the scenes used in neighboring homilies before choosing
-theirs. Keep the independent review of each speech.
+**Homilies read in sequence.** Three English homilies use siblings
+caring for their mother. Winter IV asks whose work we let others
+credit to us. Winter V asks what harm we may do in the act of
+correcting an injustice. Resumed III starts with the centurion’s
+concern for his servant’s pain and a family’s wish to relieve it.
+The Spanish resumed V asks whether we tell others when a brother
+keeps his word after breaking it. The revised English Nativity and
+resumed IV homilies use a parish supper and a husband praying for
+his wife. In the next workflow revision let authors check the
+scenes used in neighboring homilies before choosing theirs.
+Keep the independent review of each speech.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 

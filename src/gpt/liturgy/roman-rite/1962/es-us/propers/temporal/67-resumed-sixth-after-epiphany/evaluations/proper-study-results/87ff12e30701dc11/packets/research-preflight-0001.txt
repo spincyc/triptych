@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 87ff12e30701dc11
+COMMIT: 176983656a864e8fbe5ea2f717fbf5d17a871923
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t67es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-004","location":"research/source-pack.toml:393 (sch-ofrenda)","problem":"\u00abEl verso repetido del Aleluya pide humildad\u00bb puede hacer pensar que el canto pide ese don. La petici\u00f3n del salmo es que Dios escuche. La humildad acompa\u00f1a a los dones en la explicaci\u00f3n de Schuster III, p. 188.","required_result":"Aclarar el sujeto, por ejemplo, \u00abAl comentar el Ofertorio, Schuster exhorta a presentar con humildad los dones que hemos recibido de Dios\u00bb.","severity":"advisory"},{"id":"RES-005","location":"research/scope.md:15","problem":"La identificaci\u00f3n abreviada \u00abFlp 3 y Mt 9\u00bb deja fuera el final de la lectura de Schuster III, p. 186, que contin\u00faa en Flp 4.","required_result":"Precisar los l\u00edmites de esas lecturas distintas seg\u00fan las pp. 186\u2013187, \u00abFlp 3,17\u20134,3 y Mt 9,18-26\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

@@ -1,0 +1,51 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/context.md:26",
+      "problem": "El Gloria corresponde a este domingo, pero el n. 298 de la p. XXII solo distribuye los cantos, las oraciones y las lecturas de los domingos reanudados. No se refiere al Gloria.",
+      "repair_target": "research",
+      "required_result": "Aplicar el n. 298 a la distribuci\u00f3n del p\u00e1rrafo anterior. Si se conserva la indicaci\u00f3n del Gloria, documentar que la Misa sigue al Oficio del d\u00eda (Rubricae generales Missalis romani 431 a, p. XXXI, PDF 29) y que en este domingo de II clase se dice el Te Deum en Maitines (Rubricae generales Breviarii romani 237 b, [Breviarium Romanum, 1961](https://unavocesevilla.com/LIBROSLITURGICOS/BREVIARIUM%20ROMANUM.1961.pdf#page=79)).",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:360\u2013362 (sch-epifania), research/interpretations.md:17",
+      "problem": "La elipsis une dos comentarios y el resumen cambia lo que Schuster afirma de Tesal\u00f3nica. En I, p. 416, comenta la propagaci\u00f3n de la fe pese a las persecuciones. En la p. 417 atribuye a las par\u00e1bolas de Mt 13,31-35 la ense\u00f1anza sobre los instrumentos en apariencia ineptos. No identifica a los tesalonicenses con esos instrumentos.",
+      "repair_target": "research",
+      "required_result": "Conservar en el recorte y el resumen la transici\u00f3n al Evangelio. Por ejemplo, \u00abAl explicar la Ep\u00edstola, Schuster destaca que la fe se difundi\u00f3 desde Tesal\u00f3nica pese a la persecuci\u00f3n. En las par\u00e1bolas ve que Dios elige medios que parecen inadecuados\u00bb. Si se aplica la segunda afirmaci\u00f3n a Tesal\u00f3nica, se\u00f1alar esa relaci\u00f3n como propuesta del estudio.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/source-bindings.toml:9\u201311,257, research/source-dispositions.toml:11",
+      "problem": "Los contextos de dos vinculaciones afirman m\u00e1s de lo que sostienen los lugares se\u00f1alados. Ning\u00fan lugar vinculado al Misal establece el Gloria. La ficha de Schuster I tambi\u00e9n pone en boca del autor el enlace entre los dos comentarios separados por el cambio de lectura.",
+      "repair_target": "registration",
+      "required_result": "Ajustar las dos vinculaciones a las fuentes de las que dependa la investigaci\u00f3n corregida y actualizar sus decisiones. Para el Gloria, si se mantiene, registrar RGMR 431 a y el testimonio de RGBR 237 b. El extracto navide\u00f1o del n. 237 solo conserva el inicio y los incisos c, d, e y g. Para Schuster I, distinguir la difusi\u00f3n de la fe en la p. 416 y la ense\u00f1anza de las par\u00e1bolas en la p. 417.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-004",
+      "location": "research/source-pack.toml:393 (sch-ofrenda)",
+      "problem": "\u00abEl verso repetido del Aleluya pide humildad\u00bb puede hacer pensar que el canto pide ese don. La petici\u00f3n del salmo es que Dios escuche. La humildad acompa\u00f1a a los dones en la explicaci\u00f3n de Schuster III, p. 188.",
+      "required_result": "Aclarar el sujeto, por ejemplo, \u00abAl comentar el Ofertorio, Schuster exhorta a presentar con humildad los dones que hemos recibido de Dios\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-005",
+      "location": "research/scope.md:15",
+      "problem": "La identificaci\u00f3n abreviada \u00abFlp 3 y Mt 9\u00bb deja fuera el final de la lectura de Schuster III, p. 186, que contin\u00faa en Flp 4.",
+      "required_result": "Precisar los l\u00edmites de esas lecturas distintas seg\u00fan las pp. 186\u2013187, \u00abFlp 3,17\u20134,3 y Mt 9,18-26\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 147,
+    "path": "build/tpt-runs/87ff12e30701dc11/seals/research-review-0000.json",
+    "sha256": "0049d8d085425cd431d8de39ddb9d761147221cf6e797610fad751957926c432"
+  },
+  "stage": "research-review",
+  "summary": "Cotej\u00e9 el t\u00edtulo, la reanudaci\u00f3n, los once elementos en el Misal de 1962 (pp. 421\u2013422 y 293, a 200 y 400 ppp), la errata de la Ep\u00edstola con la p. 49 y el antecedente de Pustet. Revis\u00e9 los 33 pasajes en sus testigos, las glosas, las siete referencias de Torres Amat en las tablas y en las ocho hojas impresas, los dos formularios de Schuster, la condici\u00f3n de los autores, las vinculaciones y las quince filas cronol\u00f3gicas con sus fuentes. Las fechas de Maas corresponden a los episodios. La propuesta de Berthier sobre el Sal 129 sigue siendo conjetural. No repet\u00ed la b\u00fasqueda exhaustiva de comentarios ni recalcul\u00e9 todas las huellas del registro. Las dos interpretaciones son viables. Ante la objeci\u00f3n de los milagros, Cris\u00f3stomo, Hom. Mt 46,3, apela al desprendimiento y a las obras. Tom\u00e1s, Super I Thes. 1, lect. 1 [87862], vv. 6-8, precisa que la paciencia con gozo hace de los oyentes ejemplo para otros. Sobre el deseo despu\u00e9s de comer, Jer\u00f3nimo, In Mt II, 13,33, orienta el deseo hacia la virtud y Agust\u00edn, En. Ps. 129,6-8, distingue el perd\u00f3n recibido de la vida eterna a\u00fan esperada. El enlace con la Poscomuni\u00f3n lo hace el estudio. Hay que corregir la justificaci\u00f3n del Gloria y la atribuci\u00f3n a Schuster antes de redactar."
+}

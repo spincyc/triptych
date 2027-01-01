@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 87ff12e30701dc11
+COMMIT: 176983656a864e8fbe5ea2f717fbf5d17a871923
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t67es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-006","location":"sections/40-whole-person-and-desire.tex:44","problem":"El lector que abra el Sal 129 (130), 4 de Torres Amat encontrar\u00e1 \u00abclemencia\u00bb donde la exposici\u00f3n se detiene en la palabra \u00abpropiciaci\u00f3n\u00bb. La elecci\u00f3n de ese t\u00e9rmino depende del lat\u00edn que comenta Agust\u00edn.","required_result":"Se puede situar la palabra en su testigo al presentar la pregunta. Por ejemplo, \u00abEn el vers\u00edculo 4, donde Torres Amat habla de la clemencia de Dios, Agust\u00edn lee propitiatio, propiciaci\u00f3n\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

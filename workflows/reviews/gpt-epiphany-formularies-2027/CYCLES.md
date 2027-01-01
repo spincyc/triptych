@@ -133,3 +133,20 @@ also asked for Spanish headings on the shared chronology table. The
 
 The homily passed on first reading. Its reviewer checked Chrysostom
 in the English editions cited by the study.
+
+## Resumed Sixth Sunday after the Epiphany, U.S. Spanish
+
+1962, 67 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/evaluations/proper-study-results/87ff12e30701dc11/record.md) · accepted
+
+The first research review confined rubric 298 to the distribution
+of the propers and distinguished Schuster’s comments on the two
+lessons. The source records now make both distinctions. The study
+review corrected the end of the Introit, the petition after Communion,
+the account of persecution, the speakers at the entry into Jerusalem
+and the reference to Bede. The revision distinguishes the clemency
+of Torres Amat’s translation from Augustine’s account of propitiation.
+Both revisions passed on rereading.
+
+The concise study passed on first reading.
+The homily also passed on first reading.
