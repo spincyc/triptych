@@ -136,3 +136,24 @@ regenerada (157 marcas, 40 pasajes y 17 notas). En la edición web
 comprobé los dos subtítulos de los cuatro sentidos, las cursivas y
 las referencias. No se imprimió un PDF. Siguen pendientes el cotejo
 de la p. 46 del Misal en español y el del Leccionario mexicano.
+
+## Síntesis (derive-synthesis), iteración 0
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. Redacté el cuadro
+de la Misa, los cuatro sentidos, el recorrido de las lecturas y
+oraciones, la comparación de las dos interpretaciones y las referencias.
+El recuento dio 3644 palabras, 68 de los cuatro sentidos, 919 de
+los temas y 2657 del comentario. La coincidencia con el estudio
+extenso fue del 1,4 %.
+
+Comprobé las frases de la hoja de cotejo y revisé los cambios en
+la hoja regenerada (65 marcas, 35 pasajes citados y 14 notas).
+La primera comprobación de derechos confundió el título de las dos
+citas de Crisóstomo con el de una muestra de otra obra. Ambas
+proceden del griego de PG 62. Adopté en los rótulos la forma breve
+del estudio extenso. Pasaron los controles de contenido y fuentes.
+Comprobé en la conversión web los cuadros, los títulos, las citas
+y las referencias. No se imprimió un PDF. Se mantienen los límites
+del cotejo de la p. 46 del Misal estadounidense y del Leccionario
+mexicano. La serie del n.º 19 es la latina.

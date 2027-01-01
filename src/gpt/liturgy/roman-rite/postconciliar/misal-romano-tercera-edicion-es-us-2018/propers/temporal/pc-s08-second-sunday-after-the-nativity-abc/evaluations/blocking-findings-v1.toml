@@ -50,11 +50,11 @@ run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 8
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 3
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -71,87 +71,15 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "8bf2699b63a651dc"
 workflow = "proper-study"
 workflow_version = 27
-standing = 8
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 1
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/10-textos.tex:112, sections/20-comentario.tex:121, sections/30-herencia.tex:96"
-problem = "La oración sobre las ofrendas se presenta tres veces como promesa a quienes ya siguen el camino de la verdad. En el Misal latino, p. 112, nobis se refiere a los dos verbos, osténditur y promíttitur. Por el nacimiento del Hijo se nos muestra el camino y se nos promete la vida. La oración no describe a los destinatarios como personas que ya recorren ese camino."
-required_result = "Restituir los dos dones y su destinatario. En la descripción cabe «La oración relaciona el nacimiento del Hijo con el camino que Dios nos muestra y con la vida que nos promete». En el comentario, «Cuando llevamos los dones al altar, todavía esperamos la vida del Reino. Ya se nos ha mostrado por dónde ir». En la interpretación, partir de la promesa que se nos hace y reservar para la aplicación la decisión de seguir el camino."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/10-textos.tex:107"
-problem = "«Por la acogida de los pobres en los hogares» convierte una aplicación en el objeto de la cuarta petición. El ejemplo 4 del apéndice V, p. 787 del Misal latino, pide por las familias de la comunidad para que aprendan a acoger a Cristo también en los pobres. La petición no precisa dónde ni de qué modo."
-required_result = "Describir la súplica en sus propios términos, por ejemplo «Se ruega por quienes sufren y por las familias de la comunidad, llamadas a recibir a Cristo también en los pobres». Mantener la invitación a la mesa como propuesta del estudio."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-003"
-severity = "blocking"
-location = "sections/20-comentario.tex:103-107"
-problem = "«De esos testigos en plural, conocemos a uno por su nombre» incluye al Bautista entre quienes dicen «hemos visto» en Jn 1, 14. El prólogo distingue al testigo de la luz, del que habla en tercera persona en los vv. 6-8 y 15, de la voz plural del v. 14. No identifica a Juan como miembro de ese grupo."
-required_result = "Conservar la diferencia entre las voces sin fijar quiénes integran el plural. Por ejemplo «La forma breve concluye con el testimonio de quienes han visto la gloria del Hijo único» y «En la forma larga, antes de ese testimonio en plural, el evangelista presenta por su nombre a un testigo de la luz, Juan el Bautista»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-004"
-severity = "blocking"
-location = "sections/20-comentario.tex:19-21, 130-132, 148-150"
-problem = "Para la colecta, el prefacio II y la bendición, el comentario deja sin explicar rasgos que distinguen estas oraciones y repite en buena parte la ficha inicial. Queda fuera la petición de que la gloria de Dios llene el mundo (pp. 111-112). En el prefacio II se omite cómo el engendrado antes del tiempo entra en el tiempo y para qué vuelve a llamar al hombre perdido (p. 314). La bendición se reduce a tres intenciones sin mostrar de dónde nacen, por ejemplo el paso de los pastores que reciben el anuncio a los fieles enviados a anunciar (p. 371)."
-required_result = "Explicar en su lugar esos nexos con palabras de comentario, sin reconstruir las oraciones. Por ejemplo «Los fieles ya conocen esa luz. Al pedir que la gloria del Señor llene el mundo, ruegan también por quienes aún no lo conocen». Para el prefacio, «El que nació de María ya existía antes de que hubiera tiempo. Al entrar en nuestra historia viene a levantar al hombre caído y a llamarlo de nuevo al Reino». Para la bendición, «Los pastores recibieron del ángel la noticia del nacimiento. En la segunda invocación pedimos que también nosotros llevemos a otros la alegría de esa noticia»."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-005"
-severity = "blocking"
-location = "sections/30-herencia.tex:94-108, sections/40-mirada.tex:98-122"
-problem = "En la página convertida los cuatro sentidos quedan dentro de «El lugar que ocupa otro en mi mesa» y «Lo que todavía esperamos ver». El sentido literal y los demás recogen la interpretación entera, pero la jerarquía los presenta como parte de la última cuestión."
-required_result = "Dar a cada bloque su propio subtítulo al mismo nivel que el anterior, por ejemplo «La herencia de los hijos en los cuatro sentidos» y «La curación de la mirada en los cuatro sentidos». Conservar las cuatro etiquetas y su orden."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-006"
-severity = "blocking"
-location = "sections/20-comentario.tex:101"
-problem = "El comentario cita en redonda las dos adiciones de Torres Amat e inmediatamente dice «Las dos van en cursiva». El impreso del tomo IV, hoja 0110, y la propia cita extensa de Jn 1, 13-14 las distinguen en cursiva."
-required_result = "Conservar la cursiva también dentro de las comillas de «por la gracia» y «para eso» en el comentario."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-007"
-severity = "blocking"
-location = "sections/30-herencia.tex:25, 80, sections/20-comentario.tex:44, sections/40-mirada.tex:108, sections/90-referencias.tex:66"
-problem = "Falta el segundo número en «Sal 2» pese a la convención anunciada al principio y seguida para Sal 147 (147). En las notas 2, 7 y 17, «Sal 147, 22» y «Sal 147, 28» se leen como versículos de un salmo que termina en el 20. Son apartados de Agustín. Además, la copa en Sal 15 (16), 5 pertenece al salterio que cita Agustín. Quien abra Torres Amat en ese lugar encontrará «porcion destinada para mí»."
-required_result = "Dar las dos numeraciones y distinguir el texto de Agustín. Por ejemplo «En el Sal 2 (2), 7-8, el Padre ofrece las naciones en herencia a su Hijo» y «En el texto del Sal 15 (16), 5 que cita Agustín, quien ora llama al Señor la porción de su herencia y de su copa». En las notas y la referencia, identificar «sobre el Sal 147 (147), apartado 22» y «apartado 28» según corresponda."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-008"
-severity = "blocking"
-location = "sections/20-comentario.tex:42, 49, 71, 85, 89, 95, 99, 103, 107, 117, sections/30-herencia.tex:8, 51, 65, sections/40-mirada.tex:71"
-problem = "Varias afirmaciones directas sobre textos quedan fuera de la hoja de cotejo. La marca anterior acaba antes de lo que se afirma sobre la estrofa del salmo, la pregunta de Agustín sobre el movimiento, el Hijo amado, el cambio de persona en la aclamación, los vv. 4-5, 10, 13-15 de Juan y las intenciones locales. También quedan fuera la respuesta de Jn 1, 12, las atribuciones que introducen dos citas de Crisóstomo y la explicación agustiniana del consentimiento."
-required_result = "Situar la marca de pasaje después de la última frase que refiere la fuente o añadir una segunda marca cuando sea preciso. Por ejemplo incluir la afirmación sobre la persona gramatical con anuncio y olm-19, y la segunda intervención del Bautista con prologo y olm-19. Dejar fuera las aplicaciones propias. Comprobar que esas afirmaciones aparezcan en la hoja regenerada."
-repair_target = "study"
 
 [[advisories]]
 stage = "research-review"
@@ -163,16 +91,8 @@ required_result = "Limitar la indicación general a las dos obras que usan esas 
 
 [[advisories]]
 stage = "study-review"
-id = "STU-009"
+id = "STU-011"
 severity = "advisory"
-location = "sections/30-herencia.tex:10"
-problem = "«Dos familias conocidas de san Agustín» sugiere que se trata de dos familias de su trato personal. En Tratados sobre Juan 2, 13, habla de la costumbre de muchos hombres y de un caso hipotético."
-required_result = "Un título como «Los dos padres del ejemplo de san Agustín» o «El padre sin hijos y el padre de un hijo único» conserva el contraste."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-010"
-severity = "advisory"
-location = "sections/40-mirada.tex:73-75"
-problem = "La distinción de Agustín entre el remedio y lo que llega a verse se vuelve menos clara en «reconocer en ese acto la gloria». En Tratados sobre Juan 2, 16, al preguntar qué gloria vieron, distingue expresamente el hacerse Hijo del hombre, que muestra su humildad, de la gloria del Unigénito."
-required_result = "Mantener la distinción hasta el final del párrafo. Por ejemplo «Al hacerse hombre, el Hijo nos mostró su humildad. Con los ojos que él nos cura podemos reconocer la gloria que tiene como Hijo único del Padre»."
+location = "sections/90-referencias.tex:8"
+problem = "En «la Misa con el pueblo del propio del tiempo» parece que «del propio del tiempo» modifica a «pueblo». Al leer en voz alta hay que volver atrás para entender a qué se refiere."
+required_result = "Separar la ubicación en el Misal de la forma de celebración. Por ejemplo, «Esta Misa figura en el propio del tiempo. Se estudia su celebración con el pueblo, sin asignarle fecha civil ni trasladarla a una feria»."
