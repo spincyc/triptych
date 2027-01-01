@@ -59,3 +59,9 @@ Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
 I wrote the speech and its source note for an adult parish assembly. In Matthew 13:29 the master fears that even a servant pulling up the right weed could pull up wheat with it. Augustine's observation that a sinner may change gives the family example its turn. The invitation is to tell the friend who heard of an injury how the offender has since made amends. The homily uses the Epistle, Gospel and Secret already declared for it.
 
 Preflight counted 1,350 spoken words and a 174-word note. At 115 to 125 words per minute the estimate is 10.8 to 11.7 minutes. I read the converted speech as if aloud without timing a delivery. The source checks, content preflight and web conversion passed. I compared the 22 worksheet entries with six patristic passages, the appointed texts and Matthew's later explanation in the house. I used the study's collation and did no print review.
+
+## Author-study, iteration 2, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. The client version, server revision and other runtime settings were unexposed.
+
+The generation check rejected the contribution records because they omitted the runtime version status. I recorded the unavailable client version and server revision for each contribution. The generation check, content checks and web conversion passed. I checked the 39 worksheet entries against 17 passages and confirmed that the runtime details do not appear on the converted page. Preflight counted 6,771 words of exposition. The study and its appointed texts are unchanged. I used the existing collation and did no print review.
