@@ -150,3 +150,54 @@ Exit 0: the source pack (`passages`, `bindings`), `_proper_study.py check --phas
 research --mode source`, `source-dispositions`, `bindings-valid`, `quotation-sources`,
 both chronology checks, `check-generation-metadata` and `git diff --check`. Exit 1:
 `restricted-not-reproduced`, for the cause above.
+
+## Source registration, iteration 0 (`proper-study` v27)
+
+Done on 1 January 2027 in run `a299a6db7a62c312` by `claude-opus-5-6` in a fresh Claude
+Code harness subagent (dispatched reasoning effort high).
+
+### Written or changed
+
+- `source-bindings.toml` and `source-dispositions.toml` were written again for what the
+  guide now relies on: 120 bindings in place of 417, and 121 rows. They hold the sources
+  of every passage in the pack and of every key in `renderings.toml`, the Missal, the
+  *Ordo*, the calendars and the Bibles, and what settled a wording or a caution. Authors
+  the guide reports have the role `direct-witness`.
+- No record was added under `src/sources/`: every source was registered already.
+- New bindings: the Catechism page with nos. 597-598 and *Nostra aetate* 4. Both pages
+  were fetched and read, and their hashes are the registered ones.
+- The two restricted BAC pages of Augustine on Ps 88 are no longer bound.
+
+### Corrected in the pack
+
+- The six Augustine keys on Ps 88 name the exact passage in place of the whole file.
+- `aug-civ-17-13-place`: all its words are in chapter 13.
+- `jerome-is-7-14-now`: its last words are from the comment on v. 15, which is bound too.
+- `chrysostom-rom-27-1-obedience`: «Ὑπακοῆς», in brackets before from the sense alone,
+  is the reading of the Aegean Greek text, which was fetched and read there.
+- `ambrosiaster-q51`: two stray backslashes of the transcription are gone.
+
+### Checked against the bytes
+
+The pack's Latin, Greek and Spanish words were compared by script with the bound
+passages, and the Spanish of Sabbatismus with its own text; none is missing. The Catechism,
+the councils, *Redemptoris Mater* 13, Aquinas on Rm 16, the *Ordo* (nos. 11, 67 and 93)
+and the Missal were read in copies with the registered hash, and the pack's descriptions
+agree with them.
+
+### Limits
+
+- The older draft sections cite some sources that the pack does not have, and these are no
+  longer bound.
+- The rows that queued other commentary for the shared corpus went with their bindings.
+  They stand in the repository's history for a later library pass.
+- Four Sabbatismus records (Jerome on Isaiah and on Ephesians, Leo, Chrysologus) give the
+  licence and no `rights_jurisdiction`. Adding the field would move the fingerprints that
+  other guides have pinned, so they were left.
+- The file of the Aegean Greek is delivered by the artifact store. Its absence from the
+  checkout is not a fault.
+- `tools/check-content-preflight --check restricted-not-reproduced` refuses the older
+  draft, and the refusal is mistaken. It reads the word «Romanos» in the heading of a
+  passage of Chrysostom, translated here from the Greek, as the name of Aquinas's
+  restricted commentary on Romans, the one bound source with that word in its identifier.
+  Nothing of Aquinas is set there. No other source was bound only to quiet the check.
