@@ -49,8 +49,8 @@ provider = "gpt"
 run_id = "d24166819b257a71"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
@@ -80,3 +80,25 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "d24166819b257a71"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 0
+observation_count = 0
+
+[[escalations]]
+stage = "synthesis-review"
+iteration = 0
+id = "SYN-001"
+severity = "escalation"
+location = "research/chronology-table.tex:3,27"
+problem = "En la página convertida, los encabezados «Passage», «Context» y «Date» y la nota «Psalm numbering» aparecen en inglés. El perfil es-US permite que las filas sigan en inglés, pero indica que el texto fijo de la página y los encabezados estén en español. La tabla común fija los encabezados en src/common/chronology-table.tex:10 y scripts/_proper_chronology.py:3044 genera la nota."
+required_result = "Dar en español los encabezados «Pasaje», «Contexto» y «Fecha» y la nota «Numeración de los salmos. Vg. = Vulgata, Heb. = hebreo» en la edición es-US, conservando las filas comunes en inglés."
+escalated_to = "src/common/chronology-table.tex and scripts/_proper_chronology.py"
