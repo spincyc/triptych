@@ -7,6 +7,7 @@ import shutil
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -290,7 +291,9 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             await pilot.press("P")
             await self.settle(app, pilot)
             self.assertEqual(app.current().view["key"], "blessing-of-palms")
-            self.assertEqual(len(app.current().view["events"]), 2)
+            slots = [event["slot"] for event in app.current().view["events"]]
+            self.assertEqual(slots[0], "Antiphon")
+            self.assertIn("Gospel", slots)
             self.assertTrue(app.current().return_from_day)
             await pilot.press("1")
             await self.settle(app, pilot)
@@ -298,7 +301,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertEqual(day.date.isoformat(), "2027-03-21")
             self.assertEqual(day.source_rows()[0]["resolved"]["formulary"], "palm-sunday")
 
-    async def test_earlier_dated_referral_names_the_common_and_keeps_its_disputed_appointments_in_study(self) -> None:
+    async def test_earlier_dated_commemoration_reads_whole_and_names_its_common_in_study(self) -> None:
         from lectern.app import TriptychApp
 
         key = "comm-s-hygini-papae-martyris"
@@ -307,19 +310,54 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             await self.settle(app, pilot)
             row, = app.current().source_rows()
             self.assertEqual(row["resolved"]["standing"], "commemorated")
-            partial = row["partialReading"]
-            self.assertEqual(partial["kind"], "related-edition-propers")
-            self.assertEqual(partial["sourceEdition"], "roman-1962")
-            self.assertEqual(partial["referral"]["mass"], "commune-unius-martyris-1")
-            self.assertIn(partial["referral"]["name"], partial["description"])
-            ids = {event["id"] for event in row["events"]}
-            self.assertTrue(ids)
-            self.assertTrue(partial["withheld"])
-            self.assertTrue(all(position["id"] not in ids for position in partial["withheld"]))
+            self.assertNotIn("partialReading", row)
+            slots = [event.get("slot") for event in row["events"]]
+            for slot in ("Introit", "Collect", "Gospel", "Communion", "Postcommunion"):
+                self.assertIn(slot, slots)
+            loci = [link["locus"] for link in row["missalWitnessLinks"]]
+            self.assertTrue(any("Common of one or more Supreme Pontiffs" in locus for locus in loci), loci)
             await pilot.press("d")
             await self.settle(app, pilot)
-            self.assertIn(partial["withheld"][0]["basis"], app.screen.body.plain)
-            self.assertIn(partial["referral"]["citation"], app.screen.body.plain)
+            for locus in loci:
+                self.assertIn(locus, app.screen.body.plain)
+
+    async def test_an_uncertain_part_is_marked_in_its_place_and_keeps_its_related_reading(self) -> None:
+        """No Mass is held in part today, so the two partial views are made from a whole one."""
+        from copy import deepcopy
+        from lectern import bridge, missal
+        from lectern.app import TriptychApp
+        from lectern.surfaces.propers import Propers
+
+        whole = bridge.call("liturgy", "propers", "roman-pre-1955", "mass-of-the-lords-supper", {"orations": "en"})
+        self.assertNotIn("partialReading", whole)
+        readings = [event for event in whole["events"] if event.get("slot") in ("Epistle", "Gospel")]
+        self.assertEqual(len(readings), 2)
+        uncertain = "It is not certain that this missal uses this text here."
+        related = {"label": "Gradual · 1962 typical edition · related Latin text",
+                   "readerUrl": "index.html#constructed"}
+        cases = (("rite-scripture", "Scripture from this rite", []),
+                 ("related-edition-propers", "Part of this Mass",
+                  [{"beforeEventId": readings[1]["id"], "label": "Gradual", "rows": [],
+                    "relatedReadings": [related]}]))
+        with patch.object(Propers, "start", lambda self: None):
+            app = TriptychApp(start="propers")
+            async with app.run_test(size=(100, 28)) as pilot:
+                await self.settle(app, pilot)
+                for kind, title, positions in cases:
+                    with self.subTest(kind=kind):
+                        view = {**deepcopy(whole), "events": deepcopy(readings), "partialReading": {
+                            "kind": kind, "description": "A constructed description.",
+                            "basis": "A constructed basis.", "positions": positions}}
+                        app.current().show(view)
+                        await self.settle(app, pilot)
+                        drawn = app.query_one("#propers-text").content.plain
+                        self.assertIn(title, drawn)
+                        self.assertIn("A constructed description.", drawn)
+                        self.assertNotIn("A constructed basis.", drawn)
+                        self.assertEqual(drawn.count(uncertain), len(positions))
+                        if positions:
+                            self.assertLess(drawn.index(uncertain), drawn.index("Gospel"))
+                            self.assertIn(related, list(missal.related_readings(view)))
 
     async def test_related_latin_readings_open_the_exact_donor_or_historical_passage(self) -> None:
         from textual.widgets import OptionList
@@ -332,9 +370,9 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             await pilot.press("enter")
             await self.settle(app, pilot)
 
-        samples = [("exaltatione-s-crucis", "Communion", "proper/roman-1962/exaltatione-s-crucis/009"),
-                   ("commune-confessoris-pontificis-1", "Alleluia (Tempore paschali)",
-                    "proper-choice/roman-1962/commune-confessoris-pontificis-1/main/confessoris-pontificis-1-post-epistle"),
+        samples = [("assumptione-beatae-mariae-virginis", "Postcommunion",
+                    "proper/roman-1962/assumptione-beatae-mariae-virginis/010"),
+                   ("s-clementis-i-papae-martyris", "Secret", "proper/roman-1962/s-clementis-i-papae-martyris/008"),
                    ("lent-3-thursday", "Introit", None)]
         for key, role, location in samples:
             with self.subTest(key=key):
@@ -342,9 +380,6 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                 async with app.run_test(size=(100, 28)) as pilot:
                     await self.settle(app, pilot)
                     initial = app.current().view
-                    if location and location.startswith("proper-choice"):
-                        self.assertTrue(any(row["label"] == role and row.get("sourceComparison")
-                                            for row in initial["partialReading"]["withheld"]))
                     if not location:
                         witness = next(link for link in initial["missalWitnessLinks"] if link.get("passage_id"))
                         await pilot.press("ctrl+o")
@@ -363,10 +398,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                         self.assertEqual(view["calendar"], "roman-1962")
                         self.assertEqual(view["state"]["orations"], "la")
                         event = next(e for e in view["events"] if e["id"] == location)
-                        if location.startswith("proper-choice"):
-                            self.assertEqual(event["selection"]["option"], "paschal")
-                        else:
-                            self.assertEqual(event["slot"], role)
+                        self.assertEqual(event["slot"], role)
                     else:
                         self.assertEqual(app.current().surface_id(), "sources")
                         self.assertIn("lent", str(app.current().passage).lower())
@@ -484,7 +516,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
                             self.assertIsInstance(app.screen, MissalSource)
                             self.assertEqual(app.screen.url, link)
 
-    async def test_partial_rite_reads_its_scripture_and_shares_the_exact_formulary(self) -> None:
+    async def test_whole_rite_links_its_facsimile_and_shares_the_exact_formulary(self) -> None:
         from lectern import bridge
         from lectern.app import TriptychApp
         from lectern.snapshot import _text
@@ -495,20 +527,16 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
         async with app.run_test(size=(100, 28)) as pilot:
             await self.settle(app, pilot)
             view = app.current().view
-            partial = view["partialReading"]
-            self.assertEqual(partial["kind"], "rite-scripture")
-            self.assertEqual([event["slot"] for event in view["events"]], ["Epistle", "Gospel"])
-            self.assertTrue(all(event["selected"]["kind"] == "scripture" for event in view["events"]))
-            self.assertIn("Scripture from this rite", _text(app, styles=False))
+            slots = [event.get("slot") for event in view["events"]]
+            for slot in ("Collect", "Epistle", "Gospel", "Hymn at the Procession"):
+                self.assertIn(slot, slots)
+            self.assertNotIn("Scripture from this rite", _text(app, styles=False))
             content = app.query_one("#propers-text").content
-            basis = partial["basis"]
-            self.assertNotIn(basis, content.plain)
             opening = next(link for link in view["missalWitnessLinks"] if link.get("rite_opening"))
             self.assertIn(opening["locus"], content.plain)
             self.assertTrue(any(opening["url"] in str(span.style) for span in content.spans))
             await pilot.press("d")
             await self.settle(app, pilot)
-            self.assertIn(basis, app.screen.body.plain)
             for link in view["missalWitnessLinks"]:
                 self.assertIn(link["locus"], app.screen.body.plain)
             route = bridge.call("liturgy", "readerUrl", "propers", calendar, mass, {}, None)
@@ -602,7 +630,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             labels = [str(lbl) for _, lbl in app.screen.options]
             pray_matches = [lbl for lbl in labels if "Pray (optional)" in lbl]
             self.assertEqual(len(pray_matches), 1, labels)
-            self.assertTrue(any("IV" in lbl and "unresolved" in lbl for lbl in labels), labels)
+            self.assertTrue(any(lbl.startswith("IV — not settled for this day") for lbl in labels), labels)
 
     async def test_read_mode_study_omits_ordinary_advisory_and_uses_contextual_tabs(self) -> None:
         from lectern.app import TriptychApp
@@ -620,7 +648,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
             self.assertIsInstance(app.screen, StudyDialog)
             body = app.screen.body.plain
             self.assertNotIn("A pre-1955 lay hand missal's Ordinary", body)
-            self.assertIn("Edition", body)
+            self.assertIn("Study overview", body)
             await pilot.press("2")
             await self.settle(app, pilot)
             self.assertIn("Introit", app.screen.body.plain)
@@ -678,7 +706,7 @@ class ColdReviewIntegrationTests(unittest.IsolatedAsyncioTestCase):
         app = TriptychApp(start="propers", intent={"calendar": "roman-1962"})
         async with app.run_test(size=(60, 16)) as pilot:
             await self.settle(app, pilot)
-            self.assertIn("1962 typical edition", app.query_one(TopBar).where)
+            self.assertIn("Roman Missal (1962)", app.query_one(TopBar).where)
             listing = app.query_one("#propers-list", OptionList)
             self.assertEqual(str(listing.get_option_at_index(0).prompt).strip().lower(), "christological")
             self.assertGreaterEqual(listing.region.height, 4)

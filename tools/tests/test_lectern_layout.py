@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import datetime as dt
 import importlib.util
+import re
 import shutil
 import sys
 import unittest
@@ -127,10 +128,12 @@ class ReaderLayoutTests(unittest.IsolatedAsyncioTestCase):
             await pilot.press("shift+tab")
             await pilot.pause()
             self.assertEqual(app.focused.id, "catena-chain-list")
+            listing = app.query_one("#catena-chain-list")
+            author = re.match(r"▸ (.+?)(?:  |\n|$)", str(listing.highlighted_option.prompt)).group(1)
+            self.assertIn("▸ " + author, _text(app, styles=False))
             await pilot.press("enter")
             await self.settle(app, pilot)
-            self.assertIn("▾ Basil of Caesarea", _text(app, styles=False))
-            listing = app.query_one("#catena-chain-list")
+            self.assertIn("▾ " + author, _text(app, styles=False))
             await pilot.press("down")
             selected = listing.highlighted
             app.action_surface("day")

@@ -130,7 +130,13 @@ class LiturgyParityTests(unittest.TestCase):
             self.assertIn("English", witness_label(card))
             self.assertTrue(all(r["scope"] == "ordinary" for r in links))
         friday = bridge.call("liturgy", "day", "postconciliar", "2027-03-26", {"ordinary": True})
-        self.assertEqual(friday["rows"][0]["ordinaryWitnessLinks"], [])
+        row = friday["rows"][0]
+        self.assertFalse([e["id"] for e in row["events"] if "/prex-eucharistica/" in e["id"]])
+        sources = {link["url"] for link in row["ordinaryWitnessLinks"]}
+        self.assertTrue(sources)
+        self.assertNotIn(pdf, sources)
+        self.assertLessEqual(sources, {link["url"] for event in row["events"]
+                                       for link in event.get("sourceLinks", [])})
         read = bridge.call("liturgy", "propers", "postconciliar", "advent-1", {})
         self.assertEqual(read["ordinaryWitnessLinks"], [])
 
@@ -444,12 +450,11 @@ class LiturgyParityTests(unittest.TestCase):
     def test_study_uses_the_production_source_and_seating_apparatus(self) -> None:
         blocks = bridge.call("liturgy", "studyPropers", "roman-1962", "pentecost", {})
         said = words(blocks)
-        for label in ("Study this selection", "opened by its name, not by a date", "Functional slot", "Source record"):
+        for label in ("Study this selection", "opened by its name, not by a date", "What is shown",
+                      "Study notes for Introit", "its agreement with this Missal has not been settled"):
             self.assertIn(label, said)
-        self.assertIn("proper-structure", said)
         branches = bridge.call("liturgy", "studyDay", "roman-1962", "2026-05-24", {})
-        self.assertIn("Calendar result", words(branches[0]["blocks"]))
-        self.assertIn("2026-05-24", words(branches[0]["blocks"]))
+        self.assertIn("On Sunday, 24 May 2026 this calendar appoints Pentecost.", words(branches[0]["blocks"]))
 
     def test_propers_comparisons_stay_date_independent_and_keep_their_peers(self) -> None:
         cases = [
@@ -539,7 +544,7 @@ class LiturgyParityTests(unittest.TestCase):
         chosen = bridge.call("liturgy", "propers", "postconciliar", "baptism-of-the-lord",
                              {"cycle": "B", "properChoices": alternate["properChoices"]})
         self.assertEqual(chosen["sourcePaths"][0]["selection"]["option"], "year-b-optional")
-        self.assertIn("Source reading path", words(chosen["sourcePaths"][0]["blocks"]))
+        self.assertIn("Choose one: readings", words(chosen["sourcePaths"][0]["blocks"]))
         self.assertTrue(chosen["events"])
 
     def test_source_path_request_keeps_independent_choices(self) -> None:
@@ -631,7 +636,9 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
         from lectern.surfaces.day import Day
         from lectern.surfaces.propers import Propers
 
-        for mass, date in (("lent-1-saturday", "2027-02-20"), ("lent-2-friday", "2027-02-26")):
+        # On the Saturday another text of the Mass uses the same English, so it stays chosen.
+        for mass, date, used_only_there in (("lent-1-saturday", "2027-02-20", False),
+                                            ("lent-2-friday", "2027-02-26", True)):
             group = f"proper-choice/postconciliar/{mass}/main/prayer-over-the-people"
             for entrance, surface in (("propers", Propers), ("day", Day)):
                 settings = {"calendar": "postconciliar", "mass": mass, "ordinary": True, "orations": "en",
@@ -654,7 +661,8 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
                     picker.highlighted = picker.get_option_index(str(index))
                     await pilot.press("enter")
                     await _settle(app, pilot)
-                    self.assertNotIn("witness", reader.selection())
+                    self.assertEqual(reader.selection().get("witness"),
+                                     None if used_only_there else "project-created")
                     view = reader.view if entrance == "propers" else reader.views["postconciliar"]["rows"][0]
                     event = next(one for one in view["events"] if one["id"] == group)
                     self.assertEqual(event["selection"]["option"], "omit")
@@ -1060,7 +1068,8 @@ class SurfaceParityTests(unittest.IsolatedAsyncioTestCase):
                     row = day.source_rows()[0]
                     self.assertEqual(row["mass"]["key"], key)
                     self.assertEqual(row["resolved"]["standing"], "commemorated")
-                    self.assertEqual(row["title"], row["mass"]["name"])
+                    self.assertEqual(row["mass"]["name"], "S. Isidori Episcopi, Confessoris et Ecclesiae Doctoris")
+                    self.assertEqual(row["title"], "Saint Isidore, Bishop, Confessor, Doctor of the Church")
                     self.assertTrue(row["events"])
 
     async def test_unsettled_occurrence_can_be_read_without_appointing_a_mass(self) -> None:

@@ -309,8 +309,19 @@ class CommentaryReaderTests(unittest.TestCase):
                     name: rows[0][name] for name in _catena.OPTIONAL_CARRIED_WITH_TEXT
                     if name in rows[0]
                 })
+                # Both carry the ground of each authored link to an English version.
+                grounds = []
+                for extent in _catena.fragment_extents(edge):
+                    for link in _catena._english_versions_for_book(edge, extent.token):
+                        ground = {"passage_id": link["passage_id"], "basis": link["basis"]}
+                        if ground not in grounds:
+                            grounds.append(ground)
+                if grounds:
+                    static_carried["english_versions"] = grounds
                 static_bytes = _catena._serialise({"id": identifier, **static_carried}).encode("utf-8")
                 self.assertEqual(indexed_bytes, static_bytes)
+                if "sermo-50" in identifier:
+                    self.assertTrue(indexed_payload["english_versions"])
                 if "dods-1871" in identifier or "sermo-50" in identifier:
                     self.assertNotIn("text_structure", indexed_payload)
                 else:

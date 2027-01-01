@@ -297,6 +297,8 @@ class CatenaExcerptReadingTests(unittest.IsolatedAsyncioTestCase):
                                 {"id": "second", "label": "Edition Two", "languageName": "Latin",
                                  "numberingLabel": "vulgate numbering"}]
                 owner.bible, owner.voice = "first", ""
+                # The page scrolls to its verse once it is drawn; wait for that first.
+                await self.ready(app, pilot)
                 scripture = owner.query_one("#catena-scripture")
                 scripture.scroll_to(y=4, animate=False)
                 await pilot.pause()

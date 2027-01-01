@@ -18,6 +18,15 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
         from lectern.snapshot import _settle
         await _settle(app, pilot)
 
+    async def only_chrysostom(self, app, pilot):
+        """Filter to one author: a lone author's group opens with the page."""
+        owner = app.current()
+        authors = {fragment["author"] for fragment in owner.current["chain"]["fragments"]}
+        self.assertIn("John Chrysostom", authors)
+        owner.hidden_authors = authors - {"John Chrysostom"}
+        owner.load()
+        await self.settle(app, pilot)
+
     async def test_propers_missal_names_fit_without_an_orphan_hotkey(self):
         from lectern.app import TriptychApp
         for width in (80, 120, 180):
@@ -94,9 +103,10 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
         app = TriptychApp(start="catena", intent={"ref": "Phil 1:22"})
         async with app.run_test(size=(80, 30)) as pilot:
             await self.settle(app, pilot)
+            await self.only_chrysostom(app, pilot)
             owner = app.current()
             first = owner.current["chain"]["fragments"][0]
-            # Single-author Phil 1:22 arrives at frag-0; Enter opens docked side-by-side reader.
+            # A single author arrives at frag-0; Enter opens docked side-by-side reader.
             await pilot.press("enter")
             await self.settle(app, pilot)
             self.assertIs(app.screen, owner.screen)
@@ -132,6 +142,7 @@ class CompactReaderTests(unittest.IsolatedAsyncioTestCase):
         app = TriptychApp(start="catena", intent={"ref": "Phil 1:22"})
         async with app.run_test(size=(80, 24)) as pilot:
             await self.settle(app, pilot)
+            await self.only_chrysostom(app, pilot)
             owner = app.current()
             listing = app.query_one("#catena-chain-list")
             chain = app.query_one("#catena-chain")

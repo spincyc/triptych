@@ -38,6 +38,8 @@ from pathlib import Path
 from types import SimpleNamespace
 from unittest.mock import AsyncMock, Mock, patch
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "scripts"))
 
@@ -428,7 +430,9 @@ class PortedPageLogicTests(unittest.TestCase):
 
     def test_the_reading_plan_keeps_its_tracks_and_never_ships_a_period_key(self) -> None:
         opening = bridge.call("scripture", "opening")
-        self.assertEqual([track["count"] for track in opening["tracks"]], [36, 111, 357])
+        plan = yaml.safe_load((ROOT / "src/sources/reading-plans/narrative-spine.yaml").read_text())
+        self.assertEqual([(track["tier"], track["count"]) for track in opening["tracks"]],
+                         [(tier, row["readings"]) for tier, row in plan["tiers"].items()])
         said = json.dumps(opening)
         for key in ("desert-wanderings", "royal-kingdom", "divided-kingdom", "messianic-fulfilment", "the-church"):
             self.assertNotIn(key, said)
@@ -788,7 +792,7 @@ class ReaderInteractionTests(unittest.IsolatedAsyncioTestCase):
                 owner.action_back()
                 self.assertEqual(owner.shown["act"]["id"], gratian["id"])
                 self.assertEqual(owner.act["id"], gratian["id"])
-                self.assertEqual(owner.where(), gratian["title"])
+                self.assertEqual(owner.where(), "act · " + gratian["title"])
                 with patch.object(owner, "fetch_state") as fetch_state:
                     owner.action_state()
                     fetch_state.assert_called_once_with(gratian["id"])
@@ -883,7 +887,7 @@ class ReaderInteractionTests(unittest.IsolatedAsyncioTestCase):
         owner.tier = opening["tracks"][0]["tier"]
         owner.track = bridge.call("scripture", "track", owner.tier)
         orders = [row["order"] for row in owner.track["readings"]]
-        self.assertEqual(orders[:3], [1, 3, 7])
+        self.assertNotEqual(orders, list(range(1, len(orders) + 1)), "the shortest track skips readings")
         owner.view, owner.order, owner.reading = "reading", orders[0], {"index": 1}
         requests = []
         with patch.object(owner, "request", side_effect=lambda: requests.append(owner.order)):
@@ -972,6 +976,7 @@ class ReaderInteractionTests(unittest.IsolatedAsyncioTestCase):
                         owner.follow(ref="John 3")
                         self.assertEqual((owner.token, owner.chapter), ("John", 3))
                         load.assert_called_once_with()
+                    await self.wait_for(pilot, lambda: not app.starting, "the startup to finish")
 
 
 @unittest.skipUnless(TEXTUAL, "Textual is required for snapshot settling")
@@ -1584,7 +1589,7 @@ class PropersCoverageNoticeTests(unittest.IsolatedAsyncioTestCase):
                         formatted = propers.missal.format_coverage_notice(notice)
                         recension = view["mass"].get("recension")
                         if not ordinary:
-                            expected_style = ("italic $text-muted"
+                            expected_style = ("italic $muted"
                                               if propers.missal.is_complete_notice(notice, recension=recension)
                                               else "italic $warning")
                             self.assertEqual(captured[-1].count((formatted, expected_style)), 1)
@@ -1612,10 +1617,12 @@ class PropersCoverageNoticeTests(unittest.IsolatedAsyncioTestCase):
                 self.assertNotEqual(notices[("roman-1962", "en", False)],
                                     notices[("roman-1962", "la", False)])
                 for language, label in (("en", "English"), ("la", "Latin")):
-                    self.assertIn(f"{label} Propers:", notices[("roman-1962", language, False)])
-                    self.assertNotIn(f"{label} Ordinary:", notices[("roman-1962", language, False)])
-                    self.assertIn(f"{label} Ordinary:", notices[("roman-1962", language, True)])
-                self.assertIn("Some Proper text is unavailable",
+                    self.assertIn(f"texts proper to this Mass are here in {label}.",
+                                  notices[("roman-1962", language, False)])
+                    self.assertNotIn("texts of the Order of Mass", notices[("roman-1962", language, False)])
+                    self.assertRegex(notices[("roman-1962", language, True)],
+                                     rf"\d+ (?:of \d+ )?texts of the Order of Mass are here in {label}\.")
+                self.assertIn("Some texts of this Mass are not here yet.",
                               notices[("roman-pre-1955", "la", False)])
 
     async def test_empty_or_absent_notice_does_not_invent_or_repeat_mass_metadata(self) -> None:

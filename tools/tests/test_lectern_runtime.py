@@ -149,7 +149,8 @@ class LecternRuntimeTests(unittest.TestCase):
             shutil.copyfile(ROOT / name, target)
         (self.root / "scripts/_corpus_index.py").write_text(
             "class CorpusIndexError(Exception): pass\n"
-            "class CorpusIndex:\n    def __init__(self, root): pass\n")
+            "class CorpusIndex:\n    def __init__(self, root): pass\n"
+            "def ensure_current(root, **options): return CorpusIndex(root)\n")
         (self.root / "scripts/lectern/bridge.py").write_text(
             "class Bridge:\n    def adopt(self, index): pass\n    def close(self): pass\n"
             "BRIDGE_PROCESS = Bridge()\n")
