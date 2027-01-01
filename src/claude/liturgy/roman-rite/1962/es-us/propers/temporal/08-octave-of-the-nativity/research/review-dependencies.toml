@@ -1,74 +1,30 @@
-# Records outside this leaf that its research relies on and that
-# research/source-bindings.toml does not already seal. Declared on 31 December
-# 2026 by the research stage (iteration 0) of proper-study run f3b01cd6d389e679,
-# and completed the same day by the second one (iteration 1) and by the second
-# source-registration stage (iteration 1).
+# Files of the repository, outside this leaf, that settled the date, the choice of
+# texts, a name, a right or an author's standing. Trimmed on 1 January 2027 by the
+# research stage of proper-study run b3a8d52bffb223d5. Registered sources are in
+# research/source-bindings.toml and are not repeated here.
 #
-# - Rights and provenance behind propers/verified.md, the Spanish rights record,
-#   and the es-US names of the Mass parts and books.
-# - Titles, calendar and rubric inputs for the occurrence and the appointed loci,
-#   and the expected-target rows of this formulary.
-# - Author standing (research/scope.md 6) and the records behind
-#   commentary-work-index: loci, passages, and what each collected volume holds
-#   (research/scope.md 1 and 13).
+# The index of commentary by book and verse is not declared: it led to passages,
+# and settled nothing. The counts in research/scope.md 2 are of 31 December 2026.
 #
-# Not declared: the research records of the English counterpart. They were read as
-# leads only, and every lead kept was read again at its source (research/scope.md
-# 10). They belong to another edition, and no file may be declared as an input
-# across that boundary.
-#
-# Nor declared: guidance/liturgy/propers-production-plan.md, the handoff named in
-# research/context.md, and the catalog es/library/traditional-latin-mass.md. The
-# first two authorize the work. The third is named only for a short title that
-# this guide does not follow. No statement about the Mass rests on them.
-#
-# The files of the index of passage loci are declared for the five books that this
-# Mass uses, because research/scope.md 13.1 counts what they hold, and for the
-# others to which source-dispositions.toml says that a bound passage is linked. The count is
-# that of 31 December 2026. A passage registered later for another guide changes
-# these files, and then the count is to be looked at again.
-#
-# The chronology engine seals the corpus files it reads, so they are not listed.
+# The dates come from the shared chronology corpus. They are guarded by
+# `tools/tpt proper-chronology record` and `annotations` with --check, which fail
+# when that corpus no longer gives this leaf's files.
 paths = [
+  # rights and provenance of the Latin and of the Spanish
   "src/sources/inventories/missale-romanum-1962-facsimile-rights-v1.toml",
   "src/sources/inventories/roman-1962-proper-latin-provenance-v1.toml",
   "src/sources/inventories/liturgical-spanish-us-rights-v1.toml",
+  # Spanish names of the parts of the Mass and of the biblical books
   "src/sources/inventories/liturgical-terms-es-us-v1.toml",
+  # the title "Octava de la Natividad del Señor" (research/context.md)
+  "src/sources/calendar-ics/es-US/subjects/01-january.yaml",
+  # the Mass of the day, its rank and its rubrics
   "src/sources/inventories/missal-expected-targets-v1.toml",
-  "src/sources/inventories/author-standing-v1.toml",
-  "src/sources/inventories/source-containment-v1.toml",
   "src/sources/calendars/roman-1962/propers.yaml",
   "src/sources/calendars/roman-1962/rubrics.yaml",
   "src/sources/calendars/roman-1962/titles.yaml",
-  # cited in research/context.md only for what it lacks: an entry for this Mass
-  "src/sources/calendar-ics/es-US/titles.yaml",
-  # the Spanish title "Octava de la Natividad del Señor" (research/context.md)
-  "src/sources/calendar-ics/es-US/subjects/01-january.yaml",
-  "src/sources/commentary/formulary-loci.yaml",
-  "src/sources/commentary/passage-commentary-index.yaml",
-  # the index of passage loci, by book: Is 9:6; Ps 88 and 97; Lk 2:21; Tit 2; Heb 1
-  "src/sources/commentary/fragment-loci/Is.yaml",
-  "src/sources/commentary/fragment-loci/Ps.yaml",
-  "src/sources/commentary/fragment-loci/Luke.yaml",
-  "src/sources/commentary/fragment-loci/Tit.yaml",
-  "src/sources/commentary/fragment-loci/Heb.yaml",
-  # the same index, for passages that expound a verse of another book and are bound
-  # here (Ambrose on Abraham, Leo, Augustine and Chrysostom on John, and others)
-  "src/sources/commentary/fragment-loci/Gen.yaml",
-  "src/sources/commentary/fragment-loci/Job.yaml",
-  "src/sources/commentary/fragment-loci/Mark.yaml",
-  "src/sources/commentary/fragment-loci/John.yaml",
-  "src/sources/commentary/fragment-loci/Rom.yaml",
-  "src/sources/commentary/fragment-loci/1Cor.yaml",
-  "src/sources/commentary/fragment-loci/Eph.yaml",
-  "src/sources/commentary/fragment-loci/Phil.yaml",
-  # the same index, for passages of other books that have a verse of this Mass as a
-  # further reference and are counted in research/scope.md 13.1
-  "src/sources/commentary/fragment-loci/Gal.yaml",
-  "src/sources/commentary/fragment-loci/Matt.yaml",
-  "src/sources/commentary/fragment-loci/1Pet.yaml",
-  "src/sources/commentary/fragment-loci/2Pet.yaml",
-  "src/sources/commentary/fragment-loci/2John.yaml",
-  # passages held without a link, and why (research/scope.md 11; dispositions)
+  # who may carry an interpretation (research/scope.md 5)
+  "src/sources/inventories/author-standing-v1.toml",
+  # passages held without a link in the index (research/source-dispositions.toml)
   "src/sources/commentary/held-passage-review.yaml",
 ]

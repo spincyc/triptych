@@ -508,3 +508,29 @@ the web conversion; `git diff --check`.
 **Trial print.** Four passes of pdfLaTeX with a disposable revision stamp: 32 pages, no undefined
 reference, no overfull box. The pages were not looked at, and the converted page was not inspected in a
 browser.
+
+## Research, iteration 0 (proper-study v27)
+
+1 January 2027. Run b3a8d52bffb223d5, seed commit 014e4355746ed22a6ec6316eb5a62392d1f036ac. Author: Claude Opus
+5.6 (`claude-opus-5-6`), reasoning effort high, in a Claude Code harness subagent whose session was continued once from
+a summary. No review has been made of these records.
+
+**Written new.** `research/source-pack.toml`: 106 passages, 96 with their words and ten of the Catechism withheld. A
+script cut the words out of the library's texts; the Septuagint, the Hebrew and the Greek of Titus were set by hand
+from the verse texts. The Spanish of the Latin, Greek and Hebrew was made here from those words.
+
+**Rewritten, shorter.** By `wc -w`: `context.md`, 5,245 words to 997; `scope.md`, 11,388 to 2,123; `interpretations.md`,
+12,884 to 2,495. The three interpretations and their keys are unchanged. In the second, Albert carries, and Leo, Bede,
+Cyril and Bellarmine support.
+
+**Corrected.** In `renderings.toml`, the notes of `beda-lc-2-21-renovar`, `casiano-apparuit`, `jeronimo-sal-97-jesus`,
+`luis-de-leon-jesus-todos`, `belarmino-sal-88-15`, `agustin-sal-97-todos` and `agustin-sal-97-fe-y-vision`. The readers'
+points in the handoff were tested at their sources; `scope.md` 4 says what became of each. `review-dependencies.toml` was
+trimmed from 33 files to 11, and its statement on the chronology corrected.
+
+**Left as it was.** `propers/verified.md`, `main.tex`, the sections, and the two records of bindings and dispositions.
+Many bindings are of passages that the pack does not use; `scope.md` 8 names them by author and work. Some reasons in the
+dispositions still name sections of the longer records.
+
+**Limits.** The orations, the Preface and the rubrics were not read again on page images in this stage: that reading is
+of 31 December 2026. Nor were the searches of the library repeated. The translations have had no second reader.
