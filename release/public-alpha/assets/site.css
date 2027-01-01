@@ -1917,6 +1917,20 @@ a.footnote-backref { text-decoration: none; }
     top: 1rem;
     right: clamp(1rem, 3vw, 2.25rem);
   }
+  /* With enlarged text the brand and the switch may no longer fit side
+     by side. Measure the available space in the reader's own type size. */
+  body:has(> .page-home, > .page-utility) > .site-header { container-type: inline-size; }
+  @container (width < 16rem) {
+    body:has(> .page-home, > .page-utility) > .site-header .triptych-mark { display: none; }
+    body:has(> .page-home, > .page-utility) > .site-header:has(.language-switch) > .brand {
+      grid-column: 1 / -1;
+      padding-inline-end: 0;
+    }
+    body:has(> .page-home, > .page-utility) > .site-header .language-switch {
+      position: relative;
+      inset: auto;
+    }
+  }
   .language-switch__label {
     position: absolute;
     width: 1px;
