@@ -589,7 +589,7 @@ CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
 International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
 must preserve attribution, the license link and ShareAlike terms where required.
 
-The unaltered Latin excerpts from parts 1, 3 and 5 in the passage records
+The unaltered Latin excerpts from parts 1, 3, 5 and 13 in the passage records
 also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
 to Latin Wikisource. See the contributor histories above.
