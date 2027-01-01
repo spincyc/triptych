@@ -49,13 +49,13 @@ provider = "gpt"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
+stage = "synthesis-review"
 iteration = 2
 disposition = "CHANGES_REQUIRED"
 standing = 2
 accepted_count = 0
 advisory_count = 0
-observation_count = 2
+observation_count = 3
 
 [[stages]]
 stage = "homily-review"
@@ -71,7 +71,7 @@ observation_count = 1
 
 [[stages]]
 stage = "research-review"
-iteration = 2
+iteration = 3
 disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
@@ -79,28 +79,28 @@ workflow_version = 27
 standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "study-review"
-iteration = 2
-disposition = "CHANGES_REQUIRED"
+iteration = 3
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 1
-disposition = "PASS"
+iteration = 2
+disposition = "CHANGES_REQUIRED"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 0
+standing = 1
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -115,13 +115,13 @@ required_result = "Keep the order of speakers clear throughout the study. At the
 repair_target = "study"
 
 [[findings]]
-stage = "study-review"
-id = "STU-007"
+stage = "synthesis-review"
+id = "SYN-002"
 severity = "blocking"
-location = "research/interpretations.md:13,15"
-problem = "The plan says that people who never saw the deeds ‘tell the eyewitnesses about them first’ and that they tell the missionaries ‘their own news.’ Chrysostom, Homilies on First Thessalonians II on 1:8–9, NPNF I.13, lines 29547–29561, says that those who know the deeds by report speak before the eyewitnesses can. He leaves their listeners unnamed. In 1 Thessalonians 1:9 they ‘relate of us.’ Both passages in the plan still treat an imagined audience as a fact."
-required_result = "Bring both sentences into agreement with chrys-report and the revised study. At line 13 say that those who never saw the deeds tell the story before the eyewitnesses can. At line 15 explain that the people who know the news only by report become witnesses to others in turn. Leave the audience open or expressly mark a conversation with the missionaries as imagined."
-repair_target = "research"
+location = "sections/concise/10-commentary.tex:40, also line 6 and sections/concise/04-themes.tex:17"
+problem = "“They tell it to the eyewitnesses” gives Chrysostom a claim about who listened. In Homilies on First Thessalonians II on 1:8–9, people who had not seen the deeds speak before the eyewitnesses can. Paul says they report about the missionaries (1:9, de nobis). Neither passage identifies the audience. The opening of the comparison assumes the visitor was one of the men who told Paul, and the essay has already singled Paul out as the listener."
+required_result = "Keep the order of speaking without assigning an audience. The essay could say, “By now other Christians can describe the welcome Paul received.” Introduce the visitor with “Suppose a man who had heard about the Thessalonians came to your house.” At line 40 let the hearers by report tell the story before the eyewitnesses can, and move straight to the question of envy."
+repair_target = "synthesis"
 
 [[observations]]
 stage = "homily-review"
@@ -129,6 +129,11 @@ location = "sections/concise/10-commentary.tex:6,40"
 note = "The concise study repeats the opening’s attribution in the account of Chrysostom (‘They tell it to the eyewitnesses’) and presupposes it in the visitor’s description. The concise reviewer should check these places when the study changes. The present stage has no concise repair target."
 
 [[observations]]
+stage = "research-review"
+location = "sections/concise/10-commentary.tex:40"
+note = "The concise study still says the report was addressed to the eyewitnesses. The same assumption appears at line 6 and in sections/concise/04-themes.tex:17. Its reviewer should check those three places against the corrected plan, lines 13 and 15, and Chrysostom’s Homily II on 1 Thessalonians 1:8–9."
+
+[[observations]]
 stage = "study-review"
-location = "sections/concise/04-themes.tex:17, sections/concise/10-commentary.tex:6,40"
-note = "The concise reviewer should check all three places against the corrected account. The first two name Paul as the listener and the third says ‘They tell it to the eyewitnesses’ in the account of Chrysostom. The concise study belongs to a later stage."
+location = "sections/concise/10-commentary.tex:6,40 and sections/concise/04-themes.tex:17"
+note = "The concise study still identifies Paul or the eyewitnesses as the listeners. Line 40 expressly attributes this to Chrysostom. The concise reviewer should check all three places against the corrected plan and the homily on 1 Thessalonians 1:8–9."

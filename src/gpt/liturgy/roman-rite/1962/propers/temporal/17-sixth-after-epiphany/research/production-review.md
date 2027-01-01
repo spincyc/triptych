@@ -97,3 +97,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Compared 1 Thessalonians 1:8–9 with Chrysostom’s Homily II, NPNF I.13, lines 29547–29561. The plan now says who speaks first and leaves the listeners unnamed. The study connects the two lessons by showing how those who know the story by report become witnesses to others in turn.
 
 The plan has 1,159 words and uses all 18 passage keys. Both chronology commands found the records current. Checked the 17 rows against the seven scriptural units and the corpus records. No date or location changed. The concise study still names the eyewitnesses as listeners and needs a separate revision.
+
+## Derive-synthesis, iteration 2 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Compared 1 Thessalonians 1:8–9 with Chrysostom’s second homily on the letter. Other Christians describe the welcome Paul and his companions received. Chrysostom says those who learned of the deeds by report spoke before the eyewitnesses could. The essay and comparison leave their audience unnamed. The imagined visitor has heard about the Thessalonians.
+
+Preflight counted 3,579 words, with 79 in the overview, 853 in the essay and 2,647 in the commentary. Overlap with the expansive study was 0.5 percent. Refresh, source check, content preflight, passage check and web conversion passed. Compared all 26 worksheet entries with the 17 passages and the appointed texts. All 23 notes are marked. Checked the three revised paragraphs in the web conversion. Independent review and print layout remain separate.
