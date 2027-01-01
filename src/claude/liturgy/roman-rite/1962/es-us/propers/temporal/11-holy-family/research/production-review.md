@@ -45,3 +45,30 @@ its verses.
 
 **Limits.** The page images of the Missal, of Torres Amat and of Migne were not opened again.
 Nobody has yet compared the Spanish renderings with their originals except their maker.
+
+## Source registration, iteration 0
+
+1 January 2027. The same run. Worker: Claude Opus 5.6 (`claude-opus-5-6`), a Claude Code harness
+subagent; the packet asked for high effort. One worker did the stage, without sub-agents.
+
+**What was changed.**
+
+| File | Change |
+| --- | --- |
+| `research/source-bindings.toml` | 148 bindings in place of 386: the sources of the pack and of the renderings, the Missal, the decrees, the Bible texts, and the older Mass's commentators whom the scope names. Contexts and roles follow the present plan |
+| `research/source-dispositions.toml` | One row for each binding: 82 admitted, 23 deferred, 43 not commentary |
+| `research/source-pack.toml` | `aquinas-st3-28-1` now names a passage of its own. The decree of 1921 has its pages, AAS 13:543-544. Two `limits` changed: one gave a binding number that no longer exists, the other described the source that was replaced |
+| The source library | New: the passage of *Summa* III, 28, 1, corpus, with its row in `held-passage-review.yaml`; and the page of the *Catecismo* with nos. 484-511 as served on 1 January 2027, by identity and hash, its text not kept |
+
+**The 240 bindings left out.** The guide does not use them. Their records stay in the library.
+Twenty-two had deferred rows, a queue for a later library pass; the earlier version of
+`research/source-dispositions.toml` in the repository's history lists them.
+
+**What was read.** The article of Aquinas, whole; no. 503 of the *Catecismo*; the Hebrew of
+Isaiah 45:15. The Holy See's seven pages were hashed again, and every piece of the 16 passages
+quoted from them was found in them by script. The other contexts rest on the readings of
+31 December 2026 and on the pack.
+
+**Limits.** `research/renderings.toml` still names the whole text of *Summa* III, 27-39 as the
+original of `aquinas-st3-28-1`, so that text stays bound beside the passage. The older bytes of
+the *Catecismo* page are not kept, so what changed in it is not known. No page image was opened.
