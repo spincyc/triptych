@@ -50,12 +50,12 @@ run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
+advisory_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "research-review"
@@ -83,29 +83,17 @@ observation_count = 0
 
 [[stages]]
 stage = "synthesis-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 1
-observation_count = 0
+advisory_count = 0
+observation_count = 1
 
-[[findings]]
+[[observations]]
 stage = "synthesis-review"
-id = "SYN-001"
-severity = "blocking"
-location = "sections/concise/10-commentary.tex:41"
-problem = "The last sentence makes the clarity of the command to feed the enemy Augustine’s reason for taking the coals figuratively. In On Christian Doctrine III.16.24, the rule immediately before the examples is that a command which seems to enjoin wrongdoing is figurative. Augustine applies it when the coals seem to enjoin malevolence. The expansive study preserves that reason. Charity then guides the choice of meaning."
-required_result = "Keep the distinction between recognizing a figure and interpreting it. For example, replace the final two sentences with “Taken literally, the words about the coals seem to command an injury. That apparent command to do evil tells Augustine that the words are figurative.”"
-repair_target = "synthesis"
-
-[[advisories]]
-stage = "synthesis-review"
-id = "SYN-002"
-severity = "advisory"
-location = "sections/concise/90-apparatus.tex:3"
-problem = "“The Sunday Mass before Septuagesima” can suggest the immediately preceding Sunday. Later Sundays after the Epiphany may intervene."
-required_result = "Make the condition unambiguous, for example, “This Mass is celebrated when the Third Sunday after the Epiphany falls before Septuagesima and takes precedence under the general Roman calendar of 1962.”"
+location = "research/source-pack.toml:255"
+note = "The phrase ‘governs the figure’ in the aug-coals summary, repeated in research/source-bindings.toml:489, could blur the two steps if read apart from the excerpt. The excerpt and both studies now make the order clear."

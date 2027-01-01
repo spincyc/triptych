@@ -41,3 +41,9 @@ The refresh, source check, content preflight, source pack check and web conversi
 GPT-6 via Codex, high effort per packet, other settings unexposed. I checked Augustine's rule and example in *On Christian Doctrine* III.16.24 (Shaw, lines 48081–48100). The commentary now distinguishes the apparent command to harm an enemy, which signals a figure, from the charity that guides its interpretation. I checked the occurrence against the Sunday context and clarified the conditions of date and precedence.
 
 The refresh, source check, content preflight, source pack check and web conversion passed. I read the 32 worksheet entries against their passages and checked both changes in the converted text. The worksheet reports 25 passages and no unmarked notes. Preflight counted 3,649 words (overview 99, themes 819, commentary 2,731), with 0.4 percent overlap. I did no print or independent review.
+
+## Derive-homily, iteration 0
+
+GPT-6 via Codex, high effort per packet, other settings unexposed. I wrote the homily and source note and declared the four texts used. In Matthew 8:7–8 the offer to visit comes before the centurion mentions his roof. The rest of his sentence reveals how fully he trusts Jesus. The invitation asks listeners to hear out someone requesting prayers for a sick person.
+
+Preflight counted 1,349 spoken words and a 122-word note. At 115–125 words a minute the speech would take about 10.8–11.7 minutes. I read it as if aloud and did not time a delivery. Refresh, source checks, content preflight, source pack check and web conversion passed. I read the 18 worksheet entries against the appointed texts and eight commentary passages, checked the revisions and inspected the converted page. No print or independent review was done at this stage.
