@@ -3,4 +3,4 @@
 set -eu
 tool_dir=$(CDPATH= cd -- "$(dirname -- "$0")/../../tools" && pwd)
 "$tool_dir/history-browser-acceptance" --help >/dev/null
-exec /usr/bin/python3 -B -m unittest discover -s "$tool_dir/tests" -p test_history_browser_acceptance.py
+exec python3 -B -m unittest discover -s "$tool_dir/tests" -p test_history_browser_acceptance.py
