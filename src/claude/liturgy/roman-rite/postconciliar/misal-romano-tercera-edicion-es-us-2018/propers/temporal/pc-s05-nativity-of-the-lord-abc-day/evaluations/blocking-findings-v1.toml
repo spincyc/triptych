@@ -1,0 +1,250 @@
+# Blocking findings standing against this publication, the
+# verdicts its evaluation lanes reached, and the observations
+# they recorded outside their own criteria. Written by tpt after
+# each evaluation of this leaf.
+#
+# One record, several stages. Every entry names the stage that
+# raised it, [[stages]] says what each stage last said, and an
+# evaluation replaces its own stage's entries and leaves every
+# other stage's alone -- so what the content evaluation found
+# still stands here after the synthesis evaluation has spoken. A
+# stage that looked and found nothing leaves an empty list
+# rather than no entry: "evaluated, nothing stands" and
+# "nobody has looked" are different facts, per stage.
+#
+# The keys directly below these comments describe the write that
+# last touched this file, and count every stage's entries
+# together. They are its summary line. What a given stage found
+# is in that stage's [[stages]] entry and in the entries naming
+# it -- reading the top-level stage as the record's one stage is
+# the mistake this schema exists to stop.
+#
+# It exists because a run's own results live under build/, which
+# is ignored, which `make clean` and `wt tidy` delete without
+# asking, and which nothing preserves between productions.
+#
+# Nothing reads this back into a run. Carrying findings from one
+# production into the next wants doing where the run's identity
+# can cover it -- a committed record, or this file's hash in the
+# run id and the acceptance audit -- and until then this is a
+# record for people.
+#
+# Escalations -- defects in artifacts no stage of the run may
+# write: guidance, the source library, the tools, the workflow --
+# are written here too, from the run's whole ledger, so that the
+# decision they ask of a maintainer outlives the run directory.
+#
+# Accepted findings are true defects a lane judged not worth a
+# repair round, with the reason it judged so. Advisories are
+# defects that did not merit blocking. Both are here because a
+# verdict that dies with the run is met again by the next cold
+# read as though nobody had ever weighed it, and weighed again --
+# which is how a document in good shape spends a whole iteration
+# budget. A later evaluation reads these before it raises.
+
+standing_findings_schema = 4
+record_type = "standing-blocking-findings"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
+provider = "claude"
+run_id = "cff531388314c3e3"
+workflow = "proper-study"
+workflow_version = 26
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+standing = 0
+accepted_count = 0
+advisory_count = 18
+observation_count = 0
+
+[[stages]]
+stage = "homily-review"
+iteration = 2
+disposition = "PASS"
+run_id = "cff531388314c3e3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "research-review"
+iteration = 1
+disposition = "PASS"
+run_id = "cff531388314c3e3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 4
+observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 2
+disposition = "PASS"
+run_id = "cff531388314c3e3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 2
+disposition = "PASS"
+run_id = "cff531388314c3e3"
+workflow = "proper-study"
+workflow_version = 26
+standing = 0
+accepted_count = 0
+advisory_count = 5
+observation_count = 0
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-16"
+severity = "advisory"
+location = "sections/homilia/90-nota.tex lines 64-79, «Qué es propio de la homilía», third and tenth entries"
+problem = "The note calls two links the homily's own that have an author. (1) Line 69 claims the comparison of baptism with the mother's giving birth, «que no se repite». San Agustín makes it on this same conversation with Nicodemo: «Quomodo uterus non potest repeti, sic nec Baptismus» (In Ioannem 11, 6; again in 12, 2, where the spiritual birth is one as the bodily birth is one). The passages are in the library (Sophia Scriptura, PL 35, tractates 11 and 12). Only the half about not remembering the day is the homily's. (2) Line 78 claims that we call God Padre because we have been born of him, and «nuestro» because of the brothers. The Catechism teaches both: no. 2782 (he made us be reborn to his life by adopting us, with san Cipriano, De dominica oratione 9) and no. 2790 (those who by faith in the only Son have been reborn of him by water and the Spirit, joined to the first-born of many brothers). Nothing spoken is wrong; the note tells the preacher that common teaching is a private link."
+required_result = "Move the two links to the list «Otras ideas se dicen sin nombrar a su autor» with their places, and add those places to Referencias. For example: «\\item \\textit{No se nace dos veces.} San Agustín, al explicar la respuesta de Nicodemo, dice que el bautismo no se repite, como no se repite el seno de la madre (\\work{In Ioannem} 11, 6).» and «\\item \\textit{Padre nuestro.} Llamamos Padre a Dios porque nos ha hecho renacer a su vida, y «nuestro» porque lo es de todos los que han renacido de él (\\work{Catecismo}, nn.~2782 y 2790).» Keep as the homily's own only that nobody remembers the day."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-17"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 79-83, the paragraph on the two inheritances"
+problem = "The listener hears that we are Jesus' inheritance and that he is ours, and the only explanation is «Él es nuestro Señor, y lo tenemos como salvación y como luz». That sentence keeps the shape of the Latin (possideamus sicut salutem, sicut lucem) and nobody says it so in Spanish. It also does not say which half explains which: that we are his because he is our Lord, and that he is ours because he saves and enlightens us. The meaning comes back with the plot of land two sentences later, but the step itself is lost on one hearing."
+required_result = "Say each half with its reason in ordinary words. For example: «San Agustín dice también que nosotros somos la herencia de Jesús, y que Jesús es la nuestra. Somos suyos, porque él es nuestro Señor. Y él es nuestro, porque es nuestra salvación y nuestra luz.» Then the plot of land as it stands."
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-18"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 111-112, the opening of the closing request"
+problem = "«Los que han nacido de Dios tienen el mismo Padre que nosotros» sets those born of God on one side and «nosotros» on the other, although the whole homily has said that we are the ones born of God. «Por eso, cuando recibimos a Jesús, recibimos también a sus hermanos» then follows from having one Father only if the listener supplies the middle step, that they are brothers of Jesus and ours. This is the reason for the one thing the homily asks for."
+required_result = "Put the assembly among those born of God and say the middle step. For example: «Todos los que hemos nacido de Dios tenemos el mismo Padre. Somos hermanos de Jesús, y hermanos unos de otros. Por eso, cuando recibimos a Jesús, recibimos también a sus hermanos.»"
+
+[[advisories]]
+stage = "homily-review"
+id = "HOM-19"
+severity = "advisory"
+location = "sections/homilia/10-homilia.tex lines 27 and 41-42"
+problem = "Two small places stumble when read aloud. Line 27: «El ejemplo es el mismo Hijo de Dios» has the article of something already mentioned, but no example has been mentioned; in Beda it is the Evangelist who gives one. Lines 41-42: «los padres y los padrinos de ustedes … los bautizaron a ustedes. Allí empezó la fe de ustedes» says «ustedes» three times in two sentences, where a Spanish speaker would use «sus» once the persons are clear."
+required_result = "Line 27, for example: «Y pone un ejemplo, el del mismo Hijo de Dios, que se hizo hombre y vivió entre los hombres.» Lines 41-42, for example: «Por eso sus padres y sus padrinos profesaron la fe de la Iglesia, y en esa fe los bautizaron. Allí empezó la fe de ustedes, y esa fe tiene que crecer toda la vida.»"
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CHRYSOSTOM-JN-1-16-UNBOUND"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md, section 5, numbered paragraph 5 (lines 188-190); section 12, row 'Chrysostom, on John' (line 433); section 13 (lines 457-459)"
+problem = "Section 5 says that at Jn 1:16 Chrysostom takes 'grace for grace' as the new covenant for the old. That is true: it is in Homily 14 on John (\"Ἀντὶ τῆς Παλαιᾶς τὴν Καινήν\"). But Homily 14 has no binding and no disposition row; the bound homilies are 10, 11, 12 and 15. Section 12 lists 13 and 14 among the entries not bound, and section 13 says that no document may say what such entries hold. So the record uses a source that it also calls unused. No interpretation, element row or rendering depends on the clause."
+required_result = "Either bind passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-14 with a disposition row and correct the row in section 12, or remove the clause on Chrysostom at Jn 1:16. Until then no document attributes a reading of Jn 1:16 to him."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-THREE-PLACES-COMMUNION-ANTIPHON"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md, word-seen, Limits (lines 229-232); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/scope.md, section 1, first row of the table (line 24)"
+problem = "Both places name Isaiah, the psalm and the Communion antiphon and say that on the bishops' page these three have three different words. The readings page does not carry the Communion antiphon. Its three words are salvación (Is 52, 10), Salvador (the response) and victoria (the strophe of Sal 97, 3), as context.md (lines 186-190) says correctly. The next sentence, that at Sal 97, 3 'it is the other way round', is true of the response only: in the strophe the page has victoria. A writer could report a Spanish wording of the Communion antiphon that nobody has read."
+required_result = "Both places name the three places as Is 52, 10, the response and the strophe of Sal 97, 3, and say that the Spanish of the Communion antiphon is not on the page. The exchange of Salvador and salvación is said of Is 52, 10 and the response."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-CHRYSOSTOM-PRISONERS-HALF-TOLD"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/interpretations.md, child-king, Chrysostom on the kingdom (lines 332-334); src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/renderings.toml, key crisostomo-hb-3-rey-sale (lines 728-735)"
+problem = "The record says that the one who wants to reconcile the prisoners does not bring them in but goes out to them, and stops there. Chrysostom goes on: he speaks with them outside until he has made them fit for the king's sight and brings them in; so Christ, having taken flesh, brought us in, cleansed and reconciled (\"ἕως ἂν … εἰσαγάγῃ … οὕτως ἡμᾶς εἰσήγαγε, καὶ καθαρίσας τῶν ἁμαρτημάτων, καὶ καταλλάξας\"). Quoted alone, the first half reads as if they stay outside. The key also says that the king goes out ('rey-sale'), while in the text it is the one who reconciles them with the king."
+required_result = "The record adds that he then brings them in, cleansed and reconciled, and the note of the rendering carries that clause of the Greek. A document that uses the image tells both halves and does not call the one who goes out the king."
+
+[[advisories]]
+stage = "research-review"
+id = "RES-TA-IS-9-6-DATES"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/research/renderings.toml, key ta-is-9-6, notes (line 212)"
+problem = "The note says that the page scan was read on 2026-12-31, and two sentences later that the leaf was not read again on 2026-12-31 and that the italics are those read on 2026-12-30. The registered collation of this verse, scan-collation-a4eb54a7, gives 2026-12-31 as the date of its check. The three statements cannot all stand. The words and the italic «ó la divisa del rey» are not in doubt."
+required_result = "The note gives one date for the reading of leaf 0176, the one its registered collation supports, and names that collation."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-301"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/40-nacidos-de-dios.tex, line 35 (and 20-la-palabra-vista.tex, line 61)"
+problem = "San Juan Crisóstomo is said to ask who those are that received the Word («se pregunta quiénes son esos que lo recibieron»). In In Ioannem 10, 2 he asks what they obtained (Τίνος δὲ ἔτυχον οὗτοι;) and then gives the list. The list is reported correctly; the question is not his. In section 20 san León likewise «contesta desde Isaías» a question that only the study has put."
+required_result = "Introduce the list without giving him that question, for example: «San Juan Crisóstomo no deja fuera a nadie de los que lo recibieron, y hace la lista:». In section 20, for example: «San León Magno encuentra en Isaías a esos otros.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-302"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/40-nacidos-de-dios.tex, line 175 (Anagógico)"
+problem = "«San Agustín la llama gracia que corona la gracia» joins two statements into a phrase that he does not use. In In Ioannem 3, 10 eternal life is a second grace given for the first, and it is God who crowns his own gifts. The body of the section, lines 149-156, says this correctly."
+required_result = "Give the two statements as he makes them, for example: «San Agustín la llama gracia que se da por la gracia, y dice que en ella Dios corona sus propios dones.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-303"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/30-el-nino-rey.tex, line 160 (heading)"
+problem = "The heading «Tu Dios es rey», in quotation marks, has the exact words of the Leccionario at Is 52, 7 and names no source. The study says that this Spanish is reserved and not reproduced, and Torres Amat, its quoted text, has «Reinará luego el Dios tuyo». It is only four words, and the restricted-text check passes."
+required_result = "Use a heading in the study's own words and without quotation marks, for example «Dios es rey» or «Hay rey en Sión»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-304"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/10-cada-texto.tex, lines 48-49 and 131"
+problem = "Two pronouns make the reader stop. In «el pueblo sabrá quién le hablaba, porque dirá \"aquí estoy\"» the subject of «dirá» could be the people. In «El tercero lo llama commercium» nothing before it is clearly what «lo» stands for."
+required_result = "Name the subject and the thing, for example: «porque Dios dirá \"aquí estoy\"»; «El tercero habla de un commercium, un intercambio en el que él recibe nuestra fragilidad y nosotros su eternidad.»"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-305"
+severity = "advisory"
+location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/20-la-palabra-vista.tex, lines 18-19"
+problem = "«En la traducción de la Misa lo están viendo ya; la tierra entera lo verá.» The second «lo» makes the Lord what the earth will see. In the reading as proclaimed the watchmen see the Lord, and the whole earth will see the salvation that comes from God, as sections 00, 05 and 10 say."
+required_result = "Say what each one sees, for example: «En la traducción de la Misa lo están viendo ya, y la tierra entera verá la salvación.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-201"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex:271-272"
+problem = "«En tres puntos no están de acuerdo los autores» gives a closed count that the same commentary exceeds. Lines 166-175 report a fourth difference: for san León the mando on the shoulder is the cross, while san Cirilo knows that explanation and prefers another, the strength of the arm. A reader who has just read that page will notice it."
+required_result = "Do not give a closed number, or name the shoulder too. For example: «Los autores no están de acuerdo en todo. Explican de modo distinto la gloria que vieron los discípulos, el «hoy» del salmo 2 y lo que el versículo 14 de san Juan añade al 13.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-202"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex:179 (with 234-240 and sections/sintesis/02-panorama.tex:6)"
+problem = "«Al Padre lo ve el Hijo, y nadie más» is a fair report of san Cirilo, but it stands without limit, and the same study promises sight of God: «Ver a Dios cara a cara» in the overview, and «con gozo lo veremos» with san Agustín and san Jerónimo. Nothing tells a parishioner how the two agree. Cirilo says that the Father is visible only to him who is Son by nature, and the sentence loses that reason."
+required_result = "Keep Cirilo's own reason, which already eases the difficulty. For example: «Solo el que es Hijo por naturaleza ve al Padre, dice Cirilo.» Add no new claim about the sight of God that the expansive study does not have."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-203"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex:87"
+problem = "The paragraph on the «hoy» of the celebration ends with «Quienes escuchaban a san León no habían estado en Nazaret ni en Belén.» The sentence states something obvious and stops, and the listener must guess why it is there. The point, that the feast puts before faith what those people had not seen, is not said."
+required_result = "Say the point or take the sentence out. For example: «Quienes lo escuchaban no habían estado en Nazaret ni en Belén; lo que tenían a la vista, lo veían por la fe.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-204"
+severity = "advisory"
+location = "sections/sintesis/10-comentario.tex:218-219"
+problem = "The note on the two meanings of «hombre» in Jn 1:13 and 1:14 closes a paragraph about what verse 14 adds to verse 13, and has no link with it. In the expansive study the note serves the explanation of the word «hombre». Here it reads as a loose remark after san Juan Crisóstomo's cause."
+required_result = "Move the note to the first paragraph of «Por qué se hizo hombre» (lines 100-104), which explains «hombre» and «carne», or give its reason where it stands. For example: «En la traducción de la Misa los dos versículos dicen «hombre», pero no en el mismo sentido: en el 13 es el marido; en el 14, el ser humano.»"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-205"
+severity = "advisory"
+location = "sections/sintesis/90-aparato.tex:93 (with sections/sintesis/10-comentario.tex:158)"
+problem = "The commentary cites san Bernardo as «In vigilia Nativitatis 6, 6», while the references list the same place as «Sermones del tiempo litúrgico: Vigilia de la Natividad VI, 6». A reader who looks for the Latin title does not find it, and the two numerals differ in style."
+required_result = "Use one name and one style of numeral in both places, or add the Latin title to the entry in the references."

@@ -1,0 +1,2750 @@
+# Reusable-source dispositions for this leaf's research bindings
+# (proper-study-source-dispositions-v1). Written on 2026-12-31 by the
+# source-registration stage (iteration 0) of proper-study run
+# cff531388314c3e3 (Claude Opus 5.6). Each binding in
+# research/source-bindings.toml has one row, in the same order, pinned to the
+# binding's digest and to its source's reviewed fingerprint.
+#
+# Revised the same day by the source-registration stage (iteration 1): new rows
+# for bindings 186-232 and fresh rows for the bindings whose loci or context
+# had changed since (1, 2, 3, 22, 23, 24, 25, 33, 95, 106 and 182), each written
+# after its source was read at the locus. The other rows stand as they were.
+#
+# admitted        the passage is verified and has a canonical Scripture link in
+#                 src/sources/commentary/fragment-loci/. Admission says that the
+#                 excerpt may be reused, not that this guide uses it, nor that
+#                 its author can carry a reading
+# deferred        read here and not admissible as things stand; missing_criteria
+#                 says what is lacking
+# rejected        read here and not to be admitted in this form; the reason names
+#                 the witness that serves in its place
+# not-commentary  Bible text, liturgical text, list, dictionary or official
+#                 teaching
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day"
+numbering = "vulgate"
+
+[[sources]]
+id = "catholic-church-missale-romanum-vatican-typica-tertia-2002-secondary-digital-pdf-0b458944"
+binding_index = 1
+binding_sha256 = "2a5a476c1f702aa6e9052988bcb9811c0c714314d8e33f4bb0d9735f1950a1ef"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-tertia-2002.secondary-digital-pdf-0b458944"
+source_fingerprint = "sha256:1cb25c1744f5977f70958c52c1b0cd3ee4aa100bdf216e36ae0da42b092fbce4"
+locus = "Ad Missam in die, physical pp. 106-107; Prefaces I-III of the Nativity, physical pp. 312-315; Communicantes, physical p. 349; solemn blessing, physical pp. 370-371; Universal Norms, physical pp. 64-71; Calendarium Romanum generale, physical p. 81; rubric at the Mass of the Night, physical p. 104; Order of Mass no. 24, physical p. 309; General Instruction, physical pp. 17-56, at the numbers of research/context.md"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text and its norms: the Latin Missal, for the formulary, the Prefaces, the Communicantes and the blessing, for the place of the day in the calendar, and for the rubrics and the General Instruction. It comments on no passage of Scripture."
+
+[[sources]]
+id = "catholic-church-ordo-lectionum-missae-latin-editio-typica-altera-1981-internet-archive-scan-pdf-ed4bc14e"
+binding_index = 2
+binding_sha256 = "b26ba79d74c65d0881e1679b94afdaaa30e7194496e74fc91624fc401591daa6"
+source_id = "artifact.catholic-church.ordo-lectionum-missae.latin-editio-typica-altera-1981.internet-archive-scan-pdf-ed4bc14e"
+source_fingerprint = "sha256:2296f2ff27bc0f11a41b7dcd2fdc09291f317bb57991d7e0dad0c08f7e7d206e"
+locus = "no. 16; Praenotanda nos. 95, 122 e, 123; rubric after no. 13; nos. 173-174"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical book: the lessons, the psalm verses, the acclamation, the tituli and the two forms of the Gospel. The numbers of its introduction and the rubric after no. 13 are norms."
+
+[[sources]]
+id = "united-states-conference-of-catholic-bishops-liturgical-calendar-dioceses-united-states-2027-usccb-pdf-d7997b57"
+binding_index = 3
+binding_sha256 = "2c8122cfef9d32d3cd37cb56c1ecb48f27f4c970e5b60a4d5b8d923f99c8cbff"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.usccb-pdf-d7997b57"
+source_fingerprint = "sha256:5968dc15a47039738f00ffdf0b412a94d165d0de22650fbe8bbf4327f4490fdc"
+locus = "printed pp. 5, 13, 48, 51, 53 and 54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A calendar. It gives the rank, the Spanish title and the lessons of the day, and no comment."
+
+[[sources]]
+id = "united-states-conference-of-catholic-bishops-lecturas-del-dia-2026-12-25-day-lectionary-16-html-7cfdbc53"
+binding_index = 4
+binding_sha256 = "28239649f2a36cc8e664212d99c459da052edac781621d89e01013aa79b32974"
+source_id = "artifact.united-states-conference-of-catholic-bishops.lecturas-del-dia.2026-12-25-day.lectionary-16-html-7cfdbc53"
+source_fingerprint = "sha256:b8da3748cc50af216babb972d41eef299eb33eb863b23740a06128f48f944bc1"
+locus = "whole page, Lectionary: 16"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the words that the study explains, with the citations of the lessons. The page may not be reproduced; the guide quotes single words as evidence of the wording."
+
+[[sources]]
+id = "congregation-for-divine-worship-and-the-discipline-of-the-sacraments-homiletic-directory-2014-spanish-iglesia-cl-iglesia-cl-pdf-7743e884"
+binding_index = 5
+binding_sha256 = "e52eafbb7223dea6ac5ff7d09d0c2f770126377feb8d72834ae4362ed0213b10"
+source_id = "artifact.congregation-for-divine-worship-and-the-discipline-of-the-sacraments.homiletic-directory.2014-spanish-iglesia-cl.iglesia-cl-pdf-7743e884"
+source_fingerprint = "sha256:4c34a43f1892a08aab594aef63a325496f71ed9f9e643c0783bfc00d5f3a262f"
+locus = "110; 111; 112; 113; 114; 115; 116; 117; 118; 119"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching on how to preach the feast. It is kept apart from the reception and is quoted sparingly or paraphrased."
+
+[[sources]]
+id = "holy-see-notitiae-volume-44-numbers-503-504-2008-official-pdf-74c8d174"
+binding_index = 6
+binding_sha256 = "c5ba760f83392d3bde069a82f28f5f20e3e74bf6a66dcd115f8d2136c4d5bc46"
+source_id = "artifact.holy-see.notitiae.volume-44-numbers-503-504-2008.official-pdf-74c8d174"
+source_fingerprint = "sha256:7aef8dc5b395801039529b65229dbc9b4cbe2dbf48ebf23452814b18af135031"
+locus = "Tempus Nativitatis, artifact pp. 51-54"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "An official review: the pages on Christmas Time. A norm and its explanation, not a comment on a passage of Scripture."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p1s1c2a1-sp-html-42948f1d"
+binding_index = 7
+binding_sha256 = "368709729157c855644ac4fe9213507a78c4fd003b5ccd40be885bd7fae8cabe"
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s1c2a1-sp-html-42948f1d"
+source_fingerprint = "sha256:d90ff1f69c4e6c3d96d1987c88fa04970ab365ca92bf2965521772a9795555b4"
+locus = "65; 66"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p1s2c1p4-sp-html-df57ebb8"
+binding_index = 8
+binding_sha256 = "9185fe5fbd77691562e95708c311a065c43122b667375f489064a501c62e933d"
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p1s2c1p4-sp-html-df57ebb8"
+source_fingerprint = "sha256:297c95f72089641a92ccd636f56f6972ea6c9dc5f9fc34e994a2e16ebb985e8a"
+locus = "291"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p1s2c2a2-sp-html-7f8895f7"
+binding_index = 9
+binding_sha256 = "4b98f4d31701edb48fd9c96b19e22829bd02fd3594da7df3021f99b08aa8efc3"
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p1s2c2a2-sp-html-7f8895f7"
+source_fingerprint = "sha256:fc8a3adf9e486e5244da4b32dcd6d7f7fa6f9acc627362f2df27f618172e9b97"
+locus = "441-445; 454"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-30-spanish-vatican-web-p122a3p1-sp-html-6a546692"
+binding_index = 10
+binding_sha256 = "9a9d71dd5377291182bc1efcd4c5cb2200c533cb7630f32b8143719b7af574e3"
+source_id = "artifact.catholic-church.catechism.2026-12-30-spanish-vatican-web.p122a3p1-sp-html-6a546692"
+source_fingerprint = "sha256:88ec7610c33c3969b808662923de3b9fed468a121db3e8daed8cc0f789577db9"
+locus = "456-483"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p122a3p3-sp-html-d3be7b4d"
+binding_index = 11
+binding_sha256 = "a365c67b8678c6c4eadf0b69be573fe2c77048acaaa055392a2aedb77c0e5567"
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p122a3p3-sp-html-d3be7b4d"
+source_fingerprint = "sha256:38f43ed9048320217bb3ea1c94c4ef21157bdf75e79901e9dd1967ba477bdc6b"
+locus = "525; 526"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-30-spanish-vatican-web-p2s1c2a1-sp-html-c812ca93"
+binding_index = 12
+binding_sha256 = "d2c8188e0b4524db3308c37c643e7fdb009302c5506044365a40cd0f1731d9a0"
+source_id = "artifact.catholic-church.catechism.2026-12-30-spanish-vatican-web.p2s1c2a1-sp-html-c812ca93"
+source_fingerprint = "sha256:20ff5f73934ec9e3f95a7f02c02ec7c8fa1c496d05bc025e6f23f418a4ba0ea6"
+locus = "1165"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p2s2c1a1-sp-html-07b574b8"
+binding_index = 13
+binding_sha256 = "fc6e611a59f469358ed22e5e77abde98dd97efdfce72b85c1bd610655b346d48"
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p2s2c1a1-sp-html-07b574b8"
+source_fingerprint = "sha256:c9428a11e24ad4ee15af0f00039eced63e729e928eac3ee77e3c039fab6dab56"
+locus = "1243; 1265"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p122a4p2-sp-html-b8fd3cb3"
+binding_index = 14
+binding_sha256 = "e73b080f2b44129229dc1d92d4fced129c1892afa2b80b4c82d0ed19edd1b6ec"
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p122a4p2-sp-html-b8fd3cb3"
+source_fingerprint = "sha256:6e0a8c0de77aeaae89dac5678ab79e7218155be4dd711325c376f5d68b847970"
+locus = "597"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-16-spanish-vatican-web-p123a9p3-sp-html-f4e05f98"
+binding_index = 15
+binding_sha256 = "3f00c113311bcedd9a5cf92d5e1d2842056794658ec5975172e034faa6802d06"
+source_id = "artifact.catholic-church.catechism.2026-12-16-spanish-vatican-web.p123a9p3-sp-html-f4e05f98"
+source_fingerprint = "sha256:347588c8e5f86276f830b8eca2bc9ab40201ca43f106e3bc8fde12caf4ca1996"
+locus = "839; 840"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-15-spanish-vatican-web-p3s1c3a2-sp-html-e40d9f37"
+binding_index = 16
+binding_sha256 = "7e005cd63f5cd3983f388ee0c677382206a061d844dfc8c66aa5501f95bb9589"
+source_id = "artifact.catholic-church.catechism.2026-12-15-spanish-vatican-web.p3s1c3a2-sp-html-e40d9f37"
+source_fingerprint = "sha256:c4379314234e67d4ec2523934a6f858688683df676562eafe86f16e602a55aa5"
+locus = "1996-1997; 1999"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-30-spanish-vatican-web-p1s2c1p2-sp-html-508803a5"
+binding_index = 17
+binding_sha256 = "945f2ce961ff428589eb36f0f3197fad6b6c81ca333f26457a0ec2daec60c55d"
+source_id = "artifact.catholic-church.catechism.2026-12-30-spanish-vatican-web.p1s2c1p2-sp-html-508803a5"
+source_fingerprint = "sha256:111f06071e119b4b8ac02a58e1ed5157ea6f8baf62b43c6a15b3b66d8661efb2"
+locus = "240-242"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "catholic-church-catechism-2026-12-30-spanish-vatican-web-p122a5p2-sp-html-c6a600da"
+binding_index = 18
+binding_sha256 = "fe946306166d8e1c0ad438e27d7e672c9927ab893824a0217fdc2594d006ea79"
+source_id = "artifact.catholic-church.catechism.2026-12-30-spanish-vatican-web.p122a5p2-sp-html-c6a600da"
+source_fingerprint = "sha256:6dee3261b417b6420a14cb4bd8fb757d3f33c9b5fe0ec8e95511a4b5209fd8e6"
+locus = "653-654"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching. It is kept apart from the reception. The Holy See’s Spanish is restricted; the guide paraphrases and gives the numbers."
+
+[[sources]]
+id = "denzinger-enchiridion-symbolorum-latin-patristica-web-2026-07-25-patristica-latin-html"
+binding_index = 19
+binding_sha256 = "8604d2da69e25cfc911c9336f97f9f6faee6557a7776909cafbd76d6f14fb7b2"
+source_id = "artifact.denzinger.enchiridion-symbolorum.latin-patristica-web-2026-07-25.patristica-latin-html"
+source_fingerprint = "sha256:70351ed8e6b7458a344ac0eceffddee8df593f6de328dbbefb124fed20143289"
+locus = "301-302; 422-424"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Official teaching: the definitions of Chalcedon and of the Second Council of Constantinople, in Latin."
+
+[[sources]]
+id = "benedict-xvi-homily-2010-12-24-2026-12-30-spanish-vatican-web-homily-html-ccbdd5a5"
+binding_index = 20
+binding_sha256 = "679ffff0f645a67e5d1fae1c75b42ee992e983724988998f51728e4bbeab7f18"
+source_id = "artifact.benedict-xvi.homily-2010-12-24.2026-12-30-spanish-vatican-web.homily-html-ccbdd5a5"
+source_fingerprint = "sha256:afaf11b7a7cd48c716fc0c747902760cb4b097a165a6fd405bb9a5593cdd837e"
+locus = "whole"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Homily of Benedict XVI at the Mass of the Night, 2010, in the Holy See’s Spanish. On Ps 2:7 and the heir of the nations. The page may not be reproduced and is not kept, and the author-standing registry has no row for him."
+missing_criteria = ["tracked-text-controller", "redistribution-rights", "author-standing"]
+scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }, { token = "Luke", first_chapter = 2, first_verse = 14, last_chapter = 2, last_verse = 14 }, { token = "Ps", first_chapter = 2, first_verse = 7, last_chapter = 2, last_verse = 8 }]
+
+[[sources]]
+id = "john-paul-ii-general-audience-2002-11-06-2026-12-16-spanish-vatican-web-vatican-html-326753f3"
+binding_index = 21
+binding_sha256 = "56a1266aa011421257ade2a680e1e64f900bc5d08fc3eeb26a17b26ac91ec408"
+source_id = "artifact.john-paul-ii.general-audience-2002-11-06.2026-12-16-spanish-vatican-web.vatican-html-326753f3"
+source_fingerprint = "sha256:86e4838e0fa759f90121ca596baf2c80c5ca189ea07df2e542d490cce8f12f0e"
+locus = "whole audience"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Audience of John Paul II on this psalm, in the Holy See’s Spanish. Paraphrased only. The page may not be reproduced and is not kept, and no reviewed standing row is applied to him as a commentator."
+missing_criteria = ["tracked-text-controller", "redistribution-rights", "author-standing"]
+scripture_extents = [{ token = "Ps", first_chapter = 97, first_verse = 1, last_chapter = 97, last_verse = 9 }]
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-27-isaias-9713dff8"
+binding_index = 22
+binding_sha256 = "ad60a49c59d763b6c82a58d4ea5f1bea860c886c859811a813b8a0ceb35b0841"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-27-isaias-9713dff8"
+source_fingerprint = "sha256:b81e6cd426c20e59fcea120154be288e57ae38cfe63ca3acad7419ce9da48461"
+locus = "Is.7.1-17; Is.9.1-7; Is.51.17-52.15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Spanish study text of Torres Amat, for the verses quoted from Is 9 and 52 and for the unit in which each stands. It makes no comment."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-21-salmos-cf02dd5e"
+binding_index = 23
+binding_sha256 = "c2bb599ff64769366e7174e767477d0a2f53e6695ffcfd56c7f767cc9b7b3625"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.2.1-13; Ps.97.1-9"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Spanish study text of Torres Amat, for the verses quoted from Ps 97 and Ps 2 and for each psalm as a whole. It makes no comment."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-65-hebreos-88555682"
+binding_index = 24
+binding_sha256 = "583c726c90ee1ee69acead74850d6e9c65751f50af3e9453b54e2f813824dcf1"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-65-hebreos-88555682"
+source_fingerprint = "sha256:28aa860831f2f230946bb7bb722600eb678339821abe4be5f1736e91657bd00f"
+locus = "Heb.1.1-2.4"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Spanish study text of Torres Amat, for Heb 1:1-6 and for the argument that runs on to 2:4. It makes no comment."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-50-juan-0467ac80"
+binding_index = 25
+binding_sha256 = "db17368531f4475a22a28245dbfa3643722a1eab0ecbf7e13188b225f6c17669"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-50-juan-0467ac80"
+source_fingerprint = "sha256:ae8e2976b313a7f51a6539dd64fb94e1065a02e955c5cd0b5d2b0e0547bd9e3b"
+locus = "Jn.1.1-34; Jn.2.11"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Spanish study text of Torres Amat, for John 1:1-18, for what follows to v. 34, and for the glory seen at Cana (2:11). It makes no comment."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai158-leaf-0015-3eebb22a"
+binding_index = 26
+binding_sha256 = "f9db1fb502ae1b65d910ee6ac629b6c1060a91a6686d116fa15597f488d027d6"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0015-3eebb22a"
+source_fingerprint = "sha256:bd119b8e26417e14634b41f152b6f39566eb3f1469bcfa9ce0a5606c46127b2e"
+locus = "Ps.2.7-8"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai158-leaf-0054-ced63b69"
+binding_index = 27
+binding_sha256 = "53ae2857926f789a243fa2812b75deb78285c0455c9fbfd49733bdd599e038f5"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-ced63b69"
+source_fingerprint = "sha256:3aafbf588814c7f4c0e8bf21b704829051d2a8bf821e901b6602489fd5ec2756"
+locus = "Ps.97.1"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai158-leaf-0055-df9ba1a5"
+binding_index = 28
+binding_sha256 = "d18a57e2e1ce6f53f9fcb3b8e67940d6b977f4c103fa1ba3785b8bf7e1c880f7"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0055-df9ba1a5"
+source_fingerprint = "sha256:0342ef573b8a344e1ff2c605a42d4d8113252b25493b64e29ae718731fcb5296"
+locus = "Ps.97.2-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai158-leaf-0207-ae2f1987"
+binding_index = 29
+binding_sha256 = "eb2481af24077ab783dedd8e3d78ed4897f6af69b1f905780a3795d5808d55ee"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0207-ae2f1987"
+source_fingerprint = "sha256:e4ed5ccab76c57bc7df12fb88a3617d98c31d2b537a568afc6724bd580dbb540"
+locus = "Is.52.7-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai159-leaf-0110-b4e4b056"
+binding_index = 30
+binding_sha256 = "972aa38bb4320aa4981eab5bda1d1a0fb26f3c3a8714cbaf3aebe046397ea591"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0110-b4e4b056"
+source_fingerprint = "sha256:31c4bb3aabf691ded1496d6aa9f3d10d642c3b9b1e6085ba047d3ea01e56e427"
+locus = "John.1.1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-ia-ai159-leaf-0309-8980f5ec"
+binding_index = 31
+binding_sha256 = "02c2ab54795a20f3fece5c08fe6ad9e7d92f391c9aec0015acf63ad6ba590d2b"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0309-8980f5ec"
+source_fingerprint = "sha256:90ab73ccd681ffd5d0089bb9712cc17c1e4881c6144d098e60504cae2d6a8e7b"
+locus = "Heb.1.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a page image of Torres Amat, read to check the verses and the words in italic."
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-scan-collation-31bc07df"
+binding_index = 32
+binding_sha256 = "1dd28c6dc28871a024cbd504fd918baabdc126b90adddf95baf456c65e523e90"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-31bc07df"
+source_fingerprint = "sha256:9f871c2cd565469ed491e73e06e3bb6d73c34b5900ac9f947923c46d69e44fc3"
+locus = "Is.52.7-10; Ps.2.7-8; Ps.97.1-6; John.1.1-18; Heb.1.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A collation table of the Bible text with the printed pages: 36 verses, all in agreement. A control, not a comment."
+
+[[sources]]
+id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-27-isaias-0eb1c68d"
+binding_index = 33
+binding_sha256 = "d231936fcd371aab0e6b7019d4e4b7286fea7faff96b335ff4dfc57350f64d3b"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.9.1-7; Is.52.1-15"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Clementine Vulgate, for the wording and the numbering, and for the unit in which each verse stands."
+
+[[sources]]
+id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-21-psalms-d20e21f8"
+binding_index = 34
+binding_sha256 = "29ad7fa8151e36e838b3b7889d32c3051a59f7b0b48cfb63fd14fdc100b3b0d1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.2.7-8; Ps.97.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Clementine Vulgate, for the wording and the numbering."
+
+[[sources]]
+id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-50-john-1542486b"
+binding_index = 35
+binding_sha256 = "1e8a903ed7024b869aef76806a438a09dd958dc780adb701edf4d4a6e7d7206d"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-50-john-1542486b"
+source_fingerprint = "sha256:c270c6a7cd8dcc3b81e1a00becf4d7749677c846e7c0f8abfa315e1b11bf210d"
+locus = "Jn.1.1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Clementine Vulgate, for the wording and the numbering."
+
+[[sources]]
+id = "catholic-church-vulgata-clementina-ebible-latvuc-verse-text-65-hebrews-86bab25c"
+binding_index = 36
+binding_sha256 = "38a57f2295b9d4bd5d149935f7f914926a28ea9ae6ae558b19ea25d93e40776a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-65-hebrews-86bab25c"
+source_fingerprint = "sha256:93020342c4fcb4cf5048061e4033bdf9d92049dc7b3ccfc354c3f892cf14e9bf"
+locus = "Heb.1.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Clementine Vulgate, for the wording and the numbering."
+
+[[sources]]
+id = "catholic-church-nova-vulgata-vatican-official-web-liber-isaiae-9c9c78c4"
+binding_index = 37
+binding_sha256 = "21483914505322705c21c5db82f53d9145161b06ce81c0209c11a5518b9cf1da"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-isaiae-9c9c78c4"
+source_fingerprint = "sha256:7474801b08df997852f5b4e259bb9bde5ca768542176bebac839ced9b61c78bc"
+locus = "9, 5; 52, 7-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Nova Vulgata, for the wording and for the text behind the Lectionary."
+
+[[sources]]
+id = "catholic-church-nova-vulgata-vatican-official-web-liber-psalmorum-e508ed1c"
+binding_index = 38
+binding_sha256 = "0304fb98a72abd85f3343e7a6aac0e7c08db4faf1ca5c1fb9784f2b2c20a0d76"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.liber-psalmorum-e508ed1c"
+source_fingerprint = "sha256:d7b77bb9bb036a5e365322b04439dbc2bd2d4f737ac7ed0a2e892a0533a3f8e9"
+locus = "98 (97), 1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Nova Vulgata, for the wording and for the text behind the Lectionary."
+
+[[sources]]
+id = "catholic-church-nova-vulgata-vatican-official-web-evangelium-secundum-ioannem-bea22a15"
+binding_index = 39
+binding_sha256 = "69cdec416e2fa7591b197644f9790f3edabd1070c6407ae074f374b7358481a1"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.evangelium-secundum-ioannem-bea22a15"
+source_fingerprint = "sha256:cae54b5eca35d40ef25233b9a098f5d2e1e4142f7e70227d1f1523c385dabf18"
+locus = "1, 1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Nova Vulgata, for the wording and for the text behind the Lectionary."
+
+[[sources]]
+id = "catholic-church-nova-vulgata-vatican-official-web-epistula-ad-hebraeos-35c3de46"
+binding_index = 40
+binding_sha256 = "f8ff4981524146a1a044317908ae1f799552bf929660217ad3efea2c324fc3c4"
+source_id = "artifact.catholic-church.nova-vulgata.vatican-official-web.epistula-ad-hebraeos-35c3de46"
+source_fingerprint = "sha256:058436900e4c92e37cc3fcad68ed5b0eab76f5d2afea3f3c3986d2dd77cebddf"
+locus = "1, 1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Nova Vulgata, for the wording and for the text behind the Lectionary."
+
+[[sources]]
+id = "hebrew-bible-masoretic-text-oshb-morphhb-db6c5c9b-wlc-isaiah-xml-0807678d"
+binding_index = 41
+binding_sha256 = "bc0e360f71bd585190e3e36ae0365bf53f57d38279b9e8911066ad24a92d570f"
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-isaiah-xml-0807678d"
+source_fingerprint = "sha256:de9cbcc92161d3a4c7269e297d2054bd1bd79fcf961f1dfc288fc06fc2a7ca8f"
+locus = "Isa.52.7-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Hebrew, for the senses that the Spanish page leaves open."
+
+[[sources]]
+id = "hebrew-bible-masoretic-text-oshb-morphhb-db6c5c9b-wlc-psalms-xml-f8ca52eb"
+binding_index = 42
+binding_sha256 = "6ca248eb4c83ef54b964cdf89411dd5d7a06d4aed16c29ecae70dc32a3bd51c7"
+source_id = "artifact.hebrew-bible.masoretic-text.oshb-morphhb-db6c5c9b.wlc-psalms-xml-f8ca52eb"
+source_fingerprint = "sha256:e5c1e778f26189655c3b388e2d9cd3577a8b2212e347ae88eb90bae999bee5d8"
+locus = "Ps.2.7; Ps.98.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Hebrew, for the senses that the Spanish page leaves open."
+
+[[sources]]
+id = "swete-old-testament-in-greek-first1kgreek-tei-ed91552c-verse-text-tlg0527-tlg048-1st1k-grc1-aa37d126"
+binding_index = 43
+binding_sha256 = "ded429843a4fa248e64eb316332fa8beb534a1020f4932f622850f735eaf05d1"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg048.1st1k-grc1-aa37d126"
+source_fingerprint = "sha256:4e47668b3c8e6354dcb1803b529df3ca5623b80147cfcddf257a7fd55957072b"
+locus = "Is.52.7-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Septuagint, for the words that the Fathers read."
+
+[[sources]]
+id = "swete-old-testament-in-greek-first1kgreek-tei-ed91552c-verse-text-tlg0527-tlg027-1st1k-grc1-82ff6cdb"
+binding_index = 44
+binding_sha256 = "23203e47989a567b472abba4c21c5691ea0bd2edd36defaf698a21b405990bdc"
+source_id = "artifact.swete.old-testament-in-greek.first1kgreek-tei-ed91552c.verse-text-tlg0527.tlg027.1st1k-grc1-82ff6cdb"
+source_fingerprint = "sha256:d76881b21ca060d1196f1d9585ab6ff281c77329cb198786f89752c4e4dc4cab"
+locus = "Ps.97.1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Septuagint, for the words that the Fathers read."
+
+[[sources]]
+id = "society-of-biblical-literature-sbl-greek-new-testament-faithlife-v1-2-c4d241a-john-main-ada96431"
+binding_index = 45
+binding_sha256 = "afe0745297747b04b3bb48c91fb97374eeb0a05632b4b5c672d761b0be5dd204"
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.john-main-ada96431"
+source_fingerprint = "sha256:dd9897b9ce319e98f572fdd054a88cf9189d8c49798d80e6fe7f7d67b61c6a5a"
+locus = "John 1:1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a modern edition of the Greek New Testament, for its text or its apparatus."
+
+[[sources]]
+id = "society-of-biblical-literature-sbl-greek-new-testament-faithlife-v1-2-c4d241a-john-apparatus-fbfb6ca7"
+binding_index = 46
+binding_sha256 = "ff24c1240762f277ef51a44f579cf4d251c815b7003b7531c52aa8ff3ab85d74"
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.john-apparatus-fbfb6ca7"
+source_fingerprint = "sha256:48251b3db58e4e013643a044e807f2bd5614190bf513ede11b763e1f88789aef"
+locus = "John 1:1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a modern edition of the Greek New Testament, for its text or its apparatus."
+
+[[sources]]
+id = "society-of-biblical-literature-sbl-greek-new-testament-faithlife-v1-2-c4d241a-hebrews-main-a89fa2a3"
+binding_index = 47
+binding_sha256 = "5374bb0ff878aa146e67e061a2bee0dbb344c3c6ea0619e0c1f632c5ce834c83"
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.hebrews-main-a89fa2a3"
+source_fingerprint = "sha256:627190fa3eeded478d5d64d00806a5c229d0ed7a9d16930e757afd1161b3f2b6"
+locus = "Hebrews 1:1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a modern edition of the Greek New Testament, for its text or its apparatus."
+
+[[sources]]
+id = "society-of-biblical-literature-sbl-greek-new-testament-faithlife-v1-2-c4d241a-hebrews-apparatus-be07a22b"
+binding_index = 48
+binding_sha256 = "354bcd03cdb9439105c7feac31e3c13388b9b4fca6a9504fa2ccaa842248254a"
+source_id = "artifact.society-of-biblical-literature.sbl-greek-new-testament.faithlife-v1.2-c4d241a.hebrews-apparatus-be07a22b"
+source_fingerprint = "sha256:9284aaa25a22acfe09b9247ca8c567bcaa5e84f6a31c045d0689322d812bebe3"
+locus = "Hebrews 1:1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: a modern edition of the Greek New Testament, for its text or its apparatus."
+
+[[sources]]
+id = "robinson-pierpont-greek-new-testament-byzantine-textform-rp2018-byztxt-unicode-csv-ccat-csv-joh-1e4f4305"
+binding_index = 49
+binding_sha256 = "e4a0ca53bd81207a2e257021160cad8c8c14c568e7cb4fb512a688813294b333"
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-joh-1e4f4305"
+source_fingerprint = "sha256:29b2daef412b8cead0025d8070cd43a52e7faa0d183c110da45e01d3c83ee0aa"
+locus = "John 1:1-18"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Byzantine form of the Greek New Testament, for the places where it differs."
+
+[[sources]]
+id = "robinson-pierpont-greek-new-testament-byzantine-textform-rp2018-byztxt-unicode-csv-ccat-csv-heb-f6716343"
+binding_index = 50
+binding_sha256 = "8fe3cfbe2f146dff5dc98953a8624f105a2f7d0f6c7012c67c2935e9736d6d81"
+source_id = "artifact.robinson-pierpont.greek-new-testament-byzantine-textform.rp2018-byztxt-unicode-csv.ccat-csv-heb-f6716343"
+source_fingerprint = "sha256:789f48de4a6a06bc420384f83ea0bc3e37fe7e0e2a07988f4168229e49c3f81b"
+locus = "Hebrews 1:1-6"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: the Byzantine form of the Greek New Testament, for the places where it differs."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-victoria-html-6dc67ee8"
+binding_index = 51
+binding_sha256 = "c39a2267375c3bb183c01c33c168ca5774a6cec427cf3ec73e6f3fd03213af99"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.victoria-html-6dc67ee8"
+source_fingerprint = "sha256:db116b8f3b345db0eec2fa975f44b1788c00a2bf406a55d19c1adf87e2c5a74b"
+locus = "victoria"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-carne-html-8f0435f7"
+binding_index = 52
+binding_sha256 = "f12bbe4f16b68a8d956500e3d7d0ecd91c77cf309164b9cd54365151ba2d2cef"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.carne-html-8f0435f7"
+source_fingerprint = "sha256:85ef26bab89f9a43e5813998da8e7fc32c03c9061d266b65f02988012f031172"
+locus = "carne"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-clarin-html-eb523c82"
+binding_index = 53
+binding_sha256 = "80cf51d7745c1844ab71bf733821dba8d40c9d1c1e604dba55b321325098eba3"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.clarin-html-eb523c82"
+source_fingerprint = "sha256:359e1431466028afe7b96d6338bebd70d5909fa147558c65d924077647ab3a03"
+locus = "clarín"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-descubrir-html-7d934f13"
+binding_index = 54
+binding_sha256 = "c1c5b1879a5adc0bd9a93015cd9010ce16d97a8f0e104dab8907c9f13e816aa5"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.descubrir-html-7d934f13"
+source_fingerprint = "sha256:1c8b22283401d92a4ed87a818fdcccfbd8648649365db9242d58ad9887c1234e"
+locus = "descubrir"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-habitar-html-efa0793f"
+binding_index = 55
+binding_sha256 = "4cf113be980f388d2ba2f7903a05a0bbb70c4d21c01b5af6d4269b5de0223d7d"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.habitar-html-efa0793f"
+source_fingerprint = "sha256:3ac90f0be8c01efa64c3302c739499fe3462ff6fcc71d913fee7611d335107e0"
+locus = "habitar"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-hombre-html-f6acb62f"
+binding_index = 56
+binding_sha256 = "78e2fbd30358530349b88aab6e0f418e9c43a87c0884a556bd1ec648f0696b29"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.hombre-html-f6acb62f"
+source_fingerprint = "sha256:df15bb536c420775035d3b9ab7291f920d9976f04c90a9cf74961dad770aecc4"
+locus = "hombre"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-imagen-html-5da9201c"
+binding_index = 57
+binding_sha256 = "740f423b60db7da2fff9f1a4c77e09ca0e490862106a3ce5d067ef5d09e0774e"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.imagen-html-5da9201c"
+source_fingerprint = "sha256:1027e684b0b5b0494979379f6c5cf7e5ea05ce49a31788084914e7bb1a65399f"
+locus = "imagen"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-palabra-html-03af2dec"
+binding_index = 58
+binding_sha256 = "870933d1415492415512dd891de1c88e37c89ca36591aed735b5f29928a55f59"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.palabra-html-03af2dec"
+source_fingerprint = "sha256:41088ca373bfb7d1d5c3aade8de613128c5149199ab91099130728feee823db3"
+locus = "palabra"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-recibir-html-8cdaad1e"
+binding_index = 59
+binding_sha256 = "3418bb81a22aceb8b2d8549d47e88a23e25281e92973fdc3ff2b3a5f88f1e819"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.recibir-html-8cdaad1e"
+source_fingerprint = "sha256:121224c2ea066b38fd714451b3f0c8a4ca074048d3c4ae4444358f829d0b5c89"
+locus = "recibir"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-resplandor-html-36d80e96"
+binding_index = 60
+binding_sha256 = "32b44585387c7901a081bf16067eeba39214581fa6c34bb89cd3836336b3d684"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.resplandor-html-36d80e96"
+source_fingerprint = "sha256:df9f36814d23f9c23d4acb64aba41a91c4455610f181c5f9b34c3adc6840ce1e"
+locus = "resplandor"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-retornar-html-6895ed8b"
+binding_index = 61
+binding_sha256 = "5bfca1bba8d03f17520d6c00c0598a9c3bdff846d2a3d04cc7b8abd38dc68902"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.retornar-html-6895ed8b"
+source_fingerprint = "sha256:59aa4fcd83d43848f55f94c692bb7fdef8a5ff4a2cad07bd82f05ffe9e77d1a0"
+locus = "retornar"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-sobre-html-bf2b254b"
+binding_index = 62
+binding_sha256 = "b4077dff365d02681ce8a84450a9cd2eb99c2d52b6ec32fb9fd797e7ca3c2413"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.sobre-html-bf2b254b"
+source_fingerprint = "sha256:c3598264c3bc304b8d8cbb58b2e48c189717968b2e2c17ed4054c63a59de66bc"
+locus = "sobre"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-unigenito-html-26789d22"
+binding_index = 63
+binding_sha256 = "f2e365d9b7b69dcedea299364ca8fed977970b4ef66318df5a2c06a12c419590"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.unigenito-html-26789d22"
+source_fingerprint = "sha256:8820da74a1dbf3880c0abf535319a9dae1df042494590cb35ac1519e6ca1c89b"
+locus = "unigénito"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "real-academia-espanola-diccionario-de-la-lengua-espanola-2026-12-30-web-verbo-html-d4e388cd"
+binding_index = 64
+binding_sha256 = "589f431cc2e18ed41451efb569c848107b025aa9a181f772dd30906cc05bc5bb"
+source_id = "artifact.real-academia-espanola.diccionario-de-la-lengua-espanola.2026-12-30-web.verbo-html-d4e388cd"
+source_fingerprint = "sha256:ba530e1020a5831d88f1d9c9fbf2332c11d9a7f6ca7f9aa4c2389b19f93fbb7e"
+locus = "verbo"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A dictionary entry. It fixes the sense of a word on the page and comments on no passage. The Academy’s text is not reproduced."
+
+[[sources]]
+id = "catholic-church-sacramentarium-veronense-feltoe-1896-three-prayers-of-the-day-pages-159-164"
+binding_index = 65
+binding_sha256 = "ec54397db046f6cb62083f0aaca96d068da6568bec04d7ee566f98f7a1b5c09c"
+source_id = "passage.catholic-church.sacramentarium-veronense.feltoe-1896.three-prayers-of-the-day-pages-159-164"
+source_fingerprint = "sha256:eacdc29a9c0c319f1846e2a7161c4cb5b8178dde3abdc3f6bbcc26e543142afe"
+locus = "Section XL: I, p. 159, ll. 9–12; VIII, p. 163, ll. 25–28; VIIII, p. 164, ll. 17–19"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the three prayers of this Mass in the Verona book, checked on the pages."
+
+[[sources]]
+id = "catholic-church-sacramentarium-gelasianum-vetus-wilson-1894-christmas-day-pages-4-5"
+binding_index = 66
+binding_sha256 = "b266c987c808121803c78a7e9b648f34765b9e3c8b2c318c927ddc976221a9a9"
+source_id = "passage.catholic-church.sacramentarium-gelasianum-vetus.wilson-1894.christmas-day-pages-4-5"
+source_fingerprint = "sha256:d6ac3b4e731ce6ff5aa852dbe0839d2baa51334796efb46df3449d106526e56b"
+locus = "Book I, iv and v, printed pp. 4–5"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the day Mass of the old Gelasian and the Collect among other prayers, checked on the pages."
+
+[[sources]]
+id = "catholic-church-sacramentarium-gregorianum-hadrianum-wilson-1915-christmas-day-pages-11-13"
+binding_index = 67
+binding_sha256 = "262deeb8819259d33c5976f3f8cb1833d0447cb05d287fa7ba0b4965d17eb427"
+source_id = "passage.catholic-church.sacramentarium-gregorianum-hadrianum.wilson-1915.christmas-day-pages-11-13"
+source_fingerprint = "sha256:556d5e806c94073d44208aff4c03a6b70886a262eb8e1e0e8f76aff75ca1cacf"
+locus = "In natale Domini ad sanctum Petrum, and one of the Aliae orationes de natale Domini, printed pp. 11–13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the day Mass of the Hadrianum and the Collect after it, checked on the pages."
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-78-latin-migne-pl-78-christmas-day-antiphons"
+binding_index = 68
+binding_sha256 = "3ee1f799ea6d3fa774c4d562382ce105ffcc2c7197afd89b3c8a575e92d16bf2"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-78.latin-migne-pl-78.christmas-day-antiphons"
+source_fingerprint = "sha256:61c8bb9c582526d648aa6c32ed35d16703c48f4506bfa465215d5db47a11c2f1"
+locus = "Liber antiphonarius, In die Natalis Domini, PL 78, columns 646 C–647 A"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the chants of the day Mass in the Gregorian antiphonary, checked on the pages."
+
+[[sources]]
+id = "catholic-church-missale-romanum-1922-tours-mame-editio-quarta-iuxta-typicam-christmas-nine-orations-la-checked-825c69f4"
+binding_index = 69
+binding_sha256 = "31b258f73daa86fb635cc554f2b03fa0e20b40302c9395665dbaa6fae42b1b49"
+source_id = "artifact.catholic-church.missale-romanum.1922-tours-mame-editio-quarta-iuxta-typicam.christmas-nine-orations-la-checked-825c69f4"
+source_fingerprint = "sha256:89f3c4c0c23ea5f66e33c3062ab14c370dfa3a0b2a898d432510bfc6169be6ea"
+locus = "prayers of the third Mass"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical text: the prayers of the third Mass before the reform."
+
+[[sources]]
+id = "germain-morin-le-plus-ancien-comes-ou-lectionnaire-de-leglise-romaine-1910-revue-benedictine-volume-27-iiii-vii-christmas-day"
+binding_index = 70
+binding_sha256 = "622057b5d42507662cfeb058440a1c39e122febaa0df497ece96f3405c338e40"
+source_id = "passage.germain-morin.le-plus-ancien-comes-ou-lectionnaire-de-leglise-romaine.1910-revue-benedictine-volume-27.iiii-vii-christmas-day"
+source_fingerprint = "sha256:023ffbf3499d0f9797b07d47d2d2d9c4a0d033f2f49a4da3353433c67472260a"
+locus = "Epistle list, nos. IIII and VII, printed p. 46"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A list of lessons. It names Hebrews 1 and Isaiah 52 for the day and explains neither."
+
+[[sources]]
+id = "andre-wilmart-le-comes-de-murbach-1913-revue-benedictine-volume-30-iiii-christmas-day"
+binding_index = 71
+binding_sha256 = "4310114d86bc5c99df33c3800615d98d240c52c5961d9c23bae5d1ababf3b5e6"
+source_id = "passage.andre-wilmart.le-comes-de-murbach.1913-revue-benedictine-volume-30.iiii-christmas-day"
+source_fingerprint = "sha256:4acb9fa4f5c9fdc07631aeb60e9c53742ddeefc1b68092e3d4fc4171bc1666d8"
+locus = "No. IIII, printed p. 35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A list of lessons. It names Hebrews 1, Isaiah 52 and John 1 for the day and explains none."
+
+[[sources]]
+id = "berno-of-reichenau-de-varia-psalmorum-atque-cantuum-modulatione-latin-migne-pl-142-puer-natus-introit"
+binding_index = 72
+binding_sha256 = "c39908bd10cbabc7f7e3ee75503ab7a63689304a7e9fdd55dcf22fb72a807f35"
+source_id = "passage.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.puer-natus-introit"
+source_fingerprint = "sha256:6001200c20c236a584c64ad7e78cd093858d2676a8445c033d337ca1d267ac7a"
+locus = "PL 142:1142-1143"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "puer-natus-introit. The chant sings puer, imperium and one title where the translation from the Hebrew has parvulus, principatus and six names. The passage is verified and its link reaches Is 9:6."
+passage_ids = ["passage.berno-of-reichenau.de-varia-psalmorum-atque-cantuum-modulatione.latin-migne-pl-142.puer-natus-introit"]
+
+[[sources]]
+id = "rupert-of-deutz-de-divinis-officiis-latin-migne-pl-170-iii-22-chants"
+binding_index = 73
+binding_sha256 = "4638d7443398512d8c321eefe27bc24301a7fa75127ae2dc5f81f75886d0421f"
+source_id = "passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants"
+source_fingerprint = "sha256:0b3aac36fb8844f36df66c1443f68bce483fd1598ccecdf9aac2efad5f45f5f0"
+locus = "III.22"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "On the third Mass: Introit, lessons, gradual, Alleluia, Offertory and station. Checked on the page image. The passage is verified and its link reaches John 1:1-14, Is 9:6, Heb 1:1-2, Ps 97:1-3 and further places."
+passage_ids = ["passage.rupert-of-deutz.de-divinis-officiis.latin-migne-pl-170.iii.22-chants"]
+
+[[sources]]
+id = "sicard-of-cremona-mitrale-latin-migne-pl-213-v-6-tertia-missa"
+binding_index = 74
+binding_sha256 = "5cfb992b356d8ed42db33bc6038ba10da91ffd127d85e410a1ff103791cc465c"
+source_id = "passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.6-tertia-missa"
+source_fingerprint = "sha256:287aa27f846a6773ccd79c5c043f597bb1db7a0b4dca221e2de91555afe0c9d0"
+locus = "V.6"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "On the third Mass. Checked on the page images. The passage is verified and its link reaches John 1:1-14, Is 9:6, Heb 1:1-2, Ps 97:1-3 and further places."
+passage_ids = ["passage.sicard-of-cremona.mitrale.latin-migne-pl-213.v.6-tertia-missa"]
+
+[[sources]]
+id = "honorius-augustodunensis-gemma-animae-1895-garnier-migne-pl-172-iv-106"
+binding_index = 75
+binding_sha256 = "f726b5735972020683fad32f8c8e221a7f07ac916e9d2101fe9876a4d2758b7a"
+source_id = "passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.106"
+source_fingerprint = "sha256:6245b55653b099e4036af72d856eb1f4ced0a4d4dec8f032f4a423d8546618db"
+locus = "IV.106"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "On the third Mass, whole. Checked on the page images. The passage is verified and its link reaches Is 9:6, Ps 97:2-3, Ps 88:12, John 1:1."
+passage_ids = ["passage.honorius-augustodunensis.gemma-animae.1895-garnier-migne-pl-172.iv.106"]
+
+[[sources]]
+id = "william-durandus-rationale-divinorum-officiorum-1612-lyon-tomus-secundus-vi-13-tertia-missa"
+binding_index = 76
+binding_sha256 = "b0c74f67ec8846abf70dedf438029eb5f34f1d64c44a90bc64b0feafbea9a159"
+source_id = "passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.13-tertia-missa"
+source_fingerprint = "sha256:a6f073c3cfe54cadc179796212c1d300d897f12086302bf5355fe3432a5c813a"
+locus = "VI.13"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "On the third Mass. Checked on the page image. The passage is verified and its link reaches John 1:1-14, Heb 1:1-5, Is 9:6, Is 53:8 and further places."
+passage_ids = ["passage.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.13-tertia-missa"]
+
+[[sources]]
+id = "john-beleth-summa-de-ecclesiasticis-officiis-latin-migne-pl-202-christmas-handbook-1962-hist-lxix-three-masses"
+binding_index = 77
+binding_sha256 = "6608d3f8bbbfcaf7722ac74fc385e2bb1436e572407b4731d5aee0677e595bd6"
+source_id = "passage.john-beleth.summa-de-ecclesiasticis-officiis.latin-migne-pl-202.christmas-handbook-1962-hist-lxix-three-masses"
+source_fingerprint = "sha256:4a7914cb49afac0d60d1f47851ed3aeef6bb054fe129c560d90d4ebc7552c792"
+locus = "LXIX (De Nativitate Domini), PL 202 col. 76, right column of leaf n43"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Beleth on the three Masses of Christmas. He gives each to a birth of Christ and names Is 9 and John 1 only as texts of the third Mass, without explaining them; held-passage-review.yaml has the passage as an incidental citation."
+missing_criteria = ["canonical-scripture-edge", "scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "thomas-aquinas-summa-theologiae-1854-parma-volume-4-iii-83-2-reply-2-christmas"
+binding_index = 78
+binding_sha256 = "a0aef9fcbcfa4bb7e758b02decdd71077bf925cd2d181cf5289f47445da32516"
+source_id = "passage.thomas-aquinas.summa-theologiae.1854-parma-volume-4.iii-83-2-reply-2-christmas"
+source_fingerprint = "sha256:8dd97eb3734de6c350cfb668b1d8d9108b72a6bf0938efff79b82a457e9176df"
+locus = "III.83.2.reply-2"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "III, q. 83, a. 2 ad 2. The three births and the three Masses; the third is of the birth in time and in the flesh, by which he came forth visible, or, the other way round, of the eternal birth. The passage is verified and its link reaches 2Pet 1:19, Is 9:2, Ps 2:7, Is 9:6."
+passage_ids = ["passage.thomas-aquinas.summa-theologiae.1854-parma-volume-4.iii-83-2-reply-2-christmas"]
+
+[[sources]]
+id = "prosper-gueranger-the-liturgical-year-english-duffy-1868-volume-2-christmas-handbooks-b-gueranger-third-mass"
+binding_index = 79
+binding_sha256 = "2259fc6d0c78f00c3e7b2a0989d82890c45019e6625d1384c26f9e60b844d2d8"
+source_id = "passage.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-2.christmas-handbooks-b-gueranger-third-mass"
+source_fingerprint = "sha256:5f6250253af25294bd14189dc45cf5414e94c2442c8ce7584934bfc7d33ef0f9"
+locus = "vol-ii-p-225"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Guéranger on the older third Mass, in English. The passage record carries no transcription, the work’s record counts English among its original languages although the edition names a translator, and the author’s name is not joined to this work under one reviewed identity. Paraphrased only."
+missing_criteria = ["passage-transcription", "work-original-language", "reviewed-author-identity"]
+scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }, { token = "John", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 14 }]
+
+[[sources]]
+id = "ildefonso-schuster-the-sacramentary-1924-burns-oates-washbourne-volume-1-english-three-masses-and-midnight-mass-pp364-366"
+binding_index = 80
+binding_sha256 = "bd3f1d9f7097e7fa0e942fdce40b57c9b7b0dc7ceca4e1c85d9678defdb66d81"
+source_id = "passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.three-masses-and-midnight-mass-pp364-366"
+source_fingerprint = "sha256:4a8884722186ba63a0de01e9ba075e8557e8e6d6ddb9cf67176f5ec459004c61"
+locus = "I.pp.364-366"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster on the three Masses, verified. The work record lists English among the original languages of an Italian work, so the Catena does not accept a link; held-passage-review.yaml says so. Paraphrased only."
+missing_criteria = ["canonical-scripture-edge", "work-original-language"]
+scripture_extents = [{ token = "Ps", first_chapter = 2, first_verse = 7, last_chapter = 2, last_verse = 7 }, { token = "Ps", first_chapter = 109, first_verse = 1, last_chapter = 109, last_verse = 3 }]
+
+[[sources]]
+id = "ildefonso-schuster-the-sacramentary-1924-burns-oates-washbourne-volume-1-english-third-mass-in-daylight-pp375-377"
+binding_index = 81
+binding_sha256 = "737f85b25bc6405ea699540784c87a708df0447a04553571a536f19984ef3553"
+source_id = "passage.ildefonso-schuster.the-sacramentary.1924-burns-oates-washbourne-volume-1-english.third-mass-in-daylight-pp375-377"
+source_fingerprint = "sha256:66efd1540920b5dbe0cb1b6ef44a72aa5bc51b0b2bf7a1e87d72853f271a6a87"
+locus = "I.pp.375-377"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "Schuster on the older third Mass, verified. The work record lists English among the original languages of an Italian work, so the Catena does not accept a link; held-passage-review.yaml says so. Paraphrased only."
+missing_criteria = ["canonical-scripture-edge", "work-original-language"]
+scripture_extents = [{ token = "Is", first_chapter = 9, first_verse = 6, last_chapter = 9, last_verse = 6 }, { token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 12 }, { token = "Ps", first_chapter = 97, first_verse = 1, last_chapter = 97, last_verse = 9 }, { token = "John", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 14 }, { token = "Ps", first_chapter = 88, first_verse = 12, last_chapter = 88, last_verse = 12 }, { token = "Ps", first_chapter = 88, first_verse = 15, last_chapter = 88, last_verse = 15 }]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-1"
+binding_index = 82
+binding_sha256 = "c5766f5ea2329c55e14f0e8bb09d5e0542e60994b580fe8ab48586d7ae41b8fb"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.1"
+source_fingerprint = "sha256:17405831fa23f064fe2b57cd53ecb9cf421f73441a006f04660be008470e01e6"
+locus = "97.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The arm and right hand are Christ; the healing of the world. The passage is verified and its link reaches Ps 97:1, Ps 95:1, Is 53:1, Luke 7:12-15."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.1"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-2"
+binding_index = 83
+binding_sha256 = "20c87841259f6a1eb0e2a231ec976a2a57225289a9d14063f55e555e642e823e"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.2"
+source_fingerprint = "sha256:b802e7f840e822b3c402df7a303985485af46c9cd31874c64539d43c67e1ce5b"
+locus = "97.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The right hand, the arm and the salvation are our Lord Jesus Christ, whom Simeon saw. The passage is verified and its link reaches Ps 97:2, Luke 3:6, Luke 2:28-30, Matt 24:23."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.2"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-3"
+binding_index = 84
+binding_sha256 = "0cf1dc4c3f0b1f80b3d4b008178ddf01b344ca2f09bfbc9461e32102a37b9e6d"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"
+source_fingerprint = "sha256:fc645dd8d49561c93f1fd70c1757e724ef808e957e5827bd0aa2a1ac27a2bc76"
+locus = "97.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "We shall see by sight if now we see by faith; the ends of the earth have seen; he bought the whole who gave such a price. The passage is verified and its link reaches Ps 97:3."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.3"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-4"
+binding_index = 85
+binding_sha256 = "bac5e05193b3b6a0cc6298a0b24916096b19a49a121b37e74f17faa579ded18e"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.4"
+source_fingerprint = "sha256:20bd4e65c797172e1ce8dbc637af2beb06031474a4df988f5cf45510b7c29bca"
+locus = "97.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Because they have seen: rejoice. The passage is verified and its link reaches Ps 97:4."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.4"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-5"
+binding_index = 86
+binding_sha256 = "f990be8a4af290eb7c73ccd4b235f24fd0b0a1b1e553db7e8f77cc9cfd81a60d"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.5"
+source_fingerprint = "sha256:949e418adcaddc75291cd4ddb95a8df2a60f56cb030753f129917471e2a93880"
+locus = "97.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Harp and voice of the psalm. The passage is verified and its link reaches Ps 97:5."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.5"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-2026-12-16-latin-migne-wikisource-2-6"
+binding_index = 87
+binding_sha256 = "2a70e99297c653f9d337a0e51106db5de8688d3cdc4a8f2e60b218d22948f0ee"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.6"
+source_fingerprint = "sha256:cc2b0e8e13535d89ab2174856ca87466602939e7f096ce885086a672211564e7"
+locus = "2.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Today may be the human birthday; but in eternity nothing is past or to come, and so today is said of the eternal birth. The passage is verified and its link reaches Ps 2:7."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.6"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-2026-12-16-latin-migne-wikisource-2-7"
+binding_index = 88
+binding_sha256 = "822b76ed48fcc8fa0308640079ffa17aab0aef94929a7d9c05acef62a2f5918a"
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.7"
+source_fingerprint = "sha256:2c6e4032a557aae8af32a528db4efb6a8e461b795315859de4f2e82c2b2dc25a"
+locus = "2.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ask of me: said of the man assumed, that the nations be joined to the name of Christ. The passage is verified and its link reaches Ps 2:8."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.2026-12-16-latin-migne-wikisource.2.7"]
+
+[[sources]]
+id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-001"
+binding_index = 89
+binding_sha256 = "e414de33994d34c29b5a149ea84bd83a3e1fe41531c3e02c465ff546d7cbe086"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-001"
+source_fingerprint = "sha256:4a96e6fa87bb8158017b098e16060c68099bc74814709d117c984c76f6be8e4f"
+locus = "1.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "In Ioannem 1. The Word; light present to a blind man who is absent from it. The passage is verified and its link reaches John 1:1-5, 1Cor 2:14, Ps 71:3, 1Cor 2:9 and further places."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-001"]
+
+[[sources]]
+id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-002"
+binding_index = 90
+binding_sha256 = "645f4cad706a6d721dab63d96ed2081782c244fae897e080286e9f277e61a72a"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"
+source_fingerprint = "sha256:92667e9e00be1a97da9c79e81de3052e683919c2ef4e5580a01375f697a2905e"
+locus = "2.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "In Ioannem 2. The Only Son would not remain alone; born of God by grace; the flesh had blinded you and the flesh heals you. The passage is verified and its link reaches John 1:6-14, John 1:1, Ex 3:14, Rom 1:20-22 and further places."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-002"]
+
+[[sources]]
+id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-003"
+binding_index = 91
+binding_sha256 = "9eaffb7ee5742ee9842007fbfd512019f4d7f35a68793935d8cac09781bc0b79"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"
+source_fingerprint = "sha256:6fa23ff9a93596cbc0f0ca3d48af4a0368abf2491c0b2c0946097d09db5f1c62"
+locus = "3.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "In Ioannem 3. Grace for grace; no one has seen God; if the Word was not ashamed to be born of man. The passage is verified and its link reaches John 1:15-18, Rom 6:14, Gal 4:4-5, Matt 27:39-40 and further places."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-003"]
+
+[[sources]]
+id = "augustine-sermo-191-1845-migne-pl38-191-1"
+binding_index = 92
+binding_sha256 = "7f42d8d7dafac4b39468763fb58468fc5b2a23df7a620b40742b31b066ed85d9"
+source_id = "passage.augustine.sermo-191.1845-migne-pl38.191.1"
+source_fingerprint = "sha256:da97fff38c346d622ea54bf6fadfe216ba1befdefede811cfe551f6e3816890d"
+locus = "191.1"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "Maker of man made man: a Christmas sermon. The passage is verified and its link reaches John 1:3, John 1:14."
+passage_ids = ["passage.augustine.sermo-191.1845-migne-pl38.191.1"]
+
+[[sources]]
+id = "augustine-de-trinitate-2026-12-24-npnf1-3-ccel-13-9-12"
+binding_index = 93
+binding_sha256 = "5940874f3e3970812e6712c6f95db007dd28491f5d65fababaa795ce4ed8dff8"
+source_id = "passage.augustine.de-trinitate.2026-12-24-npnf1-3-ccel.13.9.12"
+source_fingerprint = "sha256:10a13d247365e27c83eff3d6e445551fb455b454193e2a57cc79a4fdb023cca9"
+locus = "XIII.9.12"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "If the Son of God by nature was made son of man, it is much more credible that sons of men be made sons of God by grace. Read in English only, as a control, and never quoted. The passage is verified and its link reaches John 1:12-14."
+passage_ids = ["passage.augustine.de-trinitate.2026-12-24-npnf1-3-ccel.13.9.12"]
+
+[[sources]]
+id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-09-05-ps97-8"
+binding_index = 94
+binding_sha256 = "2782c2eadae93366e48c7d0c77c3934f4746a8a5468a34d716a8330abd1c1e02"
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-8"
+source_fingerprint = "sha256:b0cfd47582cb23c2f1bc98cfeebbaa84f2d03710112739b2ac268975563eabff"
+locus = "97.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97, section 8. The salvation made known is the Lord and Saviour. Supports only. The passage is verified and its link reaches Ps 97:2."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-8"]
+
+[[sources]]
+id = "cassiodorus-expositio-psalmorum-latin-corpus-corporum-monumenta-web-2026-09-05-ps97-9"
+binding_index = 95
+binding_sha256 = "178da973c6ac7d3ec411c801268372fff30f069ac4e83e633c33aaacfa8cfb68"
+source_id = "passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"
+source_fingerprint = "sha256:8a617972f76639434e0074c50ac9343907cd102c658a80c55ab88ca857e631d9"
+locus = "97.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97, section 9. They saw, that is, looked with the mind; to be referred to faith. The promise of Isaiah that he quotes is all flesh shall see, Is 40:5 in the Septuagint (Lk 3:6); the edition’s bracket, Isai. LII, 10, is wrong. Supports only. The passage is verified and its link reaches Ps 97:3."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.latin-corpus-corporum-monumenta-web-2026-09-05.ps97-9"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-10"
+binding_index = 96
+binding_sha256 = "63ae344bed05ea353b41868a35acce46b423fb0a166d5358e492526fcb5b59b0"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"
+source_fingerprint = "sha256:14f3c6d9ad30d01aaa513e2b97c2de0310964572363b8d1266d3cbdd532fe2d2"
+locus = "10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 10, on 1:11-13. Slave and free, women and men, all are given the same honour; he says power to become, because the image printed in baptism must be kept by zeal. The passage is verified and its link reaches John 1:11-13."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-10"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-11"
+binding_index = 97
+binding_sha256 = "de33a120893bf9be6148239e9ba00245e1ab58cf1397762db2f02c0772092840"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11"
+source_fingerprint = "sha256:3ce7b981a6024832fe06844c9f988f9283e6e9590507b74edecf72c1162b0a24"
+locus = "11"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 11. He became Son of man to make the sons of men children of God; no change in the divine nature; the tent. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-11"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-12"
+binding_index = 98
+binding_sha256 = "5cf9d0c394579a5d63cbfea4c7b80bedd4893c3c6640d8f2b18e5e42e6f825e0"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"
+source_fingerprint = "sha256:eff22eacd317abd8515c33d91c42eac26d66fd498e64100a0b6e23534e845160"
+locus = "12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 12. We should not have looked on the glory unless he had been seen by us through a body like ours. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-12"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-john-1862-migne-pg59-ia-leaf-n80-00ce91ae"
+binding_index = 99
+binding_sha256 = "b257263098dbeabb1139faba17586b002cafa3078997443ac664df033f10518f"
+source_id = "artifact.john-chrysostom.homilies-on-john.1862-migne-pg59.ia-leaf-n80-00ce91ae"
+source_fingerprint = "sha256:e36974f25ee900135650f0ab84c5b7590b71763b5b079f366f2507db6787f4b1"
+locus = "11"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed page with the first section of Chrysostom’s homily 11, read to check one Greek sentence. An image carries no passage of its own; the homily is admitted at binding 97."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 14, last_chapter = 1, last_verse = 14 }]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-1"
+binding_index = 100
+binding_sha256 = "55a53c65937a33c75fa52aea1a65520ea5dcaacf993733dc5a490b4bae6789f7"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"
+source_fingerprint = "sha256:29dd5f556c0aacc3e43b0597cbb29f6b7f18ca24777f7fe986efcbc61293626e"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 1. Heir and Lord of all, with Psalm 2, said of the flesh. The passage is verified and its link reaches Heb 1:1-4, Rom 5:20, Phil 4:5-6, Rom 13:11 and further places."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-1"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-2"
+binding_index = 101
+binding_sha256 = "288e0f42b6f9b9d8ce026857031f5570ad871026a36dea66bdd00a137f49ce5e"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-2"
+source_fingerprint = "sha256:1216a9095f99209e41494207eb380c0a645f1d66eb5a886718ee00ac8ba03c1a"
+locus = "2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 2. Radiance and imprint; today seems to him said of the flesh. The passage is verified and its link reaches Heb 1:3-5, Phil 4:7, 1Cor 2:9, Heb 1:2 and further places."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-2"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-hebrews-1862-migne-pg63-homily-3"
+binding_index = 102
+binding_sha256 = "667a8bda60deb5304fdd1cb6b21559aa5be9bc6a5adb8c9d3aa41a1291ffb550"
+source_id = "passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"
+source_fingerprint = "sha256:c6eefeb5521e20268c492ff764081175df4bcf0676d77a67d90171f832d21631"
+locus = "3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 3. The entry into the world is the taking of flesh; he acquired the world when he was known. The passage is verified and its link reaches Heb 1:6-14, Heb 2:1-4, Matt 13:3, John 16:28 and further places."
+passage_ids = ["passage.john-chrysostom.homilies-on-hebrews.1862-migne-pg63.homily-3"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-12-13"
+binding_index = 103
+binding_sha256 = "5452333da7fb8b4589fe63d5d58528f66450b09f65d6b2adbacdcf98750c5319"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-12-13"
+source_fingerprint = "sha256:fc03d74eadd6ad5be6d76b8f40ca3176e1ba4285c0e74fbd506d1068f42868fe"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I, on 1:12-13. Sons by grace and by adoption, not by nature. The passage is verified and its link reaches John 1:12-13."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-12-13"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-14-15"
+binding_index = 104
+binding_sha256 = "2b3e13e4bd6c783bd0c12e2e1b79e664adcfc526825785c16378c27f6fbae27e"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"
+source_fingerprint = "sha256:4771760727ae673dbd970b140e47d7f2b235ecc412c2fb449f7cd0819a766f3e"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I, on 1:14-15. Flesh means man; why he says flesh; the wound and the medicine seen together; he dwelt in us. The passage is verified and its link reaches John 1:14-15."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-14-15"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-16-17"
+binding_index = 105
+binding_sha256 = "220c0be2e2e549a80859110220c7dafd7c9ec41933aab6c10f50ff63c6ecdd5e"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-16-17"
+source_fingerprint = "sha256:a73b35a5a27356aa43f4a35fbfcd1bbf9d703d1114ee9bb862bdf09c68267f5e"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I, on 1:16-17. Grace of the Gospel beside the Law. The passage is verified and its link reaches John 1:16-17."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-16-17"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-01-john-01-18"
+binding_index = 106
+binding_sha256 = "c6b4167d74feedcf5a058179b48e67419bc3514745abfbedb1abef0c4e2d0243"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-18"
+source_fingerprint = "sha256:6c5bf71271efe4116a98075b61ccc617b927362aeaa8ccb0295aa5255619fcc9"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I, on 1:18. John foresaw that some would press his words, we have seen his glory, and bring up the visions of Isaiah and Ezekiel; no one has ever seen God is his answer. The Son alone sees the Father; the prophets saw a likeness. The electronic text carries stray lines of the chapter before at its head and a note of the edition inside the text; the printed column was read on the page image (PG 73, cols. 176-177), and the study quotes from that. The passage is verified and its link reaches John 1:18."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-01-john-01-18"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-2026-sophia-scriptura-pg73-74-greek-book-05-john-07-39-42"
+binding_index = 107
+binding_sha256 = "448e2acf2c091abd2481765a3678e301ba9b20737fcd4463a5c5fac1013acab6"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-07-39-42"
+source_fingerprint = "sha256:fdc71a4b8d169e607f75b93dcdf657dd5c034d8db2db07dc14a733b4e40ca0e6"
+locus = "5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V, on 7:39-42. The Father says that he who was before the ages is begotten today, to receive us in him into sonship. The passage is verified and its link reaches John 7:39-42, Ps 2:7."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.2026-sophia-scriptura-pg73-74-greek.book-05-john-07-39-42"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-4"
+binding_index = 108
+binding_sha256 = "8b608a14acb8e34cedd44905eee3a8d1be529d0f614ecf0aa7602b174f8b5984"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-4"
+source_fingerprint = "sha256:d92cfc402456fd64a2003da075f75c6a2d401c8c1ac720a1b2f558e5f0acc466"
+locus = "5.1.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:5-7. I who speak am here: present in the flesh. The passage is verified and its link reaches Is 52:5-7."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-4"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-5"
+binding_index = 109
+binding_sha256 = "dae948f8c95732f25331b248acd7b3871800a4b7c92afa0dbaa358c6b2ee69d0"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-5"
+source_fingerprint = "sha256:4137c97bf911ce76f1e80501663c34dd564c352c949610f7132b7ceb9b923262"
+locus = "5.1.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:7. He who spoke in the prophets is here: Cyril quotes Heb 1:1-2 for it. The Only-begotten appeared with flesh, and Christ, our peace, comes as one who runs with good news. The passage is verified and its link reaches Is 52:7."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-5"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-6"
+binding_index = 110
+binding_sha256 = "4a60600ea57ef056481f39972b7e8630c083703792f2fe3ba7cd7bfa803e4d18"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-6"
+source_fingerprint = "sha256:d3fac197f5547dde56db682de1fc96489f2e304c6116268dcea85603f71ba93f"
+locus = "5.1.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:7-8. Zion is the Church, gathered from two peoples; before the Saviour came, Satan reigned over us through sin; those who keep watch are the disciples and all who know how to teach. The passage is verified and its link reaches Is 52:7-8."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-6"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-7"
+binding_index = 111
+binding_sha256 = "ef696572e90d034c441a266a5f936c46c980690d9c5d27b95b649bf3d3a7ee72"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-7"
+source_fingerprint = "sha256:2aa54ee2b87f166fd8129dc227e532cc5f877d8f157bca6cf4fa982c2f2bbd30"
+locus = "5.1.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:8-10. Whom shall they see but Christ? For the Word had been made flesh. The passage is verified and its link reaches Is 52:8-10."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-7"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-8"
+binding_index = 112
+binding_sha256 = "3da0b3ac999a3ac4fb9f81a0bc13a80cafb4ef7af0637f040c491ea6fd616b87"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-8"
+source_fingerprint = "sha256:69659d665bbc972e753ea56420a3db35c9ae9e77f7e70baea6b791fc0d803a0c"
+locus = "5.1.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:9-10. The arm is the Son; when he was made known to all the nations, the ends of the earth looked on. The passage is verified and its link reaches Is 52:9-10."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-8"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-1859-migne-pg70-ia-leaf-n583-2f52c1b8"
+binding_index = 113
+binding_sha256 = "7fd4cd829171bfcc7196a354212d3799f919c7bbc33ba564103ec9c1fec254dc"
+source_id = "artifact.cyril-of-alexandria.commentarius-in-isaiam.1859-migne-pg70.ia-leaf-n583-2f52c1b8"
+source_fingerprint = "sha256:2e3ae0a83ef9625d50e8d27b3761a596483407d7d0cb1efde6a882dc6c843af8"
+locus = "5.1.7"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed page with Cyril’s comment on Is 52:8, read to check one Greek sentence. An image carries no passage of its own; the section is admitted at binding 111."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Is", first_chapter = 52, first_verse = 8, last_chapter = 52, last_verse = 8 }]
+
+[[sources]]
+id = "ambrose-de-fide-1880-garnier-pl16-5-1-24-25"
+binding_index = 114
+binding_sha256 = "612ff62d613dd64665e29e7c282b80c93d198907b70330bf48c7f52a2461a13b"
+source_id = "passage.ambrose.de-fide.1880-garnier-pl16.5.1.24-25"
+source_fingerprint = "sha256:51ead5d4c33cbb8c27ed29f1df0238152300b026db9e6bc5bb75fd0b9d2f75b3"
+locus = "5.1.24-25"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "V.1.24-25. Yesterday for his eternity, today for the taking of a body. The passage is verified and its link reaches Heb 13:8, Ps 2:7, Acts 13:32-33."
+passage_ids = ["passage.ambrose.de-fide.1880-garnier-pl16.5.1.24-25"]
+
+[[sources]]
+id = "ambrose-expositio-evangelii-secundum-lucam-2026-sophia-scriptura-csel32-latin-2-40"
+binding_index = 115
+binding_sha256 = "86651c3402d521623ea5c9b01d699d8af7e7ce35a4a13623ffd9eef3c6935414"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-40"
+source_fingerprint = "sha256:cde2b7d46947ea108d9f81af11651632da8f8d2956e9b373978e450cf329c91d"
+locus = "2.40"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "II.40-41. Both births; he was a little child so that you might be a perfect man. The passage is verified and its link reaches Luke 2:6-7, John 1:1, John 1:3, John 1:9-11 and further places."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-40"]
+
+[[sources]]
+id = "ambrose-expositio-evangelii-secundum-lucam-2026-sophia-scriptura-csel32-latin-2-55"
+binding_index = 116
+binding_sha256 = "553fe041d6824548b7020cb1c81e00a5ed0f4574007db2f3aba0ff7bc60f5a53"
+source_id = "passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"
+source_fingerprint = "sha256:0035a30f653f752a094649cc5c616c247784dfed66d142bee503e0737b97a621"
+locus = "2.55"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "II.55. Puer natus est nobis: the Latin of the chant's first line, in Ambrose. The passage is verified and its link reaches Luke 2:21-23, Is 9:6, Gal 4:4-5, Ex 13:2 and further places."
+passage_ids = ["passage.ambrose.expositio-evangelii-secundum-lucam.2026-sophia-scriptura-csel32-latin.2-55"]
+
+[[sources]]
+id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sabbatismus-spanish-ps-2"
+binding_index = 117
+binding_sha256 = "07f92d4470867ced2ce107671b8d101050ca968eec80315deb2aeeaf014ac321"
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-2"
+source_fingerprint = "sha256:cf7f6dd4e48299dcfddf20858fbc4c8dc5f1844799a9552966739954ee6bbc17"
+locus = "2.1-50"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2, on verse 7. Today is the Resurrection, not the birth of the Virgin. Only the pages on verse 7 were read closely. The passage is verified and its link reaches Ps 2:1-13."
+passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sabbatismus-spanish.ps-2"]
+
+[[sources]]
+id = "hilary-of-poitiers-de-trinitate-2026-12-24-npnf2-9-ccel-1-11"
+binding_index = 118
+binding_sha256 = "bcc86b8c8356bc8b085ddd495fc89eb852246e32ffef4e7d4f1c00b495d038ed"
+source_id = "passage.hilary-of-poitiers.de-trinitate.2026-12-24-npnf2-9-ccel.1.11"
+source_fingerprint = "sha256:4a92bdd05cf83d657390ca2848ba05f3d07d262ae40df7003670a0ffb5970b90"
+locus = "1.11"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "I.11. The birth of God is of faith, offered and not forced; the Word became flesh so that our faith should not stagger. Read in English only, as a control, and never quoted. The passage is verified and its link reaches John 1:11-14."
+passage_ids = ["passage.hilary-of-poitiers.de-trinitate.2026-12-24-npnf2-9-ccel.1.11"]
+
+[[sources]]
+id = "bede-expositio-actuum-apostolorum-2026-12-23-migne-pl92-wikisource-13-33"
+binding_index = 119
+binding_sha256 = "6907b222c9f974a310983b7de0e553283e2fe96a62c46567efe1cd379824a019"
+source_id = "passage.bede.expositio-actuum-apostolorum.2026-12-23-migne-pl92-wikisource.13-33"
+source_fingerprint = "sha256:bf8ec861edce6caa0e0cb6ec324f9b05e4ecedf14701c2f34c404fc08edb9d44"
+locus = "On Acts 13:33 (PL 92, col. 974C–D)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "13:33. He who is Son before the ages will now appear, born in time. The passage is verified and its link reaches Acts 13:33, Ps 2:7."
+passage_ids = ["passage.bede.expositio-actuum-apostolorum.2026-12-23-migne-pl92-wikisource.13-33"]
+
+[[sources]]
+id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-5"
+binding_index = 120
+binding_sha256 = "50a039f1c16bb8a28112287794dfd7c7fdf045f8b918ae2752522ab4e0a0a76a"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.5"
+source_fingerprint = "sha256:497245033e30fa5fb1f807aa8766c80d3de405ba5b97af89e5b3504bfa1847e6"
+locus = "I.7, on John 1:5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.7, on 1:5. The Word took flesh in which he could be seen. Bede's homily for this Mass. The passage is verified and its link reaches John 1:5."
+passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.5"]
+
+[[sources]]
+id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-12"
+binding_index = 121
+binding_sha256 = "94ede36aaccb42a124b9e2b5c1dc0b1e9b304240d8bcb9e565f825e3a540c5a4"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"
+source_fingerprint = "sha256:a4b9328b45c7f3b4b9006482ec1f15d679160c34a624a6da96a7c9e8a3d26f0f"
+locus = "I.7, on John 1:12"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.7, on 1:12. Born only Son, he would not remain alone. Bede's homily for this Mass. The passage is verified and its link reaches John 1:12, Hab 2:4."
+passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.12"]
+
+[[sources]]
+id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-13-14"
+binding_index = 122
+binding_sha256 = "408206297af8dc86c951501703a24caf0018860a3d971296fb2d3549666f88ba"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-14"
+source_fingerprint = "sha256:ba7ef60a4aaebb39f314bd97173783803c86239547639164cce55ef1fa3141cc"
+locus = "I.7, on John 1:13-14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.7, on 1:13-14. The two births joined. Bede's homily for this Mass. The passage is verified and its link reaches John 1:13-14."
+passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.13-14"]
+
+[[sources]]
+id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-john-1-14-glory"
+binding_index = 123
+binding_sha256 = "555352584fcee393cd638896287544f3a4d61ce351f122052b70e597ea837fbd"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.14-glory"
+source_fingerprint = "sha256:63ab8309bc6ae2ef39017ae8665d0f38993b412959d281957ca63a159b5cb268"
+locus = "I.7, on the glory of John 1:14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.7, on 1:14. They saw the manhood shining with miracles and understood the hidden godhead. Bede's homily for this Mass. The passage is verified and its link reaches John 1:14, Matt 17:5."
+passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-john-1.14-glory"]
+
+[[sources]]
+id = "bede-homiliae-evangelii-1862-migne-pl-94-1-7-two-natures"
+binding_index = 124
+binding_sha256 = "d41a81927655a08a8f1ab9271b94c577d282f92d91313e376d9bae781956301c"
+source_id = "passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-two-natures"
+source_fingerprint = "sha256:f2ddd655e120121815e58b604a1f875d6300b142ea1fc7ae1d5a90c1ff34c88b"
+locus = "I.7, on the love of both natures"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.7, on 1:14. God's Son made man without losing what he was. Bede's homily for this Mass. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.bede.homiliae-evangelii.1862-migne-pl-94.1.7-two-natures"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-2"
+binding_index = 125
+binding_sha256 = "40dc78b617e63676f533a751012de7d81e63c1baf2357009230bdb13ed838adb"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"
+source_fingerprint = "sha256:97ac1c817d186a65a21998ba8d3a5d38dfb6f9ab8ee73e6a894c4a2b557cdfa2"
+locus = "22.2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "By a new order and a new birth: unseen in what is his, he became visible in what is ours. In Spanish. The passage is verified and its link reaches Luke 1:35."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.2"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-22-5"
+binding_index = 126
+binding_sha256 = "59b679667c4562c74b9a0da72089a9e2ddf8101a2d7eb92807ee1e7d7e4915ae"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.22.5"
+source_fingerprint = "sha256:bcdfbe60bf3ff0152dd495f468f83ab6b3f8b73fcb7480d340f9938a76ec5bed"
+locus = "22.5"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Leo on what the incarnation gives to one who is born again. The passage is verified and its Spanish may be quoted with the licence. It quotes and explains no verse, so it takes no link; held-passage-review.yaml says so."
+missing_criteria = ["canonical-scripture-edge", "scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-24-1"
+binding_index = 127
+binding_sha256 = "2a0b614db3df908b4c33c389ab4f0d60c8ad45256b695c42492e185a2c5edaf9"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.1"
+source_fingerprint = "sha256:0aa82405fa2ce84be46b4ff571e255f0a17964fd06ff77d74017943da1dcabc3"
+locus = "24.1"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Mercy, truth and life came down in Christ; what was promised is now adored as done. In Spanish. The passage is verified and its link reaches Is 7:14, Is 11:1, Gen 22:18, Ps 131:11."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.1"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-24-2"
+binding_index = 128
+binding_sha256 = "5360a5d3da00dcbe184d14aa64c621ea6ab71ea9d0ffc40c70c9dbc3814e8708"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.2"
+source_fingerprint = "sha256:29c2fa181c5241f4d2550a0336bd18640e28c11faa44d106a8fa4ae7afff1a8c"
+locus = "24.2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "He made us in his image and gave more when he restored us; that God comes down is more wonderful than that man goes up. In Spanish. The passage is verified and its link reaches Gen 3:19, 1Cor 15:48."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.2"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-24-3"
+binding_index = 129
+binding_sha256 = "e70ac98d6bedfa3c6dca3c18181d4df2e70ee0b40e9e7c1eea3864100d0c38dd"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.3"
+source_fingerprint = "sha256:21a513bfee9bd1d2b0c1f80e744e2771a6be8929c8dd25321a0783009f1b94aa"
+locus = "24.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Word became flesh by the raising of the flesh, not by a failing of the godhead; baptism is like the Virgin’s womb. In Spanish. The passage is verified and its link reaches John 1:14, Ps 84:12, Is 45:8."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.24.3"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-25-1"
+binding_index = 130
+binding_sha256 = "189860d5c1af3a3099b3382703b186bd6f9c132aca7c57aaae5afff950185b60"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.1"
+source_fingerprint = "sha256:2124f985fa3475b4472c525327826104d466377b10c38ea4c053280450819361"
+locus = "25.1"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Leo on a birth that is past telling. The passage is verified and its Spanish may be quoted with the licence. It cites three verses in passing and explains none, so it takes no link; held-passage-review.yaml says so."
+missing_criteria = ["canonical-scripture-edge"]
+scripture_extents = [{ token = "Matt", first_chapter = 7, first_verse = 14, last_chapter = 7, last_verse = 14 }, { token = "1Cor", first_chapter = 2, first_verse = 12, last_chapter = 2, last_verse = 12 }, { token = "Ps", first_chapter = 93, first_verse = 12, last_chapter = 93, last_verse = 12 }]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-27-2"
+binding_index = 131
+binding_sha256 = "62c77f662ac8d22cd409bca0b88352fc4875cd113cf7c7dd583cc8ccaeb7c8b0"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.27.2"
+source_fingerprint = "sha256:991799d30329b1c75492fe26c93afb5dc858c3f49853c586a3d9d8469e599a8c"
+locus = "27.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Flesh was taken by the Word into the unity of the person, and by flesh the whole man is understood; Jn 1:13 of those born again. In Spanish. The passage is verified and its link reaches John 1:13-14, 1John 3:8."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.27.2"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-30-3"
+binding_index = 132
+binding_sha256 = "6ee4231036f09e47a5c53728716a3547719e48a800fdaa5a11ad5729e455ae82"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.30.3"
+source_fingerprint = "sha256:eccbf48ca00f02b39b202aec563ded38290b9a6a24db3b736532febd82de1d10"
+locus = "30.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "He dwelt among us, that is in our nature; the soul and the body of our race. In Spanish. The passage is verified and its link reaches John 1:14, Col 2:8-10, Prov 9:1."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.30.3"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-36-1"
+binding_index = 133
+binding_sha256 = "754d1646f70f5709b4ec322cd30b2d89f557f3e2d3c90a062767b117794a5a5a"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"
+source_fingerprint = "sha256:f9160e121a2618f4e2caca5e7fe1a465b0c3de8ee54d518b4745f26e5317c947"
+locus = "36.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "What the Magi saw goes on in all who are called; Is 52:10 is fulfilled. In Spanish. The passage is verified and its link reaches Is 52:10, Is 52:15, Matt 2:1-2."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.36.1"]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-54-1881-paris-garnier-leo-sermo-59-4"
+binding_index = 134
+binding_sha256 = "fd1d73a8fe1b8d7f0e20c3e1c03093b67b9dab516c1d602a006744e90a48bc74"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-59.4"
+source_fingerprint = "sha256:449ee61faf3314d9687b703b3a6ce9268fc3eb4dc7aa7d6171478e6173be7fe9"
+locus = "column-339; column-340"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Leo quotes the verse as Ecce natus est puer, et datus est nobis filius, cujus imperium super humeros ejus: puer and cujus imperium, the words of the chant that no Bible read here has. Checked on the page image. The passage is verified and its link reaches Is 9:6, John 19:17, Matt 10:38."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-59.4"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-21-2"
+binding_index = 135
+binding_sha256 = "5a96adb7073dce4e958f5cbaf75217563dfb2189fc898739216655b3a6f44664"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.21.2"
+source_fingerprint = "sha256:4d28e23a0942eab57a76c74781ae7efc2f126d832bcbd97b2e6e728586f26071"
+locus = "21.2"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "The Word who was in the beginning was made man and lost nothing. The passage is verified and its link reaches Luke 2:14, John 1:1-3, Phil 2:6-7, 1Tim 2:5."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.21.2"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-25-3"
+binding_index = 136
+binding_sha256 = "b9091bff2401a081259b6a64742917cb8c323da5bf19fbfd9d1b0b11e773a5c6"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.3"
+source_fingerprint = "sha256:8d1b6307f6a33895b0c1c9d7b5748c0dff0919c37aa63ef855e054855bf32e31"
+locus = "25.3"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "One and the same is in our lowliness and in the divine majesty; his showing is called his sending. The passage is verified and its link reaches John 1:1, John 14:9, Is 9:2, Matt 4:16."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.3"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-1"
+binding_index = 137
+binding_sha256 = "a2fa7e7b0cb657ce6810d318ee9c96cdccf5d68de7dfa56939adc9df66afecf5"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.1"
+source_fingerprint = "sha256:c5eff6b64f336cdb4d0a485c3cc78afc7b7c1c6561e53484fe36912f05b101ad"
+locus = "26.1"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "No day shows the birth more than this one; Gabriel's words with Mary and the conception come back not only to memory but in a way to sight. The passage is verified and its link reaches Luke 2:8-14."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.1"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-2"
+binding_index = 138
+binding_sha256 = "417e649b5476e6dd0b099d65b9c9f0273d74663f86b8871a10da8f1fd14687fa"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"
+source_fingerprint = "sha256:a45da71da20b89570f5d9b0965aa46a7d1208e617c3327dabc51671c7d6cbaae"
+locus = "26.2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "The birthday of the Head is the birthday of the body. The passage is verified and its link reaches Rom 4:20-21."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.2"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-4"
+binding_index = 139
+binding_sha256 = "2e8df24a2103c4aab0dfc7ef0b2abf0f60ac13b8a39ad20bff13f429760c0102"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"
+source_fingerprint = "sha256:e485efa6c8eeb01f991ab4d10daf59cf9f909f9450d8f777ca18254cefddd278"
+locus = "26.4"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "This gift exceeds all gifts: that God calls man son and man calls God Father. The passage is verified and its link reaches Matt 5:16, Matt 6:10, 1John 5:19, 1John 4:4 and further places."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.4"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-25-5"
+binding_index = 140
+binding_sha256 = "99abe11b00264dbb525f5ee013354960d317c0fd17669341c6dbc90ef09946ad"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.5"
+source_fingerprint = "sha256:1b803515659e2f89115c58e51e6d2f2241f8c9a9ab71ff2fb8ab11f6b8ce9d7f"
+locus = "25.5"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "The birth of the Lord and our birth in baptism. The passage is verified and its link reaches John 1:14, Rom 5:14, Luke 1:35, Gen 3:19 and further places."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.25.5"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-26-5"
+binding_index = 141
+binding_sha256 = "41f3011a2e9d3884ee07435b2958f45f33e4b4e510640c4609b151fa1d303ca0"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.5"
+source_fingerprint = "sha256:18f4444bbc56344610607d69f247eebe2991c67d63af5b15a86db7dd3f58cd51"
+locus = "26.5"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "Those born of God offer the Father the concord of sons. The passage is verified and its link reaches Eph 2:14, Eph 2:18, John 1:13, John 14:27 and further places."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.26.5"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-29-3"
+binding_index = 142
+binding_sha256 = "1b1b3181b84b325bbbba76f52d5371208d605a62587a7d00c84591d1108ddd78"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"
+source_fingerprint = "sha256:af817715f4c9c5220c15f1c2ba5c24bec2e02b52558a5dc5b94264f5045520d9"
+locus = "29.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Psalms 97:2 and 2:7-8 together: the nations are taken into the fellowship of him to whom the Father says today, and are adopted. The passage is verified and its link reaches Is 9:2, Ps 2:7-8, Ps 97:2, Is 55:5 and further places."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.29.3"]
+
+[[sources]]
+id = "leo-the-great-sermones-2026-sabbatismus-spanish-59-4"
+binding_index = 143
+binding_sha256 = "4b2085f21505445ab2edb0536fa5328b8466aefceae9cf43bbd38ea85c5f27d5"
+source_id = "passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"
+source_fingerprint = "sha256:c1b3479a77a5b2a2663d7db8428b149bae1d00253ff60e0790e4fd9159aad295"
+locus = "59.4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The rule on the shoulder is the cross, a mockery to the wicked and a mystery to the faithful. The passage is verified and its link reaches Is 9:6, John 19:17, Matt 10:38."
+passage_ids = ["passage.leo-the-great.sermones.2026-sabbatismus-spanish.59.4"]
+
+[[sources]]
+id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-vigil-1-2"
+binding_index = 144
+binding_sha256 = "81e0b1b73d162fa8ad40d64a7f33f1c201c4528ef1ff9e3097a8986cfd89be1a"
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-1-2"
+source_fingerprint = "sha256:c651e28c34763a7f8fb9b4d3c3b0e0848dcac6adcc7b3ae929bdb768132c9a38"
+locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Vigilia de la Natividad del Señor, sermón I, § 2"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "Why was the Son of God made man but to make men sons of God? In Spanish. The passage is verified and its link reaches Matt 1:21, Is 10:27, Luke 19:10, Prov 10:1 and further places."
+passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-1-2"]
+
+[[sources]]
+id = "bernard-of-clairvaux-sermones-de-tempore-2026-sabbatismus-es-vigil-6-6"
+binding_index = 145
+binding_sha256 = "4eab0d0ec76856f09a8f8a604a0bc95e682d7a828bb9913613d0ab58a77764a5"
+source_id = "passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-6-6"
+source_fingerprint = "sha256:4faca8cc5f6881f6cbb66aea4bd7df0b5dbf01757150b11877e1a6face2fbb7c"
+locus = "Bernardo de Claraval, Sermones del tiempo litúrgico, En la Vigilia de la Natividad del Señor, sermón VI, § 6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Tomorrow we shall see the majesty of God, but in us; the glory of Jn 1:14 is that of kindness and grace. In Spanish. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.bernard-of-clairvaux.sermones-de-tempore.2026-sabbatismus-es.vigil-6-6"]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-183-1854-paris-bernard-in-vigilia-nativitatis-6-6"
+binding_index = 146
+binding_sha256 = "5a218910580a19fcbd40bd0215b5de248ed51426c7128f63746f4058f21d4e6f"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6"
+source_fingerprint = "sha256:689bded6bb19458afd3c0119ee15529474b4f6020c4a692d5c1cb9c53eb0ca32"
+locus = "column-112"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "In vigilia Nativitatis 6.6. The Latin of the same place: we shall see majesty in lowliness, God in man. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-vigilia-nativitatis-6.6"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-9-6"
+binding_index = 147
+binding_sha256 = "2542fb034aa1392799ffcd1e3d3d2aefeb41ee116abfdd8912472c477bd1cc26"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"
+source_fingerprint = "sha256:1a64ea53c0c69ee3ef282d9c8f3b8777674e2cd65e030efc1c725599a414047c"
+locus = "3.9.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 9:6-7. The shoulder and the cross; the Septuagint's one title. The passage is verified and its link reaches Is 9:6-7, Is 7:14-16, Is 8:3-4, Ps 71:7."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-9-6"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-14-52-7"
+binding_index = 148
+binding_sha256 = "68bdc1d0aa0527df1fe1a4a23bf49c07f7b2e74a4689ac318e3616bb0372f3be"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"
+source_fingerprint = "sha256:e407f6d8c143ee05b49b86dc54e5c8cbb1ad0b3b97f82578a58edbee668c7740"
+locus = "14.52.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "XIV, on 52:7-8. The messengers are the apostles; face to face. The passage is verified and its link reaches Is 52:7-8, Eph 2:17, Matt 7:11, Luke 11:13 and further places."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-7"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-14-52-9"
+binding_index = 149
+binding_sha256 = "d71dfcfbd0176035ef19c5f66158a2f5bf7ce22746409e461ab3f681cc4e612c"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"
+source_fingerprint = "sha256:85c1bbe3a124c1bbe9dccda7fbb65f9ea5d7edfb97071c26d9909e52097fa143"
+locus = "14.52.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "XIV, on 52:9-15. The ruins are the Church; the arm is the Son. The passage is verified and its link reaches Is 52:9-15."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.14-52-9"]
+
+[[sources]]
+id = "irenaeus-adversus-haereses-sabbatismus-es-2026-11-14-section-3-19-1"
+binding_index = 150
+binding_sha256 = "8a89dd084bd4c5bd4960f528ebcf8b052374351d84dac1ba6d5295f69b1411f2"
+source_id = "passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-19-1"
+source_fingerprint = "sha256:7737041d4d2fd29177b318b25632044d0a8c2b9b6aa135e0c00a99a54ee959a5"
+locus = "3.19.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Son of God was made Son of man so that man, receiving the adoption, might become a son of God. In Spanish. The passage is verified and its link reaches Ps 81:6-7, John 1:14, John 8:36."
+passage_ids = ["passage.irenaeus.adversus-haereses.sabbatismus-es-2026-11-14.section-3-19-1"]
+
+[[sources]]
+id = "gregory-of-nazianzus-oration-38-1858-migne-pg-36-2"
+binding_index = 151
+binding_sha256 = "bd8e96f84311dec2fee572414d34755dc207298fd017c4d2f70815e72ec924ee"
+source_id = "passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"
+source_fingerprint = "sha256:ca7a4de10f0fc5fb5b398cdfa64f634addf69e7d749f7894a7b0a0e5da1f0480"
+locus = "2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "38.2. The unseen is seen, the timeless begins; the child of Isaiah. The passage is verified and its link reaches Is 9:6, Heb 13:8."
+passage_ids = ["passage.gregory-of-nazianzus.oration-38.1858-migne-pg-36.2"]
+
+[[sources]]
+id = "thomas-aquinas-super-evangelium-ioannis-lectura-2026-12-02-corpus-thomisticum-chapter-1-cbd03990"
+binding_index = 152
+binding_sha256 = "842ee2826d5bba5ef49a911754a8a72109940f8cdafeb519a86e0d49920120f4"
+source_id = "artifact.thomas-aquinas.super-evangelium-ioannis-lectura.2026-12-02-corpus-thomisticum.chapter-1-cbd03990"
+source_fingerprint = "sha256:a29289829085ac83e786045c445c8c5a5735021220108b3014660faaa076387e"
+locus = "1.6; 1.7; 1.8"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Aquinas on John 1 in the Corpus Thomisticum, whose text may not be reproduced. The places used from lectures 6 and 7, as printed at Venice in 1745, are the three bindings that follow. Lectures 8 and 11 were read and have no passage; a transcription from the same volume would serve."
+missing_criteria = ["tracked-text-controller", "redistribution-rights"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 13, last_chapter = 1, last_verse = 14 }, { token = "John", first_chapter = 1, first_verse = 18, last_chapter = 1, last_verse = 18 }]
+
+[[sources]]
+id = "thomas-aquinas-super-evangelium-ioannis-lectura-1745-venice-bettinelli-1-6-born-of-god"
+binding_index = 153
+binding_sha256 = "4bb9f42bb4b26b7e913f987343d03a4e024ea7ce8c677cc9cd2946bc5de5498b"
+source_id = "passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.6-born-of-god"
+source_fingerprint = "sha256:76f7b694f2aa0dcdd628b214411bd90ddef0bbc8a4ff589bcc701679e6eef130"
+locus = "1.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Jn 1:13: born of God not in a carnal way but in a spiritual one. Checked on the page image. The passage is verified and its link reaches John 1:13."
+passage_ids = ["passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.6-born-of-god"]
+
+[[sources]]
+id = "thomas-aquinas-super-evangelium-ioannis-lectura-1745-venice-bettinelli-1-7-no-change"
+binding_index = 154
+binding_sha256 = "4665dda2723189e998b971737ee60ab3bfd549ead90ee2d4bb34430b78299c4f"
+source_id = "passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.7-no-change"
+source_fingerprint = "sha256:2aa6fc4149d782d58dbf92a6a46817673f42d6c24268cfe29853302c695cda4b"
+locus = "1.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Jn 1:14, against Eutyches: the Word took flesh and was not changed. Checked on the page image. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.7-no-change"]
+
+[[sources]]
+id = "thomas-aquinas-super-evangelium-ioannis-lectura-1745-venice-bettinelli-1-7-why-flesh"
+binding_index = 155
+binding_sha256 = "4ad13dc0f6af191192d93d16380969e3562ebf6d54cb7d8da288c3b0a301f446"
+source_id = "passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.7-why-flesh"
+source_fingerprint = "sha256:54376503d809777a2dbc80d37fc9fe9825726198745d2b22950be5b8d8a2a3b3"
+locus = "1.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Jn 1:14: flesh with a rational soul, and four reasons why the Evangelist says flesh. Checked on the page image. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.thomas-aquinas.super-evangelium-ioannis-lectura.1745-venice-bettinelli.1.7-why-flesh"]
+
+[[sources]]
+id = "thomas-aquinas-super-hebraeos-2026-12-14-corpus-thomisticum-che01-html-fe64bbf3"
+binding_index = 156
+binding_sha256 = "aa6df45a48b43445d1a8971115d1b91f0ea243d792d2cf04b9b9c05b85737ede"
+source_id = "artifact.thomas-aquinas.super-hebraeos.2026-12-14-corpus-thomisticum.che01-html-fe64bbf3"
+source_fingerprint = "sha256:b1bd5a42f87636c8c6d2097672a51b4db07b9c458a452cd83143eb61b57f4dc8"
+locus = "1.l1; 1.l2; 1.l3"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "Aquinas on Hebrews 1 in the Corpus Thomisticum, whose text may not be reproduced. The three places used, as printed at Turin in 1929, are the three bindings that follow."
+missing_criteria = ["tracked-text-controller", "redistribution-rights"]
+scripture_extents = [{ token = "Heb", first_chapter = 1, first_verse = 1, last_chapter = 1, last_verse = 6 }]
+
+[[sources]]
+id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l1-heir"
+binding_index = 157
+binding_sha256 = "d62031b719a17fb75ed38d9bb8165c641914fe99930b551f6d783331398c1a4c"
+source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l1-heir"
+source_fingerprint = "sha256:eb2d2ff7d46cccf7d60ffc3feecf5e3f4b1239b447b1e0294eab91306396b23a"
+locus = "1.l1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Heb 1:2: heir by nature from eternity, and made heir as man. Checked on the page image. The passage is verified and its link reaches Heb 1:2."
+passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l1-heir"]
+
+[[sources]]
+id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l3-today"
+binding_index = 158
+binding_sha256 = "6311d29a0cc96f189869b3047d5f61022771757688592b2360d6ad94ba39ee4e"
+source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-today"
+source_fingerprint = "sha256:c733873e40d81dc640598dc2ee84e24204bcafbe8318350a7afd8dad32f4c68f"
+locus = "1.l3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Heb 1:5: today as eternity, or as the birth in time. Checked on the page image. The passage is verified and its link reaches Heb 1:5, Ps 2:7."
+passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-today"]
+
+[[sources]]
+id = "thomas-aquinas-super-hebraeos-1929-marietti-volume-2-1-l3-first-born-into-the-world"
+binding_index = 159
+binding_sha256 = "46c56af39db03efe80f0c06ef069df3925236723aa7fec39b66d47efa4066ee6"
+source_id = "passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-first-born-into-the-world"
+source_fingerprint = "sha256:275b08db1385da8161da41e9714c3d3b49a2ef82713f98224488c78ef44e7664"
+locus = "1.l3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Heb 1:6: the bringing into the world as the Incarnation, and three senses of again. Checked on the page image. The passage is verified and its link reaches Heb 1:6, Ps 96:7."
+passage_ids = ["passage.thomas-aquinas.super-hebraeos.1929-marietti-volume-2.1.l3-first-born-into-the-world"]
+
+[[sources]]
+id = "thomas-aquinas-super-psalmos-1863-parma-psalm-2-n5"
+binding_index = 160
+binding_sha256 = "6206c00715a9a40d0c3e44ef3322a6c08246b5f3a5774cfdbb28b87b5207cf26"
+source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"
+source_fingerprint = "sha256:452b941c6c4e72f9b90420249903f21f9ffe4d1f3a43755d1bb082e00262598b"
+locus = "2.n5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2, n. 5. Today is of the eternal birth. The passage is verified and its link reaches Ps 2:7."
+passage_ids = ["passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n5"]
+
+[[sources]]
+id = "thomas-aquinas-super-psalmos-1863-parma-psalm-2-n6"
+binding_index = 161
+binding_sha256 = "415b987d86a8e6c1d5599235c2cd62dd68f613ea17057650ca0c8bb13d23209f"
+source_id = "passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6"
+source_fingerprint = "sha256:6d721de471e1d672bfb753a0069be0dcb8ab52f560373433b2e6c1ca3d3b9538"
+locus = "2.n6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2, n. 6. The nations are his by a double right, inheritance and merit; he willed to ask for what was his own. The passage is verified and its link reaches Ps 2:8."
+passage_ids = ["passage.thomas-aquinas.super-psalmos.1863-parma.psalm-2-n6"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-epistolae-ad-hebraeos-2026-sophia-scriptura-pg82-greek-1-4"
+binding_index = 162
+binding_sha256 = "a1b135b3411d528802fca4d93991c92e2bee126e155f44330befad0e05d869f9"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-4"
+source_fingerprint = "sha256:e57f315d9114d2dfc18369df26751aa31327d792df138f74817575bfd38a3a13"
+locus = "Heb 1:4 (sec. 1.4)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:4. As God, maker and Lord of the angels; as man, set above them after the Resurrection. Supports only; the censure of his writings against Cyril is noted in research/scope.md, section 5. The passage is verified and its link reaches Heb 1:4."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-4"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-epistolae-ad-hebraeos-2026-sophia-scriptura-pg82-greek-1-5"
+binding_index = 163
+binding_sha256 = "eee2fff642eb73b2161d7eed306aa6352ec4460fb84693ad9dd2c8956fd967a7"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-5"
+source_fingerprint = "sha256:3d3b6eafcbc811e7ee007f38c5622fe31c786b982603bbeb019d00d20e098b32"
+locus = "Heb 1:5 (sec. 1.5)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:5. Today does not show the eternal birth but the one joined to time; maker of all as God and heir of all as man. Supports only; the censure of his writings against Cyril is noted in research/scope.md, section 5. The passage is verified and its link reaches Heb 1:5."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-5"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-epistolae-ad-hebraeos-2026-sophia-scriptura-pg82-greek-1-6"
+binding_index = 164
+binding_sha256 = "0bb073980a1bd04ffa9f299e759a1fc152846a800112d0b8e404bd39a318dc38"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-6"
+source_fingerprint = "sha256:ee27e0d4a306db227f73ef7c0e7c77e026961728e1ce3f4e4c3d7c374dcc1f5d"
+locus = "Heb 1:6–12 (sec. 1.6)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:6. In the world as God, he came as man; Only-begotten as God and First-born as man. Supports only; the censure of his writings against Cyril is noted in research/scope.md, section 5. The passage is verified and its link reaches Heb 1:6-12."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-6"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-in-psalmos-2026-sophia-scriptura-pg80-greek-psalm-97"
+binding_index = 165
+binding_sha256 = "2580b54ab4c895c0634cd846e01778c7f23aff14d6618cba9c1bb9d761b34fc1"
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-97"
+source_fingerprint = "sha256:b12ae9f1869f07dbe509abbf61eed2e15f8dc6516771e9e99ff194eaa6c251a0"
+locus = "Psalm 97"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97. Both comings, and chiefly the first; the nations share by faith. Supports only. The passage is verified and its link reaches Ps 97:1-9."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-97"]
+
+[[sources]]
+id = "theophylact-of-ohrid-expositio-in-epistolam-ad-hebraeos-1864-paris-pg125-hebrews-1-2-heir"
+binding_index = 166
+binding_sha256 = "0a68ed30b0196b7aeba816de0174106c32e1ab15b43bc55a2f8b1d0db5b02ed3"
+source_id = "passage.theophylact-of-ohrid.expositio-in-epistolam-ad-hebraeos.1864-paris-pg125.hebrews-1.2-heir"
+source_fingerprint = "sha256:37cefbf40f0fbcf59725c33dcfc483b37ba1e839dc1ff1562c779b6d6298dbbb"
+locus = "1.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:2. Two lordships: the one he has by nature, and the willing one given him as man when all come to know him. Supports only. The passage is verified and its link reaches Heb 1:2."
+passage_ids = ["passage.theophylact-of-ohrid.expositio-in-epistolam-ad-hebraeos.1864-paris-pg125.hebrews-1.2-heir"]
+
+[[sources]]
+id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-scriptura-pg27-greek-97"
+binding_index = 167
+binding_sha256 = "6fb7c7bc7f05676f3d8bbcf0e4e1905508332f8514d7f419935aaf7bed05ef75"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.97"
+source_fingerprint = "sha256:45b4b81d5bab256f14084412d53cf2a867cb000ef2bcf8f56612bd4b3061a46a"
+locus = "97"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97. The first coming; no place without a share in Christ's kingdom. The authorship is not secure, so it supports only. The passage is verified and its link reaches Ps 97:1-9."
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.97"]
+
+[[sources]]
+id = "eusebius-of-caesarea-commentaria-in-psalmos-2026-sophia-scriptura-pg23-24-greek-ps-97"
+binding_index = 168
+binding_sha256 = "58b7620d9593c329b8874424a3b619e596b0ef074919f92154c6fdf818cfcded"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-97"
+source_fingerprint = "sha256:4780826f0ceee9896106556306753bf11ec6b14b9802fea12c9defc65ea21e65"
+locus = "97.1–97.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97. The ends of the earth saw when the Gospel was preached to all nations. Supports only. The passage is verified and its link reaches Ps 97:1-9."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-97"]
+
+[[sources]]
+id = "didymus-the-blind-fragmenta-in-psalmos-2026-sophia-scriptura-pg39-greek-psalm-097"
+binding_index = 169
+binding_sha256 = "d0cc12c719e469f9479a0e3aa7d32c2258cc4c36eeebc2f2393e39b5a164c25a"
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-097"
+source_fingerprint = "sha256:89f8d2025dfefdcebfcf9770438e1050470f0cec11203b9ccbe1821f7528bad6"
+locus = "psalm-097"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97. The same as Eusebius, and a second sense. Supports only. The passage is verified and its link reaches Ps 97:3-9."
+passage_ids = ["passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-097"]
+
+[[sources]]
+id = "hesychius-of-jerusalem-fragmenta-in-psalmos-2026-sophia-scriptura-pg93-greek-97"
+binding_index = 170
+binding_sha256 = "2bb3c618440c25de4ec70eff8512f5d305c28607fa47de9d3e07dd1e32fb666f"
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.97"
+source_fingerprint = "sha256:8f177629215a27234faca1fcf89fd3d8b2a3e77006402bf83f752d3aaad6e8a9"
+locus = "97"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97. The nations looked on the salvation of God though they had not seen before. Supports only. The passage is verified and its link reaches Ps 97:1-8, Ps 98:1-9."
+passage_ids = ["passage.hesychius-of-jerusalem.fragmenta-in-psalmos.2026-sophia-scriptura-pg93-greek.97"]
+
+[[sources]]
+id = "robert-bellarmine-commentary-on-the-book-of-psalms-1874-paris-vives-psalm-2-explanation-7"
+binding_index = 171
+binding_sha256 = "817becdc59dae6d75f2a4d07a5258e0c6577a575b3fb8e4e434ee52147ad3cf8"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-2-explanation-7"
+source_fingerprint = "sha256:6c3474ada3f84927a6db7541f92907cf6f1e82372a36756be48c4599684e5f81"
+locus = "Psalm 2, explicatio 7 (Vivès, I, 16a–b, PDF 18)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2, explanation of v. 7. Three literal senses of today: eternity, the Resurrection, the birth in the flesh. Latin. The passage is verified and its link reaches Ps 2:7, Heb 1:5, Acts 13:33."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.psalm-2-explanation-7"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-hebraeos-lapide-org-latin-hebrews-chapter-1-verse-5"
+binding_index = 172
+binding_sha256 = "4a6e90d84d3e34bf35c18374b991bebe569af7bcfcdcee95aefa345435fc0c7c"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-5"
+source_fingerprint = "sha256:7e3fd068a2098a4596c9d883b41448ca91e4a48f3f906778a87fd96b80ae4d9f"
+locus = "Hebrews 1, Versus 5: Cui Enim Dixit Aliquando Angelorum: Filius Meus Es Tu, Ego Hodie Genui Te? Et Rursum: Ego Ero Illi in Patrem, et Ipse Erit Mihi in Filium"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:5. A list of the authors on today. He counts Chrysostom for the eternal birth; Chrysostom's own homily says that today seems said of the flesh. Supports only. The passage is verified and its link reaches Heb 1:5, Ps 2:7, 2Kings 7:14."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-5"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-epistolam-ad-hebraeos-lapide-org-latin-hebrews-chapter-1-verse-6"
+binding_index = 173
+binding_sha256 = "74ff76f7fba159812201bc7c244055ce7908a06d1515a8bc29d5418b2303582a"
+source_id = "passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-6"
+source_fingerprint = "sha256:ae5a16b7a86bed7629ee5138cbb49c17e477950d199763cc3fd52e81a43dc245"
+locus = "Hebrews 1, Versus 6: Et Cum Iterum Introducit Primogenitum in Orbem Terrae, Dicit: Et Adorent Eum Omnes Angeli Dei"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:6. The opinions on the entry into the world; he prefers the Resurrection or the judgment. Supports only. The passage is verified and its link reaches Heb 1:6, Ps 96:7, Deut 32:43."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-epistolam-ad-hebraeos.lapide-org-latin-hebrews.chapter-1-verse-6"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-ioannem-lapide-org-latin-chapter-1-verse-14"
+binding_index = 174
+binding_sha256 = "b4ba11967e2910619933d73d1748b5e920857eae33df5e72db37f4d53b7aedb8"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-14"
+source_fingerprint = "sha256:6c4d340d4764cdb3b6a8d9e2da4e55ecb0158cb9c6334ef11f56aef404d3222a"
+locus = "John 1:14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:14. Flesh for the whole man, against Apollinaris. Supports only. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-14"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-evangelium-secundum-ioannem-lapide-org-latin-chapter-1-verse-13"
+binding_index = 175
+binding_sha256 = "b29f58c2db0d7360318688c2b912910ff0b807f3af1a3ce96f103248e7e5e113"
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-13"
+source_fingerprint = "sha256:7023ab7082ad5c6890733a3e266f4ce1a6e6a076cb42872fefb19103d278f988"
+locus = "John 1:13"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "on 1:13. Blood, flesh and man as three ways of naming human begetting. Supports only. The passage is verified and its link reaches John 1:13."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-ioannem.lapide-org-latin.chapter-1-verse-13"]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-183-1854-paris-bernard-in-nativitate-2-4-novam-commisturam"
+binding_index = 176
+binding_sha256 = "c6daa71375f5a1b08fbdf492407681d7287fd14adcdf24478cf02f9f3988f1f6"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-nativitate-2.4-novam-commisturam"
+source_fingerprint = "sha256:29bf8f290e1b06855f21d86751e1525ab674522ff804251a5c3e20d31d1e5eee"
+locus = "column-121"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "In Nativitate 2.4. The seal set on the new union is no image made, but the Image himself, splendour of glory. The passage is verified and its link reaches Heb 1:3, John 1:1-2, Ps 21:16."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-nativitate-2.4-novam-commisturam"]
+
+[[sources]]
+id = "augustine-sermo-293-1845-migne-pl38-293-5-caro-factum"
+binding_index = 177
+binding_sha256 = "39a92d2e62a72e7a5806b3984977300b24d059e46290a03b45cca7daec02a6e2"
+source_id = "passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"
+source_fingerprint = "sha256:17d49615dc91928c4d66e9b22c20b7f9885dd66df70ece1d7bdced69c2cdc831"
+locus = "293.5"
+relationship = "liturgical-commentary"
+disposition = "admitted"
+reason = "If he came in his godhead alone, who could bear him? A man appeared among men, God hidden. The passage is verified and its link reaches John 1:14."
+passage_ids = ["passage.augustine.sermo-293.1845-migne-pl38.293.5-caro-factum"]
+
+[[sources]]
+id = "augustine-sermo-121-ccel-web-2026-09-17-121-4-5"
+binding_index = 178
+binding_sha256 = "c93afd5368237615ae51603a298dd106d86e3916e4a02451ba3aeb9153620fb4"
+source_id = "passage.augustine.sermo-121.ccel-web-2026-09-17.121.4-5"
+source_fingerprint = "sha256:7e2130033c77c170c03ab6014196b417a3a7dfe36bd0be116786a1ae6db1dc6b"
+locus = "121.4-5"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "How are they born of God who were first born of men? The Word was made flesh: a wondrous exchange. Read in English only, as a control, and never quoted. The passage is verified and its link reaches John 1:12-14."
+passage_ids = ["passage.augustine.sermo-121.ccel-web-2026-09-17.121.4-5"]
+
+[[sources]]
+id = "augustine-de-peccatorum-meritis-et-remissione-1886-npnf1-5-ccel-2-38"
+binding_index = 179
+binding_sha256 = "09d7e9841c176215a859fab9b81c8544fe5ff6a004b19c53cb1f9fdeffba51c5"
+source_id = "passage.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.2.38"
+source_fingerprint = "sha256:7e931c21072c4a89ed16f45eac1b10b8e45b643c2baefbb2cd2bd16156b92cd3"
+locus = "2.38"
+relationship = "analogue"
+disposition = "admitted"
+reason = "II.24.38. That God was born of flesh is more wonderful than that men are born of God. Read in English only, as a control, and never quoted. The passage is verified and its link reaches John 1:13-14."
+passage_ids = ["passage.augustine.de-peccatorum-meritis-et-remissione.1886-npnf1-5-ccel.2.38"]
+
+[[sources]]
+id = "methodius-of-olympus-symposium-clark-anf6-ccel-web-2026-11-30-8-9"
+binding_index = 180
+binding_sha256 = "cfc213a361a046d60d6d93f71cfdd0f2ed6c4a9e8518aac00921ad66903b5ceb"
+source_id = "passage.methodius-of-olympus.symposium.clark-anf6-ccel-web-2026-11-30.8.9"
+source_fingerprint = "sha256:19851f2505c8cd93b50af635347e28deae8727f5c1b4ea625416f0175d41068c"
+locus = "8.9"
+relationship = "analogue"
+disposition = "admitted"
+reason = "VIII.9. Today: he who was before the ages is begotten on earth, that is, made known; and he is born in those who come to know him. Read in English only, as a control, and never quoted. The passage is verified and its link reaches Ps 2:7."
+passage_ids = ["passage.methodius-of-olympus.symposium.clark-anf6-ccel-web-2026-11-30.8.9"]
+
+[[sources]]
+id = "jerome-adversus-iovinianum-2026-12-24-npnf2-6-ccel-2-29-we-are-privileged"
+binding_index = 181
+binding_sha256 = "198e37cf7d2755de36e10ab787dadb19959d8aa26843a06496e6a8ab9bcdbcff"
+source_id = "passage.jerome.adversus-iovinianum.2026-12-24-npnf2-6-ccel.2.29-we-are-privileged"
+source_fingerprint = "sha256:5b74a1a86db0f232840ff0f2f1b37cd4a3b2d60df81039412d1d5f4212cef6d7"
+locus = "2.29"
+relationship = "analogue"
+disposition = "admitted"
+reason = "II.29. We share in God by grace and not by nature; the Word was made flesh that we might pass from the flesh into the Word. Read in English only, as a control, and never quoted. The passage is verified and its link reaches John 1:12-14, John 6:57-59, John 17:23, 1John 4:13 and further places."
+passage_ids = ["passage.jerome.adversus-iovinianum.2026-12-24-npnf2-6-ccel.2.29-we-are-privileged"]
+
+[[sources]]
+id = "irenaeus-adversus-haereses-2026-10-13-anf-ccel-3-19-2"
+binding_index = 182
+binding_sha256 = "ce1bbacb7118994affb2ecbf70855c9c3bf359d3cb71c63dcc5ba2aacc0b5e42"
+source_id = "passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.19.2"
+source_fingerprint = "sha256:f9d2175f67bac4b1621ae305e888dc83d83eb1e60541a50280180ee83e453836"
+locus = "3.19.2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III.19.2. He uses the words of Jn 1:13 of Christ himself, in the singular, and names both births. The English is a control and is never quoted; the words of Jn 1:13 were read also in the Latin of PG 7, col. 940, which has the singular, natus est. The passage is verified and its link reaches John 1:13, Is 53:8, Is 9:6, Is 53:2 and further places."
+passage_ids = ["passage.irenaeus.adversus-haereses.2026-10-13-anf-ccel.3.19.2"]
+
+[[sources]]
+id = "john-chrysostom-in-principium-actorum-2026-sophia-scriptura-pg51-greek-3-6"
+binding_index = 183
+binding_sha256 = "9878b457065e4739a1ccb245e7d47758dae01cfbf7110938e72101c11fcbb5d4"
+source_id = "passage.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek.3-6"
+source_fingerprint = "sha256:02d7522d9d3fbeb1cffb21b098108d90c7792c6c56b29a87c582caf8d2d356f7"
+locus = "3.6"
+relationship = "analogue"
+disposition = "admitted"
+reason = "III.6. The first birth begins with tears; the second is of grace and full of joy. The passage is verified and its link reaches John 1:12-13."
+passage_ids = ["passage.john-chrysostom.in-principium-actorum.2026-sophia-scriptura-pg51-greek.3-6"]
+
+[[sources]]
+id = "augustine-in-iohannis-evangelium-tractatus-2026-sophia-scriptura-pl35-latin-tractate-024"
+binding_index = 184
+binding_sha256 = "824c40d293a86c6b68ed0f9505e925ba961b7181b4334862b506159fa2a2d93d"
+source_id = "passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"
+source_fingerprint = "sha256:58d54dd85826fe78e947101fc1ea079a7dc31dff8637e0e5691d04e62aa7ffde"
+locus = "24.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "24.7. Section 7 only: magni consilii Angelus, the title that the Entrance antiphon sings, in Augustine's Latin. The passage is verified and its link reaches John 6:1-14, Deut 18:18, Is 9:6, Is 63:9 and further places."
+passage_ids = ["passage.augustine.in-iohannis-evangelium-tractatus.2026-sophia-scriptura-pl35-latin.tractate-024"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-3-9-6"
+binding_index = 185
+binding_sha256 = "93aec4a1f3ad3e39ecf2df204292ef0dbfd3f7cc4e1c5b99879adece3dbe0232"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"
+source_fingerprint = "sha256:c0d36fd707ff5cf74d95774a074edf55f6599f2ee0dbcc2f775cbe46105ec972"
+locus = "3.9.6"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 9:6-7. The Latin of the place read in Spanish: Jerome gives the Septuagint's one title as magni consilii nuntius and then angelus. The passage is verified and its link reaches Is 9:6-7, Is 7:14-16, Is 8:3-4, Ps 71:7."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-9-6"]
+
+[[sources]]
+id = "bede-retractatio-in-actus-apostolorum-2026-12-23-migne-pl92-wikisource-13-33"
+binding_index = 186
+binding_sha256 = "9fa6c1ae18dcd426bb973b2e1f2bebf0a599d4fd8c6eb32d7f5550e6dfaba8d6"
+source_id = "passage.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.13-33"
+source_fingerprint = "sha256:b813d6d041413b61728c2fa4d1d46154d131734444213a0bca432f8810e8dbce"
+locus = "On Acts 13:33 (PL 92, col. 1023B–C)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "13:33, the later work. After the words of Scripture it is a quotation of Hilary, in two pieces: today is said of the first-born from the dead, on the day of the Resurrection. Bede adds no word of his own. The passage is verified and its link reaches Acts 13:33, Ps 2:7."
+passage_ids = ["passage.bede.retractatio-in-actus-apostolorum.2026-12-23-migne-pl92-wikisource.13-33"]
+
+[[sources]]
+id = "gregory-of-nyssa-homiliae-in-ecclesiasten-2026-sophia-scriptura-pg44-greek-2"
+binding_index = 187
+binding_sha256 = "b4b4394761d57a6cfa145888e820ef3e3ccca3a3f46e2eda57551d3edaec1fb2"
+source_id = "passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.2"
+source_fingerprint = "sha256:d37146e68f51a30873cf7205b24490fbaeca36ada14cfc69f790e3e66a4eeeb3"
+locus = "2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Homily 2. On Ps 2:7, near the head of the homily: he who made all is said to be begotten today, so that a word of time may show the birth in time through the flesh and not the existence before the ages. Only that passage was read closely. The electronic text misprints one letter of the word for of time. The passage is verified and its link reaches Eccles 1:12-2:3, Ps 2:7."
+passage_ids = ["passage.gregory-of-nyssa.homiliae-in-ecclesiasten.2026-sophia-scriptura-pg44-greek.2"]
+
+[[sources]]
+id = "john-chrysostom-homilies-on-john-2026-sophia-scriptura-pg59-greek-homily-15"
+binding_index = 188
+binding_sha256 = "f8a802fd0d350754b7b32ab3e4415b0e8e7c51c9b8d97abb23db12882445c006"
+source_id = "passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"
+source_fingerprint = "sha256:20e07e952f4981a4b5312240a126bd899880ffacca61cf32e6168b1527d6328d"
+locus = "15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Homily 15, on 1:18. He asks what we shall say to Isaiah, who saw the Lord on his throne, and to Ezekiel, Daniel, Moses and Jacob; it was all condescension and not a sight of the bare essence; the showing came through the flesh, not in the essence. The electronic text is faulty in places, not in the words the study may render. The passage is verified and its link reaches John 1:18."
+passage_ids = ["passage.john-chrysostom.homilies-on-john.2026-sophia-scriptura-pg59-greek.homily-15"]
+
+[[sources]]
+id = "hesychius-of-jerusalem-fragmenta-in-acta-et-epistulas-2026-sophia-scriptura-pg93-greek-3"
+binding_index = 189
+binding_sha256 = "d04c0b3afc1c69261f9d84b889f9cd925eb08ffb48e64f5b3ee057507ca739aa"
+source_id = "passage.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek.3"
+source_fingerprint = "sha256:27043a56446c9411bdc5d7f5afa42fc1bb953d41ab81a7f39d3da811fb4ef1a1"
+locus = "3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On Acts 13:33, a few lines: the words fit the incarnation, since today and tomorrow belong to days. Supports only. The passage is verified and its link reaches Acts 13:33."
+passage_ids = ["passage.hesychius-of-jerusalem.fragmenta-in-acta-et-epistulas.2026-sophia-scriptura-pg93-greek.3"]
+
+[[sources]]
+id = "cassiodorus-expositio-psalmorum-2026-12-30-latin-monumenta-ps2-14"
+binding_index = 190
+binding_sha256 = "d3c51ce4ea094e2063ca462552d99f04693264b159893e529bee4b36f9a01f54"
+source_id = "passage.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.ps2-14"
+source_fingerprint = "sha256:a1d00938fd6b3a57b894d028b814e45312bedf983b10a6f3e8a51bb3ef6fceb3"
+locus = "2.14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2:7. Today shows that he is coeternal: with God it has no beginning and no end. Supports only. The passage is verified and its link reaches Ps 2:6-7."
+passage_ids = ["passage.cassiodorus.expositio-psalmorum.2026-12-30-latin-monumenta.ps2-14"]
+
+[[sources]]
+id = "ambrose-enarrationes-in-xii-psalmos-davidicos-2026-sophia-scriptura-csel64-latin-40-11-14"
+binding_index = 191
+binding_sha256 = "3d095c19799791846b5d52e1afe601ccdd69b0d80be43fa8f352fda8c5d849f0"
+source_id = "passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.40-11-14"
+source_fingerprint = "sha256:2d91306f509e076bd263fc2810b38079132d4f9e322ff8d1353edf99b2e35d9a"
+locus = "40.11-14"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Ps 40, sections 11-14. The Father received him at his birth and at his rising, for he was without sin; so the Father says today, acknowledging in him the privilege of his own begetting. Another use of the verse than that of De fide V.1. The passage is verified and its link reaches Ps 40:11-14, Ps 2:7."
+passage_ids = ["passage.ambrose.enarrationes-in-xii-psalmos-davidicos.2026-sophia-scriptura-csel64-latin.40-11-14"]
+
+[[sources]]
+id = "augustine-in-epistulam-iohannis-ad-parthos-tractatus-decem-sophia-scriptura-migne-latin-homily-2"
+binding_index = 192
+binding_sha256 = "e922ef2eed78a8db4d1e4870d6f9540d52f2417b2ef231d7f86bbf734a117ed3"
+source_id = "passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-2"
+source_fingerprint = "sha256:46b94e429d6b6639c3412cd66f5b3aec10bff1a32de93475c1a2c04c4735b3dc"
+locus = "2"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Tractate 2, on 1 Jn 2:13. The one day of eternity has neither yesterday nor tomorrow; of it the Father says today. The passage is verified and its link reaches 1John 2:12-17, Luke 24:13-35, Ps 2:7."
+passage_ids = ["passage.augustine.in-epistulam-iohannis-ad-parthos-tractatus-decem.sophia-scriptura-migne-latin.homily-2"]
+
+[[sources]]
+id = "augustine-enchiridion-ad-laurentium-2026-12-24-npnf1-3-ccel-49"
+binding_index = 193
+binding_sha256 = "e02c420fff0064fd0676ba0f934289ed732ea17b1e2d4623886cc2e1589c1b1b"
+source_id = "passage.augustine.enchiridion-ad-laurentium.2026-12-24-npnf1-3-ccel.49"
+source_fingerprint = "sha256:3596ace33aae720f3eba865b62c16bbc3e28cc3293074a034875d97868aa1ab9"
+locus = "49"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Chapter 49. The words of Ps 2:7, as heard after the baptism of Christ, name no day of time but the one day of eternity. Read in English only, as a control, and never quoted. The passage is verified and its link reaches Ps 2:7, Matt 3:3, Matt 3:11, Matt 3:13-17."
+passage_ids = ["passage.augustine.enchiridion-ad-laurentium.2026-12-24-npnf1-3-ccel.49"]
+
+[[sources]]
+id = "justin-martyr-dialogus-cum-tryphone-ccel-web-2026-10-13-88"
+binding_index = 194
+binding_sha256 = "c1e52a7190ce3ddde607ddd76b9587561b677ebe41e9c490b65ef7982e619098"
+source_id = "passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.88"
+source_fingerprint = "sha256:399a52cd7d1113ed8636f6c41ca7be7284a206fcd61009e736f2a7db13453053"
+locus = "88"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "Chapter 88. The words of Ps 2:7 at the Jordan: his birth comes about for men when they come to know him. Read in English only, as a control, and never quoted. The passage is verified and its link reaches Ps 2:7, Is 11:2, Matt 3:13-17."
+passage_ids = ["passage.justin-martyr.dialogus-cum-tryphone.ccel-web-2026-10-13.88"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-in-psalmos-2026-sophia-scriptura-pg80-greek-psalm-2"
+binding_index = 195
+binding_sha256 = "561ce5e57e823af3fc7f24c76992bd12cb23534571f0d7c2e1a793c150bda2bd"
+source_id = "passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-2"
+source_fingerprint = "sha256:2592a5fbc23bc958d1efcbd7c70d1d5a4f6644995451f751dc7a855f0df5ac37"
+locus = "Psalm 2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2. No one would give verse 7 to the godhead of Christ; as man he hears it, and as man he receives the lordship that he has by nature as God, who made all things (Jn 1:3). The pages on verses 7 and 8 were read closely. Supports only. The passage is verified and its link reaches Ps 2:1-13."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-in-psalmos.2026-sophia-scriptura-pg80-greek.psalm-2"]
+
+[[sources]]
+id = "eusebius-of-caesarea-commentaria-in-psalmos-2026-sophia-scriptura-pg23-24-greek-ps-2"
+binding_index = 196
+binding_sha256 = "96500bf5a0d6c0afff86dda7c6d2640c551400939147f16d19868f4e67497636"
+source_id = "passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-2"
+source_fingerprint = "sha256:cc33cdaf983fddcdb08f8f25d2134ad5d464890e44dfde1798721989ca9f0de7"
+locus = "2.1–2.5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2. Today is a name of time, and so it is said of the birth in time. The page on verse 7 was read closely. Supports only. The passage is verified and its link reaches Ps 2:1-13."
+passage_ids = ["passage.eusebius-of-caesarea.commentaria-in-psalmos.2026-sophia-scriptura-pg23-24-greek.ps-2"]
+
+[[sources]]
+id = "athanasius-of-alexandria-expositiones-in-psalmos-2026-sophia-scriptura-pg27-greek-2"
+binding_index = 197
+binding_sha256 = "2ba19ad27c86122b2f5fe4b46aaf1c7db6d49fba8f7e888365fae41e7253c63e"
+source_id = "passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.2"
+source_fingerprint = "sha256:e357e95dab7a246d849510ac0d14cc08d15053f32a300ff9960cae5358716b55"
+locus = "2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2. You are shows the birth before the ages, and today the birth in the flesh. The authorship is not secure, so it supports only. The passage is verified and its link reaches Ps 2:1-13."
+passage_ids = ["passage.athanasius-of-alexandria.expositiones-in-psalmos.2026-sophia-scriptura-pg27-greek.2"]
+
+[[sources]]
+id = "didymus-the-blind-fragmenta-in-psalmos-2026-sophia-scriptura-pg39-greek-psalm-002"
+binding_index = 198
+binding_sha256 = "03dc386cbdacf0a9c107a4240d5d1a0ec52687dc0e996988d0ce3d495245270c"
+source_id = "passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-002"
+source_fingerprint = "sha256:fefbc8ee4a5d9015c92cb93933c43a3a129480b65ca92cbdfad2f83463349813"
+locus = "psalm-002"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2:8. Ask of me is said for our sake and not for the Son's: nothing is added to him, but to those who need him. Supports only. The passage is verified and its link reaches Ps 2:8."
+passage_ids = ["passage.didymus-the-blind.fragmenta-in-psalmos.2026-sophia-scriptura-pg39-greek.psalm-002"]
+
+[[sources]]
+id = "jerome-commentariorum-in-epistolam-ad-galatas-2026-sabbatismus-spanish-liber-2-4-7"
+binding_index = 199
+binding_sha256 = "9150fc43f59369d1a89c889ef5690f8e6cbe4b24796ee5843bdd4daf2b09e55d"
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.liber-2-4-7"
+source_fingerprint = "sha256:0e2f522bee87f028599741184f3305da29317081d69b18680cd50f24178e323f"
+locus = "liber-2.4.7"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "II, on Gal 4:7. We are heirs with the Father's heir, Christ, who speaks in Ps 2:7-8 in the person of the man assumed. In Spanish. The passage is verified and its link reaches Gal 4:7, Ps 2:7-8."
+passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sabbatismus-spanish.liber-2-4-7"]
+
+[[sources]]
+id = "thomas-aquinas-expositio-super-isaiam-ad-litteram-1863-parma-isaiah-9-1-5"
+binding_index = 200
+binding_sha256 = "447c78e5a92aa24d77d894ae958b660b42bb40a45ca40d329745723b1acd286f"
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"
+source_fingerprint = "sha256:bef76a179ddcf92b561a13a74d90373c36d03f67180dd47874eb06f11c9e8e65"
+locus = "9:1-5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 9:1-5. He sets the page in the wars of Assyria: the third attack is that of Sennacherib on Judah and Jerusalem, and the people in darkness are those of Judea, to whom safety is promised. The passage is verified and its link reaches Is 9:1-5."
+passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-1-5"]
+
+[[sources]]
+id = "thomas-aquinas-expositio-super-isaiam-ad-litteram-1863-parma-isaiah-9-6-7"
+binding_index = 201
+binding_sha256 = "6f8cec9d35a76084aaa7781192f59328237a421b46dd56b42e7d19c068d4b9eb"
+source_id = "passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-7"
+source_fingerprint = "sha256:4fb1af54045ad4fda79e098680f740f0ac278adcf158987184aeb0b7a9cf1849"
+locus = "9:6-7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 9:6-7. The child is Christ, and the shoulder the cross. He reports that Jews explain the words of Hezekiah, and answers that his kingdom was not made firm for ever and that the names do not fit him. The passage is verified and its link reaches Is 9:6-7."
+passage_ids = ["passage.thomas-aquinas.expositio-super-isaiam-ad-litteram.1863-parma.isaiah-9-6-7"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-7-14"
+binding_index = 202
+binding_sha256 = "e3f5c6034b476990c181a0e4dcd9cefa01f17c442eea34a469d8a23dbf1c50c1"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-14"
+source_fingerprint = "sha256:b806f1dee27c2fb64a4e2f24807f23a365972591766bb04f5553fa0674c4bebc"
+locus = "3.7.14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 7:14-15. The Hebrews think that Emmanuel is Hezekiah; he answers from the ages in Kings that Hezekiah was nine years old when Ahaz began to reign. He also reports a Christian who took Emmanuel for a son of the prophet, a type of Christ. The passage is verified and its link reaches Is 7:14-15."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-14"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sabbatismus-spanish-3-7-16"
+binding_index = 203
+binding_sha256 = "ffc4ded60dbff468896bc88f94891caf4b049233515e9549377aa0f3d085cf61"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-16"
+source_fingerprint = "sha256:e1b25bd9ef1391793b313237787bfb5bf873d119120b48e510740b169d7809de"
+locus = "3.7.16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 7:16. The same answer: Hezekiah was thirty-one when Samaria fell, and no small child. The passage is verified and its link reaches Is 7:16."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sabbatismus-spanish.3-7-16"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-3-7-14"
+binding_index = 204
+binding_sha256 = "e272030c27fe0fca7b458d1a40a5f4126198afaf63b17a9f829f262cd5ee62a1"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-14"
+source_fingerprint = "sha256:4c967342bdc622fe932de07b2b517d7195cfb0153ec7886606fbbbf02f302f58"
+locus = "3.7.14"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 7:14-15, the Latin. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Is 7:14-15."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-14"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-3-7-16"
+binding_index = 205
+binding_sha256 = "f99e02371be812807d91ea21654d994ab8337637d082c7b420a9dcb4f33e8b53"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-16"
+source_fingerprint = "sha256:4661b2f9fd33ea6274564907ec226ed501ccb2ecee4f4cb2c991d597f2ff16ea"
+locus = "3.7.16"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III, on 7:16, the Latin. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Is 7:16."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.3-7-16"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-14-52-7"
+binding_index = 206
+binding_sha256 = "ea1d858d67220ff10ff9f4b3241c7f45385d34dad69eeadb9c683cde79b78ba7"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-7"
+source_fingerprint = "sha256:69c378adb89883e3e66ba48d1f521f7f5aa680c9eda27136b5685f7568d43453"
+locus = "14.52.7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "XIV, on 52:7-8, the Latin. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Is 52:7-8, Eph 2:17, Matt 7:11, Luke 11:13 and further places."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-7"]
+
+[[sources]]
+id = "jerome-commentarii-in-isaiam-2026-sophia-scriptura-pl24-latin-14-52-9"
+binding_index = 207
+binding_sha256 = "233b2e3acba5409419c94646682a33f84afd478c1794cf8c52789d6f83769d48"
+source_id = "passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-9"
+source_fingerprint = "sha256:f6b96d0449d67323105288ea7ef3dd70411674a29b6fd621eadb0bd28a1ac97c"
+locus = "14.52.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "XIV, on 52:9-15, the Latin. The people had been led captive and the city burned; then the Word dwelt among us and the waste places were restored. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Is 52:9-15."
+passage_ids = ["passage.jerome.commentarii-in-isaiam.2026-sophia-scriptura-pl24-latin.14-52-9"]
+
+[[sources]]
+id = "jerome-commentariorum-in-epistolam-ad-galatas-2026-sophia-scriptura-pl26-latin-liber-2-4-7"
+binding_index = 208
+binding_sha256 = "cad2811a01e2eebf61f2154eae8cbbaa1d03676d241801e56da7d9e795cab5c9"
+source_id = "passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7"
+source_fingerprint = "sha256:81b2c326ea742e14321fa5f4744f56819660a7ebf789150c5d6537a2bb608898"
+locus = "liber-2.4.7"
+relationship = "doctrinal-illumination"
+disposition = "admitted"
+reason = "II, on Gal 4:7, the Latin: ex persona hominis assumpti. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Gal 4:7, Ps 2:7-8."
+passage_ids = ["passage.jerome.commentariorum-in-epistolam-ad-galatas.2026-sophia-scriptura-pl26-latin.liber-2-4-7"]
+
+[[sources]]
+id = "hilary-of-poitiers-tractatus-super-psalmos-2026-sophia-scriptura-csel22-latin-ps-2"
+binding_index = 209
+binding_sha256 = "50385fb5c4dcb182590145325d60c0ddbcdbcab093e3636597b85edc69b2c873"
+source_id = "passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2"
+source_fingerprint = "sha256:2cf6dac09037eee0b7536d8f6456c36fb762b1ca196f3c687ec85af1e204bf1f"
+locus = "2.1-50"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 2, the Latin. Read at the sentences used, on verse 7. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Ps 2:1-13."
+passage_ids = ["passage.hilary-of-poitiers.tractatus-super-psalmos.2026-sophia-scriptura-csel22-latin.ps-2"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-5-21"
+binding_index = 210
+binding_sha256 = "3a35890a7327d229de458134177b81b2adb94450f65d7955d01a8d1254dc7581"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"
+source_fingerprint = "sha256:e1ae21c679b9bdf5e3e07e48ba33b92d3102ae6be777ba8e46e114421db398ee"
+locus = "1.5.21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.5, on 9:5-6. A true birth, against those who say that he only seemed to be born; the Son is given, for the Word became man not for himself. Some read the shoulder of the cross, and that is right; the prophet seems to mean strength. The electronic text is faulty in places; an English version was read beside it. The passage is verified and its link reaches Is 9:5-6."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-21"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-1-5-22"
+binding_index = 211
+binding_sha256 = "37c5c1e4cf2aa916421bf10f6409b7c4c0ef44a46db861cc2b16304b52363e1c"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"
+source_fingerprint = "sha256:2f75811152a3f5a37ff7dcaca401113c19c9d68c4b10657f8d91be22d057f390"
+locus = "1.5.22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.5, on 9:6-7. The rule is over the whole world and no longer over Judea alone; the throne of David shows that he came to free the Jews. An English version was read beside the Greek. The passage is verified and its link reaches Is 9:6-7."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.1-5-22"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-1"
+binding_index = 212
+binding_sha256 = "0455dd52e53618cda29e1f940d793072927f11eebe49362534e4ad49f6dae85b"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-1"
+source_fingerprint = "sha256:f5ae22ecd9f177b5cd934738b30e61cf722ed99ca556ccddf75582cd40a70805"
+locus = "5.1.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:1. Zion and Jerusalem are not simply the cities of stone but the Church from Jews and nations; what happened in history is a figure of the spiritual. An English version was read beside the Greek. The passage is verified and its link reaches Is 52:1."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-1"]
+
+[[sources]]
+id = "cyril-of-alexandria-commentarius-in-isaiam-2026-sophia-scriptura-pg70-greek-5-1-3"
+binding_index = 213
+binding_sha256 = "28f00a54fcef140fca1c5b65a0cbc9e1d201e578ad8a390aa2ec99c44e7bb9e1"
+source_id = "passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-3"
+source_fingerprint = "sha256:08a85c276fcdfe3d20312908561f7539d916b31691af69b1743410578620a772"
+locus = "5.1.3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "V.1, on 52:3-5. He recalls Egypt, the captivity among the Assyrians and the Chaldeans, and its cause, and then redemption by Christ. An English version was read beside the Greek. The passage is verified and its link reaches Is 52:3-5."
+passage_ids = ["passage.cyril-of-alexandria.commentarius-in-isaiam.2026-sophia-scriptura-pg70-greek.5-1-3"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-isaiam-prophetam-lapide-org-latin-chapter-52-synopsis"
+binding_index = 214
+binding_sha256 = "172cfe2d1e573cb481afae63f8a60f5b82c358840ac72777e1d045c9935f6c92"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-52-synopsis"
+source_fingerprint = "sha256:5890e83a7c83f741b9c7b37936311ead4fa06fae5d4b45c07454954ce35cddb3"
+locus = "Isaiah 52, Synopsis"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Isaiah 52 as a whole: it promises the Jews freedom from the captivity of Babylon, and under it the freedom from sin that Christ brings. Supports only. The passage is verified and its link reaches Is 52:1-15."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-52-synopsis"]
+
+[[sources]]
+id = "cornelius-a-lapide-commentarius-in-isaiam-prophetam-lapide-org-latin-chapter-52-verse-7"
+binding_index = 215
+binding_sha256 = "fe8071b8baac1625e8369d943fbfcbd3fd8c4210a2107d70047e0b6f5ef016cf"
+source_id = "passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-52-verse-7"
+source_fingerprint = "sha256:7a5e37a6fd8ff83ef040cd9f94423555fc287f1e09ca7971b3c83fdff3ac0027"
+locus = "Isaiah 52:7"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 52:7. Some, as Thomas Aquinas and Hugh, explain it of the messenger of the way out of Babylon; he grants an allusion and takes it properly of the Gospel. Supports only. The passage is verified and its link reaches Is 52:7."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-isaiam-prophetam.lapide-org-latin.chapter-52-verse-7"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-8"
+binding_index = 216
+binding_sha256 = "58c672f9ede8f68afdce2d6290d5dd96bd53c9e489850fdf1b0b17dadaa7d20b"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.8"
+source_fingerprint = "sha256:3d7bfbe1047b55a9ae1a5289bdca49a6fd39b1e641895ca24ac920b830cc3a9d"
+locus = "97.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97:7-8, not sung at this Mass. The sea is moved: persecutions; the rivers clap their hands: works of joy. The passage is verified and its link reaches Ps 97:7-8."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.8"]
+
+[[sources]]
+id = "augustine-enarrationes-in-psalmos-latin-migne-corpus-corporum-wikisource-web-2026-09-05-97-9"
+binding_index = 217
+binding_sha256 = "622d3a77e8b1db8f1cd069a15a73f3a1a34bb4cade2144553f0a299fc9f47965"
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.9"
+source_fingerprint = "sha256:a2e72f5c467c1553275ae6b3b86d931653ce04cd710adde115df913970585d70"
+locus = "97.9"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "Ps 97:8-9, not sung at this Mass. The Lord comes to judge; he puts off his coming so as not to condemn when he comes. The passage is verified and its link reaches Ps 97:8-9."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.97.9"]
+
+[[sources]]
+id = "theodoret-of-cyrus-interpretatio-epistolae-ad-hebraeos-2026-sophia-scriptura-pg82-greek-1-10"
+binding_index = 218
+binding_sha256 = "42a33a5f53626590a26b669174ce36997137d4222d5282a5d4adcc32a25d1a52"
+source_id = "passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-10"
+source_fingerprint = "sha256:bd69f54bab6bbf0d43c5921d8eed49c521b7b7d039fd442be608525a1fee3387"
+locus = "Heb 1:13–14 (sec. 1.10)"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "On 1:13-14. As man he shares the seat at the right hand, for as God his throne is for ever; the angels are sent to serve for the salvation of men. Supports only. The passage is verified and its link reaches Heb 1:13-14."
+passage_ids = ["passage.theodoret-of-cyrus.interpretatio-epistolae-ad-hebraeos.2026-sophia-scriptura-pg82-greek.1-10"]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-54-1881-paris-garnier-leo-sermo-29-3"
+binding_index = 219
+binding_sha256 = "e8ee25a4b910678ac5b2ffbe39b874e106e705454f65fae808ba2f36e061df58"
+source_id = "passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-29.3"
+source_fingerprint = "sha256:071ce0884d4f4bd9eef06522f2ac09a70a13a53a4f56f554b86145e4af07479a"
+locus = "column-229"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The Latin of Sermo 29, 3. Read to compare the published Spanish at the sentence used; they agree. The passage is verified and its link reaches Ps 97:2, Ps 2:7-8, Rom 8:15, Rom 8:17 and further places."
+passage_ids = ["passage.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.leo-sermo-29.3"]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-54-1881-paris-garnier-ia-djvu-text-581056f8"
+binding_index = 220
+binding_sha256 = "48d3ca864ec10a9f199f350080a468583686bc6c4f0b15bfcafa1bbe7ee8c31c"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-54.1881-paris-garnier.ia-djvu-text-581056f8"
+source_fingerprint = "sha256:22f02093b0e788f8008e57ac5d67d01ae970b188f719b76ee1f7688ff45b50b8"
+locus = "column-195; column-196; column-197; column-198; column-203; column-204; column-211; column-212; column-213; column-214; column-217; column-218; column-253; column-254"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "The machine text of PL 54, read to compare the Latin of Leo with the published Spanish at nine places. A machine text of a whole volume carries no passage of its own. The nine places are bound in the Spanish, each with its own row; where one explains a verse, the link is there."
+missing_criteria = ["verified-transcription", "scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-183-1854-paris-ia-djvu-text-44995734"
+binding_index = 221
+binding_sha256 = "7c3edd4389e91e7aec471f4031dc98f912715f58150265aae9fae0dbc2e78415"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.ia-djvu-text-44995734"
+source_fingerprint = "sha256:ba80b44158f6808dfcaec11a477f2f009d5ed4c9442d5e82a226c07ce7e2f33d"
+locus = "column-87; column-88"
+relationship = "doctrinal-illumination"
+disposition = "rejected"
+reason = "The machine text of PL 183, read to compare one Latin sentence of Bernard with the published Spanish. A machine text of a whole volume carries no passage of its own; the place is admitted in the Spanish at binding 144."
+missing_criteria = ["verified-transcription", "scripture-extent"]
+scripture_extents = []
+
+[[sources]]
+id = "felix-torres-amat-sagrada-biblia-1883-barcelona-montaner-y-simon-verse-text-10-2-samuel-733e5d3f"
+binding_index = 222
+binding_sha256 = "ae44245733f7567d14b03361d00f1badaf4112c63abddcb8569f12792bcdc4b0"
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-10-2-samuel-733e5d3f"
+source_fingerprint = "sha256:c06187f3b4bc9396fe6d564fc1180cddfcf83e4698d7888a9910c947a5f6097b"
+locus = "2Kings.7.11-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Bible text: Torres Amat at Nathan’s promise (2 Kings 7 in the Vulgate’s numbering), read for what Heb 1:5 quotes. It makes no comment."
+
+[[sources]]
+id = "united-states-conference-of-catholic-bishops-liturgical-calendar-dioceses-united-states-2026-usccb-pdf-4bd9add0"
+binding_index = 223
+binding_sha256 = "6ed3da9761cde0734c89d5e204f39463a1a96913bddb12f3770f7a257398bc63"
+source_id = "artifact.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2026.usccb-pdf-4bd9add0"
+source_fingerprint = "sha256:6b03a6d576295053daafb5d76c438d24b48393994e5795a1b2aad2a8dd0340c0"
+locus = "printed pp. 13 and 47"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A calendar. It gives the day’s entry for 25 December and no comment."
+
+[[sources]]
+id = "catholic-church-codex-iuris-canonici-1983-2026-12-26-spanish-vatican-web-cann1246-1248-sp-html-2a81b995"
+binding_index = 224
+binding_sha256 = "d6cf6ab524e2e6018aa56aad0e518d4fe03c09c7eafeadd003e31f487cffee02"
+source_id = "artifact.catholic-church.codex-iuris-canonici-1983.2026-12-26-spanish-vatican-web.cann1246-1248-sp-html-2a81b995"
+source_fingerprint = "sha256:cbd126dea9ecfa31a6eac30108e6ce714c1bafdc00dc89ed28aa85e33d725491"
+locus = "canon-1246; canon-1248"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Church law: the holy day of precept and how the precept is fulfilled. It comments on no passage of Scripture."
+
+[[sources]]
+id = "catholic-church-institutio-generalis-missalis-romani-2026-12-30-spanish-vatican-web-girm-html-df7b780f"
+binding_index = 225
+binding_sha256 = "f226087f5bb1d98b22128e7c77bf77e301786a69cb54bf599f742f4d3e8ae812"
+source_id = "artifact.catholic-church.institutio-generalis-missalis-romani.2026-12-30-spanish-vatican-web.girm-html-df7b780f"
+source_fingerprint = "sha256:404278162a1e93ed199921607a26f089e309b7ce099b8ef0fe486b07e11b8fd0"
+locus = "48; 51; 53; 61; 62; 63; 66; 68; 69; 74; 87; 137; 204; 346; 365; 372; 374"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical norm: the General Instruction in the Holy See’s Spanish, at the numbers that bear on this Mass. It comments on no passage of Scripture."
+
+[[sources]]
+id = "united-states-conference-of-catholic-bishops-liturgical-calendar-dioceses-united-states-2027-titulos-liturgicos-adviento-y-navidad"
+binding_index = 226
+binding_sha256 = "a53b2bac4f458f5383410b747bfbbe0c80880c911f7413c43b1a7aa0c4693229"
+source_id = "passage.united-states-conference-of-catholic-bishops.liturgical-calendar-dioceses-united-states.2027.titulos-liturgicos-adviento-y-navidad"
+source_fingerprint = "sha256:70c6b5feac0ac9a004cd69b1aa43b247947b7a5226447c922126a22be2fd11ca"
+locus = "titulos-liturgicos-adviento-y-navidad"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A list of liturgical titles in Spanish. It gives the name of the solemnity and no comment."
+
+[[sources]]
+id = "catholic-church-missale-romanum-2018-spanish-us-catholic-book-publishing-publisher-sample-pdf-778fcaf4"
+binding_index = 227
+binding_sha256 = "61b7ece463a17854742adbc4e6b1940f67def5fb09e326d21646c0337f42e8bd"
+source_id = "artifact.catholic-church.missale-romanum.2018-spanish-us-catholic-book-publishing.publisher-sample-pdf-778fcaf4"
+source_fingerprint = "sha256:f11119c461ec6bb4eb17a80856c05822bbdb2eb739692db91e26c419e65892df"
+locus = "PDF pp. 2-5 (index, printed pp. 5*-8*)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical book: the index in a publisher’s sample of the Spanish Misal. It has no page of this formulary and no comment."
+
+[[sources]]
+id = "catholic-church-missale-romanum-2018-spanish-us-liturgical-press-publisher-sample-pdf-2579deae"
+binding_index = 228
+binding_sha256 = "29e6763d3e95ddbdb30a0c9517c09ce30996d7a8210e659a89a56052cc4bdf23"
+source_id = "artifact.catholic-church.missale-romanum.2018-spanish-us-liturgical-press.publisher-sample-pdf-2579deae"
+source_fingerprint = "sha256:4bbfd38bf194b3f3cdd7a4c66c284980350436c847b37e7614e33ed0ff010f42"
+locus = "PDF pp. 2-4 (printed pp. 663-665)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "A liturgical book: Eucharistic Prayer I in a publisher’s sample of the Spanish Misal. It has no page of this formulary and no comment."
+
+[[sources]]
+id = "cyril-of-alexandria-commentary-on-john-1859-migne-pg73-book-01-john-01-18-visions"
+binding_index = 229
+binding_sha256 = "613316426ab1ce8fe28adb06110cb4e6299e216ddbf3601764abc7583fb2dc89"
+source_id = "passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"
+source_fingerprint = "sha256:4f342224766b91ae49b10053bbd123d14cd628d94f78a9bb7ab00ae7477bb46a"
+locus = "1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "I.10, on 1:18, the Greek as printed in PG 73 (Paris 1859), cols. 176-180, transcribed and checked on the page images. It has the three sentences that the study renders, all in col. 177: the Father is visible to the Son alone; the prophets do not claim to have seen what the nature of God is; from the beauty of creatures the power of their maker is seen. The words that stray into the electronic text do not stand here in the print. The passage is verified and its link reaches John 1:18."
+passage_ids = ["passage.cyril-of-alexandria.commentary-on-john.1859-migne-pg73.book-01-john-01-18-visions"]
+
+[[sources]]
+id = "irenaeus-adversus-haereses-migne-pg-7-paris-3-19-1"
+binding_index = 230
+binding_sha256 = "88142a340a42a7d385007d26f372b838be1256fd9b18436e156d39f3ff13fba8"
+source_id = "passage.irenaeus.adversus-haereses.migne-pg-7-paris.3.19.1"
+source_fingerprint = "sha256:b5a62191b76bc4e95c63e9968f0ba88d0616357c7ea2227e12fcc68e7b660aa1"
+locus = "3.19.1"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "III.19.1, the ancient Latin as printed in PG 7, cols. 938-940, checked on the page images. Read to compare the published Spanish at the sentence used; they agree. Man, which the Spanish has in brackets, is not in the Latin and is in the Greek quoted by Theodoret. The passage is verified and its link reaches Ps 81:6-7, John 1:14, John 8:36."
+passage_ids = ["passage.irenaeus.adversus-haereses.migne-pg-7-paris.3.19.1"]
+
+[[sources]]
+id = "irenaeus-adversus-haereses-migne-pg-7-paris-ia-leaf-0500-3be164a0"
+binding_index = 231
+binding_sha256 = "646f9730c9608c6b82ec751519e1a710b2b2517816f7e41fd4854df1fe76bfcc"
+source_id = "artifact.irenaeus.adversus-haereses.migne-pg-7-paris.ia-leaf-0500-3be164a0"
+source_fingerprint = "sha256:4ede1b8f1f0d9515d4101f45582da1d0f22b016857c8801f138f51c7ef4cae05"
+locus = "3.19.2"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed page with the end of III.19.1 and the head of III.19.2, read to see the number of the verb in the words of Jn 1:13. An image carries no passage of its own; III.19.1 is admitted in Latin at binding 230 and III.19.2 in English at binding 182."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 13, last_chapter = 1, last_verse = 13 }]
+
+[[sources]]
+id = "jacques-paul-migne-patrologia-latina-volume-92-paris-1862-ia-leaf-n520-3bce27dc"
+binding_index = 232
+binding_sha256 = "b10d1081075b6bbfe6ead461ce956e554a0217fe88336969d2922c0c6d61a778"
+source_id = "artifact.jacques-paul-migne.patrologia-latina-volume-92.paris-1862.ia-leaf-n520-3bce27dc"
+source_fingerprint = "sha256:65f584259e7e8fe1124bb031925fa9d0d02a4b76dc1faae67dc9b3c4a39b0970"
+locus = "column-1023"
+relationship = "direct-exegesis"
+disposition = "rejected"
+reason = "The printed page with Bede’s second note on Acts 13:33, read to check the electronic text, which it confirms. An image carries no passage of its own; the note is admitted at binding 186."
+missing_criteria = ["verified-transcription"]
+scripture_extents = [{ token = "Acts", first_chapter = 13, first_verse = 33, last_chapter = 13, last_verse = 33 }, { token = "Ps", first_chapter = 2, first_verse = 7, last_chapter = 2, last_verse = 7 }]
