@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "The Sixth Sunday after the Epiphany"
+
+[document.main]
+pdftitle = "The Sixth Sunday after the Epiphany · 1962 Roman Missal · Expansive Study"
+pdfsubject = "What the leaven in the Gospel tells us about the spread of faith and the love of God with all our heart."
+title = "The Sixth Sunday after the Epiphany"
+subtitle = "Dominica sexta post Epiphaniam"
+source-line = "1962 Roman Missal · Second class · Expansive study"
+occasion-line = "Until the whole was leavened"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "commentary" },
+  { component = "witnesses" },
+  { component = "love" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

@@ -23,3 +23,11 @@ El control de pasajes aceptó los 33 y comparó 24 con los textos disponibles. E
 ## source-registration · iteración 1 · 1 de enero de 2027
 
 Codex, GPT-6, esfuerzo alto. Revisé en el Misal los nn. 18 y 298 y las pp. 49, 293 y 421–422. Retiré de la vinculación la mención del Gloria del Ordinario y precisé el reparto de textos. En Schuster I distinguí el comentario de la Epístola (p. 416) del de las parábolas (p. 417). En el tomo III, pp. 186–189, comprobé las otras lecturas y precisé a qué se refiere la humildad en el Ofertorio. Actualicé las tres decisiones correspondientes. Los 33 pasajes y los siete paralelos españoles conservan sus fuentes. No había archivo de metadatos de generación.
+
+## author-study · iteración 0 · 1 de enero de 2027
+
+Codex, GPT-6, esfuerzo alto. Escribí el estudio amplio en español con 6449 palabras de exposición según el recuento de contenido. Preparé la estructura de los tres documentos y los metadatos. En las interpretaciones seguí la difusión de la palabra recibida en la prueba y la transformación del deseo. La comparación de las porciones de masa y los ejemplos familiares son aplicaciones propias.
+
+Comprobé que los once bloques latinos y los siete paralelos de Torres Amat, con sus cursivas, reproducen el cotejo de la etapa de investigación. Leí la hoja de 68 entradas y contrasté los pasajes con la exposición. Consulté directamente el latín de Tomás, lección 1 del capítulo 1, n. 87862, en la entrega de Corpus Thomisticum identificada en el alcance. Coincidió la suma de comprobación. Solo expuse indirectamente a Tomás y a Schuster. La referencia correcta de la Epístola consta en la nota sobre el comienzo de la lectura.
+
+Pasaron los controles de estructura y contenido y el de pasajes. Convertí la edición web y revisé la presentación de los testimonios, los sentidos, las notas y las referencias. No se produjo edición impresa. Los componentes de la síntesis y de la homilía quedan declarados para sus autores, que precisarán los textos tratados en cada uno.

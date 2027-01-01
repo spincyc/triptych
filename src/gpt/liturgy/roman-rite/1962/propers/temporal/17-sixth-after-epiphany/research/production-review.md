@@ -33,3 +33,11 @@ Both chronology commands found the records current. The 17 rows still cover the 
 GPT-6, Codex, high effort per packet. Other settings unexposed.
 
 Checked Homily II in NPNF I.13, lines 29509–29600. Binding 23 now describes who tells the story first and retains the sentence on judgment. Rechecked the hash and page count of Schuster’s 1924 volume and read the images of pp. 416–417. Binding 33 distinguishes his remarks on the two lessons from the study’s comparison. Refreshed both binding digests. The sources and the limits recorded in iteration 0 are unchanged.
+
+## Author-study, iteration 0 · 2027-01-01
+
+GPT-6, Codex, high effort per packet. Other settings unexposed.
+
+Wrote the expansive study, the manifests and the web and generation records. The exposition has 6,933 words. The first interpretation joins Chrysostom on the power Christ gives the leaven to Schuster’s separate observations about the seed at Thessalonica and the means God chooses in the parables. The second uses one of Augustine’s three explanations of the measures and Bede’s account of the whole verse in Luke. The application to a parishioner’s reputation is the study’s own.
+
+Compared all eleven Latin and English texts and cues with the collation in propers/verified.md. Read the source worksheet and rechecked the revised attributions. The final worksheet has 26 marked notes over 18 passages. The document refresh, source and content checks, provenance preflight, passage check and web conversion passed. The web text has all eleven anchors. The concise and homily components are reserved for their authors. Independent review and any print assessment remain separate.

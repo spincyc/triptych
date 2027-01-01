@@ -50,35 +50,21 @@ run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 2
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
+observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 1
-disposition = "CHANGES_REQUIRED"
+iteration = 2
+disposition = "PASS"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-bindings.toml:185"
-problem = "Binding 23 still says that distant hearers can recount the deeds ‘before the eyewitnesses arrive’. In Homily II on 1 Thess 1:8–9, NPNF I.13, lines 29547–29561, Chrysostom says the people who never saw the deeds speak before those who saw them can tell the story. He gives no arrival time. The corrected account in research/source-pack.toml:73 has yet to reach this direct witness record."
-required_result = "Use the corrected chrys-report summary from research/source-pack.toml:73 for the first sentence of binding 23. Keep the second sentence about judgment and refresh the binding digest in research/source-dispositions.toml."
-repair_target = "registration"
-
-[[observations]]
-stage = "research-review"
-location = "research/source-bindings.toml:265"
-note = "Binding 33 summarizes the two lessons together. The research author’s note gives a more precise account. Schuster sees the hundredfold crop in the Epistle on p. 416 and God’s use of apparently unsuitable instruments in the Gospel on p. 417. The study makes the connection."
+observation_count = 0
