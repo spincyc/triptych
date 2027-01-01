@@ -49,10 +49,10 @@ provider = "gpt"
 run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
 advisory_count = 3
 observation_count = 0
@@ -96,14 +96,23 @@ observation_count = 0
 [[stages]]
 stage = "synthesis-review"
 iteration = 0
-disposition = "PASS"
-run_id = "af11d1419f135b6b"
+disposition = "CHANGES_REQUIRED"
+run_id = "7d4ea71f1770cae4"
 workflow = "proper-study"
 workflow_version = 27
-standing = 0
+standing = 1
 accepted_count = 0
 advisory_count = 1
 observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/concise/10-commentary.tex:71-74,96-100"
+problem = "Al abreviar se atribuye a los autores lo que añade la síntesis. En el comentario del Evangelio de la p. 417, Schuster habla de medios e instrumentos en apariencia inadecuados y pasa a la Iglesia. La síntesis le atribuye ya en esa explicación la elección de «hombres que parecen tan poco a propósito para lo que les encomienda». Aplicar ese principio a los narradores de Tesalónica corresponde a la guía. En 1 Tes 1, 3, «Le extraña que amar cueste trabajo» convierte la pregunta retórica de Crisóstomo en una reacción personal. En griego pregunta qué trabajo cuesta amar sin más (φιλεῖν ἁπλῶς), responde que ninguno y afirma de inmediato que amar de veras (γνησίως φιλεῖν) cuesta mucho. El estudio extenso conserva ambas distinciones."
+required_result = "Mantener en boca de Schuster el principio general y pasar en voz propia a las personas. Por ejemplo, «Según Schuster, Dios elige medios que parecen poco aptos para obrar sus maravillas, de modo que nadie pueda atribuirse el mérito. Pensemos en quienes se adelantaron a contar lo sucedido en Tesalónica sin haberlo presenciado». Para la homilía I, «Crisóstomo se pregunta qué trabajo cuesta querer a alguien sin más. Ninguno, responde. Amar de veras cuesta mucho». Seguir con las dificultades que podrían apartarnos del ser amado y el peligro que corrió Jasón."
+repair_target = "synthesis"
 
 [[advisories]]
 stage = "homily-review"
@@ -123,8 +132,8 @@ required_result = "Al desarrollar el argumento, expliciten de quién se trata. �
 
 [[advisories]]
 stage = "synthesis-review"
-id = "SYN-001"
+id = "SYN-002"
 severity = "advisory"
-location = "sections/concise/10-commentary.tex:87–89"
-problem = "Al narrar el peligro que corrió Jasón, «en lugar de él» y sobre todo «en manos de quiénes salió el que lo recibió» obligan a reconstruir quién recibió a quién justo cuando importa distinguir al huésped de su anfitrión."
-required_result = "Nombrar a los dos en este pasaje. Por ejemplo, «Crisóstomo ve cuán unido estaba Jasón a Pablo por el peligro que corrió en su lugar». Después de la frase sobre la entrada de Pablo, «Solo cuando se llevan a Jasón ante las autoridades empezamos a entender cuánto le costó abrir aquella puerta»."
+location = "sections/concise/04-themes.tex:21"
+problem = "En «lo que hizo otro bien puede costarle», al leer de corrido se puede unir «bien» a «hizo otro» y perder por un momento el sentido de la frase."
+required_result = "Separar la acción narrada de la dificultad de ser justo. «Cuando contamos lo que hizo otra persona, puede costarnos tanto ser justos con ella al hablar como al obrar» o «A veces cuesta tanto hablar con justicia del prójimo como obrar con justicia para con él»."

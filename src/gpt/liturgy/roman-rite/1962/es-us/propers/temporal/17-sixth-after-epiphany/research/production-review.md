@@ -93,3 +93,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor
 Revisé el cuadro de los propios, los cuatro sentidos, la exposición inicial, la comparación y las referencias. El latín de la Epístola indica de quiénes se habla. En Crisóstomo los ausentes se adelantan a contar lo que habrían oído de los enviados. Tanto en el griego como en la versión latina queda sin precisar a quién se lo cuentan. Distinguí a los oyentes de Jesús en las parábolas y aclaré quién corrió peligro al hospedar a Pablo. Los ocho pasajes del registro de versiones son de Torres Amat. Los comentarios de los Padres se exponen en estilo indirecto.
 
 La síntesis tiene 3753 palabras, 62 en los cuatro sentidos, 855 en la exposición inicial y 2836 en la comparación. Coincide con el estudio en un 0,7 %. Revisé las 57 entradas de la hoja de citas, con 25 pasajes y 20 notas, y los últimos retoques en la versión web. La conversión y las comprobaciones de contenido y fuentes pasaron. No se preparó una edición impresa.
+
+## derive-synthesis · iteración 1 · Schuster y Crisóstomo · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto. Revisión del servidor y demás parámetros no expuestos.
+
+Distinguí la explicación de Schuster sobre los medios que Dios escoge de su aplicación a quienes contaron lo sucedido en Tesalónica. En la homilía I sobre 1 Tes 1, 3, restituí la pregunta de Crisóstomo y su distinción entre querer sin más y amar de veras. Aclaré también el ejemplo de la Colecta sobre la justicia al hablar del prójimo.
+
+La síntesis tiene 3729 palabras, 62 en los cuatro sentidos, 851 en la exposición inicial y 2816 en la comparación. La coincidencia con el estudio es del 1 %. Cotejé las 57 entradas de la hoja de citas con sus 25 pasajes y revisé los párrafos modificados en la versión web. Pasaron las comprobaciones de contenido y fuentes y la conversión web. No se preparó una edición impresa.
