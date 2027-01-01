@@ -31,10 +31,11 @@ acclamation (Is 61:1 in Lk 4:18); Gospel (Jn 1:23 and 1:27).
    perhaps it will be more full when all God's people are just (`jer-is61-1`).
    At 61:10 he notices a new beginning: the Church answers Christ. Her garment
    is Christ himself, put on in baptism (`jer-is61-10`).
-2. *Irenaeus.* The prophets promised that the Spirit would anoint Christ. The
-   Spirit came down on him so that we might receive from the abundance of his
-   anointing and be saved (`iren-3-9-3`). Mary's joy is likewise not hers
-   alone: she cried out «prophesying for the Church» (`iren-3-10-2`).
+2. *Irenaeus.* God had promised through the prophets that he would anoint
+   Christ. His Spirit came down on him so that we might receive from the
+   abundance of his anointing and be saved (`iren-3-9-3`). Mary's joy is
+   likewise not hers alone: she cried out «prophesying for the Church»
+   (`iren-3-10-2`).
 3. *Cyril of Alexandria.* He asks why the Son, who has the Spirit, should be
    anointed. He received it for us and not for himself, because the earth was
    full of mourning while it lacked the Spirit (`cyr-alex-lc4-18`). The tunic
@@ -117,12 +118,14 @@ reconocerlo con humildad, también en la aflicción.
    commands (`jer-eph5-20`).
 
 **Difficulty.** Joy «always» can sound like a demand on people who mourn.
-Chrysostom answers it directly: the joy Paul means grows out of mourning for
-sin, and the promise that the Lord is near is given to the afflicted
-(`chrys-phil14`). Augustine adds that unceasing prayer is unceasing desire
-(`aug-ep130-18`), which those who weep can have. Nobody is to be told that his
-suffering is not real. John's words say where the Lord is, not by themselves
-who he is; John names him the next day.
+Chrysostom's joy born of mourning is no answer to them: he means mourning for
+sin, and says that it is not the mourning of those who have simply lost their
+own. To people under trial he says something else. Whoever is in God rejoices
+even when afflicted, and two things console him: that the Lord is near, and that
+he can pray and give thanks (`chrys-phil14`). Augustine adds that unceasing
+prayer is unceasing desire (`aug-ep130-18`), which those who weep can have.
+Nobody is to be told that his suffering is not real. John's words say where the
+Lord is, not by themselves who he is; John names him the next day.
 
 **Four senses.** *Literal:* the envoys do not recognize the one John announces;
 Paul asks a troubled church for joy, prayer and thanks. *Allegorical:* the
@@ -144,8 +147,8 @@ blame «at the coming» of the Lord. The Preface speaks of two comings. How can
 the Judge's coming be good news?
 
 **Claim (es).** El que vendrá a juzgar vino primero humilde, para ser juzgado y
-salvar; mientras dura el año de gracia, Juan llama al juez como a Salvador, y
-por eso puede esperarse su venida con alegría.
+salvar; mientras dura el año de gracia, Juan nos invita a acercarnos al juez
+como a un Salvador, y por eso puede esperarse su venida con alegría.
 
 **Texts.** Gospel (Jn 1:20-23); second reading (1 Thess 5:23-24); Preface I;
 communion antiphon; with the year of favour in the first reading.
@@ -175,8 +178,11 @@ communion antiphon; with the year of favour in the first reading.
 6. *On the communion antiphon,* Irenaeus reads Is 35:4 of God himself coming to
    save those who could not save themselves (`iren-3-20-3`). Jerome says: do not
    fear, for the one who comes is Christ, to whom all judgment was given
-   (`jer-is35-4`). Durandus and Rupert hear the antiphon of the second coming,
-   as comfort for those who tremble (`durandus-6-5`, `rupert-3-4`).
+   (`jer-is35-4`). Durandus and Rupert hear the antiphon of the second coming.
+   For Durandus it gives the fainthearted courage to bear tribulation and so to
+   wait with trust (`durandus-6-5`). For Rupert it comforts those who tremble
+   because they do not know how they will be found at the judgment
+   (`rupert-3-4`).
 
 **Difficulty.** Two. First, the Spanish first reading stops at the year of
 favour, so no document may say that this Mass proclaims the day of vengeance.

@@ -22,7 +22,8 @@ replaced by a translation of the study's own.
    and gives the reason: the Lord is near. Paul writes as a prisoner (Phil
    1:13), and prayer without anxiety follows (4:6). Source: `ta-flp-4-4-5`,
    labelled as the source and not the antiphon. The Sunday's name, *Gaudete*,
-   and its rose vestments come from it (`dir-hom`, 95).
+   comes from it (`dir-hom`, 95). Rose vestments are permitted by the formulary's
+   rubric and by *Institutio* 346 f; no source here derives them from the antiphon.
 2. **Collect.** Asks God, who sees his people awaiting in faith the feast of the
    Lord's birth, to bring them to the joys of so great a salvation and let them
    keep it with solemn worship and glad hearts. No source or date was
@@ -33,7 +34,8 @@ replaced by a translation of the study's own.
    comfort for mourners, oil of gladness for mourning (61:2b-3). `ta-is-61-1-2a`,
    only as far as the year of favour; `ta-is-61-10-11`.
 4. **Canticle.** Mary's song at the Visitation, in the psalm's place, as the
-   answer to the reading. Its response is the next words of Isaiah in the Latin.
+   answer to the reading. In the Latin its response is Is 61:10b, words the
+   reading has just given.
    The Spanish response proclaimed has the sense of Lk 1:47. Verses 51-52 and 55
    are not sung. `ta-lc-1-46-50`, `ta-lc-1-53-54`.
 5. **Second reading.** Paul's closing commands, among them joy, prayer and
@@ -117,7 +119,7 @@ All three interpretations are kept. Every locus was read again in the original.
 
 ## 4. Spanish witnesses
 
-**Published and quotable:** the translations of Sabbatismus for Jerome,
+**Published and quotable:** the translations of Sabbatismus for Jerome on Isaiah,
 Irenaeus, Gregory, Chrysologus, Bernard and Augustine's Letter 130. Every
 sentence in the source pack was compared with the registered Spanish text.
 
@@ -125,6 +127,10 @@ sentence in the source pack was compared with the registered Spanish text.
 Alexandria, Cyril of Jerusalem, Chrysostom on Paul, Ambrose, Bede, Durandus and
 Rupert. An anonymous Spanish text of Cyril of Jerusalem names no translator or
 edition and was set aside by an earlier run.
+
+**Published Spanish set aside,** so the study translates: Jerome on Eph 5:20. There
+Sabbatismus makes God's providence the source of the man's knowledge, where Jerome
+speaks of sparrows governed by it.
 
 **Spanish exists but is restricted,** so the study also translates, for:
 Augustine's Tractates, Sermons and Psalms (BAC), Chrysostom on John (Ramírez
@@ -143,8 +149,10 @@ as printed.
 | Latin Missal and *Nova Vulgata* | Incipits and short identifying phrases (`postconciliar-latin-rights-v1.toml`) |
 | Torres Amat | Public domain |
 | Sabbatismus | CC BY-SA 4.0. Credit: «traducción de Sabbatismus (Inversiones San Juan Diego), https://www.sabbatismus.com/, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)» |
-| Sophia Scriptura's digital Latin and Greek (Jerome, Augustine's Tractates, Ambrose on Luke, Cyril of Alexandria, Chrysostom on John) | CC BY-SA 4.0; credit it in the apparatus |
-| Migne, Harvey, Schenkl, Marietti 1929, Durandus 1612 | Public domain |
+| Sophia Scriptura's digital Latin: Jerome on Isaiah and on Ephesians, Augustine's Tractates, Ambrose on Luke | CC BY-SA 4.0. Credit Sophia Scriptura, https://sophiascriptura.com/, with the licence. For Jerome on Ephesians credit also the University of Leipzig, Gregory Crane and Digital Divide Data |
+| Sophia Scriptura's digital Greek: Cyril of Alexandria on Isaiah, on Luke and on John, Chrysostom on John | CC0 1.0; no credit is required |
+| Ambrose, *De patriarchis*: the University of Leipzig's electronic edition (2014), from Schenkl's CSEL 32.2 (1897) | CC BY-SA 4.0. Credit the University of Leipzig, and Jouve for the OCR, correction and encoding, with the licence; the text held here was normalized and corrected from the printing |
+| The other Latin and Greek, from Migne, Harvey, Marietti 1929 and Durandus 1612 | Public domain |
 | *Catecismo*, *Directorio homilético*, Francis | The Holy See's protected text; brief inline words with the number or date |
 | Aquinas on Isaiah and 1 Thessalonians (Corpus Thomisticum) | Protected or unresolved; paraphrase |
 
@@ -166,8 +174,11 @@ reasons.
 - Durandus and Rupert had another Epistle and Gospel.
 - Do not turn Augustine on chastisement, or Paul on joy, into an explanation of
   anyone's suffering.
-- **Words against the Jewish people.** Jerome's second sense of Is 61:2, Cyril
-  after Lk 4:19, Chrysostom's opening in homily 16, Augustine in Sermon 293 and
+- Chrysostom's joy born of mourning is for those who mourn their sins. Never offer
+  it to the bereaved.
+- **Words against the Jewish people or the envoys.** Jerome's second sense of Is
+  61:2 and his close on Is 35:3-10, Cyril after Lk 4:19, Chrysostom's opening in
+  homily 16, Gregory in VII.3 on the envoys' envy, Augustine in Sermon 293 and
   Chrysologus in Sermon 106 contain harsh words. They are not quoted. The envoys
   in the Gospel are priests and Levites with a question, and the documents do
   not speak of «the Jews» as a people who failed to know him.

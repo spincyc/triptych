@@ -271,3 +271,34 @@ section 3 of the sermon.
 General Instruction, the day's Spanish readings, the 2008 variations to the Missal,
 the Greek New Testament, the restricted Spanish translations with their notice of
 rights, CSEL 44 and two texts of Aquinas on Paul.
+
+## Research, iteration 1, run `7ff544146f4176e5` (1 January 2027)
+
+Workflow `proper-study` v27. Model `claude-opus-5-6`, dispatched reasoning effort
+high, in a Claude Code subagent. Five blocking findings and five advisories of the
+first research review were forwarded.
+
+**Changed.** Each sentence was compared again with its source before it was
+rewritten.
+
+- Chrysostom on Phil 4:4-6: the pack now has his words on those who mourn, on joy
+  in affliction and on the second consolation. The Difficulty of
+  `unknown-in-your-midst` no longer offers mourning for sin as an answer to the
+  bereaved.
+- The *Directorio homilético*, 95, gives the Sunday's name and not the rose colour.
+- The rights table follows the rights record of each artifact: three rows replace
+  the two that were wrong.
+- Jerome on Eph 5:20 is now the study's own version. Augustine, Tractate 4.6, and
+  Chrysostom on Jn 1:26 were translated again. `renderings.toml` keeps 67 entries:
+  12 of Torres Amat, 17 of published translations and 38 of the study's own.
+- Irenaeus III.9.3, Durandus and Rupert are each given their own clause. The quotation
+  from Durandus now runs to his «with trust».
+- The advisories were also met: the claim of `before-the-judge` names those whom
+  John calls, and warnings were added to six entries of the pack and to
+  `scope.md` §6.
+
+**Length.** `scope.md` about 2,300 words, `interpretations.md` about 2,330.
+
+**For the next stages.** `source-bindings.toml` still describes Sabbatismus on Eph
+5:20 as the rendering's witness; that text is now only the reason for not quoting
+it. The present sections were written before this record and quote it.
