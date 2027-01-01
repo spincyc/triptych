@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "16c464b829d2fcb9"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,40 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "16c464b829d2fcb9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 1
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/30-sueno.tex:78; sections/40-agravio.tex:99"
+problem = "En la página convertida, los cuatro sentidos de cada interpretación quedan subordinados a su última subsección, «Cuando el enfermo muere» y «Lo que puede pedir el que aún no mueve montes». Por ejemplo, la letra de la primera lista trata de los discípulos que se salvan y la de la segunda vuelve al mar y a la Epístola. El encabezamiento atribuye cada lista a un asunto más estrecho."
+required_result = "Dar a cada lista una subsección del mismo nivel que la precedente. Por ejemplo, «Los cuatro sentidos del sueño de Cristo» y «Los cuatro sentidos de la tempestad y el perdón». Conservar las cuatro etiquetas y comprobar su ubicación en la página convertida."
+repair_target = "study"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-002"
+severity = "advisory"
+location = "sections/20-comentario.tex:89"
+problem = "En «Quien ha pedido…» no se ha nombrado a ninguna mujer ni se ha dicho «la persona». Al llegar a «el gusto decide por ella», el antecedente femenino inmediato es «la comida»."
+required_result = "Mantener clara la persona de quien se habla. Por ejemplo, «La persona que ha pedido en la Colecta la salud del cuerpo sabe dar gracias a Dios por la comida con que recobra las fuerzas. La dificultad empieza cuando deja que el gusto decida por ella»."
+
+[[advisories]]
+stage = "study-review"
+id = "STU-003"
+severity = "advisory"
+location = "sections/40-agravio.tex:4"
+problem = "El ejemplo pasa de «La ocasión llega» al naufragio sin contar qué hizo el hombre con esa ocasión. El párrafo siguiente y el desarrollo posterior aclaran que se vengó, pero al principio parece bastar que se le presente la ocasión."
+required_result = "Mostrar el acto que Agustín distingue del peligro de la ira. Por ejemplo, «En cuanto se le presenta la ocasión, le devuelve el insulto delante de todos. Ha conseguido lo que deseaba y ha hecho naufragar su barca»."

@@ -37,3 +37,11 @@ Escribí el estudio extenso, con 7163 palabras de exposición según el recuento
 Comparé las once piezas latinas y los diecisiete versículos españoles con el cotejo de la investigación. Conservé las cursivas españolas. Para las oraciones di descripciones. Traduje el pasaje de Belarmino sobre la atención del que escucha a partir del latín. La cita de Beda reproduce con un corte la traducción de Sabbatismus. Las escenas de la madre y del hombre ofendido ante sus amigos son aplicaciones del estudio. Para Agustín seguí la lección «cedens» y traté el gusto de desquitarse al aplicar la Poscomunión.
 
 Leí la hoja de cotejo y volví a contrastar los cambios con sus pasajes. La versión final contiene 41 indicaciones sobre 19 pasajes y 20 notas, todas identificadas. Pasaron la actualización del documento, los controles de contenido, estructura, fuentes y presentación, y la conversión para la web. Revisé en la conversión el inicio, los textos, las citas y los créditos. La revisión independiente y la redacción de la síntesis y la homilía quedan para las etapas siguientes.
+
+## author-study · iteración 1 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Di a los cuatro sentidos de cada interpretación una subsección propia. En la página convertida comprobé que los dos títulos están al mismo nivel que la subsección anterior y que tras cada uno aparecen, en orden, Literal, Alegórico, Moral y Anagógico. Revisé el ejemplo de la comida en primera persona del plural. En la escena del agravio, el ofendido devuelve el insulto antes del naufragio, en consonancia con la distinción del Sermón 63, 2 entre peligro y venganza consumada. Precisé también dónde acaba el Evangelio y hasta dónde se canta el Sal 129 (130), 2.
+
+El estudio tiene 7180 palabras de exposición. Leí las 41 entradas de la hoja de cotejo frente a los 19 pasajes y comprobé los cambios con los textos del Misal y las fuentes de la investigación. Pasaron los controles de estructura, contenido y fuentes y la conversión para la web. Queda pendiente la revisión independiente.
