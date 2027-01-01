@@ -50,111 +50,47 @@ run_id = "7ff544146f4176e5"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 5
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 5
-observation_count = 1
+advisory_count = 2
+observation_count = 2
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "7ff544146f4176e5"
 workflow = "proper-study"
 workflow_version = 27
-standing = 5
+standing = 0
 accepted_count = 0
-advisory_count = 5
-observation_count = 1
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/interpretations.md:119-122 (`unknown-in-your-midst`, Difficulty); research/source-pack.toml:471 and 474 (`chrys-phil14`)"
-problem = "The Difficulty raises «people who mourn» and says that Chrysostom «answers it directly: the joy Paul means grows out of mourning for sin». In Homily 14 he says the opposite about such people. He asks how «rejoice always» agrees with «blessed are those who mourn», and replies that Christ blessed «οὐ τοὺς ἁπλῶς πενθοῦντας ἐπὶ ταῖς τῶν οἰκείων ἀποβολαῖς», not those who simply mourn the loss of their own, but those who mourn their sins. The joy born of mourning is theirs. That sentence stands just before the words quoted; the pack leaves it out and `limits` does not mention it. An author writing from this record would tell a bereaved parish that Chrysostom promises joy out of its grief. The study's Spanish makes this easier: «quien llora sus propios males» is heard as weeping over misfortunes, while his κακά are the sins (ἁμαρτήματα) he has just named."
-required_result = "In `limits` of `chrys-phil14`, say that he speaks here of those who mourn sins, expressly not of those who simply mourn the loss of their own, and that the passage is not his answer to the bereaved. Translate the first cut so that sin is heard: «Porque quien llora sus propias culpas y las confiesa se alegra». Rewrite the Difficulty from what he does say to the suffering, for example: «Joy \"always\" can sound like a demand on people who mourn. Chrysostom's joy born of mourning is no answer to them: he means mourning for sin, and he sets aside those who mourn a loss. To people under trial he says something else: whoever is in God can rejoice even in affliction, and two things console him, that the Lord is near and that he can pray and give thanks (`chrys-phil14`).» If the first two of those points are to be quoted, add their words to the pack. Augustine on prayer as desire can stay as it is."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/source-pack.toml:766 (`dir-hom`, `says`); research/scope.md:24-25"
-problem = "Both places say that the Sunday's rose vestments come from the entrance antiphon, and cite the Directorio homilético, 95. Number 95 does not say so. It says that the eager expectation grows during Advent, that on the Third Sunday the celebrants wear light rose, and that the Sunday takes its name from the first words of the entrance antiphon. Only the name comes from the antiphon. No other source in the record derives the colour from it; the formulary's rubric and Institutio 346 f only permit it."
-required_result = "Separate the two. In `dir-hom`: «the Sunday takes its name from the first words of the entrance antiphon; rose vestments are mentioned beside it, as a sign that the expectation is growing (95)». In scope.md: «The Sunday's name, *Gaudete*, comes from it (`dir-hom`, 95). Rose vestments are permitted by the formulary's rubric and by *Institutio* 346 f.»"
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-003"
-severity = "blocking"
-location = "research/scope.md:146-147 (§5, Rights)"
-problem = "Two licences are wrong by the artifact records. (1) Line 146 puts all of Sophia Scriptura's texts under CC BY-SA 4.0. The records of Cyril of Alexandria on Isaiah, on Luke and on John, and of Chrysostom on John, give CC0 1.0; only the Latin texts (Jerome, Augustine's Tractates, Ambrose on Luke) are CC BY-SA 4.0. (2) Line 147 lists Schenkl as public domain. The text quoted from Ambrose, De patriarchis (`ambr-patr22`), is not the bare printing of 1897 but the University of Leipzig's electronic edition of 2014, which is licensed CC BY-SA 4.0 and credits Jouve. As the record stands, the apparatus would print a wrong licence for four texts and omit a credit that the fifth requires."
-required_result = "Correct the table from the `rights_basis` of each artifact. One row for Sophia Scriptura's Latin: Jerome on Isaiah and on Ephesians, Augustine's Tractates, Ambrose on Luke, CC BY-SA 4.0, with credit. One row for its Greek: Cyril of Alexandria on Isaiah, Luke and John, and Chrysostom on John, CC0 1.0. One row for Ambrose, De patriarchis: University of Leipzig 2014, OCR and encoding by Jouve, from Schenkl's CSEL 32.2, CC BY-SA 4.0, with credit. For Jerome on Ephesians, add the Leipzig, Crane and Digital Divide Data credit that its record names. Take Schenkl out of the public-domain row."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-004"
-severity = "blocking"
-location = "research/source-pack.toml:484-487 (`jer-eph5-20`, with research/renderings.toml:467-473), 295 (`aug-tr4-6`), 420 (`chrys-io16`)"
-problem = "Three Spanish versions that the documents may print as quotations change what the author says, and `limits` does not warn of it. (1) Jerome: «qui providentia Dei novit etiam quinque passeres ... gubernari» is about sparrows governed by God's providence, as `says` has it. The published Spanish, «que por la providencia de Dios sabe que incluso cinco pajarillos ... son gobernados», makes providence the source of the man's knowledge. Source registration reported this in its notes. (2) Augustine: «Jam si diceret» means «now, if he said», not «Si ya dijera»; and «no sería todavía juzgado en la primera» is heard as «would not yet be judged», where he means that Christ would no longer be at the first coming, in which he was to be judged. (3) Chrysostom: `limits` insists that εἰκὸς ἦν is «it was likely», and the Spanish says «era natural»."
-required_result = "(1) Translate Jerome from the Latin and change the rendering's voice to `own-rendering`, for example: «Este precepto solo puede guardarlo quien sabe que la providencia de Dios gobierna también a los cinco gorriones que se venden por dos ases, de los cuales ni uno cae en el lazo sin la voluntad del Padre». If the published Spanish is kept, `limits` must say that the sentence is to be reported and not quoted. (2) «Ahora bien, si dijera: \"Soy Elías\", Cristo estaría llegando ya en la segunda venida para juzgar, y no todavía en la primera para ser juzgado». (3) «era probable que él estuviera también mezclado con el pueblo como uno de tantos»."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-005"
-severity = "blocking"
-location = "research/interpretations.md:34 (`one-voice`, Irenaeus) and 178-179 (`before-the-judge`, Durandus and Rupert)"
-problem = "Two summaries give an author something he does not say. (1) «The prophets promised that the Spirit would anoint Christ.» In III.9.3 it is God who promised, through the prophets, that he himself would anoint him, and it is his Spirit that comes down. (2) «Durandus and Rupert hear the antiphon of the second coming, as comfort for those who tremble.» The trembling before the judgment is Rupert's alone. Durandus says that the fainthearted take courage so as to bear tribulations and await the second coming with trust."
-required_result = "Write what each says. (1) «God had promised through the prophets that he would anoint Christ. His Spirit came down on him so that we might receive from the abundance of his anointing and be saved (`iren-3-9-3`).» (2) «Durandus and Rupert hear the antiphon of the second coming. For Durandus it gives the fainthearted courage to bear tribulation and to wait with trust (`durandus-6-5`). For Rupert it comforts those who tremble because they do not know how they will be found at the judgment (`rupert-3-4`).»"
-repair_target = "research"
+advisory_count = 2
+observation_count = 2
 
 [[advisories]]
 stage = "research-review"
-id = "RES-006"
+id = "RES-011"
 severity = "advisory"
-location = "research/interpretations.md:146-148 (`before-the-judge`, Claim)"
-problem = "«Juan llama al juez como a Salvador» leaves out whom John calls, so it reads as if John called on the judge, or gave him the name of Saviour. The authors say that John calls people to come to him (`aug-tr4-7`). All three documents will carry this sentence."
-required_result = "Name the people called, for example: «El que vendrá a juzgar vino primero humilde, para ser juzgado y salvar. Mientras dura el año de gracia, Juan invita a acercarse al juez como a un Salvador, y por eso puede esperarse su venida con alegría»."
+location = "research/source-bindings.toml, lines 785-791 (Sabbatismus, Jerome on Eph 5:20), with its row jerome-in-eph-5-20-es in research/source-dispositions.toml, lines 1159-1170"
+problem = "The binding still says that the words kept in the source pack were matched to this published Spanish and that it serves the rendering key jerome-eph-5-20-gracias-es. Since the repair of RES-004 that rendering is the study's own, made from the Latin, and the pack tells authors not to quote the published Spanish."
+required_result = "The context says that this Spanish was read and set aside because it makes providence the source of the man's knowledge, and no longer names it as the witness of the rendering; or the binding and its row are removed together."
 
 [[advisories]]
 stage = "research-review"
-id = "RES-007"
+id = "RES-012"
 severity = "advisory"
-location = "research/source-pack.toml:680 and 693 (`durandus-6-5`, `rupert-3-4`, `limits`)"
-problem = "Both quotations contain the words of the communion antiphon in the study's own Spanish («Digan: Pusilánimes, cobren ánimo»). Scope §1 forbids replacing an antiphon with a translation of the study's own, and nothing tells the author how the two fit."
-required_result = "Add to both `limits`: these are the commentator's words about the older Mass; do not present them as the Spanish of this Mass's antiphon."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-008"
-severity = "advisory"
-location = "research/scope.md:36"
-problem = "«Its response is the next words of Isaiah in the Latin» can be read as words that follow the reading. The response, Is 61:10b, repeats words of the reading itself. The locus is right in context.md and verified.md."
-required_result = "For example: «In the Latin its response is Is 61:10b, words the reading has just given.»"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-009"
-severity = "advisory"
-location = "research/source-pack.toml:439-450 (`chrys-1th11-19`), 203-237 (the passages of Gregory's Homily 7), 348 (`aug-s293-4`); research/scope.md:169-171"
-problem = "Some warnings are missing. (1) Chrysostom takes «the Spirit» at 1 Thess 5:19 as the Spirit's gift (τουτέστι, τὸ χάρισμα), and then gives another explanation: prophecy at Thessalonica is not to be silenced because of false prophets. (2) In VII.3, just before the words quoted, Gregory says that the envoys ask out of envy. (3) The cut in Augustine, Sermon 293.4, drops «ad confundenda corda infidelium»; `limits` mentions only the later words. (4) Jerome, rejecting the second coming at Is 35, names «Judæi et nostri judaizantes». Scope §6 lists the authors with harsh words and has neither Gregory nor this passage of Jerome."
-required_result = "Add a short line to each `limits`, and add Gregory VII.3 and Jerome on Is 35 to the list in scope §6."
-
-[[advisories]]
-stage = "research-review"
-id = "RES-010"
-severity = "advisory"
-location = "research/renderings.toml:491 (`aug-s171-3`)"
-problem = "`original_locus` is «171, 1 and 3». All the words quoted stand in section 3, and the source pack was corrected to «171, 3 (with 1)»."
-required_result = "Make it «171, 3»."
+location = "research/interpretations.md, one-voice, Texts (line 23); also research/context.md, line 37, and instance/manifest.md, line 34"
+problem = "These lines give the canticle's response as Is 61:10 without saying that this is the response of the Latin Ordo. By scope.md section 1, item 4, the Spanish response proclaimed has the sense of Lk 1:47. An author who works from the interpretation alone could tell the assembly that it sings Isaiah's words in the response."
+required_result = "Each line says which response it means, for example: «canticle (in the Latin its response is Is 61:10b; the Spanish response proclaimed has the sense of Lk 1:47)». The manifest row could read: «R. en latín, Is 61, 10b; la respuesta española proclamada tiene el sentido de Lc 1, 47»."
 
 [[observations]]
 stage = "research-review"
 location = "research/interpretations.md"
-note = "No interpretation takes up two hard things the assembly hears: the rich sent away empty (Lk 1:53), and liberty for captives when captives remain (Is 61:1). The pack has material for both, `bede-lc1-50` and Jerome's «fulfilled in part» (`jer-is61-1`). No planned claim needs more, but the homily and the treatment of each text should not pass over them."
+note = "Two strong clauses of the day's texts are taken up by no interpretation: the rich sent away empty (Lk 1:53) and liberty for captives (Is 61:1). The pack has material on the passages (bede-lc1-50, jer-is61-1), so the treatment of each text and the homily can meet them."
+
+[[observations]]
+stage = "research-review"
+location = "sections/30-en-medio-de-ustedes.tex, line 152"
+note = "The block under the key jerome-eph-5-20-gracias-es prints another sentence of the same section («La virtud propia de los cristianos…») in the published Spanish of Sabbatismus. The research now records that key as the study's own version from the Latin, of the words in the source pack (jer-eph5-20). The section was written before this record; author-study has to bring the two into agreement."
