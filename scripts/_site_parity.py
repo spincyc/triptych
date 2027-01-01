@@ -34,6 +34,7 @@ import re
 from html.parser import HTMLParser
 from pathlib import Path
 
+import _recent_changes
 import _site_chrome
 import _site_languages
 from _markdown_render import render_markdown
@@ -236,5 +237,10 @@ def parity_errors(root: Path, page_map, publications: dict | None = None,
         if not language.prefix or english not in page_map or not _site_chrome.is_mirrored(english, record):
             continue
         errors.extend(mirror_errors(root, english, mirror, language.tag, record))
+    if "CHANGES.md" in page_map:
+        try:
+            _recent_changes.validate(root, page_map)
+        except (OSError, ValueError) as exc:
+            errors.append(str(exc))
     errors.extend(catalog_errors(root, publications, record))
     return errors

@@ -448,6 +448,7 @@ BOOK_TOKEN_RE = re.compile(r"^[0-9A-Za-z]+$")
 PAGE_MAP = {
     "README.md": "index.html",
     "ABOUT.md": "about.html",
+    "CHANGES.md": "changes.html",
     "CONTRIBUTING.md": "contributing.html",
     "LICENSE": "license.html",
     "THIRD_PARTY.md": "third-party.html",
@@ -504,6 +505,7 @@ FIXED_ARTIFACT_INPUT_PATHS = {
     "scripts/_site_languages.py",
     "scripts/_site_chrome.py",
     "scripts/_site_parity.py",
+    "scripts/_recent_changes.py",
     "requirements-public-alpha.txt",
     POSTCONCILIAR_TRANSLATIONS_RELATIVE.as_posix(),
     "tools/public-alpha",
@@ -6583,6 +6585,8 @@ def rewrite_links(
                 document_page=catalogue, routes=routes,
             )
             if rewritten is None:
+                if english_source(source_relative) == "CHANGES.md":
+                    raise ReleaseError(f"{source_relative}: missing recent change destination {target}")
                 restricted_record = re.match(r"^(?:\.\./)*(?:src|guidance)/", target) is not None
                 return "" if catalog_entry and restricted_record else label
             if catalogue:
@@ -6691,6 +6695,8 @@ def page_body_markdown(source_relative: str, markdown_text: str) -> str:
     """Normalize source preambles so the shared layout owns chrome and breadcrumbs."""
     role = english_source(source_relative)
     strings = site_strings(_site_chrome.path_language(source_relative).tag)
+    if role == "CHANGES.md":
+        return re.sub(r" <!-- change: [^\n]*? -->", "", markdown_text)
     if role == "README.md":
         match = re.match(
             r"\A#\s+Triptych\s*\n+"
@@ -6937,7 +6943,7 @@ def social_meta(output_relative: str, title: str, description: str) -> str:
 def navigation_state(source_relative: str) -> tuple[str, str, str]:
     """Return aria-current attributes for the stable primary navigation."""
     source_relative = english_source(source_relative)
-    if source_relative == "README.md":
+    if source_relative in ("README.md", "CHANGES.md"):
         return (' aria-current="page"', "", "")
     if source_relative == "CONTRIBUTING.md":
         return ("", "", ' aria-current="page"')
@@ -7078,7 +7084,7 @@ def english_breadcrumb_keys(source_relative: str, output_relative: str) -> tuple
     """The ancestor trail of an English page: (label key, route) pairs."""
     if source_relative.startswith("library/"):
         return (("Library", "index.html"),) + LIBRARY_SHELF_TRAILS.get(source_relative, ())
-    if source_relative.startswith("docs/"):
+    if source_relative == "CHANGES.md" or source_relative.startswith("docs/"):
         return (("Library", "index.html"),)
     if source_relative.startswith(WEB_BROWSER_ROOT_RELATIVE.as_posix() + "/"):
         entrance = output_relative.split("/", 1)[0]

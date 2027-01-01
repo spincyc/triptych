@@ -7,6 +7,50 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2027-01-01.
 
+## Recent changes for readers, 1 January 2027
+
+<!-- promised-deliverable: recent-changes-2027-01-01 -->
+
+The maintainer requested a brief list of actual changes and a repeatable
+way to update it. Link a separate page from both home pages. At 390 CSS
+pixels the first Missal link already falls below the first screen. Keep the
+seven portals in place. The implementation is local. Resume here.
+
+[Recent changes](CHANGES.md) and [Novedades](es/CHANGES.md) list five
+changes backed by eight commits. [The update procedure](guidance/repository.md#recent-changes)
+covers selection, paired entries, evidence and checks. The original review
+covered all 45 non-main remote branches and both languages on Home, all
+seven portals and the two Roman rite catalogs. Its findings follow.
+
+Before transfer, the 70 site language tests, eight recent changes tests and
+the Pages mirror check passed. Chromium opened both home pages and both
+lists at six widths from 320 to 1440 pixels with and without JavaScript.
+Keyboard language switching and all six published destinations worked.
+Enlarged text no longer covers the site name on small screens. The static
+page renderer no longer needs unrelated print editions to render Home.
+
+After transfer, reconcile with current origin/main if needed. Verify
+`make recent-changes`, the mirror check, focused tests and rendered pages
+in the new checkout. Close this entry in the register and the matching
+promise after verification. Report the two ranked reviews and local
+results. Leave other branches and publication alone.
+
+The branch review against `0234c1a75a` found the Codex Advent staging tree
+already present at `0b471262c1`. The Missal reader work is represented at
+`c726f83a15` and `286ac3402a`. Two Codex review records on the selector
+branch (`d521d2d4a8`, `6948fe37a8`) remain off main. Two larger bodies of
+work under `src/gpt` merit separate review before any integration.
+`ce30825c18` adds five sanctuary objects and movement illustrations but
+reuses artwork numbers 032–037 for different scenes. `194de912be` contains
+the 1962 Low Mass pictographic project, explicitly upstream of publication.
+Neither branch name nor provider directory establishes authorship.
+
+The landing review found split words on narrow screens, especially in
+the second Home table, and English destinations on the Spanish page
+whose visible planned label does not say which language is available.
+The Liturgy portal puts a long history paragraph before the choice of
+rite. A wider redesign and branch integration were outside this request.
+
 ## Christmas and Epiphany formularies, 1 January 2027
 
 <!-- promised-deliverable: gpt-christmas-epiphany-formularies-2027 -->

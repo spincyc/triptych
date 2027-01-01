@@ -4,7 +4,7 @@
 
 ## Biblioteca {#library}
 
-[Acerca de Triptych](ABOUT.md) · Previsto · [Todos los documentos](../texts/)
+Previsto · [Todos los documentos](../texts/) · [Novedades](CHANGES.md)
 
 | Sección | Enfoque |
 | --- | --- |
@@ -35,7 +35,7 @@
 
 ## Cómo se hizo {#how-this-was-built}
 
-Previsto · [Las Biblias](../docs/bibles.md) · Previsto · [La Misa](../docs/the-mass.md) ·
+[Acerca de Triptych](ABOUT.md) · Previsto · [Las Biblias](../docs/bibles.md) · Previsto · [La Misa](../docs/the-mass.md) ·
 Previsto · [Los ritos católicos a lo largo de la historia](../docs/catholic-rites-history.md) ·
 Previsto · [Plan de investigación a fondo](../docs/catholic-rites-deep-research-plan.md) ·
 Previsto · [Lectura y comentario](../docs/reading-and-commentary.md) ·

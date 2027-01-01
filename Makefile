@@ -686,6 +686,15 @@ check-generated-documents-current:
 check-site-languages:
 	@$(PYTHON) -m unittest tools.tests.test_site_languages -v
 
+# Editorial candidates since the last set of reader notes. The mirror check
+# verifies the notes themselves. See guidance/repository.md, "Recent changes".
+.PHONY: recent-changes
+recent-changes:
+	@base=$$(git log -1 --format=%H -- CHANGES.md) && test -n "$$base" && \
+		git log --no-merges --format='%as %H %s' "$$base..HEAD" -- \
+			README.md ABOUT.md CONTRIBUTING.md library docs es/README.md es/ABOUT.md \
+			es/CONTRIBUTING.md es/library src/web/browser
+
 # A work held only inside another record -- a Migne volume, an NPNF anthology,
 # a whole-volume optical layer filed under one of its constituents -- is
 # invisible to a sweep that asks each commentary lead by its own record, and

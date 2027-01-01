@@ -656,6 +656,37 @@ canonical work and its derived companions together.
 
 On the 1962 page list the Ordinary first, assembly and calendar references second, seasonal handbooks third, and proper guides in their compact series table. Keep each curriculum's modules and assessment or reference companions together on its owning catalog page, grouped in prerequisite order. Keep novenas and their short forms together on the Prayer page. Every postconciliar entry names its exact books, edition, language, territory, and date; comparative or discursive works remain with their substantive study category.
 
+### Recent changes
+
+Both home pages link to a short selection of changes. At the end of each
+batch of reader-facing work, after committing the work and before publishing,
+the maintainer updates [Recent changes](../CHANGES.md) and
+[Novedades](../es/CHANGES.md) together.
+
+1. Run `make recent-changes` for candidate commits since the last update.
+   Read the relevant diffs with `git show <commit>` and open the result.
+   Choose changes that help readers find something new, use a feature or
+   understand a correction. Skip internal work, formatting and plans. If
+   nothing qualifies, leave the pages alone.
+2. Give each outcome one bullet in each language. Combine related commits.
+   Write one plain sentence ending in a period, at most 160 characters
+   including the link text. Use one relative link to the changed page, such
+   as the owning catalog at its section heading or a browser entry point.
+   Follow the [language rules](#language-paths) for English-only links.
+3. End the line with a space and `<!-- change: FULL_COMMIT_ID -->`. Use full
+   40-character Git IDs separated by spaces, identical in both files. Each
+   commit must have added or modified at least one of the two linked source
+   pages. Use each commit once. The site omits these comments.
+4. Group by the latest author date in the bullet (`git show -s --format=%as`).
+   Use one heading per date, newest first. Mirror the order and heading IDs
+   in Spanish. Keep the latest 12 bullets at most and remove empty headings.
+   The dates record the work and make no claim about deployment.
+5. Run `make -f make/pages.mk pages-check-mirrors` with full Git history.
+   It checks length, links, matching evidence, dates and order. After a
+   rebase, recheck any changed IDs against the final diffs. Read both lists
+   and follow their links before committing. Only a human can confirm that
+   each sentence describes the change accurately.
+
 ### Language paths
 
 **The site is published in English and in US Spanish (2026-12-12).** On that
@@ -675,8 +706,8 @@ and no other guidance restates them:
   has one path prefix (`es/` for `es-US`). Its chrome pages are tracked
   Markdown mirrors of the English pages the record lists in `mirrored_pages`,
   at the same relative path under the prefix: `es/README.md`, `es/ABOUT.md`,
-  `es/CONTRIBUTING.md` and `es/library/<section>.md`, published as
-  `es/index.html`, `es/about.html`, `es/contributing.html` and
+  `es/CHANGES.md`, `es/CONTRIBUTING.md` and `es/library/<section>.md`, published as
+  `es/index.html`, `es/about.html`, `es/changes.html`, `es/contributing.html` and
   `es/library/<section>.html`. These are permanent public paths like the
   English ones. No path is redirected and no English path moved.
 - A mirror keeps its English page's headings (with the English heading ids,

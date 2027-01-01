@@ -4,7 +4,7 @@
 
 ## Library
 
-[About Triptych](ABOUT.md) · [Every Document](texts/)
+[Every Document](texts/) · [Recent changes](CHANGES.md)
 
 | Section | Focus |
 | --- | --- |
@@ -35,7 +35,7 @@
 
 ## How this was built
 
-[The Bibles](docs/bibles.md) · [The Mass](docs/the-mass.md) ·
+[About Triptych](ABOUT.md) · [The Bibles](docs/bibles.md) · [The Mass](docs/the-mass.md) ·
 [The Catholic Rites Through History](docs/catholic-rites-history.md) ·
 [Deep-Research Plan](docs/catholic-rites-deep-research-plan.md) ·
 [Reading and Commentary](docs/reading-and-commentary.md) ·

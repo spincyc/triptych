@@ -36,7 +36,7 @@ EN_1962_LEAF = "liturgy/roman-rite/1962/propers/temporal/01-first-sunday-of-adve
 
 
 def english_chrome_sources(root: Path = ROOT) -> list[str]:
-    return ["README.md", "ABOUT.md", "CONTRIBUTING.md"] + sorted(
+    return ["README.md", "ABOUT.md", "CHANGES.md", "CONTRIBUTING.md"] + sorted(
         path.relative_to(root).as_posix() for path in (root / "library").glob("*.md"))
 
 
@@ -458,9 +458,9 @@ class ParityTest(unittest.TestCase):
 
 class RepositoryParityTest(unittest.TestCase):
     def test_every_mirror_matches_its_english_page(self):
-        sources = english_chrome_sources()
-        page_map = {source: source for source in [*sources, *chrome.mirrored_sources(sources)]}
-        self.assertEqual(parity.parity_errors(ROOT, page_map), [])
+        # Recent changes can link to an English-only page, including docs/.
+        from tools.tests.test_public_alpha import load_tool
+        self.assertEqual(parity.parity_errors(ROOT, load_tool().PAGE_MAP), [])
 
     def test_a_page_map_without_mirrors_checks_nothing(self):
         # A fixture site that publishes no mirror (tools/tests/test_public_alpha.py) is not refused.
