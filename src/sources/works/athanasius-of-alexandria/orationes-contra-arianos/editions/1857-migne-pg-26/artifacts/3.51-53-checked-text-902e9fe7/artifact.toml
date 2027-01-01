@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.3.51-53-checked-text-902e9fe7"
+edition_id = "edition.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces three sections of a fourth-century Greek work as Migne prints it in Patrologia Graeca volume 26. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.ia-leaf-0221-eda833b9 (sha256 eda833b9a45da6769d687d411f2b67c2eac503174cb6858dd8b12eb1c0779d96) and artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.ia-leaf-0222-9da48180 (sha256 9da4818009244ee5224b44ab4238b75cf4f7245b4b29017b29d708adbbc46885) and artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.ia-leaf-0223-8c060d35 (sha256 8c060d356fc4858c73cf877f46a9693bdbbc48f6420601e810e5b04f8acff6e9) and artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.ia-leaf-0224-04949c8e (sha256 04949c8e99f1e3a7c1be16202b677174d981915436756bacc0159e1fbd27ce71). derived_from names the first. The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "902e9fe78bc79b6bc04807d6d17bf43571faa9aa6efd7572d01520fecc113def"
+byte_size = 12443
+path = "src/sources/works/athanasius-of-alexandria/orationes-contra-arianos/editions/1857-migne-pg-26/artifacts/3.51-53-checked-text-902e9fe7/athanasius-contra-arianos-3-51-53.txt"
+derived_from = "artifact.athanasius-of-alexandria.orationes-contra-arianos.1857-migne-pg-26.ia-leaf-0221-eda833b9"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Only the Greek is transcribed; the facing Latin version, section numbers, references, column letters, note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"

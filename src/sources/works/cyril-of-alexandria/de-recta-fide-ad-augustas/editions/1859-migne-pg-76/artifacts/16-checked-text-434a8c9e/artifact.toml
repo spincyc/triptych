@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.de-recta-fide-ad-augustas.1859-migne-pg-76.16-checked-text-434a8c9e"
+edition_id = "edition.cyril-of-alexandria.de-recta-fide-ad-augustas.1859-migne-pg-76"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of a fifth-century Greek work as Migne printed it in 1859. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.cyril-of-alexandria.de-recta-fide-ad-augustas.1859-migne-pg-76.ia-leaf-0676-5bf62c03 (sha256 5bf62c03c2ac256b67fa0e2de1928396122a3bd63abaffa2fa4c4848781da0a9) and artifact.cyril-of-alexandria.de-recta-fide-ad-augustas.1859-migne-pg-76.ia-leaf-0677-9c281c6d (sha256 9c281c6dda83b9da24d07c32e8cd99c93b0264f08ed23ac90225ac0126b05106). derived_from names the first. The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "434a8c9e77df07f3a0180e05a2cfbc64da8e5b8eec07ea08904a8c1978d1b40c"
+byte_size = 4199
+path = "src/sources/works/cyril-of-alexandria/de-recta-fide-ad-augustas/editions/1859-migne-pg-76/artifacts/16-checked-text-434a8c9e/cyril-de-recta-fide-ad-augustas-16.txt"
+derived_from = "artifact.cyril-of-alexandria.de-recta-fide-ad-augustas.1859-migne-pg-76.ia-leaf-0676-5bf62c03"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Only the Greek is transcribed; the facing Latin version, section numbers, references, column letters, note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"

@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.18-humilitas-et-communio-checked-text-09c3963b"
+edition_id = "edition.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of one chapter of a thirteenth-century Latin work as printed at Lyon in 1612. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n72-363520f9 (sha256 363520f9150e1d0eb65f865cd0da43ab372341c8727a975ba75b7ecf7759ae32) and artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n73-aa327dd6 (sha256 aa327dd6883d520b4b7fc33c3c7df454de04ec4be99a05bde04d97e50fef4c17). derived_from names the first. The tracked optical text of the volume was used to find the place and was compared afterwards; every difference that remained was a fault of the optical text. The page governs."
+retrieved = "2026-12-31"
+sha256 = "09c3963b3769ff0f0c6d1425dd540fdbd9167c8189a5a277181de793f8bbf114"
+byte_size = 1146
+path = "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.18-humilitas-et-communio-checked-text-09c3963b/durandus-vi-18-humilitas-et-communio.txt"
+derived_from = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n72-363520f9"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Long s is given as s; the printer’s abbreviations keep their tilde; daggers, italics and the marginal references are omitted."
+indexable = true
+encoding = "utf-8"

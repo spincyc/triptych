@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.quod-unus-sit-christus.1877-pusey.growth-in-stature-and-wisdom-checked-text-1a7dd1bd"
+edition_id = "edition.cyril-of-alexandria.quod-unus-sit-christus.1877-pusey"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of a fifth-century Greek dialogue as P. E. Pusey printed it in 1877. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.cyril-of-alexandria.quod-unus-sit-christus.1877-pusey.ia-leaf-0430-2c9bb394 (sha256 2c9bb394090389e4c61d3f29764915b70413bcd9326228447562ec3dc0b38136) and artifact.cyril-of-alexandria.quod-unus-sit-christus.1877-pusey.ia-leaf-0431-089ca125 (sha256 089ca125de32f11926091d33692a294c68b7e563e60eaa5b7a30f7e3f1002598). derived_from names the first. The Greek of Patrologia Graeca 76, as Sophia Scriptura gives it, served as a draft; Pusey’s text differs from it in several words, and his page was followed. The page governs."
+retrieved = "2026-12-31"
+sha256 = "1a7dd1bd3db5f49c22a1f622f0cf474b08aa68461a3d237276716dcaa7bdca41"
+byte_size = 5084
+path = "src/sources/works/cyril-of-alexandria/quod-unus-sit-christus/editions/1877-pusey/artifacts/growth-in-stature-and-wisdom-checked-text-1a7dd1bd/cyril-quod-unus-pp-398-399.txt"
+derived_from = "artifact.cyril-of-alexandria.quod-unus-sit-christus.1877-pusey.ia-leaf-0430-2c9bb394"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. References, the numbers of older editions, note marks and the apparatus are omitted."
+indexable = true
+encoding = "utf-8"

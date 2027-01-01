@@ -49,7 +49,9 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   A 2026-12-31 review for a Spanish study of the Fourth Sunday of Advent adds Sicard on the title of that Sunday,
   three passages of Guéranger and four of Schuster, which await a correction of their work records,
   the definition of the Immaculate Conception in Ineffabilis Deus, which expounds no verse,
-  and a passage of Alphonsus on Isaiah 45:8, which awaits a translator''s name in its edition record.'
+  and a passage of Alphonsus on Isaiah 45:8, which awaits a translator''s name in its edition record.
+  A 2026-12-31 review for a Spanish study of the Holy Family adds the body of Summa Theologiae III q. 36 a. 1
+  and one Latin sentence of Bernard, In tempore Resurrectionis I.12, which expound no verse.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -48196,3 +48198,31 @@ reviews:
     The extents would be Isaiah 45:8, Isaiah 16:1 and Psalm 84:8. The 1886 edition is an English translation that names
     Eugene Grimm as editor and no translator, so the Catena refuses the edge. Once a translator is recorded, the edge can
     be made.
+- passage_id: passage.thomas-aquinas.summa-theologiae.latin-corpusthomisticum-tertia-27-39-2026-12-09.iii-36-1-corpus
+  passage_sha256: 02d7f9900fdabe17710d63dad382e838a99f51408922a5e58c890db4b904b5ef
+  disposition: incidental-citation
+  basis: 'Summa theologiae III, q. 36, a. 1, corpus. Aquinas gives three reasons why the birth of Christ was not to be
+    made known to all. He quotes 1 Corinthians 2:8, Romans 3:22 and Hebrews 11:1 as authorities for them and explains
+    none of the three.'
+- passage_id: passage.jacques-paul-migne.patrologia-latina-volume-183.1854-paris.bernard-in-tempore-resurrectionis-1.12-voluntaria
+  passage_sha256: 82172dde4e9a73ebf6f4e52f97882d8e2929da37ce6ce0032c64f4b9dc025314
+  disposition: no-scripture-commentary
+  basis: 'PL 183, col. 280. One sentence: by rising of his own power Christ shows that all the seals named in the section
+    before were willed and not forced on him. It cites no verse. The Spanish of the whole section, which does expound
+    verses of the Apocalypse and Matthew, has its own link.'
+- passage_id: passage.cyril-of-jerusalem.catechetical-lectures.1857-migne-pg-33.7.9-joseph
+  passage_sha256: ef4ec6d9713575cf761a437ccfeca6dcf7196ecf2c24df1cbf93b4f4a6fa7261
+  disposition: needs-admission
+  basis: Catechesis 7.9, end, PG 33, column 616, reviewed on 31 December 2026. Cyril explains Luke 2:33, his father and his
+    mother, from John 19:26-27 and Matthew 1:25. Joseph was called father for the care he had in bringing him up. The
+    extents would be those three. As for Catechesis 10.12, the Catena refuses the edge, because the one work record names
+    Cyril with the Jerusalem catechetical tradition as responsible. A record that parts the eighteen lectures from the
+    five would admit it.
+- passage_id: passage.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.18.46-homo-manifestus
+  passage_sha256: 546fc057289350a32777387b55a6d2e06479c2dc9a77113b8ddfbdc522e683d4
+  disposition: needs-admission
+  basis: De civitate Dei XVIII.46, near its opening, reviewed on 31 December 2026. Augustine says of the birth at Bethlehem
+    that Christ was a man manifest, born of a human virgin, and God hidden, born of God the Father, and gives the
+    prophecy of the Virgin and Emmanuel for it. The extents would be Isaiah 7:14 and Matthew 1:23. The words are those
+    of the TEI edition of CSEL 40, whose licence does not let the Catena publish them. The same words read on the page
+    of the Vienna print would admit it.

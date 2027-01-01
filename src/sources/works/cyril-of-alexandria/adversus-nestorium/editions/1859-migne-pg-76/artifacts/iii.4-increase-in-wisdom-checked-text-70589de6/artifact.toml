@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.cyril-of-alexandria.adversus-nestorium.1859-migne-pg-76.iii.4-increase-in-wisdom-checked-text-70589de6"
+edition_id = "edition.cyril-of-alexandria.adversus-nestorium.1859-migne-pg-76"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of one chapter of a fifth-century Greek work as Migne printed it in 1859. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.cyril-of-alexandria.adversus-nestorium.1859-migne-pg-76.ia-leaf-0078-cde0952b (sha256 cde0952be376dae380b4f2213d90d8bcd5c8f11de9c5e6502a22aade94cc5acf). The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "70589de6b1a587db450dc6129847cfa96a561dca1d2d360a72348aea568f7488"
+byte_size = 3601
+path = "src/sources/works/cyril-of-alexandria/adversus-nestorium/editions/1859-migne-pg-76/artifacts/iii.4-increase-in-wisdom-checked-text-70589de6/cyril-adversus-nestorium-iii-4.txt"
+derived_from = "artifact.cyril-of-alexandria.adversus-nestorium.1859-migne-pg-76.ia-leaf-0078-cde0952b"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Only the Greek is transcribed; the facing Latin version, section numbers, references, column letters, note marks and notes are omitted. The editor’s conjecture in square brackets is kept."
+indexable = true
+encoding = "utf-8"

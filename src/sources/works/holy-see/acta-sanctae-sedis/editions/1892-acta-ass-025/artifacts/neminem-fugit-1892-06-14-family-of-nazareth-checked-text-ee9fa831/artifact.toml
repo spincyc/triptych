@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.acta-papal-archives.ass.025.1892-acta-ass-025.neminem-fugit-1892-06-14-family-of-nazareth-checked-text-ee9fa831"
+edition_id = "edition.acta-papal-archives.ass.025.1892-acta-ass-025"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of an act of the Holy See as printed at Rome in Acta Sanctae Sedis 25 (1892-1893). The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.acta-papal-archives.ass.025.1892-acta-ass-025.ia-leaf-n9-7613456a (sha256 7613456aeca6342f892ae8f1fd7e8a9afc3efa414cbaf573ef77df4d2344048a) and artifact.acta-papal-archives.ass.025.1892-acta-ass-025.ia-leaf-n10-b3097d90 (sha256 b3097d90ef0a9af0438d27505cce69ae9bcbb84b456fa84632356304fe6420ef) and artifact.acta-papal-archives.ass.025.1892-acta-ass-025.ia-leaf-n16-3c1a1633 (sha256 3c1a1633e365df697b84b07f013d02466ab5c31bd49c7ac3048ef89dad804537). derived_from names the first. The tracked text of the volume that the Holy See publishes was compared afterwards. The page governs."
+retrieved = "2026-12-31"
+sha256 = "ee9fa8313fd1c3ab6befe983cd72489d518f5fbfe7f20e0fc8922e05919f30a5"
+byte_size = 2381
+path = "src/sources/works/holy-see/acta-sanctae-sedis/editions/1892-acta-ass-025/artifacts/neminem-fugit-1892-06-14-family-of-nazareth-checked-text-ee9fa831/ass-25-8-neminem-fugit.txt"
+derived_from = "artifact.acta-papal-archives.ass.025.1892-acta-ass-025.ia-leaf-n9-7613456a"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics and running heads are omitted; abbreviations keep their tilde. "
+indexable = true
+encoding = "utf-8"

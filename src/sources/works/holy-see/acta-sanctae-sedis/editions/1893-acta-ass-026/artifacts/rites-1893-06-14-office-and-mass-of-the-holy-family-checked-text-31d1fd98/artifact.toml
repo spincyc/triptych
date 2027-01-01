@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.acta-papal-archives.ass.026.1893-acta-ass-026.rites-1893-06-14-office-and-mass-of-the-holy-family-checked-text-31d1fd98"
+edition_id = "edition.acta-papal-archives.ass.026.1893-acta-ass-026"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces part of an act of the Holy See as printed at Rome in Acta Sanctae Sedis 26 (1893-1894). The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.acta-papal-archives.ass.026.1893-acta-ass-026.ia-leaf-n53-bf4d56d6 (sha256 bf4d56d61854c0b9ecc4c8cb32e1b40e7176013eadbdc7cf7ecbfc7376c24bf1) and artifact.acta-papal-archives.ass.026.1893-acta-ass-026.ia-leaf-n54-26a71005 (sha256 26a71005d1836469f5a24f5cab9bb1b22494dfd0bd8ab76fc0e4d73b8a798496). derived_from names the first. The tracked text of the volume that the Holy See publishes was compared afterwards. The page governs."
+retrieved = "2026-12-31"
+sha256 = "31d1fd98e1f5c8f13c391a7f6cc28e955ba414d76fc073c7a3de8879b7897251"
+byte_size = 2114
+path = "src/sources/works/holy-see/acta-sanctae-sedis/editions/1893-acta-ass-026/artifacts/rites-1893-06-14-office-and-mass-of-the-holy-family-checked-text-31d1fd98/ass-26-52-novum-officium-et-missa.txt"
+derived_from = "artifact.acta-papal-archives.ass.026.1893-acta-ass-026.ia-leaf-n53-bf4d56d6"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics and running heads are omitted; abbreviations keep their tilde. "
+indexable = true
+encoding = "utf-8"

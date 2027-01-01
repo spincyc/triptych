@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.leo-the-great.epistula-16.ballerini-pl54-garnier-1881.16.2-checked-text-59bd6278"
+edition_id = "edition.leo-the-great.epistula-16.ballerini-pl54-garnier-1881"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces one chapter of a letter of Leo the Great as Migne prints the Ballerini text. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.leo-the-great.epistula-16.ballerini-pl54-garnier-1881.ia-leaf-0355-3f64e374 (sha256 3f64e374b07c6d9da4a207a3f608584f0b0b21e62206ade01c11e67d51942304). The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "59bd6278deaf8dc6ef78c8df9d65d83972f5c6045d69cf18c6a7acbf9b84c8da"
+byte_size = 2195
+path = "src/sources/works/leo-the-great/epistula-16/editions/ballerini-pl54-garnier-1881/artifacts/16.2-checked-text-59bd6278/leo-epistula-16-2.txt"
+derived_from = "artifact.leo-the-great.epistula-16.ballerini-pl54-garnier-1881.ia-leaf-0355-3f64e374"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Italics, the chapter heading, references, column letters, note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"

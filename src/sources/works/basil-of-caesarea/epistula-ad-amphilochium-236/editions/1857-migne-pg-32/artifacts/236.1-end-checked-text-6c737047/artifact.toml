@@ -1,0 +1,19 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.basil-of-caesarea.epistula-ad-amphilochium-236.1857-migne-pg-32.236.1-end-checked-text-6c737047"
+edition_id = "edition.basil-of-caesarea.epistula-ad-amphilochium-236.1857-migne-pg-32"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces three sentences of a fourth-century Greek letter as Migne printed it. The printing was published abroad before 1931 and is in the public domain in the United States (guidance/missals.md section 5). A faithful transcription adds no original authorship, and the file contains no optical-text bytes."
+rights_jurisdiction = "United States"
+provenance = "By Claude Opus 5.6. Transcribed on 31 December 2026 from artifact.basil-of-caesarea.epistula-ad-amphilochium-236.1857-migne-pg-32.ia-leaf-0449-3f0d0977 (sha256 3f0d097767476c1971cf87ed364e3c4708dd201c85f6a6d4d28d5e50b34e53f2). The Sophia Scriptura transcription of the same work served as a draft and was compared with the page word by word. The page governs."
+retrieved = "2026-12-31"
+sha256 = "6c737047ed599b29e447296a91c7b1f31229f926b560d037c85869cf56f398f9"
+byte_size = 910
+path = "src/sources/works/basil-of-caesarea/epistula-ad-amphilochium-236/editions/1857-migne-pg-32/artifacts/236.1-end-checked-text-6c737047/basil-epistula-236-1-end.txt"
+derived_from = "artifact.basil-of-caesarea.epistula-ad-amphilochium-236.1857-migne-pg-32.ia-leaf-0449-3f0d0977"
+transformation = "Read the named pages in enlarged crops of the unmodified fetched bytes, and transcribe the extent with one sense unit per LF-terminated UTF-8 line, each prefixed by a braced locator naming the volume and page or column. Keep the printed wording, spelling, ligatures, capitals and punctuation, and the misprints that the notes name. Join words divided at a line end and close the printer’s spaces before punctuation. Only the Greek is transcribed; the facing Latin version, section numbers, references, column letters, note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"
