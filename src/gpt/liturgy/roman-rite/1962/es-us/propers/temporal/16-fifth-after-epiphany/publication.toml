@@ -1,0 +1,27 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+
+[document.main]
+pdftitle = "Quinto Domingo después de Epifanía · Missale Romanum de 1962 · Estudio"
+pdfsubject = "La parábola de la cizaña y la exhortación de san Pablo a perdonarse y a enseñarse unos a otros con salmos."
+title = "Quinto Domingo después de Epifanía"
+subtitle = "Dominica quinta post Epiphaniam"
+source-line = "Missale Romanum de 1962 · II clase"
+occasion-line = "¿Qué hacer hasta la siega?"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "spare-the-wheat" },
+  { component = "teach-in-song" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
