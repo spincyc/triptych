@@ -1846,8 +1846,8 @@ EXAMPLES = {
         Example(
             "tools/source-reader check",
             (
-                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
-                "  passages the rights records withhold: 8152",
+                "11788 works, 16588 editions, 19955 artifacts, 149524 passages; 136992 readable here.",
+                "  passages the rights records withhold: 12532",
                 "  every one of them listed with its reason: yes",
                 "  the page's own derivation, replayed: src/web/browser/sources/reader-model.js",
             ),
@@ -1855,7 +1855,7 @@ EXAMPLES = {
         Example(
             "tools/source-reader check --strict --json",
             (
-                "{\"artifacts\":16609,\"editions\":15997,\"library_errors\":[],\"passages\":113743,\"readable\":105591,\"replayed\":\"src/web/browser/sources/reader-model.js\",\"status\":\"ok\",\"v\":1,\"withheld\":8152,\"works\":11557}",
+                "{\"artifacts\":19955,\"editions\":16588,\"library_errors\":[],\"passages\":149524,\"readable\":136992,\"replayed\":\"src/web/browser/sources/reader-model.js\",\"status\":\"ok\",\"v\":1,\"withheld\":12532,\"works\":11788}",
             ),
             "require a valid library and report the full rights check in JSON",
         ),
@@ -1865,13 +1865,13 @@ EXAMPLES = {
             "tools/source-reader list --author 'Augustine of Hippo'",
             (
                 "Augustine of Hippo       Adnotationes in Iob                            2026-12-16 es          --  edition.augustine.adnotationes-in-iob.2026-12-16-spanish-bac-augustinus-it",
-                "... 143 more lines",
+                "... 191 more lines",
             ),
         ),
         Example(
             "tools/source-reader list --language grc --sort date",
             (
-                "... 218 more lines",
+                "... 248 more lines",
             ),
             "the Greek editions, earliest first",
         ),
@@ -1887,7 +1887,7 @@ EXAMPLES = {
         Example(
             "tools/source-reader show --edition edition.augustine.de-civitate-dei.dods-1871",
             (
-                "... 78 more lines",
+                "... 85 more lines",
             ),
         ),
     ),
@@ -1895,16 +1895,16 @@ EXAMPLES = {
         Example(
             "tools/source-reader structure --out .scratch/example-sources",
             (
-                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
-                "  -> .scratch/example-sources/structure/sources (861 files)",
+                "11788 works, 16588 editions, 19955 artifacts, 149524 passages; 136992 readable here.",
+                "  -> .scratch/example-sources/structure/sources (607 files)",
             ),
             "WRITES. --out here is untracked; the default is the unsealed browser-data working tree",
         ),
         Example(
             "tools/source-reader structure --check --out .scratch/example-sources",
             (
-                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
-                "  .scratch/example-sources/structure/sources is current (861 files)",
+                "11788 works, 16588 editions, 19955 artifacts, 149524 passages; 136992 readable here.",
+                "  .scratch/example-sources/structure/sources is current (607 files)",
             ),
             "writes nothing; compares the unsealed working projection with a full source replay",
         ),
@@ -1913,15 +1913,15 @@ EXAMPLES = {
         Example(
             "tools/source-reader index --check --out .scratch/example-sources/index/index.json",
             (
-                "11557 works, 15997 editions, 16609 artifacts, 113743 passages; 105591 readable here.",
-                "  <repo>/.scratch/example-sources/index/index.json is current (826 files)",
+                "11788 works, 16588 editions, 19955 artifacts, 149524 passages; 136992 readable here.",
+                "  <repo>/.scratch/example-sources/index/index.json is current (954 files)",
             ),
             "check a local discovery index without writing",
         ),
         Example(
             "tools/source-reader index --check --strict --json --out .scratch/example-sources/index/index.json",
             (
-                "{\"artifacts\":16609,\"current\":\"<repo>/.scratch/example-sources/index/index.json\",\"editions\":15997,\"files\":826,\"passages\":113743,\"readable\":105591,\"status\":\"ok\",\"v\":1,\"works\":11557}",
+                "{\"artifacts\":19955,\"current\":\"<repo>/.scratch/example-sources/index/index.json\",\"editions\":16588,\"files\":954,\"passages\":149524,\"readable\":136992,\"status\":\"ok\",\"v\":1,\"works\":11788}",
             ),
             "require a valid source library and report the check in JSON",
         ),
