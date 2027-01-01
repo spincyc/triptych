@@ -47,3 +47,9 @@ I read the 38 worksheet entries against the 16 passages and the Mass texts in th
 GPT-6 via Codex, high effort as assigned. Other settings unexposed. I revised the end of the Gospel paragraph so that our profession of faith answers the men's question without implying that the Creed is the next action at Mass. The collation for no. 321 and the expansive study identify the Creed after the Gospel. The connection to the men's question is the study's own.
 
 Preflight counted 3,681 words, with 91 in the overview, 900 in the essay and 2,690 in the comparison. Overlap was 0.1 percent. I checked all 38 worksheet entries against the 16 passages and the Mass texts and biblical contexts in the expansive study. The content, preflight and passage checks passed, with all 30 footnotes marked. I checked the corrected paragraph in the web conversion. Independent review remains ahead.
+
+## Derive-homily, iteration 0 — 2027-01-01
+
+GPT-6 via Codex, high effort as assigned. Other settings unexposed. I wrote the homily and its note and references, declared its four Mass texts and refreshed the entrypoint. Preflight counted 1,360 spoken words and 127 words in the note. At 120 words per minute, delivery would take about 11 minutes 20 seconds. I read it as if aloud and did not time a delivery.
+
+The men in Matthew 8:27 marvel that the winds and sea obey Jesus. Augustine asks his hearers to imitate the sea. In the family example the satisfaction of revenge can feel like the calm in Matthew 8:26. The invitation to call back and give credit to the person who earned it applies the Epistle’s debt of love. I checked the 22 worksheet entries against the six patristic passages and the Mass texts in the expansive study. The content, preflight and source checks passed. I inspected the web conversion. This edition relies on the earlier collation. Independent review remains ahead.
