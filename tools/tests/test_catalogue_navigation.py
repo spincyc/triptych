@@ -23,6 +23,7 @@ import unittest
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[2]
+TWO_COLUMN_LANDINGS = ("index.html", "library/formation.html", "library/history.html", "library/liturgy.html")
 CATALOGUE = "library/traditional-latin-mass.html"
 PROPER = "web/gpt/liturgy/roman-rite/1962/propers/temporal/57-seventeenth-after-pentecost.html"
 OTHER = "web/gpt/liturgy/roman-rite/1962/propers/temporal/59-nineteenth-after-pentecost.html"
@@ -70,7 +71,7 @@ class CatalogueNavigationTest(unittest.TestCase):
             included = tool.included_publications(tool.publication_map(manifest), False)
             authorization = tool.artifact_authorization(manifest, included)
             cls.catalogues = {route: source for source, route in tool.PAGE_MAP.items()
-                              if source == "README.md" or source.startswith("library/")}
+                              if route.removeprefix("es/") in TWO_COLUMN_LANDINGS or source.startswith("library/")}
             for route, source in cls.catalogues.items():
                 target = cls.site / route
                 target.parent.mkdir(parents=True, exist_ok=True)
@@ -100,6 +101,10 @@ class CatalogueNavigationTest(unittest.TestCase):
                 page = tool.render_browser_page(source, route, False, {})
                 if 'class="catalogue-table' in page or 'shared/catalogue-navigation.js' in page:
                     raise AssertionError(f"app opted into landing component: {route}")
+        cls.start_browser(chrome, driver)
+
+    @classmethod
+    def start_browser(cls, chrome, driver):
         cls.server = http.server.ThreadingHTTPServer(("127.0.0.1", 0),
             functools.partial(QuietServer, directory=cls.site))
         cls.thread = threading.Thread(target=cls.server.serve_forever, daemon=True)
@@ -343,6 +348,44 @@ class CatalogueNavigationTest(unittest.TestCase):
         (self.evidence / "keyboard.json").write_text(json.dumps(report, indent=2))
         self.assertGreater(len(report), 400)
         self.assertEqual([row for row in report if not row["visible"]], [])
+
+    def test_narrow_landing_tables_and_rite_choices(self):
+        for width, height in ((320, 852), (390, 844)):
+            self.viewport(width, height)
+            for prefix in ("", "es/"):
+                for route in TWO_COLUMN_LANDINGS:
+                    with self.subTest(route=prefix + route, width=width):
+                        self.visit(prefix + route)
+                        split = self.run_js(r"""
+                            const split = [];
+                            for (const table of document.querySelectorAll('main table')) {
+                                const walker = document.createTreeWalker(table, NodeFilter.SHOW_TEXT);
+                                while (walker.nextNode()) {
+                                    const text = walker.currentNode;
+                                    if (text.parentElement.closest('.planned-tag__note')) continue;
+                                    for (const word of text.data.matchAll(/\p{L}+/gu)) {
+                                        const range = new Range();
+                                        range.setStart(text, word.index);
+                                        range.setEnd(text, word.index + word[0].length);
+                                        const tops = [...range.getClientRects()].map(rect => rect.top);
+                                        if (new Set(tops).size > 1) split.push(word[0]);
+                                    }
+                                }
+                            }
+                            return split;
+                        """)
+                        self.assertEqual(split, [])
+                        if route == "library/liturgy.html":
+                            self.assertTrue(self.run_js("""
+                                return ['traditional-latin-mass.html', 'novus-ordo-liturgy.html'].every(href => {
+                                    const link = document.querySelector('main a[href="' + href + '"]');
+                                    const rect = link.getBoundingClientRect();
+                                    return rect.height > 0 && rect.top >= 0 && rect.bottom <= innerHeight;
+                                });
+                            """))
+                        self.assertLessEqual(self.run_js("return document.documentElement.scrollWidth"), width)
+                        self.run_js("document.documentElement.style.fontSize='200%'")
+                        self.assertLessEqual(self.run_js("return document.documentElement.scrollWidth"), width)
 
     def test_static_landing_tables_share_component(self):
         report = []

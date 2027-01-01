@@ -2501,6 +2501,10 @@ hoy` link, and inside compact navigation links (the language switch, Scripture
 browser footer nav, and Liturgy Details links). A link to an English edition
 reads `[en inglés]` when the English label was only a format or treatment
 (PDF, Read, Full Study Guide), and keeps its translated name otherwise.
+On Spanish Home and library pages the renderer appends a visible `(en inglés)`
+inside links to English pages and editions. It keeps the planned tag and
+skips links that already name the language or lead to the partially Spanish
+`Misal de hoy`.
 Repository-only records (`AGENTS.md`, `guidance/`, `src/`) are plain text on
 the English site and get no tag.
 

@@ -23,6 +23,46 @@ class SiteChromeParityTest(unittest.TestCase):
     def setUpClass(cls) -> None:
         cls.tool = load_public_alpha()
 
+    def test_landing_tables_and_rite_links_in_both_languages(self) -> None:
+        site = self.tool
+        # Use the real browser routes without provisioning the reading data.
+        with mock.patch.object(site, "web_data_manifest_path", return_value=Path(__file__)), \
+                mock.patch.object(site, "browser_products_declared", return_value=False):
+            for prefix in ("", "es/"):
+                home = site.render_source_page(prefix + "README.md", prefix + "index.html", set(), False, {})
+                self.assertEqual(home.count("catalogue-two-column"), 2)
+                source = prefix + "library/liturgy.md"
+                page = site.render_source_page(source, site.PAGE_MAP[source], set(), False, {})
+                self.assertEqual(page.count("catalogue-two-column"), 1)
+                positions = [page.index(href) for href in (
+                    'liturgy/day.html', 'href="traditional-latin-mass.html"',
+                    'href="novus-ordo-liturgy.html"', 'id="liturgical-history"', 'history/index.html?view=timeline')]
+                self.assertEqual(positions, sorted(positions))
+                if prefix:
+                    self.assertIn('Todos los documentos<span class="catalogue-language"> (en inglés)</span></a>', home)
+                    for rendered in (home, page):
+                        self.assertIn('Misal de hoy</a>', rendered)
+                        self.assertIn('menús en inglés', rendered)
+                        self.assertIn('class="planned-tag">Previsto', rendered)
+                    self.assertIn('El rito romano de 1962</a>', page)
+                else:
+                    self.assertNotIn("catalogue-language", home + page)
+
+    def test_catalogue_language_marker_respects_existing_labels_and_local_links(self) -> None:
+        content = (
+            '<a href="../../web/claude/example.html"><strong>Guía</strong></a>'
+            '<a href="../../print/gpt/example.html?print=1">en inglés<span class="catalogue-format"> PDF</span></a>'
+            '<a href="faith.html">Fe</a><a href="#top">Inicio</a><a href="https://example.org/">Otro</a>'
+        )
+        mark = self.tool.mark_cross_language_links
+        args = ("es/library/liturgy.html", "es-US")
+        result = mark(content, *args, catalogue=True)
+        self.assertIn('<strong>Guía</strong><span class="catalogue-language"> (en inglés)</span></a>', result)
+        self.assertEqual(result.count("catalogue-language"), 1)
+        self.assertEqual(result.count('hreflang="en-US"'), 2)
+        self.assertEqual(mark(result, *args, catalogue=True), result)
+        self.assertNotIn("catalogue-language", mark(content, *args))
+
     def test_spanish_home_and_liturgy_avoid_contradictory_menus_label_and_unify_terms(self) -> None:
         es_readme = (ROOT / "es/README.md").read_text(encoding="utf-8")
         es_liturgy = (ROOT / "es/library/liturgy.md").read_text(encoding="utf-8")

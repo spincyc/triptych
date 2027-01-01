@@ -1232,8 +1232,7 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 .page-home .catalogue-table a { color: var(--rubric-dark); }
 /* Home (`Library` and `Read in the browser`) and two-column library sub-portals
    set both columns in EB Garamond for calm, uniform editorial typography. */
-.page-home .catalogue-table tbody td:first-child,
-.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child {
+:is(.page-home, .page-catalog) .catalogue-two-column tbody td:first-child {
   width: 28%;
   color: var(--ink);
   font-family: var(--font-text);
@@ -1241,20 +1240,17 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   font-weight: 600;
   line-height: 1.38;
 }
-.page-home .catalogue-table tbody td:first-child :is(a, strong),
-.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child :is(a, strong) {
+.catalogue-two-column tbody td:first-child :is(a, strong) {
   font-weight: 600;
 }
-.page-home .catalogue-table tbody td:last-child,
-.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child {
+:is(.page-home, .page-catalog) .catalogue-two-column tbody td:last-child {
   color: var(--ink-soft);
   font-family: var(--font-text);
   font-size: 1.04rem;
   font-weight: 400;
   line-height: 1.52;
 }
-.page-home .catalogue-table tbody td:last-child strong,
-.page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child strong {
+.catalogue-two-column tbody td:last-child strong {
   color: var(--ink);
   font-weight: 600;
 }
@@ -1564,6 +1560,12 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
   font-weight: 500;
   letter-spacing: 0.03em;
   white-space: nowrap;
+}
+.catalogue-language {
+  display: inline-block;
+  margin-inline-start: 0.3em;
+  font: 500 max(0.8rem, 0.8em)/1.4 var(--font-ui);
+  color: var(--ink-soft);
 }
 
 /* The landing's portal table carries each portal's own colour and mark: a
@@ -1919,14 +1921,14 @@ a.footnote-backref { text-decoration: none; }
   }
   /* With enlarged text the brand and the switch may no longer fit side
      by side. Measure the available space in the reader's own type size. */
-  body:has(> .page-home, > .page-utility) > .site-header { container-type: inline-size; }
+  body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header { container-type: inline-size; }
   @container (width < 16rem) {
-    body:has(> .page-home, > .page-utility) > .site-header .triptych-mark { display: none; }
-    body:has(> .page-home, > .page-utility) > .site-header:has(.language-switch) > .brand {
+    body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header .triptych-mark { display: none; }
+    body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header:has(.language-switch) > .brand {
       grid-column: 1 / -1;
       padding-inline-end: 0;
     }
-    body:has(> .page-home, > .page-utility) > .site-header .language-switch {
+    body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header .language-switch {
       position: relative;
       inset: auto;
     }
@@ -1951,13 +1953,26 @@ a.footnote-backref { text-decoration: none; }
   .page-shell { margin-top: 0; border-left: 0; border-right: 0; border-radius: 0; box-shadow: none; }
   table { display: block; overflow-x: auto; }
   .catalogue-table { --catalogue-cell-padding: 0.45rem 0.4rem; font-size: 0.875rem; }
-  .page-home .catalogue-table tbody td:first-child,
-  .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:first-child { width: auto; font-size: 1.02rem; }
-  .page-home .catalogue-table tbody td:last-child,
-  .page-catalog .catalogue-table:has(> thead > tr > th:nth-child(2):last-child) tbody td:last-child { font-size: 0.96rem; }
   .catalogue-table :is(th, td) {
     min-width: 0;
     overflow-wrap: anywhere;
+  }
+  /* Let the longest word size each column before breaking a link mid-word. */
+  :is(.page-home, .page-catalog) .catalogue-two-column :is(th, td) { overflow-wrap: break-word; }
+  :is(.page-home, .page-catalog) .catalogue-two-column tbody td:first-child { width: auto; font-size: 1.02rem; }
+  :is(.page-home, .page-catalog) .catalogue-two-column tbody td:last-child { font-size: 0.96rem; }
+  :is(.page-home, .page-catalog):has(> .catalogue-two-column) { container-type: inline-size; }
+  @container (width < 16rem) {
+    .catalogue-two-column, .catalogue-two-column tbody { display: block; }
+    .catalogue-two-column thead {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+    .catalogue-two-column tbody tr { display: grid; grid-template-columns: minmax(0, 1fr); }
+    .catalogue-two-column tbody td:first-child { border-bottom: 0; }
   }
   .catalogue-table tr > [style*="text-align: right"] { white-space: nowrap; }
   .catalogue-details-2 { --catalogue-detail-columns: 2; }

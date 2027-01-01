@@ -7,17 +7,38 @@ handoff, and before reporting completion. “Published,” “built,” “commi
 
 Last reconciled: 2027-01-01.
 
+## Landing pages and recent changes deployment, 1 January 2027
+
+<!-- promised-deliverable: landing-pages-2027-01-01 -->
+
+The maintainer pushed `f6eef5fe4c` to `main`. Verification of
+[Pages run 53191944761](https://github.com/spincyc/triptych/actions/runs/53191944761)
+and the two live lists is pending.
+
+The three landing recommendations below are addressed locally. The ten
+two-column tables on Home, Formation, History and Liturgy keep words whole
+at phone widths. Chromium checked both languages from 320 to 1440 CSS
+pixels, with and without script and with doubled text on phones. Both
+rite links fit on the first screen at 320 × 852 and 390 × 844. Each
+Liturgy page retains all 13 destinations. Across 17 Spanish landing pages,
+English destinations now say “en inglés” once. The two links to Misal de
+hoy still describe its menus. The mirror check and 106 focused tests passed.
+
+A further check reproduced horizontal scrolling just above the mobile
+breakpoint with the earlier stylesheet. Check the wide catalog tables and
+the header at doubled text separately, then review the paired recent changes.
+
 ## Recent changes for readers, 1 January 2027
 
 <!-- promised-deliverable: recent-changes-2027-01-01 -->
 
-Complete locally. Both home pages link to [Recent changes](CHANGES.md)
-or [Novedades](es/CHANGES.md) alongside the document index. The lists
-give five reader-facing changes backed by eight commits. The
+Both home pages link to [Recent changes](CHANGES.md)
+or [Novedades](es/CHANGES.md) alongside the document index. The first
+lists gave five reader-facing changes backed by eight commits. The
 [update procedure](guidance/repository.md#recent-changes) covers selection,
 paired entries, evidence and checks. A separate page preserves the seven
 portals in order. At 390 × 844 the first Missal link already starts below
-the screen in both languages. No branch was integrated, pushed or published.
+the screen in both languages. No reviewed branch was integrated.
 
 After transfer, `make recent-changes` found no newer candidates. The Pages
 mirror check and 92 focused tests passed, including the Spanish print
@@ -50,8 +71,8 @@ Neither a branch name nor a provider directory establishes authorship.
    on `main` by `286ac3402a`.
 
 **Landing review, in order of impact.** Both languages were checked on
-Home, all seven portals and the two Roman rite catalogs. The following
-recommendations remain outside the recent changes work.
+Home, all seven portals and the two Roman rite catalogs. The findings
+below describe the pages before the landing changes recorded above.
 
 1. Give narrow table labels room to wrap between words. At 320 pixels,
    English Home splits “Formation” and nine words in the browser table.

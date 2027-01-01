@@ -1,6 +1,47 @@
 schema_version = 1
 
 [[deliverables]]
+id = "landing-pages-2027-01-01"
+owner = "PROJECT-WORK.md"
+promise = "Verify the published recent changes pages and address the three findings from the bilingual landing review locally."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "deployment"
+  criterion = "Verify the Pages run for f6eef5fe4c and both live home links, lists and language switches."
+  status = "open"
+  check = "path_exists"
+  evidence = ["PROJECT-WORK.md", "CHANGES.md", "es/CHANGES.md"]
+
+  [[deliverables.requirements]]
+  id = "tables"
+  criterion = "At 320 and 390 CSS pixels, two-column landing tables keep words whole in both languages without horizontal scrolling."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["release/public-alpha/assets/site.css", "tools/tests/test_catalogue_navigation.py", "PROJECT-WORK.md"]
+
+  [[deliverables.requirements]]
+  id = "language"
+  criterion = "Spanish Home and library pages visibly identify English destinations, preserve the partial Missal label and leave Spanish links unmarked."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["tools/public-alpha", "release/site-languages.toml", "tools/tests/test_site_chrome_parity.py"]
+
+  [[deliverables.requirements]]
+  id = "rites"
+  criterion = "Both Liturgy portals offer the two Roman rites before the history paragraph and retain the existing destinations."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["library/liturgy.md", "es/library/liturgy.md", "tools/tests/test_site_chrome_parity.py"]
+
+  [[deliverables.requirements]]
+  id = "tablet"
+  criterion = "Just above the mobile breakpoint, catalog tables fit the viewport and doubled text leaves room for the site name."
+  status = "open"
+  check = "path_exists"
+  evidence = ["release/public-alpha/assets/site.css", "tools/tests/test_catalogue_navigation.py", "PROJECT-WORK.md"]
+
+[[deliverables]]
 id = "recent-changes-2027-01-01"
 owner = "PROJECT-WORK.md"
 promise = "Give readers a terse list of recent changes and keep it tied to the work it describes."

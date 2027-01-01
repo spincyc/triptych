@@ -25,13 +25,13 @@ EXAMPLES = {
         Example(
             "tools/check-promised-deliverables",
             (
-                "Promised-deliverable ledger valid: 251 tracked, 216 complete. Historical archived-PDF page checks: 3; no current render measured.",
+                "Promised-deliverable ledger valid: 252 tracked, 216 complete. Historical archived-PDF page checks: 3; no current render measured.",
             ),
         ),
         Example(
             "tools/check-promised-deliverables --ledger promised-deliverables.toml",
             (
-                "Promised-deliverable ledger valid: 251 tracked, 216 complete. Historical archived-PDF page checks: 3; no current render measured.",
+                "Promised-deliverable ledger valid: 252 tracked, 216 complete. Historical archived-PDF page checks: 3; no current render measured.",
             ),
             "the same ledger named explicitly; --ledger is how a candidate file is checked before it replaces the tracked one",
         ),

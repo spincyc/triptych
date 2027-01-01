@@ -680,16 +680,17 @@ def mark_planned_tags(content: str, tag: str) -> str:
                    for index, part in enumerate(parts))
 
 
-HREF_RE = re.compile(r'<a\b([^>]*?)\bhref="([^"]*)"([^>]*)>')
+HREF_RE = re.compile(r'<a\b([^>]*?)\bhref="([^"]*)"([^>]*)>(.*?)</a>', re.DOTALL)
 
 
-def mark_cross_language_links(content: str, output_relative: str, tag: str) -> str:
-    """Give each local link to a page in another language its `hreflang`."""
+def mark_cross_language_links(content: str, output_relative: str, tag: str, *, catalogue: bool = False) -> str:
+    """Give local links their hreflang and name English destinations on Spanish landings."""
     parent = PurePosixPath(output_relative).parent.as_posix()
     parent = "" if parent == "." else parent
+    english = site_strings(tag)["in_english"] if catalogue and tag == "es-US" else None
 
     def mark(match: re.Match[str]) -> str:
-        before, href, after = match.groups()
+        before, href, after, label = match.groups()
         if "hreflang=" in before + after or href.startswith(("#", "//")):
             return match.group(0)
         parts = urlsplit(html.unescape(href))
@@ -703,7 +704,11 @@ def mark_cross_language_links(content: str, output_relative: str, tag: str) -> s
         other = target_language(destination)
         if other == tag:
             return match.group(0)
-        return f'<a{before}href="{href}" hreflang="{other}"{after}>'
+        # Today's Missal offers Spanish readings and names its English menus separately.
+        if (english and other == "en-US" and destination != "liturgy/day.html"
+                and english.casefold() not in label.casefold()):
+            label += f'<span class="catalogue-language"> ({html.escape(english)})</span>'
+        return f'<a{before}href="{href}" hreflang="{other}"{after}>{label}</a>'
     return HREF_RE.sub(mark, content)
 
 
@@ -7504,7 +7509,9 @@ def mark_catalogue_tables(
                    for value in re.findall(r"<th\b[^>]*>(.*?)</th>", match.group(2), re.DOTALL)]
         classes = ["catalogue-table"]
         has_id = headers[:1] == [vocabulary["id"]]
-        if len(headers) > 2:
+        if len(headers) == 2:
+            classes.append("catalogue-two-column")
+        elif len(headers) > 2:
             classes.append(f"catalogue-details-{len(headers) - (2 if has_id else 1)}")
         if has_id:
             classes.append("catalogue-table-id")
@@ -7793,7 +7800,7 @@ def render_page(
     if tag != default_language_tag():
         if english_source(source_relative) != source_relative:
             content = mark_planned_tags(content, tag)
-        content = mark_cross_language_links(content, output_relative, tag)
+        content = mark_cross_language_links(content, output_relative, tag, catalogue=catalogue)
     if output_relative.startswith("web/"):
         from _web_reader_markup import ReaderMarkupError, expand
         try:
