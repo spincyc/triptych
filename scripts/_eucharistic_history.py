@@ -936,7 +936,13 @@ def source_library_links(entries: list[dict], root: Path, inputs: dict) -> None:
 
 
 def catalogue(source: Path, root: Path, *, act_loader, binding_loader=None, compressed: bool = False) -> dict:
+    from _eucharistic_texts import replay_library
     root = root.resolve()
+    with replay_library(root):
+        return _catalogue(source, root, act_loader=act_loader, binding_loader=binding_loader, compressed=compressed)
+
+
+def _catalogue(source: Path, root: Path, *, act_loader, binding_loader=None, compressed: bool = False) -> dict:
     data, inputs = route(source, root)
     entries = []
     for owner in data.get("catalogues", []):
@@ -1759,92 +1765,95 @@ def compare(source: Path, root: Path, identifier: str, *, ventilator,
                 raise HistoryError(f"comparison inputs disagree for {name}")
             target[name] = row
 
+    from _eucharistic_texts import replay_library
     related = []
     records = {}
     stage_inputs = None
     for side in ("left", "right"):
         if not isinstance(declaration.get(side), dict):
             raise HistoryError(f"comparison {side} must name a configured text_set")
-    if data.get("relationship_sets") or any("record_id" in declaration.get(side, {}) for side in ("left", "right")):
-        if data.get("act_slices") and act_loader is None:
-            raise HistoryError("linked comparison requires the owning act loader to validate catalogue records")
-        context = catalogue_context
-        if context is None:
-            context = catalogue(source, root, act_loader=act_loader)
-        else:
-            context_inputs = {row["path"]: row for row in context["inputs"]}
-            for routed in inputs.values():
-                if context_inputs.get(routed["path"]) != routed:
-                    raise HistoryError(f"comparison catalogue context does not match routing input: {routed['path']}")
-        records = {row["id"]: row for row in context["entries"]}
-        related = [row for row in context["relationships"] if identifier in row["comparison_ids"]]
-        collect(context["inputs"], inputs, "path")
-        stage_inputs = context["stage_history"]["inputs"]
-        if catalogue_context is not None and verify_context:
-            _verify_comparison_inputs(root, inputs, stage_inputs)
-
-    for side in ("left", "right"):
-        selected = declaration.get(side)
-        if not isinstance(selected, dict) or selected.get("text_set") not in text_sets:
-            raise HistoryError(f"comparison {side} must name a configured text_set")
-        ids = selected.get("unit_ids")
-        if (not isinstance(ids, list) or not ids
-                or any(not isinstance(key, str) or not key for key in ids)
-                or len(ids) != len(set(ids))):
-            raise HistoryError(f"comparison {side} requires distinct ordered unit_ids")
-        owner = text_sets[selected["text_set"]]
-        adapter = owner["adapter"]
-        if adapter not in supported_adapters:
-            raise HistoryError(f"unknown text adapter: {adapter!r}")
-        if adapter not in loaded:
-            if adapter_cache is not None and adapter in adapter_cache:
-                payload = adapter_cache[adapter]
+    with replay_library(root):
+        if data.get("relationship_sets") or any("record_id" in declaration.get(side, {}) for side in ("left", "right")):
+            if data.get("act_slices") and act_loader is None:
+                raise HistoryError("linked comparison requires the owning act loader to validate catalogue records")
+            context = catalogue_context
+            if context is None:
+                context = catalogue(source, root, act_loader=act_loader)
             else:
-                payload = adapter_loader(adapter, root)
-                verify_adapter(payload, root)
-                if adapter_cache is not None:
-                    adapter_cache[adapter] = payload
-            loaded[adapter] = payload
-        payload = loaded[adapter]
-        units = {unit["unit_id"]: unit for unit in payload["units"]}
-        missing = [key for key in ids if key not in units]
-        if missing:
-            raise HistoryError(f"comparison {side} names missing unit IDs: {', '.join(missing)}")
-        members = [units[key] for key in ids]
-        record_binding = _comparison_record_binding(records.get(selected.get("record_id")), members)
-        if len(members) > 1:
-            containers = [_member_container(unit) for unit in members]
-            order = [unit.get("source_order") for unit in members]
-            if (containers[0] is None or any(value != containers[0] for value in containers)
-                    or any(not isinstance(value, int) or isinstance(value, bool) for value in order)
-                    or any(a >= b for a, b in zip(order, order[1:]))):
-                raise HistoryError(f"comparison {side} membership has uncertain source order or container")
-        output_members = []
-        for position, unit in enumerate(members, 1):
-            body = serialized_text(unit["text"], unit["unit_id"], ventilator=ventilator)
-            output_members.append({**{key: value for key, value in unit.items() if key != "text"},
-                                   "comparison_order": position, "text_path": text_path(unit),
-                                   "source_text": unit["text"], "serialized_text": body.decode("utf-8"),
-                                   "serialized_text_sha256": digest(body)})
-        joined = " ".join(unit["text"] for unit in members)
-        body = serialized_text(joined, identifier + ":" + side, ventilator=ventilator)
-        sides[side] = {"text_set": owner["id"], "adapter": adapter, "title": payload.get("title"),
-                       "record_id": selected.get("record_id"), "record_binding": record_binding,
-                       "target_date": payload.get("target_date"), "witness_date": payload.get("witness_date"),
-                       "reviewed_on": payload.get("reviewed_on"), "scope": payload.get("scope"),
-                       "members": output_members, "join_rule": "insert-one-space-between-exact-source-bodies",
-                       "joined_source_text": joined, "joined_source_text_sha256": digest(joined.encode("utf-8")),
-                       "serialized_text": body.decode("utf-8"), "serialized_text_sha256": digest(body)}
-        collect(payload["inputs"], inputs, "path")
-        collect(payload.get("tool_inputs", []), tool_inputs, "path")
-        collect(payload.get("sources", []), source_records, "id")
+                context_inputs = {row["path"]: row for row in context["inputs"]}
+                for routed in inputs.values():
+                    if context_inputs.get(routed["path"]) != routed:
+                        raise HistoryError(f"comparison catalogue context does not match routing input: {routed['path']}")
+            records = {row["id"]: row for row in context["entries"]}
+            related = [row for row in context["relationships"] if identifier in row["comparison_ids"]]
+            collect(context["inputs"], inputs, "path")
+            stage_inputs = context["stage_history"]["inputs"]
+            if catalogue_context is not None and verify_context:
+                _verify_comparison_inputs(root, inputs, stage_inputs)
+
+        for side in ("left", "right"):
+            selected = declaration.get(side)
+            if not isinstance(selected, dict) or selected.get("text_set") not in text_sets:
+                raise HistoryError(f"comparison {side} must name a configured text_set")
+            ids = selected.get("unit_ids")
+            if (not isinstance(ids, list) or not ids
+                    or any(not isinstance(key, str) or not key for key in ids)
+                    or len(ids) != len(set(ids))):
+                raise HistoryError(f"comparison {side} requires distinct ordered unit_ids")
+            owner = text_sets[selected["text_set"]]
+            adapter = owner["adapter"]
+            if adapter not in supported_adapters:
+                raise HistoryError(f"unknown text adapter: {adapter!r}")
+            if adapter not in loaded:
+                if adapter_cache is not None and adapter in adapter_cache:
+                    payload = adapter_cache[adapter]
+                else:
+                    payload = adapter_loader(adapter, root)
+                    verify_adapter(payload, root)
+                    if adapter_cache is not None:
+                        adapter_cache[adapter] = payload
+                loaded[adapter] = payload
+            payload = loaded[adapter]
+            units = {unit["unit_id"]: unit for unit in payload["units"]}
+            missing = [key for key in ids if key not in units]
+            if missing:
+                raise HistoryError(f"comparison {side} names missing unit IDs: {', '.join(missing)}")
+            members = [units[key] for key in ids]
+            record_binding = _comparison_record_binding(records.get(selected.get("record_id")), members)
+            if len(members) > 1:
+                containers = [_member_container(unit) for unit in members]
+                order = [unit.get("source_order") for unit in members]
+                if (containers[0] is None or any(value != containers[0] for value in containers)
+                        or any(not isinstance(value, int) or isinstance(value, bool) for value in order)
+                        or any(a >= b for a, b in zip(order, order[1:]))):
+                    raise HistoryError(f"comparison {side} membership has uncertain source order or container")
+            output_members = []
+            for position, unit in enumerate(members, 1):
+                body = serialized_text(unit["text"], unit["unit_id"], ventilator=ventilator)
+                output_members.append({**{key: value for key, value in unit.items() if key != "text"},
+                                       "comparison_order": position, "text_path": text_path(unit),
+                                       "source_text": unit["text"], "serialized_text": body.decode("utf-8"),
+                                       "serialized_text_sha256": digest(body)})
+            joined = " ".join(unit["text"] for unit in members)
+            body = serialized_text(joined, identifier + ":" + side, ventilator=ventilator)
+            sides[side] = {"text_set": owner["id"], "adapter": adapter, "title": payload.get("title"),
+                           "record_id": selected.get("record_id"), "record_binding": record_binding,
+                           "target_date": payload.get("target_date"), "witness_date": payload.get("witness_date"),
+                           "reviewed_on": payload.get("reviewed_on"), "scope": payload.get("scope"),
+                           "members": output_members, "join_rule": "insert-one-space-between-exact-source-bodies",
+                           "joined_source_text": joined, "joined_source_text_sha256": digest(joined.encode("utf-8")),
+                           "serialized_text": body.decode("utf-8"), "serialized_text_sha256": digest(body)}
+            collect(payload["inputs"], inputs, "path")
+            collect(payload.get("tool_inputs", []), tool_inputs, "path")
+            collect(payload.get("sources", []), source_records, "id")
     unresolved = [key for key in references if key not in source_records]
     if unresolved:
         raise HistoryError("comparison source_refs are not in its checked source owners: " + ", ".join(unresolved))
     # Revalidate after both sides are loaded; no result may mix changing inputs.
     if verify_context:
-        for payload in loaded.values():
-            verify_adapter(payload, root)
+        with replay_library(root):
+            for payload in loaded.values():
+                verify_adapter(payload, root)
         _verify_comparison_inputs(root, inputs, stage_inputs)
     for relative in ("scripts/_eucharistic_history.py", "scripts/_eucharistic_stages.py", "tools/act-history"):
         tool_inputs[relative] = fingerprint(TOOL_ROOT, TOOL_ROOT / relative)

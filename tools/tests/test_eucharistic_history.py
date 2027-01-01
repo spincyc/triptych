@@ -663,6 +663,37 @@ unit_ids=["unit.fixture.collect","unit.fixture.second"]
         self.assertEqual(expected, history.json_bytes(actual))
         self.assertEqual(original, context)
 
+    def test_catalogue_and_compare_share_one_library_and_revalidation_opens_another(self):
+        import _eucharistic_texts as texts
+
+        cat_graphs = []
+        original_links = history.source_library_links
+
+        def seen_links(entries, root, inputs):
+            cat_graphs.append(texts._REPLAY_GRAPH.get())
+            return original_links(entries, root, inputs)
+
+        with mock.patch.object(history, "source_library_links", seen_links):
+            history.catalogue(self.source, self.root, act_loader=lambda path: {})
+        self.assertEqual(len(cat_graphs), 1)
+        self.assertIsNotNone(cat_graphs[0])
+        self.assertIsNone(texts._REPLAY_GRAPH.get())
+
+        cmp_graphs = []
+        verify = history.verify_adapter
+
+        def seen_verify(payload, root):
+            cmp_graphs.append(texts._REPLAY_GRAPH.get())
+            return verify(payload, root)
+
+        with mock.patch.object(history, "verify_adapter", seen_verify):
+            self.compare()
+        self.assertEqual(len(cmp_graphs), 2)
+        self.assertIsNotNone(cmp_graphs[0])
+        self.assertIsNotNone(cmp_graphs[1])
+        self.assertIsNot(cmp_graphs[0], cmp_graphs[1])
+        self.assertIsNone(texts._REPLAY_GRAPH.get())
+
     def test_checked_catalogue_context_refuses_another_valid_routing_source(self):
         context = self.linked_context()
         other = self.root / "another-routing.toml"
