@@ -43,3 +43,11 @@ Cotejé las correcciones con el texto latino de los propios, Torres Amat (Mt 21,
 Codex, gpt-6.3-astra, esfuerzo alto. Escribí la síntesis en español y preparé sus secciones y referencias. La comparación sigue al que sufre una injuria por su fe y da ejemplo a otro mientras todavía le cuesta perdonar. El comentario utiliza los once propios ya declarados. El recuento dio 3704 palabras, 148 en la visión de conjunto, 899 en el ensayo y 2657 en el comentario. Coincidencia con el estudio amplio del 1,1 %.
 
 Leí la hoja de pasajes y cotejé las correcciones en su versión final de 65 entradas, 30 pasajes y 30 notas. Para Tomás consulté también la lección latina [87862] de Corpus Thomisticum y comprobé la suma indicada en el alcance. Las citas bíblicas breves proceden de Torres Amat. El registro de versiones contiene únicamente pasajes bíblicos, por lo que expuse indirectamente a los Padres y a los demás comentaristas. Pasaron los controles de estructura, contenido y pasajes. Revisé la conversión web. No se produjo edición impresa.
+
+## derive-homily · iteración 0 · 1 de enero de 2027
+
+Codex, gpt-6.3-astra, esfuerzo alto. Escribí la homilía, la nota y las referencias para la asamblea parroquial hispana. Declaré la edición y los cuatro textos que emplea. El recuento dio 1410 palabras para la predicación y 170 para la nota. A 130–140 palabras por minuto se estiman de 10,1 a 10,8 minutos. Leí el texto como para proclamarlo, sin cronometrar la lectura.
+
+En Mt 13, 33 la mujer esconde la levadura hasta que fermenta toda la masa. Según Crisóstomo, lo fermentado se vuelve levadura para el resto. De ahí el paso de imitadores a modelos en 1 Tes 1, 6-7 y la invitación a contar en familia lo que se aprendió de un discípulo. La porción para la hornada siguiente y la carpintería son ilustraciones del predicador.
+
+Cotejé las 15 entradas de la hoja con los ocho pasajes y el latín del Misal, en especial los nn. 1760 y 1764. La nota distingue «mezclóla» de Torres Amat y el verbo latino *abscondit*. Pasaron los controles de estructura, contenido y pasajes. Revisé la edición web convertida. No se produjo edición impresa.
