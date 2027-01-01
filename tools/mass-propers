@@ -29,7 +29,8 @@ import _calendar_titles  # noqa: E402
 import _everyday_names  # noqa: E402
 import _said_words  # noqa: E402
 import _gzip_packs  # noqa: E402
-from _session_derivations import session_derived  # noqa: E402
+from _session_derivations import (  # noqa: E402
+    command_derivations, command_derived, session_derived)
 import _memorial_readings  # noqa: E402
 import _missal_coverage  # noqa: E402
 import _oration_execution  # noqa: E402
@@ -290,6 +291,13 @@ def load_calendar(root: Path, calendar: str, effective: bool = True) -> dict:
     census of the merged document would report the base's mass count under the
     recension's name, and a projection is measured by its diff.
     """
+    return command_derived(
+        ("mass-propers/calendar", str(root), calendar, effective),
+        lambda: _load_calendar(root, calendar, effective),
+    )
+
+
+def _load_calendar(root: Path, calendar: str, effective: bool) -> dict:
     document = _calendars.load_document(root, calendar, effective=effective)
     if effective and document.get(_calendars.RECENSION_BASE):
         document = recension_appointments(document)
@@ -2521,6 +2529,18 @@ PUBLICATION_BINDING_FIELDS = frozenset(
 )
 
 
+def payload_sha256(path: Path) -> str:
+    """The digest of one payload; a command reads and hashes each payload once."""
+    return command_derived(("mass-propers/payload-sha256", str(path)),
+                           lambda: hashlib.sha256(path.read_bytes()).hexdigest(), immutable=True)
+
+
+def payload_lines(path: Path) -> tuple[str, ...]:
+    """The lines of one payload, read once in a command."""
+    return command_derived(("mass-propers/payload-lines", str(path)),
+                           lambda: tuple(path.read_text(encoding="utf-8").splitlines()), immutable=True)
+
+
 def validate_translation_publication_binding(
     entry: dict, calendar_root: Path, path: Path,
     witnesses: dict[str, dict] | None = None,
@@ -2639,7 +2659,7 @@ def validate_translation_publication_binding(
     payload_path = repository_root / relative_payload
     if not payload_path.is_file():
         raise ValueError(f"{path}: publication artifact payload is missing")
-    actual_sha = hashlib.sha256(payload_path.read_bytes()).hexdigest()
+    actual_sha = payload_sha256(payload_path)
     if actual_sha != expected_sha:
         raise ValueError(
             f"{path}: publication artifact bytes have sha256 {actual_sha}, "
@@ -2737,7 +2757,7 @@ def validate_translation_publication_binding(
         raise ValueError(
             f"{path}: publication passage must bind exactly one TSV body line"
         )
-    lines = payload_path.read_text(encoding="utf-8").splitlines()
+    lines = payload_lines(payload_path)
     line_number = ranges[0][0]
     if line_number > len(lines):
         raise ValueError(f"{path}: publication passage line is outside its artifact")
@@ -2868,6 +2888,13 @@ def effective_translation_identities(
 ) -> set[tuple[str, str, str, str, int]]:
     """Exact Proper identities still appointed by one effective recension."""
 
+    return command_derived(("mass-propers/effective-identities", str(root), calendar),
+                           lambda: _effective_translation_identities(calendar, root))
+
+
+def _effective_translation_identities(
+    calendar: str, root: Path
+) -> set[tuple[str, str, str, str, int]]:
     document = load_calendar(root, calendar)
     owner_masses = _calendars.mass_index(document)
     identities: set[tuple[str, str, str, str, int]] = set()
@@ -6858,6 +6885,11 @@ def run_show_one(arguments: argparse.Namespace) -> dict:
 def run_show(arguments: argparse.Namespace) -> dict:
     """Show one mass unchanged, or several through one validated source load."""
 
+    with command_derivations():
+        return _run_show(arguments)
+
+
+def _run_show(arguments: argparse.Namespace) -> dict:
     requested = arguments.mass
     masses = requested if isinstance(requested, list) else [requested]
     if len(masses) <= 1:

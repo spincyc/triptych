@@ -33,7 +33,7 @@ import tomllib
 import _calendars
 import _parsed_cache
 import _qualified_public_domain
-from _session_derivations import session_derived
+from _session_derivations import command_derived, session_derived
 from _tooling import code_fingerprint, prune_cache, tree_fingerprint
 
 
@@ -1101,6 +1101,24 @@ def publication_records(
 ) -> tuple[dict[LatinKey, dict], list[str]]:
     """Validated records effective for a calendar, its recension base first."""
     inventory_root = inventory_root or calendar_root.parent / "inventories"
+    if registered_sources is None or registered_sources is _source_library_records(calendar_root)[0]:
+        return command_derived(
+            ("proper-latin/publication-records", os.fspath(calendar_root), calendar,
+             os.fspath(inventory_root), None if mass_keys is None else frozenset(mass_keys)),
+            lambda: _publication_records(calendar_root, calendar, inventory_root,
+                                         registered_sources=registered_sources, mass_keys=mass_keys))
+    return _publication_records(calendar_root, calendar, inventory_root,
+                                registered_sources=registered_sources, mass_keys=mass_keys)
+
+
+def _publication_records(
+    calendar_root: Path,
+    calendar: str,
+    inventory_root: Path,
+    *,
+    registered_sources: Mapping[str, Mapping[str, object]] | None,
+    mass_keys: set[str] | None,
+) -> tuple[dict[LatinKey, dict], list[str]]:
     records: dict[LatinKey, dict] = {}
     problems: list[str] = []
     seen: set[str] = set()
@@ -1154,8 +1172,12 @@ def publication_records(
         registered_sources, source_problems = _source_library_records(calendar_root)
         problems.extend(source_problems)
     if not problems:
-        overrides, trouble = target_overrides(calendar_root, calendar,
-                                              registered_sources=registered_sources)
+        def reviewed():
+            return target_overrides(calendar_root, calendar, registered_sources=registered_sources)
+
+        overrides, trouble = (
+            command_derived(("proper-latin/target-overrides", os.fspath(calendar_root), calendar), reviewed)
+            if registered_sources is _source_library_records(calendar_root)[0] else reviewed())
         problems.extend(trouble)
         if not trouble:
             import _proper_target_overrides as target

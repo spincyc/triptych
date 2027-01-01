@@ -13,6 +13,7 @@ import pickle
 
 _ACTIVE: ContextVar[tuple | None] = ContextVar('corpus_verified_reads', default=None)
 _DERIVATIONS: ContextVar[dict | None] = ContextVar('corpus_session_derivations', default=None)
+_COMMAND: ContextVar[dict | None] = ContextVar('command_derivations', default=None)
 
 
 def _freeze(value):
@@ -44,6 +45,41 @@ def session_derivations(cache):
         _DERIVATIONS.reset(token)
 
 
+@contextmanager
+def command_derivations():
+    """Let one reading command reuse what it would otherwise derive again.
+
+    The command loads each calendar and its records for several questions about
+    the same Mass. The reuse ends with the command, so it never outlives the
+    files it read. Checks and builds do not enter this context.
+    """
+    if _COMMAND.get() is not None:
+        yield
+        return
+    token = _COMMAND.set({})
+    try:
+        yield
+    finally:
+        _COMMAND.reset(token)
+
+
+def command_derived(key, compute, *, immutable=False):
+    """Return ``compute()``, reusing an equal derivation of the same command.
+
+    An indexed reader records the inputs of each derivation, so it always
+    computes here. A failure is not kept, and callers receive independent
+    objects, unless the caller declares the value *immutable*.
+    """
+    cache = _COMMAND.get()
+    if cache is None or _ACTIVE.get() is not None:
+        return compute()
+    if key not in cache:
+        value = compute()
+        cache[key] = value if immutable else _freeze(value)
+        return value
+    return cache[key] if immutable else _thaw(cache[key])
+
+
 def session_derived(key, compute):
     """Return ``compute()``, reusing an identical earlier derivation in session.
 
@@ -58,7 +94,7 @@ def session_derived(key, compute):
     """
     cache, active = _DERIVATIONS.get(), _ACTIVE.get()
     if cache is None or active is None:
-        return compute()
+        return command_derived(key, compute)
     index, dependencies, failures = active[0], active[1], active[2]
     outer_meta = active[3] if len(active) > 3 else None
     held = cache.get(key)
