@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.chapter-17-8-07364f3c"
+edition_id = "edition.augustine.de-civitate-dei.hoffmann-csel40-1899-1900"
+artifact_type = "verified-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "This print-collated adaptation of the University of Leipzig and Jouve encoding retains its CC BY-SA 4.0 license. The parent artifact retains project credits. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "International"
+source_url = "https://archive.org/details/corpusscriptoru07wiengoog/page/n248/mode/1up"
+provenance = "Emanuel Hoffmann, CSEL 40.2 (1900), pp. 232-235. The text follows the Leipzig and Jouve electronic edition, checked on 2026-12-31 against page images of the Harvard print, Internet Archive item corpusscriptoru07wiengoog, leaf n248 (SHA-256 4957152a5dfebd11d0e7dac35c663ea10943b21e2aed2ffd9d3aacf469cacf41), leaf n249 (SHA-256 6a99ad3090209162b8275734096963721732f5cbc9216956d8f39eaabd9bab3d), leaf n250 (SHA-256 0abe5bbedc7364e6ca92f6a73964c6c8ba6004d752d449d450652e8fc6e148a5), leaf n251 (SHA-256 67946915ac6a119958955c7369a0e8ede14c9b62153a65de95286969510f727c). It corrects ten faults of the encoding from the print; at five of them the encoding gives two readings, and the printed one is kept, as deliniat beside definiat."
+retrieved = "2026-12-31"
+sha256 = "07364f3cc6d645f97327a2bc1cfa8eaaf1f8bbb99e20bc80d8bdc53642642c61"
+byte_size = 5299
+path = "src/sources/works/augustine/de-civitate-dei/editions/hoffmann-csel40-1899-1900/artifacts/chapter-17-8-07364f3c/chapter-17-8.txt"
+derived_from = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+transformation = "Take the paragraphs of the chapter from the parent encoding, one to each LF-terminated UTF-8 line, without its heading. Join wrapped lines and divided words, omit the critical apparatus, page and line marks, and correct the encoding from the printed page."
+indexable = true
+encoding = "utf-8"

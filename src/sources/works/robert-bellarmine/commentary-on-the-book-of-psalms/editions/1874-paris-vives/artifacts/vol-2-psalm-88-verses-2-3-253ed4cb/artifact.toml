@@ -1,0 +1,20 @@
+schema = 2
+record_type = "artifact"
+id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-psalm-88-verses-2-3-253ed4cb"
+edition_id = "edition.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The 1874 Paris printing of Bellarmine’s Latin commentary is in the public domain in the United States by publication date. This selection excludes Crampon’s translation and notes and the scan provider’s additions."
+rights_jurisdiction = "United States"
+provenance = "Transcribed and checked against Bellarmini explanatio in the registered Vivès facsimile on 31 December 2026, by Claude Opus 5.6, in the source-registration stage of a Claude proper study of the Fourth Sunday of Advent. The volume was fetched again from its recorded address, and its SHA-256 is the registered one. Volume II, Psalm LXXXVIII. Lines 1 and 2 are the explanations under the printed verses 1 and 2 (the two halves of Clementine 88:2), p. 92 (PDF 95) to p. 93, left column (PDF 96). Line 3 is the explanation under the printed verse 3 (Clementine 88:3), p. 93 (PDF 96). The volume’s text layer was compared; the page governs."
+retrieved = "2026-12-31"
+sha256 = "253ed4cb84d482a6daa730fa006a7f1f901fac8d23ec0ac88e15511e3ec6a809"
+byte_size = 4794
+path = "src/sources/works/robert-bellarmine/commentary-on-the-book-of-psalms/editions/1874-paris-vives/artifacts/vol-2-psalm-88-verses-2-3-253ed4cb/text.txt"
+derived_from = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+transformation = "Transcribe the Latin commentary from the page images, keeping its quotations but omitting the standalone verse headings and marginal notes. Join divided words, normalize spacing, omit font changes and capitalize small-cap Roman numerals. Each selection occupies one UTF-8 line ending in LF."
+indexable = true
+encoding = "utf-8"
+notes = "As printed: no comma after Ego, inquit, and a semicolon before quoniam dixisti. The printing divides Clementine 88:2 into its verses 1 and 2; from verse 3 to verse 5 its numbers are those of the Clementine."

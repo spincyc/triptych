@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.vi.11-dominica-vacans-checked-text-0161739b"
+edition_id = "edition.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed at Lyon in 1612, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n48-fc0d18a3 (SHA-256 fc0d18a34ea87eaa961f779c556a6d90dd29294705c7cf243bb527b9703f78b3), folio 272 recto. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "0161739b5edfb6148747a82c2ff3c48a4b10e929dd2e1772c15572931fca7d9f"
+byte_size = 625
+path = "src/sources/works/william-durandus/rationale-divinorum-officiorum/editions/1612-lyon-tomus-secundus/artifacts/vi.11-dominica-vacans-checked-text-0161739b/vi.11-dominica-vacans.txt"
+derived_from = "artifact.william-durandus.rationale-divinorum-officiorum.1612-lyon-tomus-secundus.ia-leaf-n48-fc0d18a3"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sentence or printed section to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The marks of abbreviation are kept as printed and not resolved. Marginal notes and article numbers are omitted."
+indexable = true
+encoding = "utf-8"

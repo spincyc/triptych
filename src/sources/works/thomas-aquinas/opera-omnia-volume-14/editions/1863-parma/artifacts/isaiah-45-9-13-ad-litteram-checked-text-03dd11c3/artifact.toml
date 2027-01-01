@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.isaiah-45-9-13-ad-litteram-checked-text-03dd11c3"
+edition_id = "edition.thomas-aquinas.opera-omnia-volume-14.1863-parma"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The volume was printed in 1863 and is in the United States public domain by date of publication. The file was transcribed from the page images and contains no scan or text-layer matter."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n558-a48be099 (SHA-256 a48be0994c15e223d0e1d4239a786453f068b6d97ea41b4c92ce88d01d9e171e), printed p. 539, right column. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "03dd11c3b39fb50719aae974311afdcc9edb0da9886845cee39a2b95c2b4eab9"
+byte_size = 2092
+path = "src/sources/works/thomas-aquinas/opera-omnia-volume-14/editions/1863-parma/artifacts/isaiah-45-9-13-ad-litteram-checked-text-03dd11c3/isaiah-45-9-13-ad-litteram.txt"
+derived_from = "artifact.thomas-aquinas.opera-omnia-volume-14.1863-parma.ia-leaf-n558-a48be099"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. Inline references are kept as printed; note marks and notes are omitted."
+indexable = true
+encoding = "utf-8"

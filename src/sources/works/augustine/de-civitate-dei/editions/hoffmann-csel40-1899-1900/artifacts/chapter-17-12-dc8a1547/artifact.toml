@@ -1,0 +1,21 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.chapter-17-12-dc8a1547"
+edition_id = "edition.augustine.de-civitate-dei.hoffmann-csel40-1899-1900"
+artifact_type = "verified-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "licensed"
+license = "CC-BY-SA-4.0"
+rights_basis = "This print-collated adaptation of the University of Leipzig and Jouve encoding retains its CC BY-SA 4.0 license. The parent artifact retains project credits. https://creativecommons.org/licenses/by-sa/4.0/"
+rights_jurisdiction = "International"
+source_url = "https://archive.org/details/corpusscriptoru07wiengoog/page/n257/mode/1up"
+provenance = "Emanuel Hoffmann, CSEL 40.2 (1900), pp. 241-244. The text follows the Leipzig and Jouve electronic edition, checked on 2026-12-31 against page images of the Harvard print, Internet Archive item corpusscriptoru07wiengoog, leaf n257 (SHA-256 6f0839ee7ee536d20603cab6369d226970af71ea297324b7df283c1129289dc4), leaf n258 (SHA-256 c2813b871a22ac513c05ed673c3aa4f521a40d76cbcb883492d7557a30879204), leaf n259 (SHA-256 1ffeb359b95b649cb77e71ac10af0f5ac30e7f6ca8125b7ea44c3569d1db7fd2), leaf n260 (SHA-256 38b85028e024d80aa8af9548597d17f709b48be12f3d7b070649c009eb142263). It corrects eleven faults of the encoding from the print, among them five readings the encoding prints twice."
+retrieved = "2026-12-31"
+sha256 = "dc8a15474b07694b759e51b66c31739acec48e84e9955144d11b028e6fed6993"
+byte_size = 5147
+path = "src/sources/works/augustine/de-civitate-dei/editions/hoffmann-csel40-1899-1900/artifacts/chapter-17-12-dc8a1547/chapter-17-12.txt"
+derived_from = "artifact.augustine.de-civitate-dei.hoffmann-csel40-1899-1900.csel40-2-tei"
+transformation = "Take the paragraphs of the chapter from the parent encoding, one to each LF-terminated UTF-8 line, without its heading. Join wrapped lines and divided words, omit the critical apparatus, page and line marks, and correct the encoding from the printed page."
+indexable = true
+encoding = "utf-8"

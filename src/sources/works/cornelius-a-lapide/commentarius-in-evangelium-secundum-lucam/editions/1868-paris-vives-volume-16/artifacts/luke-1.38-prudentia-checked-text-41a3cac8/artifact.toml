@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.1868-paris-vives-volume-16.luke-1.38-prudentia-checked-text-41a3cac8"
+edition_id = "edition.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.1868-paris-vives-volume-16"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces a paragraph printed at Paris in 1868, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.1868-paris-vives-volume-16.ia-leaf-n38-58a4c9bf (SHA-256 58a4c9bfba5f9bcdddb1e1e19a64c13e44e718008b802ae751a747f7f2690667), artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.1868-paris-vives-volume-16.ia-leaf-n39-01606134 (SHA-256 016061340c9c034d70e4611a748cc8be2f094a2801b80415f495232afeaabe38), pages 25 and 26. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "41a3cac83d6d83f316bc0d16e6ec8807fb02febd1f501d361ae8b03670d6c1ce"
+byte_size = 361
+path = "src/sources/works/cornelius-a-lapide/commentarius-in-evangelium-secundum-lucam/editions/1868-paris-vives-volume-16/artifacts/luke-1.38-prudentia-checked-text-41a3cac8/luke-1.38-prudentia.txt"
+derived_from = "artifact.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.1868-paris-vives-volume-16.ia-leaf-n38-58a4c9bf"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one paragraph to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The spaces that the printer sets before punctuation are omitted."
+indexable = true
+encoding = "utf-8"

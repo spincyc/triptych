@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.luke-1-34-35-checked-text-33ba5f8b"
+edition_id = "edition.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces a section of the Oxford English Catena Aurea on Luke, Part I, in a printing that has a first part dated 1843 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "The section as artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.text-fd4db8a0 (SHA-256 fd4db8a031312faf04e86d7a88ce7c44b87cd8bb447e365e0f01137dc3ef1902) gives it, lines 179-196, compared whole on 2026-12-31 with the page images artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n52-ff2a8d18 (SHA-256 ff2a8d1800f52ec594f2aefda9837affbb27420f37ec71722a02ac4d104bf10c), artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n53-436ad6d1 (SHA-256 436ad6d1f3c08fac76784f3cd05a981178879e38eb4916bf8e770beeaab56a1c), artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n54-01a55625 (SHA-256 01a556255512604a2f149f378e46529f127e14d4b6778784520c44dcc4afa049), artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n55-becb27cc (SHA-256 becb27ccdc16fffe9d44100d4f3b3ba7918d14079872de78c4eac7f5982069ff), printed pp. 31-34, and corrected at one place: the page prints 'creating a body capable of taking', where that text has 'creating body capable of taking'."
+retrieved = "2026-12-31"
+sha256 = "33ba5f8bb5287db9ed776013a57c6b75a22c7c1dbe34b55cd95d201cb7e4d5e9"
+byte_size = 6673
+path = "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/artifacts/luke-1-34-35-checked-text-33ba5f8b/luke-1-34-35.txt"
+derived_from = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n52-ff2a8d18"
+transformation = "Read every word of the section on the page images beside the edition's corrected optical text, one Gospel verse or named comment to each LF-terminated UTF-8 line, and correct the text from the page. The volume's spelling, capitals and names of the Fathers are kept; italics, marginal references, running heads and page figures are omitted."
+indexable = true
+encoding = "utf-8"

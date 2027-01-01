@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.3-missus-est-checked-text-c5cfd4bb"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed in Migne's Patrologia before 1931, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page image artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n110-f3e1775b (SHA-256 f3e1775b971d86486df773a04ae5c1fc69241c6472df57eaf71aa79d920724d7), column 209. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "c5cfd4bb83d71f5bed37de22ebeff76e770cffd160639bb54f1a4a8c9c3add8c"
+byte_size = 1120
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.3-missus-est-checked-text-c5cfd4bb/v.3-missus-est.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n110-f3e1775b"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one paragraph to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The note numbers of the edition are omitted."
+indexable = true
+encoding = "utf-8"

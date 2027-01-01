@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.luke-1-36-38-checked-text-40f88c82"
+edition_id = "edition.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "This transcription reproduces a section of the Oxford English Catena Aurea on Luke, Part I, in a printing that has a first part dated 1843 and is in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "The section as artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.text-fd4db8a0 (SHA-256 fd4db8a031312faf04e86d7a88ce7c44b87cd8bb447e365e0f01137dc3ef1902) gives it, lines 197-209, compared whole on 2026-12-31 with the page images artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n56-371b6d24 (SHA-256 371b6d24640c2468604a0188fbca520d6bf4da5b1d75d4b54c113de0811542a1), artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n57-48971c5a (SHA-256 48971c5a825a8da9aa04a94a3b1e51b0701f250185e6d07c81bfaaede7c07ea5), artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n58-bc29a97e (SHA-256 bc29a97e1a8aba96ace8d3edacc45ff0ab740fc9075e3b87acc195ae517e5e1b), printed pp. 35-37, and corrected at one place: the page prints 'How is Christ related to David', where that text has 'How Christ related to David'."
+retrieved = "2026-12-31"
+sha256 = "40f88c8229ccee9a44bf87cd7565bda3c15bf583d6e98dc1d3c488421ed5b1b1"
+byte_size = 5015
+path = "src/sources/works/thomas-aquinas/catena-aurea-in-lucam/editions/1843-1865-english-oxford-composite-ia/artifacts/luke-1-36-38-checked-text-40f88c82/luke-1-36-38.txt"
+derived_from = "artifact.thomas-aquinas.catena-aurea-in-lucam.1843-1865-english-oxford-composite-ia.ia-leaf-n56-371b6d24"
+transformation = "Read every word of the section on the page images beside the edition's corrected optical text, one Gospel verse or named comment to each LF-terminated UTF-8 line, and correct the text from the page. The volume's spelling, capitals and names of the Fathers are kept; italics, marginal references, running heads and page figures are omitted."
+indexable = true
+encoding = "utf-8"

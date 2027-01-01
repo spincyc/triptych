@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.v.1-rorate-checked-text-69fb63c1"
+edition_id = "edition.sicard-of-cremona.mitrale.latin-migne-pl-213"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces sentences printed in Migne's Patrologia before 1931, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n101-871d0b88 (SHA-256 871d0b881a62222a4b21bd4b335390a11c3264eccacbfa727feebe1fb05d3b16), artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n102-f0cffbfc (SHA-256 f0cffbfc7eb76f062e47e9fccc17fe850e473ea905055f476e5b37076a492539), columns 192 and 193. The registered image of columns 191-192 was fetched again that day and had the registered hash. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "69fb63c1d5afe4a1f0a45a616c25153437a855f7048edf28f551528329327e4a"
+byte_size = 985
+path = "src/sources/works/sicard-of-cremona/mitrale/editions/latin-migne-pl-213/artifacts/v.1-rorate-checked-text-69fb63c1/v.1-rorate.txt"
+derived_from = "artifact.sicard-of-cremona.mitrale.latin-migne-pl-213.ia-leaf-n101-871d0b88"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sense unit to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The note numbers of the edition are omitted, and the spaces that the printer sets before punctuation are closed."
+indexable = true
+encoding = "utf-8"

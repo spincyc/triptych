@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.i.1-checked-text-66006685"
+edition_id = "edition.bede.homiliae-evangelii.1862-migne-pl-94"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The transcription reproduces a homily printed at Paris in 1862, in the public domain in the United States by date of publication (guidance/missals.md section 5). A faithful transcription adds no original authorship."
+rights_jurisdiction = "United States"
+provenance = "Triptych transcription made on 2026-12-31 from the page images artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n12-ef9249c7 (SHA-256 ef9249c7e6f13715e2ffd8476f1c84fb8fca967e906f1db2b53b2a1da6a8ad4a), artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n13-9ad8569c (SHA-256 9ad8569c8e856baa1a916033047fd4021278e3520068643a13e1a1bbe65a6dc1), artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n14-9d87980e (SHA-256 9d87980e0245b226d2d384582aed3335aa4903ef6f20585a40c65e83bb646d3f), which were fetched again on that day and matched their registered hashes; PL 94 columns 9-14. Afterwards it was compared word by word with the optical text of the volume; every difference that remained was a fault of the optical text."
+retrieved = "2026-12-31"
+sha256 = "660066852be4be0a27a238643a173e1d9c6f6e3c8f13f7d7922d7acb8c4c0c20"
+byte_size = 14939
+path = "src/sources/works/bede/homiliae-evangelii/editions/1862-migne-pl-94/artifacts/i.1-checked-text-66006685/i.1.txt"
+derived_from = "artifact.bede.homiliae-evangelii.1862-migne-pl-94.ia-leaf-n12-ef9249c7"
+transformation = "Read the named printed pages on the page images, in enlarged crops of the unmodified fetched bytes, and transcribe the extents with one sentence or lemma to each LF-terminated UTF-8 line. Keep the printed wording, spelling, ligatures, capitals, quotation marks and punctuation; join words divided at a line end; leave out italics, running heads and page or column figures. The Scripture references in parentheses are kept, with their numerals in capitals. The notes a and b of the edition, and their marks, are omitted."
+indexable = true
+encoding = "utf-8"
