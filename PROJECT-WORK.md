@@ -2814,18 +2814,21 @@ Nativity, the Mass at Dawn and the Holy Family, and their print pages, match the
 local build of that commit byte for byte. Those of the two Vigils and Mary were
 compared with a later local build and differ from it only in navigation, dates
 and print manifests. The Mass during the Night, the 1962 Octave, the Mass during
-the Day and the 1962 Holy Family wait for the maintainer's push. The first run of
-the 1962 Holy Family stopped on 30 December at its fifth research review: four
-reviews in a row had raised only new findings, and the engine then leaves it to a
-person whether to go another round. The maintainer chose a new run on the same
-research, and that run was accepted on 31 December. Six of the Spanish guides, to
-the 1962 Vigil, to Mary, the Holy Mother of God, to the Vigil Mass and the Masses
-during the Night and at Dawn, and to the Holy Family, Year B, were accepted on
-31 December under version 26 and wait for the push too. The run of the Spanish 1962
-Nativity stopped after five research reviews and waits for the maintainer's decision.
-The Spanish editions of the Mass during the Day, of the 1962 Octave and of the 1962
-Holy Family are under way, and so are new runs of the Spanish guides to the Third and
-Fourth Sundays of Advent.
+the Day and the 1962 Holy Family followed on 31 December, with six Spanish guides
+accepted that day under version 26: the 1962 Vigil, Mary, the Holy Mother of God,
+the Vigil Mass, the Masses during the Night and at Dawn, and the Holy Family,
+Year B. The Pages run of `858c53e66e`
+([53025508708](https://github.com/spincyc/triptych/actions/runs/53025508708))
+succeeded, and the 64 live pages compared with the local builds of the two
+landings match them byte for byte.
+
+Six Spanish guides remain: the 1962 Nativity, the 1962 Octave, the 1962 Holy
+Family, the Mass during the Day, and the Third and Fourth Sundays of Advent,
+Year B. Their version 26 runs were stopped on 31 December at the maintainer's
+request; the run of the 1962 Nativity had already ended after its fifth failed
+study review. On 1 January 2027 the maintainer asked for them to be finished under
+the new guidance, so each has a version 27 run that starts from the research and
+drafts of the old one. None of the old runs' verdicts carries over.
 
 ## Reconciliation of Spanish Waves 6–8 with main, 16 December 2026
 
