@@ -26,6 +26,7 @@ import _catena_scope
 import _gzip_packs
 import _loci
 import _paragraphs
+import _parsed_cache
 import _psalms
 import _reader_bibles
 from _indexed_source_library import indexed_records
@@ -165,11 +166,6 @@ def _sources(index, *, editions=None):
                              for kind in ("work", "edition", "artifact", "segment", "passage")])
 
 
-def _yaml_bytes(body):
-    import yaml
-    return yaml.load(body, Loader=getattr(yaml, "CSafeLoader", yaml.SafeLoader))
-
-
 def _clear_psalms():
     for name in ("_concordance", "witness_merges", "_english"):
         function = getattr(_psalms, name, None)
@@ -183,6 +179,7 @@ def _context(root, index, catalog):
     original_books = catalog["catena"]["canon"]
     books = [{key: value for key, value in row.items() if key != "path"}
              for row in original_books]
+    import yaml
     root = Path(root)
     reference = root / "src/sources/works/english-college-of-douay/douay-rheims-bible/editions/challoner-gutenberg-1581/artifacts"
     parsed = {}
@@ -190,7 +187,8 @@ def _context(root, index, catalog):
     def load_yaml(path):
         relative = Path(path).relative_to(root).as_posix()
         if relative not in parsed:
-            parsed[relative] = _yaml_bytes(index.read(relative))
+            # The index has verified these bytes; the kept parse is chosen by them.
+            parsed[relative] = _parsed_cache.load_yaml(path, root, yaml, body=index.read(relative))
         return parsed[relative]
 
     def load_book_index(root_arg=root):

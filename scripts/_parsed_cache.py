@@ -92,10 +92,14 @@ def _check(kept: Any) -> bytes:
     return hashlib.sha256(kept).hexdigest().encode() + b"\n"
 
 
-def load_yaml(path: Path, root: Path, yaml_mod: Any) -> Any:
-    """Parse ``path`` as YAML, or take the result kept for exactly these bytes."""
+def load_yaml(path: Path, root: Path, yaml_mod: Any, *, body: bytes | None = None) -> Any:
+    """Parse ``path`` as YAML, or take the result kept for exactly these bytes.
+
+    A caller that has read and checked the file itself hands over its ``body``.
+    """
     loader = getattr(yaml_mod, "CSafeLoader", yaml_mod.SafeLoader)
-    body = Path(path).read_bytes()
+    if body is None:
+        body = Path(path).read_bytes()
     where = _directory(root) if len(body) >= SMALLEST else None
     if where is None:
         return _parse(body, yaml_mod, loader)

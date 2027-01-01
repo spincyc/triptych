@@ -77,6 +77,14 @@ class ParsedCacheTests(unittest.TestCase):
         self.assertEqual(self.read()[0]["id"], "passage.X")
         self.assertEqual(len(self.entries()), 1, "the new version replaces the old entry")
 
+    def test_bytes_the_caller_has_checked_are_what_is_parsed(self):
+        plain = self.read()
+        self.file.write_text(BIG.replace("passage.0\n", "passage.X\n", 1), encoding="utf-8")
+        given = cache.load_yaml(self.file, self.root, self.yaml, body=BIG.encode("utf-8"))
+        self.assertEqual(given, plain)
+        self.assertEqual(self.yaml.parsed, 1, "the kept parse of those bytes serves")
+        self.assertEqual(self.read()[0]["id"], "passage.X")
+
     def test_every_caller_gets_its_own_objects(self):
         first = self.read()
         first[0]["author"] = "changed"
