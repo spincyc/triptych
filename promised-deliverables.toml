@@ -1,6 +1,227 @@
 schema_version = 1
 
 [[deliverables]]
+id = "gpt-christmas-epiphany-formularies-2027"
+owner = "PROJECT-WORK.md"
+promise = "Complete the sixteen missing GPT editions for the Second Sunday after the Nativity and the winter and resumed Sundays after Epiphany, with all 48 readers, before continuing the 2027 calendar."
+state = "in_progress"
+
+  [[deliverables.requirements]]
+  id = "scope"
+  criterion = "Record the sixteen provider and language authorizations for undated studies."
+  status = "pass"
+  check = "path_exists"
+  evidence = ["guidance/liturgy/propers-production-plan.md"]
+
+  [[deliverables.requirements]]
+  id = "p08en"
+  criterion = "Complete the English study, concise study and homily for PC-S08-ABC with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "p08es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for PC-S08-ABC with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t14en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 14 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t14es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 14 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t15en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 15 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t15es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 15 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t16en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 16 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t16es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 16 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t17en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 17 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t17es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 17 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t64en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 64 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t64es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 64 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t65en"
+  criterion = "Complete the English study, concise study and homily for 1962 no. 65 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t65es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 65 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t66es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 66 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany-homily.json",
+  ]
+
+  [[deliverables.requirements]]
+  id = "t67es"
+  criterion = "Complete the U.S. Spanish study, concise study and homily for 1962 no. 67 with independent reviews, verified reader pages and catalog entries."
+  status = "open"
+  check = "path_exists"
+  evidence = [
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/research/production-review.md",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany/publication.toml",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany-synthesis.json",
+    "release/publications/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany-homily.json",
+  ]
+
+[[deliverables]]
 id = "gemini-septuagesima-to-quinquagesima-2026-12-28"
 owner = "PROJECT-WORK.md"
 promise = "Independently research, author, blind-cold-review, remediate, verify, and integrate on feature/triptych/propers fifteen Gemini publications (39 readers): U.S. Spanish Solemn Mass with a Deacon cue cards, 1962 Septuagesima seasonal handbooks (EN and ES), and three-document Sunday proper studies for 24 January, 31 January, and 7 February 2027 across 1962 (18-septuagesima, 19-sexagesima, 20-quinquagesima) and U.S. postconciliar Year B (PC-S29-B, PC-S30-B, PC-S31-B) in EN and ES."

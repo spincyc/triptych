@@ -891,6 +891,31 @@ Catholic Spanish (*ustedes*) without translating English prose.
 - Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
 - Authorized 2026-12-28: provider `gemini`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s31-fifth-sunday-in-ordinary-time-year-b`.
 
+On 1 January 2027 the maintainer asked GPT to complete the Christmas
+and Epiphany series before continuing with Holy Thursday. These are
+studies of the formularies, independent of their occurrence in 2027.
+The Second Sunday after the Nativity requires an explicit account of
+where it is kept and of the U.S. observance of Epiphany. The winter
+and resumed Sundays have separate chants. The English resumed Fifth
+and Sixth already exist, so only their Spanish counterparts are added.
+
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/15-fourth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/16-fifth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/17-sixth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/17-sixth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/64-resumed-third-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany`.
+- Authorized 2027-01-01: provider `gpt`, identity `liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany`.
+
 ### Reference-only publication scope
 
 No reference-only target is authorized. [The 1962

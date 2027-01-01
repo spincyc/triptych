@@ -5,7 +5,25 @@ This is Triptych's provider-neutral operational memory. Read it together with
 handoff, and before reporting completion. “Published,” “built,” “committed,”
 “pushed,” “review copy,” and “complete” are different states.
 
-Last reconciled: 2026-12-29.
+Last reconciled: 2027-01-01.
+
+## Christmas and Epiphany formularies, 1 January 2027
+
+<!-- promised-deliverable: gpt-christmas-epiphany-formularies-2027 -->
+
+The maintainer requested rows 1–9 before resuming the 2027 calendar.
+For GPT, prepare the Second Sunday after the Nativity (`PC-S08-ABC`),
+the 1962 Third through Sixth Sundays after Epiphany (14–17), and
+the resumed Third and Fourth (64–65) in English and U.S. Spanish.
+Add U.S. Spanish editions of the resumed Fifth and Sixth (66–67).
+Each of the sixteen editions has an expansive study, a concise study
+and a homily. The existing English editions of 66 and 67 stand.
+
+The work is local. The [production plan](guidance/liturgy/propers-production-plan.md)
+records all sixteen authorizations. Study the formularies without
+assigning them to a 2027 Sunday. Establish the territorial limits of
+the postconciliar books and verify the different chants in the winter
+and resumed Masses. Research and independent review remain open.
 
 ## Gemini Spanish Solemn Mass with a Deacon cue cards, Septuagesima handbooks, and 24 January – 7 February 2027 proper studies
 
