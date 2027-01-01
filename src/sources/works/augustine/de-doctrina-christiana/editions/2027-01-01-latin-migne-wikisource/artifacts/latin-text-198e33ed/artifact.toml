@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.de-doctrina-christiana.2027-01-01-latin-migne-wikisource.latin-text-198e33ed"
+edition_id = "edition.augustine.de-doctrina-christiana.2027-01-01-latin-migne-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The Latin of Migne’s nineteenth-century printing is public domain in the United States by publication date. The text omits modern wiki markup and metadata. See THIRD_PARTY.md on Latin Wikisource transcriptions of Migne."
+rights_jurisdiction = "United States"
+provenance = "Latin Wikisource contributors, from Corpus Corporum, University of Zurich. https://la.wikisource.org/w/index.php?title=De_doctrina_Christiana_(ed._Migne)&action=history"
+retrieved = "2027-01-01"
+sha256 = "198e33edf5ff954ce3f29c9aed94feeb417762c51e1750cb0d59768d05d58e5e"
+byte_size = 297376
+path = "src/sources/works/augustine/de-doctrina-christiana/editions/2027-01-01-latin-migne-wikisource/artifacts/latin-text-198e33ed/de-doctrina-christiana.txt"
+encoding = "utf-8"
+indexable = true
+derived_from = "artifact.augustine.de-doctrina-christiana.2027-01-01-latin-migne-wikisource.wikisource-raw-5684ba88"
+transformation = "Retain raw lines 15–139 inclusive, from Prologus to the last sentence of book IV. Remove one leading wiki indentation colon where present, strip trailing whitespace and end each line with LF. Subtract 14 from raw line numbers."

@@ -1,0 +1,572 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/14-third-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-romano"
+binding_index = 1
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rúbricas generales 12, 16, 17 b, 18 d, 91 y 127 a · Rúbricas del Misal 480–482, 485 b, 494 b y 501 · Proprium de tempore, pp. 1–2 y 43–46, nn. 1, 8, 298 y 306–315 · Prefacio de la Santísima Trinidad, p. 293, n.º 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fija la celebración o el texto del Misal."
+binding_sha256 = "0feef0e7638a98747c630d0865563b63e7fd0cce8cd119ab4a5566a474dda0ec"
+
+[[sources]]
+id = "misal-oraciones"
+binding_index = 2
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-3-orations"
+source_fingerprint = "sha256:a568704e554d07c281b2ac08da8091685853023f698dd1021f329fa4817a9c23"
+locus = "Misal Romano de 1962, pp. 45–46, nn. 307, 313 y 315."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fija la celebración o el texto del Misal."
+binding_sha256 = "b52d35a0b466772872589045c046291e694f3eee45cc0cd91510f36613929f9f"
+
+[[sources]]
+id = "misal-epistola"
+binding_index = 3
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.primary-epiphany-3-epistle-word-collation-2026-10-20"
+source_fingerprint = "sha256:5635c3597d1ca9a947e66cfab1c3900ce278064a050c141b53391beff580fd05"
+locus = "Misal Romano de 1962, p. 45, n.º 308, columna derecha."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fija la celebración o el texto del Misal."
+binding_sha256 = "7a2479f9b4f537c6d80c2c8085a9bfa6d08af1eda0f1ee14666b52880c1e0426"
+
+[[sources]]
+id = "pustet-misal"
+binding_index = 4
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Ratisbona, 1862, pp. 1–2, 39–41 y 251–252 (PDF 87–88, 125–127 y 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Documenta el antecedente impreso de la redacción latina."
+binding_sha256 = "b72f5c58d5a2e6e741b3aa483a51d5c6693b426d85055d10614336a0b8f63464"
+
+[[sources]]
+id = "pustet-localizacion"
+binding_index = 5
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Dominica III post Epiphaniam, líneas 17590–17812"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "74083c4f8aaa6e573700e6e0ae6178c0667328d8b6eee4bcef621a2bb77b85b5"
+
+[[sources]]
+id = "pustet-oraciones"
+binding_index = 6
+source_id = "passage.catholic-church.missale-romanum.pustet-ratisbon-1862.epiphany-3-orations"
+source_fingerprint = "sha256:0ac456fbb10c0e8393bc01c67216d782b7a41cbbaea0434a39dade70a331b1ca"
+locus = "Pustet, pp. 39–41, líneas 17611–17617, 17761–17766 y 17799–17810."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Documenta el antecedente impreso de la redacción latina."
+binding_sha256 = "034c6c689046549aeef75d0a41fd28be4f573ce2772c9d9fced85f01f7055e9c"
+
+[[sources]]
+id = "vulgata-salmos"
+binding_index = 7
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Ps.117.26"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "20468e7c2678f120ae1177a22d4d34167cf2f0ccb5d01f4acadf08d4e4197d26"
+
+[[sources]]
+id = "vulgata-romanos"
+binding_index = 8
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.12.16-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "c2b9ddd06a470bef62b2b4d42282c2876ef90d42826093df4d01bc20db748ab8"
+
+[[sources]]
+id = "vulgata-mateo"
+binding_index = 9
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.8.1-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "558d6e9a7c9dd48dcd1c402e0db5d1028a67ec7bec9463455f41d4baed34768f"
+
+[[sources]]
+id = "vulgata-lucas"
+binding_index = 10
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "540229cc5ace9bd3d26db0fc0cbeaa203374cb8c28f2f3be24e197e70204e71f"
+
+[[sources]]
+id = "vulgata-deuteronomio"
+binding_index = 11
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-05-deuteronomy-d8a18f11"
+source_fingerprint = "sha256:ae1a6fff86f123489da5aaf0ea8d91b55c8c1f5a4a19138d92fa62824f5e8eee"
+locus = "Deut.32.35"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "7cb3ea041fdca178632ab5635efe648260a00e5ffd273dd384b9ddb0436cd542"
+
+[[sources]]
+id = "vulgata-proverbios"
+binding_index = 12
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-22-proverbs-36a7353f"
+source_fingerprint = "sha256:d3e5b28e416db87362a8546947249ec430f2c20519e9ddd053a88449da263425"
+locus = "Prov.25.21-22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "c3c18ea5f3fe66d65a06b3d27144cff66e20c796cdff314f94f60a31409ba35c"
+
+[[sources]]
+id = "vulgata-isaias"
+binding_index = 13
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-27-isaias-0eb1c68d"
+source_fingerprint = "sha256:c8ebe298666fd689c0132d046e7f8fa2dfd6c20878929f328179eceec44e8ef5"
+locus = "Is.6.3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "aa929879b69e5f3961a17b564d5d65ff71b86bfcfd5a517afedf33b29a93de67"
+
+[[sources]]
+id = "torres-amat-salmos"
+binding_index = 14
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "a01181ccbd5ddd70bfff15c4e838c1750df315479f086ef897eff2bb7b5b4db2"
+
+[[sources]]
+id = "torres-amat-romanos"
+binding_index = 15
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+locus = "Rom.12.16-21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "d76a673a6f57201391126a96f2735875a68403ee95146074416fcfebb3c01c82"
+
+[[sources]]
+id = "torres-amat-mateo"
+binding_index = 16
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.8.1-13"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "21e0b5c7ad92bcb4797ba305334ddd1c62245fb6cfcca99b00e18a9176269d04"
+
+[[sources]]
+id = "torres-amat-lucas"
+binding_index = 17
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "ec649fae61f03c21ba15910f2e9ff5155547dfe6405636ee82e546c695d92285"
+
+[[sources]]
+id = "cotejo-6fcf70b4"
+binding_index = 18
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "00cf9888be5ae49662d72a1f65e1c085232e694180e4a6fbedcfbfab309e131e"
+
+[[sources]]
+id = "cotejo-a4eb54a7"
+binding_index = 19
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-a4eb54a7"
+source_fingerprint = "sha256:6129f2bc97b3381805b16478c9d88b53f0d5938be60f93e9f069b384722710f8"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "a0881639a8c5c704641a9c04989fd6fec37f81f32e7f5839844a2beb87a1c951"
+
+[[sources]]
+id = "cotejo-f5fb50f1"
+binding_index = 20
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "d6fc2e749e01da8ad7c28cb8b015da0f5d6cf5613ee7f07883e0cda6f8468b3e"
+
+[[sources]]
+id = "correcciones-26102476"
+binding_index = 21
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "d3a08d721875e7382c6e0afe7ab6d3d5e13ce959bf5f9cf8772b063a8b43764c"
+
+[[sources]]
+id = "correcciones-57092d6f"
+binding_index = 22
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-57092d6f"
+source_fingerprint = "sha256:7936e5e64863fa95c31442cbdd22bccb02bc66da1ed1e8bb3240de058c7762da"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "c4e9ab11d97b67cc142945540b3149f823b48073cbcbec8d742d27299d249985"
+
+[[sources]]
+id = "correcciones-713b360d"
+binding_index = 23
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "Ps.96.1 · Ps.96.7-8 · Ps.101.16-17 · Ps.117.16-17 · Rom.12.16-21 · Matt.8.1-13 · Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "d4e0150ff93abc7823324d4b1a2bbe2b3be106169c4f0bfc27e1b75f928a482f"
+
+[[sources]]
+id = "torres-amat-158-0054"
+binding_index = 24
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-ced63b69"
+source_fingerprint = "sha256:3aafbf588814c7f4c0e8bf21b704829051d2a8bf821e901b6602489fd5ec2756"
+locus = "AI158, hoja 0054, III, col. 70."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "c317a30221a15c4360f1d8caa0071453aec810e3232244e715f3cd30944fface"
+
+[[sources]]
+id = "torres-amat-158-0056"
+binding_index = 25
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0056-2740a4f1"
+source_fingerprint = "sha256:5bff63088f463febd78bf5516b287eef20bdb2a1aaeee47a3cc500f04fe835c1"
+locus = "AI158, hoja 0056, III, col. 73."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "319a6923a2c45d913e660d73c7247755b7d2ff50d8c6ea03f8f784e9e552c7ee"
+
+[[sources]]
+id = "torres-amat-158-0064"
+binding_index = 26
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0064-ce8287a6"
+source_fingerprint = "sha256:43365e3fdd33854917d44bd462d168a24c22ea4155482f21ea01921d49a161ef"
+locus = "AI158, hoja 0064, III, col. 86."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "25f00b3a950877541048ccfaccbf0d2c21b0021461a8d9040bc3caf06ae42505"
+
+[[sources]]
+id = "torres-amat-159-0021"
+binding_index = 27
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0021-b849f629"
+source_fingerprint = "sha256:11098139e5464542329d5b80185519821969bb2b89f2a3b894226b3f913d8233"
+locus = "AI159, hoja 0021, IV, cols. 11–12."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "b86879a1adf69bc888ac6184b0f12104ab0d8214258465f3f823ee0c1fb1bc1c"
+
+[[sources]]
+id = "torres-amat-159-0077"
+binding_index = 28
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0077-d120f0af"
+source_fingerprint = "sha256:ce36fa7eef4351251cc038ac2abb5cf7d273d88e48f0114ec074cf472f52eb64"
+locus = "AI159, hoja 0077, IV, col. 87."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "19166e608828486803bb382e7951d0a4024166cf43d1705d30395303cd735967"
+
+[[sources]]
+id = "torres-amat-159-0201"
+binding_index = 29
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0201-39947f74"
+source_fingerprint = "sha256:43f51dd4a0d456bb3b6eada5b4d8dcbfddff8e55d2a5e10f5516e9127e899e0b"
+locus = "AI159, hoja 0201, IV, col. 232."
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Sirve para el cotejo del texto o la localización de su testimonio."
+binding_sha256 = "e930a366d12a2a73c9c5cac86f53fcd3eb536449a671c8979933a11aaac463e0"
+
+[[sources]]
+id = "vilarino-colecta"
+binding_index = 30
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-3--main--collect--all--1"
+source_fingerprint = "sha256:e13eb30a6546d6662043d8abe53197ff0372a3f9f6526a5febe61b46227d44f3"
+locus = "Dominica III después de la Epifanía, colecta, p. 175"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "85b8ba05e2f49e0a3cb83ccd6b1ac38002ca61bb49fa5952001d5b16be140368"
+
+[[sources]]
+id = "vilarino-secreta"
+binding_index = 31
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-3--main--secret--all--1"
+source_fingerprint = "sha256:0af3f7d2276437b7ca660f0500786a5490477c54348da79fc83c81304d9bbac3"
+locus = "Dominica III después de la Epifanía, secreta, p. 176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "3cc7d44b823a9d6b92331dd029e8dabe602cba33e154d0e270a0da8aed8a2c3d"
+
+[[sources]]
+id = "vilarino-poscomunion"
+binding_index = 32
+source_id = "passage.remigio-vilarino.devocionario-completo.1923-bilbao-quinta.publish-epiphany-3--main--postcommunion--all--1"
+source_fingerprint = "sha256:4ca3f8229e1eee79702ca7e01ff39cf6267c8861aa5d7221d3ebfa7b93131350"
+locus = "Dominica III después de la Epifanía, poscomunion, p. 176"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Proporciona el texto español para el estudio."
+binding_sha256 = "0c8e124281a633185573ac578f8bd6f452fe3909f251dd085430d25c9960e0f4"
+
+[[sources]]
+id = "cris-mano"
+binding_index = 33
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-25"
+source_fingerprint = "sha256:019536bec038220409834983151f6b31bc00c5ee1754840303113d2466247356"
+locus = "Homilía XXV sobre Mateo, §§ 2–3"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El pasaje ya figura en el comentario común con su referencia bíblica y su testimonio identificado."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-25"]
+binding_sha256 = "0825ee874e6701c5aa54664ebbec18d36b9e07d30c4412fd00dadc89e4c0db0b"
+
+[[sources]]
+id = "cris-oferta"
+binding_index = 34
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-26"
+source_fingerprint = "sha256:4d9c62643abeba36f92adf9cc940489467dea4990bc50e7a585ce3a6d0dbe935"
+locus = "Homilía XXVI sobre Mateo, §§ 1, 4–5"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El pasaje ya figura en el comentario común con su referencia bíblica y su testimonio identificado."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-26"]
+binding_sha256 = "ee49bd90b363949d17c8231dc57824e6ddfaf8defebd3c5f021f7e9f46e151fb"
+
+[[sources]]
+id = "cris-paz"
+binding_index = 35
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"
+source_fingerprint = "sha256:e8e3ede356533676fa01c32db9ad1a786f47602610606ec7666a31f57f32edcb"
+locus = "Homilía XXII sobre Romanos, comentario a Rom 12,16–21"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El pasaje ya figura en el comentario común con su referencia bíblica y su testimonio identificado."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-22"]
+binding_sha256 = "8095a5f8dfef183cb222c0951fb2e3997bd3f23022c59ec506ded800335dd479"
+
+[[sources]]
+id = "ag-islas"
+binding_index = 36
+source_id = "passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.96.4"
+source_fingerprint = "sha256:75edb115d1dadfb16320f2f32192b588fb45a92b749aaa7d192e605184fdea96"
+locus = "Enarratio in Psalmum 96, § 4"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El pasaje ya figura en el comentario común con su referencia bíblica y su testimonio identificado."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.96.4"]
+binding_sha256 = "fe8a86f2745e67c187160b6f261d3e2bc52c8a85bbf23f59c3514a80ec0027a4"
+
+[[sources]]
+id = "beda-jose"
+binding_index = 37
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"
+source_fingerprint = "sha256:77ef2191f1e8001a08ab919059a4e2f685451968d860a5e4598cdbb0a13e79f2"
+locus = "In Lucae evangelium expositio II, Lc 4,22, PL 92, 375A–C"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El pasaje ya figura en el comentario común con su referencia bíblica y su testimonio identificado."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"]
+binding_sha256 = "697fb671221be55c8c60fb0c34e6bfeaeac6561975dd18ec70cbd56371672e82"
+
+[[sources]]
+id = "sermon-213"
+binding_index = 38
+source_id = "artifact.augustine.sermo-62.1845-migne-pl38.ia-leaf-n213-e0173f83"
+source_fingerprint = "sha256:ab17919a83b496dfdb7f12fd9b4e415864f8ba6837de93dc303fa8a97b191032"
+locus = "Sermo LXII, PL 38, 414"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La hoja conserva solo una parte del sermón."
+missing_criteria = ["Delimitar las secciones continuas en el volumen y cotejar sus enlaces entre columnas."]
+binding_sha256 = "d52e6f9d280b34b1223e127910dc1e731534e315aef6c9f42468c622ba9f92b3"
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 8, last_chapter = 8, last_verse = 12 }, { token = "1Cor", first_chapter = 8, first_verse = 10, last_chapter = 8, last_verse = 12 }]
+
+[[sources]]
+id = "sermon-214"
+binding_index = 39
+source_id = "artifact.augustine.sermo-62.1845-migne-pl38.ia-leaf-n214-e2c56b2a"
+source_fingerprint = "sha256:031884d2d3c718e8418e17faf9db1235b9d2c1f00a461ab9cafcbe373247c5d7"
+locus = "Sermo LXII, PL 38, 415–416"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La hoja conserva solo una parte del sermón."
+missing_criteria = ["Delimitar las secciones continuas en el volumen y cotejar sus enlaces entre columnas."]
+binding_sha256 = "359ddfd5f9dc8bbba6a99ad9bd6bb8eafea7019d3ae4e0fbf182c0a6d85f9a22"
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 8, last_chapter = 8, last_verse = 10 }]
+
+[[sources]]
+id = "sermon-215"
+binding_index = 40
+source_id = "artifact.augustine.sermo-62.1845-migne-pl38.ia-leaf-n215-fa1e2f09"
+source_fingerprint = "sha256:3c49e619d7d4348ed98cb3f67be30b6232b75de41685046207767a498f822069"
+locus = "Sermo LXII, PL 38, 417"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La hoja conserva solo una parte del sermón."
+missing_criteria = ["Delimitar las secciones continuas en el volumen y cotejar sus enlaces entre columnas."]
+binding_sha256 = "802d11600aaa54ec3510333d5754cb0263aec3216738a3562ac417a1e18abc3a"
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 11, last_chapter = 8, last_verse = 12 }, { token = "1Cor", first_chapter = 8, first_verse = 10, last_chapter = 8, last_verse = 12 }]
+
+[[sources]]
+id = "sermon-centurion"
+binding_index = 41
+source_id = "artifact.augustine.sermo-62.1845-migne-pl38.62.1-7-checked-excerpts-26699a83"
+source_fingerprint = "sha256:662df1d32c00272b72d71cd8ed84359f0323dab732acea7ebbec6e1bcd049bf3"
+locus = "Sermo LXII, §§ 1 y 3–7, PL 38, cols. 415–417"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Los extractos seleccionan frases separadas del sermón."
+missing_criteria = ["Fijar un texto continuo con sus cortes, las referencias y la datación de la predicación o su incertidumbre."]
+binding_sha256 = "ad39dcb660cde952ffb4ccf2bae0024680e81c46cec942985c266dd86325c128"
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 8, last_chapter = 8, last_verse = 12 }]
+
+[[sources]]
+id = "ag-sion"
+binding_index = 42
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Sal 96, § 13, parte 10, línea 141"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El testimonio es una transcripción electrónica de Migne."
+missing_criteria = ["Comprobar el texto y los límites del pasaje en las columnas impresas y documentar la fecha del comentario o su incertidumbre."]
+binding_sha256 = "e031f4670759d07efa99fc9eaf5728d3acab42bdd84aa46988c18de56bf8e20d"
+scripture_extents = [{ token = "Ps", first_chapter = 96, first_verse = 7, last_chapter = 96, last_verse = 8 }]
+
+[[sources]]
+id = "ag-muros"
+binding_index = 43
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-11-latin-text"
+source_fingerprint = "sha256:c063ad0fa767d407db9e1e6b8d6fbbb55d21402170f50787e8fad39966618c9d"
+locus = "Sal 101, sermón I, §§ 16–17, parte 11, líneas 20–21"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El testimonio es una transcripción electrónica de Migne."
+missing_criteria = ["Comprobar el texto y los límites del pasaje en las columnas impresas y documentar la fecha del comentario o su incertidumbre."]
+binding_sha256 = "21e54384aa84a08fc65c10c22acffbdaa4d833d9bae72903971fca618c2e9567"
+scripture_extents = [{ token = "Ps", first_chapter = 101, first_verse = 16, last_chapter = 101, last_verse = 17 }]
+
+[[sources]]
+id = "ag-asedio"
+binding_index = 44
+source_id = "artifact.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource.wikisource-part-12-latin-text-a21631a5"
+source_fingerprint = "sha256:7243192ba9a4b028cd896329ed464e8420da79317b56624f66e17ddde8f238ae"
+locus = "Sal 117, §§ 7 y 11–12, parte 12, líneas 237, 248 y 251"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El testimonio es una transcripción electrónica de Migne."
+missing_criteria = ["Comprobar el texto y los límites del pasaje en las columnas impresas y documentar la fecha del comentario o su incertidumbre."]
+binding_sha256 = "c6f3961039f2b26895ab692439478c5edd01f99436ee2a9fbef181bd75a31e27"
+scripture_extents = [{ token = "Ps", first_chapter = 117, first_verse = 12, last_chapter = 117, last_verse = 12 }, { token = "Ps", first_chapter = 117, first_verse = 16, last_chapter = 117, last_verse = 17 }]
+
+[[sources]]
+id = "ag-juez"
+binding_index = 45
+source_id = "passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.78.14"
+source_fingerprint = "sha256:536f70a26b7c43d98b2251ab933ad290959d1c05abf26a312e75149d97f081cc"
+locus = "Sal 78, § 14, parte 8, línea 15"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El testimonio es una transcripción electrónica de Migne."
+missing_criteria = ["Comprobar el texto y los límites del pasaje en las columnas impresas y documentar la fecha del comentario o su incertidumbre."]
+binding_sha256 = "087b4eee4ca9b5c30d144cf5fe67b2bcf0168d05ea3f75a4f345f337b75f1f1b"
+scripture_extents = [{ token = "Ps", first_chapter = 78, first_verse = 10, last_chapter = 78, last_verse = 10 }, { token = "Rom", first_chapter = 12, first_verse = 17, last_chapter = 12, last_verse = 17 }, { token = "Rom", first_chapter = 12, first_verse = 19, last_chapter = 12, last_verse = 21 }]
+
+[[sources]]
+id = "ag-ascuas"
+binding_index = 46
+source_id = "artifact.augustine.de-doctrina-christiana.2027-01-01-latin-migne-wikisource.latin-text-198e33ed"
+source_fingerprint = "sha256:bbd7afaf0e85a367216166ca23276f694fc9df4d84597290ef60dacf85afcfe5"
+locus = "De doctrina Christiana III, 16, 24, PL 34, texto latino, línea 98"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El testimonio es una transcripción electrónica de Migne."
+missing_criteria = ["Comprobar el texto y los límites del pasaje en las columnas impresas y documentar la fecha del comentario o su incertidumbre."]
+binding_sha256 = "33e363c6bdb2d819e418424469c831396e798b25f0d70a404da845aada957321"
+scripture_extents = [{ token = "Prov", first_chapter = 25, first_verse = 21, last_chapter = 25, last_verse = 22 }, { token = "Rom", first_chapter = 12, first_verse = 20, last_chapter = 12, last_verse = 20 }]
+
+[[sources]]
+id = "guer-paz"
+binding_index = 47
+source_id = "artifact.prosper-gueranger.the-liturgical-year.2020-canadien-francais-volume-3-noel-2.canadien-francais-pdf-fa21c020"
+source_fingerprint = "sha256:ca517e4047df100d55159e16b3d2fb275a9bf26ee87b19db3459afaac2ce7c9d"
+locus = "Le Troisième Dimanche après l’Épiphanie, p. 643"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "La copia digital de 2020 no establece la fecha del impreso."
+missing_criteria = ["Identificar la edición de Oudin y cotejar el párrafo en una transcripción continua de su texto."]
+binding_sha256 = "6081e0dc232d2ecaa841200f96f4424b0fcb92bb931d3a02e6e53fe2c5ebca74"
+scripture_extents = [{ token = "Rom", first_chapter = 12, first_verse = 18, last_chapter = 12, last_verse = 18 }, { token = "Rom", first_chapter = 12, first_verse = 21, last_chapter = 12, last_verse = 21 }]
+
+[[sources]]
+id = "guer-contacto"
+binding_index = 48
+source_id = "artifact.prosper-gueranger.the-liturgical-year.2020-canadien-francais-volume-3-noel-2.canadien-francais-pdf-fa21c020"
+source_fingerprint = "sha256:ca517e4047df100d55159e16b3d2fb275a9bf26ee87b19db3459afaac2ce7c9d"
+locus = "Le Troisième Dimanche après l’Épiphanie, p. 645"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "La copia digital de 2020 no establece la fecha del impreso."
+missing_criteria = ["Identificar la edición de Oudin y cotejar el párrafo en una transcripción continua de su texto."]
+binding_sha256 = "dc6e1d873909688ecde1255b0aa43b1f20450665327b96ab668f58f24b417af2"
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 1, last_chapter = 8, last_verse = 13 }]
+
+[[sources]]
+id = "guer-palabra"
+binding_index = 49
+source_id = "artifact.prosper-gueranger.the-liturgical-year.2020-canadien-francais-volume-3-noel-2.canadien-francais-pdf-fa21c020"
+source_fingerprint = "sha256:ca517e4047df100d55159e16b3d2fb275a9bf26ee87b19db3459afaac2ce7c9d"
+locus = "Le Troisième Dimanche après l’Épiphanie, p. 647"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "La copia digital de 2020 no establece la fecha del impreso."
+missing_criteria = ["Identificar la edición de Oudin y cotejar el párrafo en una transcripción continua de su texto."]
+binding_sha256 = "f8a04035be2eded8add75df955ab99c6340192473f1b500e24f21bf7bdab39bc"
+scripture_extents = [{ token = "Luke", first_chapter = 4, first_verse = 22, last_chapter = 4, last_verse = 22 }]
