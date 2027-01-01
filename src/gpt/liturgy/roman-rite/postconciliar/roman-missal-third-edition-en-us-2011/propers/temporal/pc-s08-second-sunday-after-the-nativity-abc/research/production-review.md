@@ -24,3 +24,27 @@ Latin order controls the remaining structural findings. Full American
 print comparison, direct inspection of the emended Latin Missal and
 separate music-book collation remain open. There is no known choice
 of parish music. Source registration and independent review follow.
+
+## Source registration, iteration 0
+
+GPT-6 via Codex, high effort per packet, other settings unexposed.
+On January 1, 2027 I registered two tractates and four complete
+sections of Augustine in Gibb’s translation from the retained CCEL
+volume. I replaced the four volume references in the source pack
+with these sections and narrowed the line references for III.2
+and III.17. I checked all 22 excerpts against the transcriptions
+in their respective records. Six further entries identify protected
+texts by reference.
+
+I matched the liturgical PDFs and the Christmas table to existing
+records by size and SHA-256. The bindings record the inspections
+in the shared formulary and research, the edition and rights controls,
+and the chronology witnesses. The two modern reader extracts for
+the Psalter and John retain their earlier acquisition status. I did
+not authenticate them anew against the publisher’s HTML. The sample
+of U.S. no. 19 stops at the first reading and then jumps to Palm
+Sunday. The full emended Latin Missal remains uncollated.
+
+Of 53 bindings, 17 refer to existing shared commentary passages.
+The four new sections await print comparison and review for admission.
+Thirty sources serve other purposes and two chant books remain leads.
