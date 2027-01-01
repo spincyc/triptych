@@ -41,3 +41,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del s
 Revisé el estudio extenso (7114 palabras de exposición). En la homilía XLVI de san Juan Crisóstomo distinguí el parecido de las plantas, que explica el engaño, del sueño de los hombres, que amenaza la cosecha aun después de los peligros de la parábola del sembrador. Separé sus razones para esperar de las dos maneras de entender quién es el trigo que se perdería. En el sermón 73 de san Agustín cotejé el paso de la cizaña al trigo al final del apartado 3 y al principio del 4 en la columna 471 de Migne. Los extractos de ambos apartados omiten esa transición. Restituí el destinatario y mantuve en su lugar la advertencia de san Pablo. Precisé cuándo se celebra esta Misa antes de Septuagésima.
 
 Leí las 39 entradas de la hoja de cotejo frente a los 18 pasajes. Para los dos pasajes sin transcripción consulté el latín de Augustinus.it del sermón 73, apartado 1, y del comentario al Salmo 117, apartados 11–12. Pasaron los controles de contenido y la conversión web. Comprobé los párrafos revisados en el texto convertido.
+
+## derive-synthesis · iteración 0
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0. Esfuerzo alto (`high`). Revisión del servidor y demás parámetros no expuestos.
+
+Escribí la síntesis de 3644 palabras (59 en los cuatro sentidos, 888 en el recorrido de la Misa y 2697 en la comparación). Comparé las dos interpretaciones a partir de la reconciliación de dos hermanos. El comentario trata los once textos ya declarados. La coincidencia verbal con el estudio extenso fue del 0,5 %.
+
+Leí las 28 entradas de la hoja de cotejo frente a los 18 pasajes. Para el sermón 73, apartado 1, y el comentario al Salmo 117, apartados 11–12, leí el latín de Augustinus.it conservado en la investigación. Ambos se exponen en estilo indirecto, al igual que la homilía XLVI sobre Mateo. Las cinco citas proceden de las versiones propias del latín y del griego. Corregí el título de la edición, la redacción del apéndice y la referencia al Misal. Pasaron los controles de contenido y la conversión web. Comprobé las tablas, citas y correcciones en la versión convertida. No se preparó una edición impresa.
