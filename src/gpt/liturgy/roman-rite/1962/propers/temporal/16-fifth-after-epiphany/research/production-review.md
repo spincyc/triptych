@@ -43,3 +43,11 @@ Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
 I checked the homily and sermon in the registered English volumes (NPNF I.10, lines 27150–27172 and I.6, lines 32071–32097). Chrysostom sees both rashness and care in the servants' haste. Augustine recalls the preceding day's parable before he comes to Christ's explanation. I restored Chrysostom's qualification and removed the claim about how Augustine opens his sermon. I also extended the Offertory note to §§10–11 and supplied the registered access dates for the Institute and eBible, with the link to the Latin Bible.
 
 Preflight counted 6,771 words of exposition. I read the 39 worksheet entries against the 17 passages and checked the changed paragraphs, note and references in the converted web text. The source checks, content preflight and conversion passed. The appointed texts are unchanged. I did not repeat the facsimile collation or review a print edition.
+
+## Derive-synthesis, iteration 0, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
+
+I wrote the concise study and declared its opening and body. The commentary uses all eleven texts already listed for it. It compares the danger of destroying wheat with the duty to teach one another while the field remains mixed. The example of an accusation is an application. The appointed Gospel ends at the barn. Christ's later explanation and Augustine's sermon each have their own place.
+
+Preflight counted 3,618 words, with 76 in the overview, 861 in the essay and 2,681 in the comparison. Overlap with the expansive study was 0.5 percent. I read the worksheet's 25 entries against the 17 passages and checked the revised reports again. All 22 notes are marked. Source checks, content preflight and web conversion passed. I inspected the converted opening, headings, revised prose and notes. I used the recorded collation and source pack without a fresh inspection of editions or a print review.

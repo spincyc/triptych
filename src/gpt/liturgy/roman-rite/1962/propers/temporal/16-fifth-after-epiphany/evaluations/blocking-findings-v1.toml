@@ -50,11 +50,11 @@ run_id = "105526b88e6fc85c"
 workflow = "proper-study"
 workflow_version = 27
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
@@ -71,49 +71,15 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "105526b88e6fc85c"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "study-review"
-id = "STU-001"
-severity = "blocking"
-location = "sections/30-spare-the-wheat.tex:6–8"
-problem = "The study tells readers that Chrysostom finds much to admire in the servants’ haste and leaves his criticism out. In Homilies on Matthew XLVI.1 he draws attention to their affection and calls their rush to uproot the tares indiscreet. That distinction matters to the question of how loving servants could be wrong. The qualification is already in chrys-spare."
-required_result = "Keep both judgments in the difficulty that opens the argument. For example, “St John Chrysostom sees how much the servants care for the crop in their very haste to pull up the weeds. He thinks their proposal rash.” Their concern for the seed and their decision to ask first can then show what he admires."
-repair_target = "study"
-
-[[findings]]
-stage = "study-review"
-id = "STU-002"
-severity = "blocking"
-location = "sections/30-spare-the-wheat.tex:32"
-problem = "The opening of the excerpt aug-field has been taken for the opening of the sermon. Augustine begins Sermon XXIII (73), §1, by recalling the preceding day’s parable of the sower and the different soils. He then recounts the tares and the refusal before turning to Christ’s explanation. The sequence is visible in NPNF I.6, lines 32071–32089."
-required_result = "Remove the claim about how the sermon begins. The existing passage supports “St Augustine recalls the explanation Jesus gave in the house. The field is the whole world.”"
-repair_target = "study"
-
-[[advisories]]
-stage = "study-review"
-id = "STU-003"
-severity = "advisory"
-location = "sections/20-each-element.tex:67–70"
-problem = "The Offertory paragraph’s only printed note gives Augustine §10. The last sentence about the Church speaking as the martyrs die comes from §11, correctly cited later in the second interpretation."
-required_result = "Let the note in the first discussion cover §§10–11, where a reader can find both parts of the argument."
-
-[[advisories]]
-stage = "study-review"
-id = "STU-004"
-severity = "advisory"
-location = "sections/90-apparatus.tex:16,20"
-problem = "The references give access dates for the other online editions, but the Institute’s web commentary has only the publication year and the eBible witness has neither a link nor an access date."
-required_result = "The registered access dates are 3 December 2026 for the Institute commentary and 30 July 2026 for eBible’s Clementine Vulgate of 1598, latVUC. The registered eBible source is https://eBible.org/Scriptures/latVUC_usfm.zip."
 
 [[escalations]]
 stage = "study-review"
