@@ -562,7 +562,7 @@ is public domain in the United States. The scans remain with the host.
 The commentary retains its own status outside Triptych's CC BY 4.0 grant.
 
 **Saint Augustine of Hippo, *Enarrationes in Psalmos*, Latin Wikisource.**
-Triptych retains three unmodified raw wikitext files from the transcription
+Triptych retains four unmodified raw wikitext files from the transcription
 of J.-P. Migne's 1841 printing by Corpus Corporum (University of Zurich,
 Ph. Roelli, 2013) and Latin Wikisource contributors.
 
@@ -578,6 +578,10 @@ Ph. Roelli, 2013) and Latin Wikisource contributors.
   · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history)
   · `enarrationes-part-5.wiki` (393,520 bytes, `wikisource-part-5-raw`).
   The text file `enarrationes-part-5.txt` derives from this wikitext.
+* [Part 12, Psalms CIX–CXVII](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/12)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/12?action=history)
+  · `enarrationes-part-12.wiki` (446,017 bytes, `wikisource-part-12-raw-beeae40d`,
+  revision 230401).
 
 Augustine's ancient Latin and Migne's 1841 printing are public domain in the
 United States. The digital transcriptions and the derived text remain outside Triptych's
@@ -585,7 +589,7 @@ CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
 International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
 must preserve attribution, the license link and ShareAlike terms where required.
 
-The unaltered Latin excerpts from parts 1, 3 and 5 in the passage records
+The unaltered Latin excerpts from parts 1, 3, 5 and 12 in the passage records
 also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
 to Latin Wikisource. See the contributor histories above.
