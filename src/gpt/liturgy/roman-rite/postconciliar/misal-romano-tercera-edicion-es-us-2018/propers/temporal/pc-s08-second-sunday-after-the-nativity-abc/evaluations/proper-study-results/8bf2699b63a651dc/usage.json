@@ -1,0 +1,183 @@
+{
+  "run_id": "8bf2699b63a651dc",
+  "stages": [
+    {
+      "ai": false,
+      "elapsed_seconds": 1,
+      "engine_seconds": 0.2,
+      "models": [],
+      "packet_bytes": 828,
+      "runs": 1,
+      "stage": "scope-gate"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 1075,
+      "engine_seconds": 0.0,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 31890,
+      "runs": 2,
+      "stage": "research"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 2321,
+      "engine_seconds": 0.0,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 28679,
+      "runs": 2,
+      "stage": "source-registration"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 127,
+      "engine_seconds": 126.7,
+      "models": [],
+      "packet_bytes": 3838,
+      "runs": 3,
+      "stage": "research-preflight"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 529,
+      "engine_seconds": 3.2,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 35692,
+      "runs": 2,
+      "stage": "research-review"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 1231,
+      "engine_seconds": 0.0,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 39127,
+      "runs": 2,
+      "stage": "author-study"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 109,
+      "engine_seconds": 108.9,
+      "models": [],
+      "packet_bytes": 2838,
+      "runs": 2,
+      "stage": "study-preflight"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 473,
+      "engine_seconds": 0.3,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 42195,
+      "runs": 2,
+      "stage": "study-review"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 439,
+      "engine_seconds": 0.0,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 13487,
+      "runs": 1,
+      "stage": "derive-synthesis"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 104,
+      "engine_seconds": 35.8,
+      "models": [],
+      "packet_bytes": 837,
+      "runs": 1,
+      "stage": "synthesis-preflight"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 142,
+      "engine_seconds": 0.2,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 16344,
+      "runs": 1,
+      "stage": "synthesis-review"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 312,
+      "engine_seconds": 0.0,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 14543,
+      "runs": 1,
+      "stage": "derive-homily"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 50,
+      "engine_seconds": 49.9,
+      "models": [],
+      "packet_bytes": 834,
+      "runs": 1,
+      "stage": "homily-preflight"
+    },
+    {
+      "ai": true,
+      "elapsed_seconds": 764,
+      "engine_seconds": 0.2,
+      "models": [
+        "gpt-6.3-astra"
+      ],
+      "packet_bytes": 16757,
+      "runs": 1,
+      "stage": "homily-review"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 304,
+      "engine_seconds": 303.2,
+      "models": [],
+      "packet_bytes": 898,
+      "runs": 1,
+      "stage": "source-gates"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 8,
+      "engine_seconds": 8.5,
+      "models": [],
+      "packet_bytes": 825,
+      "runs": 1,
+      "stage": "publish"
+    },
+    {
+      "ai": false,
+      "elapsed_seconds": 26,
+      "engine_seconds": 26.3,
+      "models": [],
+      "packet_bytes": 907,
+      "runs": 1,
+      "stage": "publication-gates"
+    }
+  ],
+  "totals": {
+    "ai_dispatches": 14,
+    "elapsed_seconds": 8015,
+    "engine_seconds": 663.4,
+    "gate_runs": 11,
+    "packet_bytes": 250519
+  }
+}

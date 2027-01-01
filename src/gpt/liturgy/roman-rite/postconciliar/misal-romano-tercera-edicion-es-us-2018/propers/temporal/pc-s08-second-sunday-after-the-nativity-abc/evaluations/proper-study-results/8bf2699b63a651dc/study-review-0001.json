@@ -1,0 +1,20 @@
+{
+  "disposition": "PASS",
+  "findings": [
+    {
+      "id": "STU-011",
+      "location": "sections/90-referencias.tex:8",
+      "problem": "En \u00abla Misa con el pueblo del propio del tiempo\u00bb parece que \u00abdel propio del tiempo\u00bb modifica a \u00abpueblo\u00bb. Al leer en voz alta hay que volver atr\u00e1s para entender a qu\u00e9 se refiere.",
+      "required_result": "Separar la ubicaci\u00f3n en el Misal de la forma de celebraci\u00f3n. Por ejemplo, \u00abEsta Misa figura en el propio del tiempo. Se estudia su celebraci\u00f3n con el pueblo, sin asignarle fecha civil ni trasladarla a una feria\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 1,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/8bf2699b63a651dc/seals/study-review-0001.json",
+    "sha256": "ecd73214fb203a83648bda5c10406b6a44d5262abc2d5267b441e0deca218894"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina convertida completa y los cinco archivos revisados. Regener\u00e9 la hoja de cotejo y comprob\u00e9 las marcas que faltaban entre sus 157 entradas y 40 pasajes. Se resolvieron STU-001 a STU-008 y tambi\u00e9n las dos observaciones sobre los ejemplos de Agust\u00edn y la gloria del Unig\u00e9nito. Cotej\u00e9 los dieciocho textos y opciones con el Misal latino de 2002, la serie 19 del orden latino, la IGMR y las reproducciones de Torres Amat. Comprob\u00e9 el calendario, el t\u00edtulo en el \u00edndice estadounidense, los dos avisos, la tabla de opciones, las cursivas y los cuatro sentidos de cada interpretaci\u00f3n. \u00bfC\u00f3mo puede el Hijo \u00fanico admitir coherederos sin que disminuya la parte de nadie? El Padre nos adopta por medio del Hijo y este se nos da entero a cada uno. En los Tratados sobre Juan 2, 12-15, Agust\u00edn pasa de las dos familias a los salmos 2 (2) y 15 (16) para explicar c\u00f3mo el Hijo recibe en herencia a los pueblos y ellos lo reciben a \u00e9l. El estudio reproduce ese razonamiento y a\u00f1ade la distinci\u00f3n de Cris\u00f3stomo en Sobre Efesios 1, 2 entre responder a la llamada y recibir el honor de pasar de enemigos a hijos. \u00bfC\u00f3mo llegaron a ver la gloria del Verbo los hombres que no lo reconocieron? Al asumir nuestra humanidad, el Verbo cura por su humildad la mirada herida por nuestro modo de amar. En su comentario a Eclo 24, 12. 14. 16, R\u00e1bano distingue la humanidad creada de la Sabidur\u00eda eterna y explica por qu\u00e9 los santos son miembros del cuerpo cuya cabeza es Cristo. El estudio distingue bien este argumento del que R\u00e1bano recoge de Agust\u00edn en La verdadera religi\u00f3n 16, 30 sobre la naturaleza que hab\u00eda que liberar, y del colirio de los Tratados sobre Juan 2, 16. Comprob\u00e9 las traducciones propias con los originales latinos y griegos. No cotej\u00e9 la p\u00e1gina 46 del Misal en espa\u00f1ol, el Leccionario mexicano ni la reimpresi\u00f3n latina \u00edntegra de 2008. El ap\u00e9ndice deja claros esos l\u00edmites. No revis\u00e9 la composici\u00f3n impresa ni volv\u00ed a investigar las fechas de la tabla generada. Queda una sola observaci\u00f3n de redacci\u00f3n."
+}

@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 8bf2699b63a651dc
+COMMIT: e45cf77d18bb935b087e367a32abdad424234cd3
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/p08es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/source-pack.toml:378-387","problem":"En ag-rapidez, la elipsis elimina el paso de la velocidad a la Sabidur\u00eda y deja sin antecedente expl\u00edcito el sujeto de \u00abSi se mueve\u00bb. La afirmaci\u00f3n de la ficha es fiel al p\u00e1rrafo completo de Enarratio in Ps. 147, 22, l\u00ednea 476.","required_result":"Conservar tambi\u00e9n la frase en que Agust\u00edn llama al Verbo Sabidur\u00eda de Dios y la que introduce su movilidad. As\u00ed se podr\u00e1 explicar por qu\u00e9 el paso de un lugar a otro no limita su presencia.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

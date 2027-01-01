@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 8bf2699b63a651dc
+COMMIT: e45cf77d18bb935b087e367a32abdad424234cd3
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/p08es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-009","location":"sections/30-herencia.tex:10","problem":"\u00abDos familias conocidas de san Agust\u00edn\u00bb sugiere que se trata de dos familias de su trato personal. En Tratados sobre Juan 2, 13, habla de la costumbre de muchos hombres y de un caso hipot\u00e9tico.","required_result":"Un t\u00edtulo como \u00abLos dos padres del ejemplo de san Agust\u00edn\u00bb o \u00abEl padre sin hijos y el padre de un hijo \u00fanico\u00bb conserva el contraste.","severity":"advisory"},{"id":"STU-010","location":"sections/40-mirada.tex:73-75","problem":"La distinci\u00f3n de Agust\u00edn entre el remedio y lo que llega a verse se vuelve menos clara en \u00abreconocer en ese acto la gloria\u00bb. En Tratados sobre Juan 2, 16, al preguntar qu\u00e9 gloria vieron, distingue expresamente el hacerse Hijo del hombre, que muestra su humildad, de la gloria del Unig\u00e9nito.","required_result":"Mantener la distinci\u00f3n hasta el final del p\u00e1rrafo. Por ejemplo \u00abAl hacerse hombre, el Hijo nos mostr\u00f3 su humildad. Con los ojos que \u00e9l nos cura podemos reconocer la gloria que tiene como Hijo \u00fanico del Padre\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

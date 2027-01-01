@@ -1,0 +1,15 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-pack-bindings",
+      "id": "GATE-SOURCE-PACK-BINDINGS",
+      "problem": "command exited 1: source-pack error: passage ag-sabiduria has no source_id: source-registration fills it in\nsource-pack error: passage ag-hombre has no source_id: source-registration fills it in",
+      "repair_target": "registration",
+      "required_result": "Every passage in research/source-pack.toml must name the registered source it comes from.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 1,
+  "stage": "research-preflight"
+}

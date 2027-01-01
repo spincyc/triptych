@@ -376,3 +376,47 @@ listener in the proposed encounter distinct from the people
 named in the sources.
 The third homily review accepted the correction. It assessed the
 speech for one hearing without timing a live delivery.
+
+## Second Sunday after the Nativity, U.S. Spanish
+
+PC-S08-ABC · [Research](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/evaluations/proper-study-results/8bf2699b63a651dc/record.md) · accepted
+
+The Latin order of readings supplies no. 19. The U.S. Spanish index
+locates the Mass but the sample does not include the texts on p. 46.
+The publisher’s record for the Mexican Lectionary identifies the book
+without supplying this reading. The official record for 3 January
+2027 is Epiphany, no. 20. Requests to consult the archived USCCB
+rights notice again returned HTTP 429. The study retains the dated
+December inspection and does not reproduce the protected texts.
+
+The research review traced two passages in Rabanus on Sirach 24
+to close verbal parallels in Augustine, *De Trinitate* VII.3.4 and
+*De vera religione* 16.30. It asked for the reasoning behind the
+application to the tent and to the people in whom Wisdom takes root.
+The revised evidence added the two passages from Augustine and
+restored the connection from the swift word to Wisdom in Psalm 147.
+The source check sent the new witnesses for registration.
+The second research review accepted the corrections. It noted that
+the general reference to PL 35 and 37 in the scope concerns the
+tractates on John and the psalm. The passages transmitted by Rabanus
+use PL 109 as specified in their individual records.
+
+The first study review asked who needs to know the way of truth,
+what the fourth intercession requests and whether the Baptist is
+identified with the witnesses in John 1:14. It also asked for fuller
+commentary on the Collect, Preface II and blessing, clearer headings
+for the four senses, consistent italics and psalm numbers and a
+complete worksheet. The suggestions concerned the examples of
+adoption and the place of the remedy in Augustine.
+The second review accepted the corrections. It suggested separating
+the place of the Mass in the Proper of Time from the statement that
+the study takes the Mass with a congregation.
+
+The concise review suggested making clearer in John 1:12 that
+those who receive the Word and those who believe in his name
+are the same people.
+
+The homily passed on first reading. It follows a meal kept for
+the son working late and the guest he brings home. The reviewer
+assessed the speech without timing a delivery.

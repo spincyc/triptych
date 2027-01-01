@@ -1,0 +1,311 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "rights-limited",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "postconciliar",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "entrance",
+          "collect",
+          "first-reading",
+          "psalm",
+          "word-response",
+          "alleluia-response",
+          "second-reading",
+          "acclamation",
+          "gospel-long",
+          "gospel-short",
+          "christmas-intercession",
+          "offerings",
+          "preface-i",
+          "preface-ii",
+          "preface-iii",
+          "communion",
+          "after-communion",
+          "nativity-blessing"
+        ],
+        "key": "concise-inventory",
+        "kind": "front-matter",
+        "path": "sections/concise/01-inventory.tex",
+        "references": [
+          "research/context.md"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "first-reading",
+          "psalm",
+          "second-reading",
+          "gospel-long",
+          "gospel-short",
+          "communion",
+          "after-communion"
+        ],
+        "key": "concise-overview",
+        "kind": "front-matter",
+        "path": "sections/concise/02-overview.tex",
+        "references": [
+          "research/interpretations.md"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "entrance",
+          "collect",
+          "first-reading",
+          "psalm",
+          "word-response",
+          "alleluia-response",
+          "second-reading",
+          "acclamation",
+          "gospel-long",
+          "gospel-short",
+          "christmas-intercession",
+          "offerings",
+          "preface-i",
+          "preface-ii",
+          "preface-iii",
+          "communion",
+          "after-communion",
+          "nativity-blessing"
+        ],
+        "key": "concise-chronology",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location-page.tex",
+        "references": [
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "entrance",
+          "collect",
+          "first-reading",
+          "psalm",
+          "word-response",
+          "alleluia-response",
+          "second-reading",
+          "acclamation",
+          "gospel-long",
+          "gospel-short",
+          "christmas-intercession",
+          "offerings",
+          "preface-i",
+          "preface-ii",
+          "preface-iii",
+          "communion",
+          "after-communion",
+          "nativity-blessing"
+        ],
+        "key": "concise-themes",
+        "kind": "front-matter",
+        "path": "sections/concise/04-themes.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "first-reading",
+          "psalm",
+          "second-reading",
+          "gospel-long",
+          "gospel-short",
+          "preface-iii",
+          "communion",
+          "after-communion"
+        ],
+        "key": "concise-commentary",
+        "kind": "integrated-commentary",
+        "path": "sections/concise/05-commentary.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "concise-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/concise/90-referencias.tex",
+        "references": [
+          "research/scope.md"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc",
+    "element_keys": [
+      "entrance",
+      "collect",
+      "first-reading",
+      "psalm",
+      "word-response",
+      "alleluia-response",
+      "second-reading",
+      "acclamation",
+      "gospel-long",
+      "gospel-short",
+      "christmas-intercession",
+      "offerings",
+      "preface-i",
+      "preface-ii",
+      "preface-iii",
+      "communion",
+      "after-communion",
+      "nativity-blessing"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Rabanus Maurus"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "inheritance"
+        ],
+        "element_keys": [
+          "first-reading",
+          "psalm",
+          "second-reading",
+          "gospel-long",
+          "gospel-short",
+          "christmas-intercession",
+          "offerings",
+          "preface-iii",
+          "communion"
+        ],
+        "key": "inheritance",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ],
+        "title": "El Hijo \u00fanico comparte su herencia sin dividirla"
+      },
+      {
+        "authors": [
+          "Rabanus Maurus",
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "carrying_authors": [
+          "Rabanus Maurus",
+          "Augustine of Hippo"
+        ],
+        "component_keys": [
+          "sight"
+        ],
+        "element_keys": [
+          "collect",
+          "first-reading",
+          "psalm",
+          "second-reading",
+          "gospel-long",
+          "gospel-short",
+          "preface-i",
+          "preface-ii",
+          "after-communion",
+          "nativity-blessing"
+        ],
+        "key": "sight",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ],
+        "title": "El Verbo cura los ojos que no lo reconocieron"
+      }
+    ],
+    "presentation": {
+      "chronology": "concise-chronology",
+      "commentary": "concise-commentary",
+      "inventory": "concise-inventory",
+      "overview": "concise-overview",
+      "themes": "concise-themes"
+    },
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc",
+  "files": {
+    "src/common/chronology-passage-table.tex": "3298206e174497b2ac019d4be82bf530cd10177a205b4b00a96f66a7b3ac38ff",
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/generated/scriptural-date-location-page.tex": "f51906f72dc5b1ae311300fa004034978f8da5e75f76c674b27589c551155d59",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/chronology-annotations.tex": "dda01596f70231972a71c42eea217c30387f7a4ac220fbd36d75b46e104cbb1e",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/chronology-table.tex": "f2c0e45e15a3704496a3e08f9aad863a66814b03ac953bef570960259060a164",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/context.md": "879c57060d9cd29ec9aa3106663dad56d8c3e79fdf190a970781dd13c594f4c1",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/interpretations.md": "fc4a8b2f3377c6668757e4a1c21d56b3542b09e342d82c5d627a05f104b199fc",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/renderings.toml": "c89595b0188a31065f2bfbf0b09197e9115f1a2c598c6cfe7850e64aab6f25b7",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/scope.md": "5537f9d9cd0f9e574e13799e149571e41731bc3d92cd14da960fa911ff1e2955",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/research/source-pack.toml": "c19a8d27282e80a8683e4e879d67111594e22c97deeefad9253eed36d1579fd0",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/sections/concise/01-inventory.tex": "4a797df67386a703bfdf3bbeaa7993dab5e400bd3b01f0837b34939d9f188308",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/sections/concise/02-overview.tex": "a34e837af26cff06fa9852dc2299115635aa5c6959db99ab5d952970c820c690",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/sections/concise/04-themes.tex": "bf506d4be07b8b25eb031491b7ed826ead77887fdfa86e7654181f30bad1a88e",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/sections/concise/05-commentary.tex": "5472579109ec6b47088050f68e87a2ee58e4303450b581079856d68a8042ed2a",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/sections/concise/90-referencias.tex": "6c87bcebc396c950f224c07b351278f2cd6502dba38b0045040341f9111c15f6",
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/synthesis.tex": "d946d099e89e604dd40af45bfb93e2757fc6ce8bb4f9739a6a31682e7f35dafa"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "8bf2699b63a651dc",
+          "e45cf77d18bb935b087e367a32abdad424234cd3",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/postconciliar/roman-missal-third-edition-en-us-2011/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc",
+      "edition_locale": "misal-romano-tercera-edicion-es-us-2018",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/8bf2699b63a651dc/web/gpt/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s08-second-sunday-after-the-nativity-abc-synthesis.md": "dee3c45180df7b3fad7a701397abce3fae78faab01264e73979b6076aa56a1b2"
+  },
+  "provider": "gpt",
+  "review": "synthesis",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/interpretations.md:87-109, 152-153",
+      "problem": "La interpretaci\u00f3n sobre la vista presenta como razonamiento propio de R\u00e1bano dos argumentos de Agust\u00edn. Cotej\u00e9 el lat\u00edn de rab-creada (research/source-pack.toml:203-213) con De Trinitate VII, 3, 4 y el de rab-raiz (241-251, tambi\u00e9n research/renderings.toml:79, rab-raiz) con De vera religione 16, 30. Desde la distinci\u00f3n entre Sabidur\u00eda engendrada y creada hasta la cita de Jn 1, 14 en el primero, y desde la asunci\u00f3n del hombre entero hasta el contraste con un cuerpo et\u00e9reo en el segundo, el comentario transmite casi literalmente a Agust\u00edn. Cada extracto empieza despu\u00e9s de la explicaci\u00f3n de R\u00e1bano sobre el vers\u00edculo. El plan contrapone as\u00ed a Agust\u00edn con su propio argumento sin explicar qu\u00e9 aporta R\u00e1bano a la curaci\u00f3n de la mirada.",
+      "repair_target": "research",
+      "required_result": "Distinguir en el plan, el repertorio y las indicaciones de cita las palabras de Agust\u00edn de su aplicaci\u00f3n por R\u00e1bano a Eclo 24. Documentar los dos paralelos latinos si se conservan esos argumentos. Recuperar el razonamiento que aporta el comentario y mostrar por qu\u00e9 lo necesita esta interpretaci\u00f3n. En el mismo testigo de PL 109, l\u00edneas 1229 y 1235, antes de los cortes, el comentario entiende la tienda como la humanidad del Hijo, cabeza de la Iglesia, y a los santos como miembros de su cuerpo. Una formulaci\u00f3n posible es \u00abR\u00e1bano lee la tienda de la Sabidur\u00eda como la humanidad del Hijo. Al explicar c\u00f3mo echa ra\u00edces en su pueblo, recoge una pregunta de san Agust\u00edn. \u00bfPara qu\u00e9 hacerse hombre si bastaba con dejarse ver?\u00bb Mantener la distinci\u00f3n entre esa lectura y el colirio de In Io. 2, 16.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/source-pack.toml:378-387",
+      "problem": "En ag-rapidez, la elipsis elimina el paso de la velocidad a la Sabidur\u00eda y deja sin antecedente expl\u00edcito el sujeto de \u00abSi se mueve\u00bb. La afirmaci\u00f3n de la ficha es fiel al p\u00e1rrafo completo de Enarratio in Ps. 147, 22, l\u00ednea 476.",
+      "required_result": "Conservar tambi\u00e9n la frase en que Agust\u00edn llama al Verbo Sabidur\u00eda de Dios y la que introduce su movilidad. As\u00ed se podr\u00e1 explicar por qu\u00e9 el paso de un lugar a otro no limita su presencia.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 153,
+    "path": "build/tpt-runs/8bf2699b63a651dc/seals/research-review-0000.json",
+    "sha256": "e85b192a886dfe180c2da4aa597a7ce7a560614a22c4fd950c84373aa8f1273b"
+  },
+  "stage": "research-review",
+  "summary": "Comprob\u00e9 las huellas de los 153 archivos del sello, las 38 entradas del repertorio y sus contextos, las 16 fichas de citas, la condici\u00f3n de los tres autores, las opciones del formulario y las filas de la cronolog\u00eda con sus vers\u00edculos y fuentes. Los 27 extractos coinciden con los testigos registrados. Compar\u00e9 las seis transcripciones de Torres Amat con las tablas de cotejo y correcciones y las im\u00e1genes de ocho hojas, incluidas las cursivas. El salmo impreso conserva los vv. 12-15 y 19-20, que corresponden a 1-4 y 8-9 en la Clementina. No se emplea un comentarista de la Misa entera. El \u00edndice estadounidense, p. 5*, confirma el t\u00edtulo ausente de los T\u00edtulos lit\u00fargicos. Verifiqu\u00e9 en el Misal latino, la IGMR, la OLM 19, 80 y 95 y el calendario estadounidense la serie sin fecha civil, las dos respuestas, los dos Evangelios y las alternativas de Navidad. La p\u00e1gina del 3 de enero de 2027 corresponde a la Epifan\u00eda, n.\u00ba 20. No cotej\u00e9 la p. 46 del Misal en espa\u00f1ol, el Leccionario mexicano impreso, la reimpresi\u00f3n completa de 2008 ni PL 37 en papel. El expediente declara esos l\u00edmites y respeta las restricciones de reproducci\u00f3n. Para la herencia, Agust\u00edn, Enarratio in Ps. 147, 28, responde a la aparente exclusi\u00f3n de las naciones con el injerto en el olivo, y en In Io. 2, 13 explica por qu\u00e9 la herencia no mengua. Cris\u00f3stomo, Efesios 1, 2, distingue la cooperaci\u00f3n del que acude del don de la adopci\u00f3n. Para la vista, la objeci\u00f3n de que habr\u00eda bastado un cuerpo visible encuentra respuesta en De vera religione 16, 30, donde Agust\u00edn exige asumir la naturaleza que deb\u00eda ser liberada. R\u00e1bano recoge esa respuesta al comentar Eclo 24, 16. Hay que distinguir ese pr\u00e9stamo de la interpretaci\u00f3n que R\u00e1bano hace de la morada de la Sabidur\u00eda. Le\u00ed tambi\u00e9n las notas de investigaci\u00f3n y registro."
+}
