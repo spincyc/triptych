@@ -578,6 +578,10 @@ Ph. Roelli, 2013) and Latin Wikisource contributors.
   · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/5?action=history)
   · `enarrationes-part-5.wiki` (393,520 bytes, `wikisource-part-5-raw`).
   The text file `enarrationes-part-5.txt` derives from this wikitext.
+* [Part 12, Psalms CIX–CXVII](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/12)
+  · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/12?action=history)
+  · `enarrationes-part-12.wiki` (446,017 bytes, `wikisource-part-12-raw-beeae40d`,
+  revision 230401).
 * [Part 13, Psalms CXXI–CXXX](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/13)
   · [Contributor history](https://la.wikisource.org/wiki/Enarrationes_in_Psalmos_(ed._Migne)/13?action=history)
   · `enarrationes-part-13.wiki` (284,122 bytes, `wikisource-part-13-raw-9e2543df`,
@@ -593,7 +597,7 @@ CC BY 4.0 grant. They retain [Creative Commons Attribution-ShareAlike 4.0
 International](https://creativecommons.org/licenses/by-sa/4.0/). Reusers
 must preserve attribution, the license link and ShareAlike terms where required.
 
-The Latin excerpts from parts 1, 3, 5, 13 and 15 in the passage records
+The Latin excerpts from parts 1, 3, 5, 12, 13 and 15 in the passage records
 also retain [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 They credit Corpus Corporum, University of Zurich, and the contributors
 to Latin Wikisource. See the contributor histories above.
