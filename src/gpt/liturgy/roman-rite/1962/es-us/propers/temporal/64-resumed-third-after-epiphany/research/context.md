@@ -1,0 +1,11 @@
+# Tercer Domingo después de Epifanía, reanudado
+
+Estudio del formulario sin fecha civil. Rito romano, calendario general, *Missale Romanum*, edición típica de 1962. La guía se dirige a una asamblea parroquial adulta de habla hispana en Estados Unidos. No se ha supuesto un calendario particular, una precedencia concreta ni una conmemoración.
+
+El título español figura en el catálogo *El rito romano de 1962*, n.º 64. El Misal lleva **Dominica tertia quæ superfuit post Epiphaniam**, II classis, en el propio del tiempo, pp. 418–419, nn. 1729–1738 (facsímil CMAA, PDF 499–500). El encabezado corrido de la p. 419 ya anuncia el cuarto domingo. Todavía pertenecen al tercero la conclusión del Evangelio y las piezas siguientes hasta el fin de la Poscomunión en la primera columna.
+
+Cuando la llegada de Septuagésima ha interrumpido la serie de Epifanía y se cuentan veintiocho domingos después de Pentecostés, este formulario ocupa el domingo vigésimo cuarto. Siguen el cuarto, el quinto y el sexto de Epifanía, también reanudados. Cierra siempre la serie la misa que lleva el título de vigésimo cuarto domingo después de Pentecostés. Con veinticinco, veintiséis o veintisiete domingos se empieza a reanudar por el sexto, quinto o cuarto, respectivamente. Véanse *Rubricae generales* 18, especialmente d (PDF 10), y la rúbrica de la p. 417 (PDF 498). Corresponde el verde (RG 127 b, p. xx, PDF 18).
+
+Las *Rubricae generales Missalis romani* 298 (p. xxii, PDF 20) conservan las oraciones, la Epístola y el Evangelio del tercer domingo después de Epifanía. Del vigésimo tercero después de Pentecostés vienen el Introito, el Gradual, el Aleluya con su versículo, el Ofertorio y la Comunión. La rúbrica 427 (p. xxxi, PDF 29) indica la repetición de la antífona del Introito tras el versículo y el Gloria Patri.
+
+El Misal indica el Credo después del Evangelio y remite después de la Secreta al Prefacio de la Santísima Trinidad (p. 293, PDF 374, n.º 1082), previsto como prefacio del tiempo para los domingos de segunda clase fuera de los tiempos de Navidad y Pascua. No hay aquí Tracto, Secuencia, alternativa propia, inserción especial del Canon ni rito añadido. Las partes fijas del Ordinario quedan fuera del inventario.

@@ -1,0 +1,7 @@
+# Revisión de producción
+
+## Research, iteration 0
+
+GPT-6, Codex, esfuerzo alto según la asignación. Los demás ajustes no están expuestos. Establecí la identidad del formulario sin fecha y las reglas para reanudarlo. Cotejé las piezas, el Prefacio y las rúbricas con las imágenes del Misal de 1962. Consulté también la edición de Pustet. Comprobé las lecturas de Torres Amat y las cursivas en las imágenes impresas. Revisé las búsquedas conservadas del índice de comentarios y del formulario para estos mismos textos. Volví a las fuentes de las dos interpretaciones y preparé sus argumentos en español. El contexto tiene 357 palabras, el alcance 1755 y el plan 1558 según el recuento de wc. Generé la cronología y revisé sus quince filas.
+
+Los ocho registros de citas españolas pasaron la comprobación. El control de los dieciséis pasajes aceptó la estructura sin comparar aún los textos. Verifiqué aparte el SHA-256 de cada archivo y la coincidencia literal de los fragmentos a ambos lados de los cortes dentro del texto disponible para cada identificador. Cuatro extractos de Agustín remiten al archivo latino completo a la espera del registro de pasajes. El latín del Sal 78, § 14, permite precisar el dolor del arrepentimiento que desea para el enemigo quien lo alimenta. Se conservan en los originales las erratas de las transcripciones griegas. Las fechas de las curaciones de Mateo y las ocasiones concretas de los salmos siguen abiertas. Quedan pendientes la vinculación de fuentes y la revisión independiente.
