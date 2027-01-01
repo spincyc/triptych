@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.sermo-63.1845-migne-pl38.63.1-3-checked-excerpts-503a0779"
+edition_id = "edition.augustine.sermo-63.1845-migne-pl38"
+artifact_type = "checked-transcription"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "Latin excerpts from Migne’s Paris printing of 1845, public domain in the United States by publication date. No page stamp or host markup is reproduced."
+rights_jurisdiction = "United States"
+provenance = "Read and checked against the scans ia-leaf-n218-1044fdf5 and ia-leaf-n219-4186f5f7. The first governs lines 1–6 and the second governs line 7. The printed cedens of section 2 is retained."
+retrieved = "2027-01-01"
+sha256 = "503a077929a1e9792484136d8f7a64529ab090c7f415f4bee202b1297204dbc1"
+byte_size = 2083
+path = "src/sources/works/augustine/sermo-63/editions/1845-migne-pl38/artifacts/63.1-3-checked-excerpts-503a0779/augustine-sermo-63-excerpts.txt"
+derived_from = "artifact.augustine.sermo-63.1845-migne-pl38.ia-leaf-n218-1044fdf5"
+transformation = "Selected passages of sections 1–3, one continuous selection per line, with a braced section and column locator. Join words divided at line ends, normalize punctuation spacing and the case of small capitals, omit headings, typography and notes. The line breaks separate extracts and do not imply continuity."
+indexable = true
+encoding = "utf-8"

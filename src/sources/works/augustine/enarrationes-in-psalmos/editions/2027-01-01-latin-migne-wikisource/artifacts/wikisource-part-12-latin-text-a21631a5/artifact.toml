@@ -1,0 +1,19 @@
+schema = 1
+record_type = "artifact"
+id = "artifact.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource.wikisource-part-12-latin-text-a21631a5"
+edition_id = "edition.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource"
+artifact_type = "normalized-text"
+media_type = "text/plain; charset=utf-8"
+storage = "tracked"
+rights_status = "public-domain"
+rights_basis = "The historical Latin of Migne’s nineteenth-century printing is public domain in the United States by publication date. Only that text remains, without contributed templates, links, navigation, category or wiki part numbering. See the treatment of Latin Wikisource in THIRD_PARTY.md."
+rights_jurisdiction = "United States"
+provenance = "Derived offline from the complete part 12 response. The banner credits Corpus Corporum, University of Zurich. Latin Wikisource contributor history at https://la.wikisource.org/w/index.php?title=Enarrationes_in_Psalmos_(ed._Migne)/12&action=history."
+retrieved = "2027-01-01"
+sha256 = "a21631a5bc4ddd2c3d38f0094950e80b072dd186cab02e3b5719ce9bd48c6d52"
+byte_size = 445412
+path = "src/sources/works/augustine/enarrationes-in-psalmos/editions/2027-01-01-latin-migne-wikisource/artifacts/wikisource-part-12-latin-text-a21631a5/enarrationes-part-12.txt"
+derived_from = "artifact.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource.wikisource-part-12-raw-beeae40d"
+transformation = "Keep lines 20–1002 inclusive of the raw source, stripping trailing whitespace from each line and writing a single LF at its end. This removes both wiki templates and the part number at the start and the category at the end. Blank lines, paragraph numbers and headings remain. Subtract 19 from raw line numbers."
+indexable = true
+encoding = "utf-8"

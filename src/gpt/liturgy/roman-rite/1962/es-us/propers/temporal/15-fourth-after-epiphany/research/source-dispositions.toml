@@ -1,0 +1,432 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/es-us/propers/temporal/15-fourth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "misal-vaticano"
+binding_index = 1
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rúbricas generales 12, 14, 16–18, 73, 77, 91, 127a, Rúbricas de la Misa 298, 480–483, 485b, 494b, 500–501, Proprium de tempore, pp. 1–2, 44, 46–47, nn. 1, 8, 316–325, p. 293, n.º 1082"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El Misal determina los textos y las rúbricas de esta Misa."
+binding_sha256 = "152667078ef0c9991bf866b7f4ee504c663b376800ce5a351e236209df21790f"
+
+[[sources]]
+id = "oraciones"
+binding_index = 2
+source_id = "passage.catholic-church.missale-romanum.vatican-typica-1962.temporal-epiphany-4-orations"
+source_fingerprint = "sha256:5e3af6466ae810e8e94df4da7c7b77596b5a4456361812a77412f7b19a61c460"
+locus = "Dominica quarta post Epiphaniam, nn. 317, 323 y 325, pp. 46–47"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Las tres oraciones se cotejan con las páginas de la edición típica."
+binding_sha256 = "978d4ed53f0bd2782fdcb09b6beb75147e9f8e9d75dceb0d979abfad87fa4755"
+
+[[sources]]
+id = "benziger"
+binding_index = 3
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr-7ae97416"
+source_fingerprint = "sha256:af35a71dcd3090754e6846d2921bb409ce2e99831452fe09d9a9a6be867f10ea"
+locus = "Texto DjVu, líneas 21143–21277"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "El extracto es una ayuda de localización."
+binding_sha256 = "ed10b4f7710f5973140570af5da2bb75e902a3c75da89b4085bade10a9edbaa1"
+
+[[sources]]
+id = "pustet"
+binding_index = 4
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "pp. 1–2 (PDF 87–88), pp. 41–42 (PDF 127–128), pp. 251–252 (PDF 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Testimonio del latín anterior a la edición de 1962 para el cotejo y los derechos de reproducción."
+binding_sha256 = "280d49265df90e5596dc72c8df998ef11717ef1d314d57dcf1b42eb0dfb1eafb"
+
+[[sources]]
+id = "torres-amat-introito"
+binding_index = 5
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-21-salmos-cf02dd5e"
+source_fingerprint = "sha256:27b466bd733b9a016c2d61a5897a0a18f39c92095f65b024ebff4b2206e749e0"
+locus = "Ps.96.1-12, Ps.101.1-29, Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio según la transcripción de Emendatio."
+binding_sha256 = "e04d10886d7f3745c69c8dccf5b54a1d6558adbe4a2a21f754c46b8251a062ae"
+
+[[sources]]
+id = "clementina-introito"
+binding_index = 6
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.96.1, Ps.96.7-8, Ps.101.16-17, Ps.117.16-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de comparación con el Misal y Torres Amat."
+binding_sha256 = "688efb27e2a513dc06c79d5d2b58b2056596413f593bd0fc48979a45ee03ac78"
+
+[[sources]]
+id = "torres-amat-epistola"
+binding_index = 7
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-52-romanos-873e1b3c"
+source_fingerprint = "sha256:a0c4084e1ddc6597ef891a73d6bbd4b2bb8122ad2fd1d1d4f4c1050c34c3ba74"
+locus = "Rom.13.1-14"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio según la transcripción de Emendatio."
+binding_sha256 = "6593169fdc63e4db28c59e88e49d916c355254c33c7279fde1f1990124428367"
+
+[[sources]]
+id = "clementina-epistola"
+binding_index = 8
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-52-romans-b5092f0e"
+source_fingerprint = "sha256:ea1ee4fa64e6aba7f80af9f1c6ef053bdfaaed70f99b318dbe7d10ed2db4b697"
+locus = "Rom.13.8-10"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de comparación con el Misal y Torres Amat."
+binding_sha256 = "7fec5f9abdbf99887a72b1a8b37fb3271c1c045cdb595fe8d0e6675b7cf5a8d8"
+
+[[sources]]
+id = "torres-amat-evangelio"
+binding_index = 9
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-47-mateo-ffe80191"
+source_fingerprint = "sha256:04e4919b2acb76f233b78b8b6fc6061f4d0fa392334ff054953545c7a7c3e446"
+locus = "Matt.8.1-34"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio según la transcripción de Emendatio."
+binding_sha256 = "dc7c3c6cb6fb1a848fe253f56696f690157fa77e2d0312cd230f3d6f03e473dc"
+
+[[sources]]
+id = "clementina-evangelio"
+binding_index = 10
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.8.23-27"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de comparación con el Misal y Torres Amat."
+binding_sha256 = "629939b0ef42940762e4fd28cbd39d2b8a7a91fa02a34cc4ef25021ed6237b94"
+
+[[sources]]
+id = "torres-amat-comunion"
+binding_index = 11
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.verse-text-49-lucas-4892c304"
+source_fingerprint = "sha256:eff7e7bffbecf72c6176dffecd2f30fbc02c51adcddbf44a686882df35d27786"
+locus = "Luke.4.1-44"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico español de estudio según la transcripción de Emendatio."
+binding_sha256 = "5f176a9361362dab919bc4f955d3df30db32dd2ab688b1be0dac6fc6e25066f1"
+
+[[sources]]
+id = "clementina-comunion"
+binding_index = 12
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Texto bíblico latino de comparación con el Misal y Torres Amat."
+binding_sha256 = "24a3d38b3bc7f054119c208f8ffc44aaad1c62ad862d739eb6afe4aeed06d21a"
+
+[[sources]]
+id = "mapa"
+binding_index = 13
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.emendatio-bible-pages-3eac55e2"
+source_fingerprint = "sha256:d00880c9ea97de15da4cd56eabbc922b9322bdb045e78921389d2a511c4d3093"
+locus = "Ps.96.1, Ps.96.7-8, Ps.101.16-17, Ps.117.16-17, Rom.13.8-10, Matt.8.23-27, Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Índice de páginas de la Biblia de Torres Amat."
+binding_sha256 = "9d43b29876567f193ecfd795aec85b0c466c9ab58edf2fc2a93a738a5fd14a77"
+
+[[sources]]
+id = "tabla-a4eb54a7"
+binding_index = 14
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-a4eb54a7"
+source_fingerprint = "sha256:6129f2bc97b3381805b16478c9d88b53f0d5938be60f93e9f069b384722710f8"
+locus = "scan-collation.tsv, filas de datos 1–21"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de cotejo de la transcripción."
+binding_sha256 = "41496083e4879f3478b88e5113db36e2919b2352cd9b686187c484d19f3d3513"
+
+[[sources]]
+id = "tabla-f5fb50f1"
+binding_index = 15
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-f5fb50f1"
+source_fingerprint = "sha256:a29c52805cfec22d34ca4bba79e6ed492cf2f54b95f930649c92d7c030b9c23b"
+locus = "scan-collation.tsv, filas de datos 1–191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de cotejo de la transcripción."
+binding_sha256 = "a5205dadab6b81cbace16f9c95335045d68ad42e5086dbdec07fc0778ef3d9d3"
+
+[[sources]]
+id = "tabla-6fcf70b4"
+binding_index = 16
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-collation-6fcf70b4"
+source_fingerprint = "sha256:f1362b5de25da338b996be18f102dee062fe333fe77a222c6282a5521ad6febc"
+locus = "scan-collation.tsv, filas de datos 1–191"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Tabla de cotejo de la transcripción."
+binding_sha256 = "c55c744730a9da32a7ac5a999aca8804df6d0473eeebae28f9cf7c003ac86207"
+
+[[sources]]
+id = "tabla-57092d6f"
+binding_index = 17
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-57092d6f"
+source_fingerprint = "sha256:7936e5e64863fa95c31442cbdd22bccb02bc66da1ed1e8bb3240de058c7762da"
+locus = "scan-corrections.tsv, filas de datos 1–2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fe de erratas de la transcripción."
+binding_sha256 = "095d785df35ae219a2132149a8e2ad2f53215f88d77c8370a3e7426131fda748"
+
+[[sources]]
+id = "tabla-26102476"
+binding_index = 18
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-26102476"
+source_fingerprint = "sha256:dcae97418be41f8dee31b480b3e5f54e31f7c0aabacbbb8151f2353d46957e08"
+locus = "scan-corrections.tsv, filas de datos 1–3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fe de erratas de la transcripción."
+binding_sha256 = "e3307dc706d6cc32d92f35a5897777e2bb3242865e7af14c0b692653cd82f1f3"
+
+[[sources]]
+id = "tabla-713b360d"
+binding_index = 19
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.scan-corrections-713b360d"
+source_fingerprint = "sha256:79142ff1e415cd29c40db41431a314fa78167a7196522269a49bcec7ea69e928"
+locus = "scan-corrections.tsv, filas de datos 1–2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Fe de erratas de la transcripción."
+binding_sha256 = "b12ae51181ad6dc0ffcce6770703a5eb54e3f6a6390a81a776d8cfa27498c1d5"
+
+[[sources]]
+id = "ai158-0054"
+binding_index = 20
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0054-ced63b69"
+source_fingerprint = "sha256:3aafbf588814c7f4c0e8bf21b704829051d2a8bf821e901b6602489fd5ec2756"
+locus = "III, col. 70, AI158 0054"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "930c23f067e67860a6d7fc822efd31dc03f3dba36fafc282f1c66502df17a36b"
+
+[[sources]]
+id = "ai158-0056"
+binding_index = 21
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0056-2740a4f1"
+source_fingerprint = "sha256:5bff63088f463febd78bf5516b287eef20bdb2a1aaeee47a3cc500f04fe835c1"
+locus = "III, col. 73, AI158 0056"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "c8ea26d987225a1e8e3d9086a047c1e5ed14d220a3394e1459d76d7664e0fd4b"
+
+[[sources]]
+id = "ai158-0064"
+binding_index = 22
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai158-leaf-0064-ce8287a6"
+source_fingerprint = "sha256:43365e3fdd33854917d44bd462d168a24c22ea4155482f21ea01921d49a161ef"
+locus = "III, col. 86, AI158 0064"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "d456b0879e78b7694035d43cd53e769ef9ccd3630c78fd35260d32ff0f5cd2d2"
+
+[[sources]]
+id = "ai159-0204"
+binding_index = 23
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0204-5e35f1e0"
+source_fingerprint = "sha256:e1fd0d29dd63cdb40f6f2f4772fc4636a993ee83d50f1e6820c66944fbae3939"
+locus = "IV, col. 233, AI159 0204"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "104d136c1abb215c894e13d7f866f307a4c30a334c059e2e475c173b2ec1265c"
+
+[[sources]]
+id = "ai159-0021"
+binding_index = 24
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0021-b849f629"
+source_fingerprint = "sha256:11098139e5464542329d5b80185519821969bb2b89f2a3b894226b3f913d8233"
+locus = "IV, col. 12, AI159 0021"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "8751f7affd62462035da5303646233f87d4627a3c74fe6c66b0ea1ac8d5c0d03"
+
+[[sources]]
+id = "ai159-0077"
+binding_index = 25
+source_id = "artifact.felix-torres-amat.sagrada-biblia.1883-barcelona-montaner-y-simon.ia-ai159-leaf-0077-d120f0af"
+source_fingerprint = "sha256:ce36fa7eef4351251cc038ac2abb5cf7d273d88e48f0114ec074cf472f52eb64"
+locus = "IV, col. 87, AI159 0077"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Imagen del impreso para cotejar las palabras y las cursivas."
+binding_sha256 = "fe98ed465d8fd865246515ceed25e376e47a7f4fb0e5a23fb845d6b503bf1040"
+
+[[sources]]
+id = "agustin-islas"
+binding_index = 26
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Enarratio in Psalmum 96, 3–4"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La exposición pasa del título a la llamada a las islas."
+missing_criteria = ["Delimitar la lectura del título y del v. 1 en la transcripción y cotejarla con el impreso."]
+scripture_extents = [{ token = "Ps", first_chapter = 96, first_verse = 1, last_chapter = 96, last_verse = 1 }]
+binding_sha256 = "666e9721cac1f114c45dbc41da94b7050483adb012ed6517308246af7daff737"
+
+[[sources]]
+id = "agustin-angeles"
+binding_index = 26
+source_id = "artifact.augustine.enarrationes-in-psalmos.latin-migne-corpus-corporum-wikisource-web-2026-09-05.wikisource-part-10-latin-text"
+source_fingerprint = "sha256:9cf8f08b364472a4336d8267bb0af12398fa23462763db8e1167b221263dfc1d"
+locus = "Enarratio in Psalmum 96, 12–13"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El episodio de Cornelio enlaza la llamada a adorar y el gozo de Sión."
+missing_criteria = ["Cotejar los dos párrafos latinos con la edición impresa antes de fijar sus límites."]
+scripture_extents = [{ token = "Ps", first_chapter = 96, first_verse = 7, last_chapter = 96, last_verse = 8 }]
+binding_sha256 = "666e9721cac1f114c45dbc41da94b7050483adb012ed6517308246af7daff737"
+
+[[sources]]
+id = "agustin-diestra"
+binding_index = 27
+source_id = "artifact.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource.wikisource-part-12-latin-text-a21631a5"
+source_fingerprint = "sha256:7243192ba9a4b028cd896329ed464e8420da79317b56624f66e17ddde8f238ae"
+locus = "Enarratio in Psalmum 117, 11–12"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La transcripción de Corpus Corporum da los dos comentarios consecutivos."
+missing_criteria = ["Cotejar con PL 37 el texto digital de los dos párrafos y fijar sus límites."]
+scripture_extents = [{ token = "Ps", first_chapter = 117, first_verse = 16, last_chapter = 117, last_verse = 17 }]
+binding_sha256 = "cdf5dc06da726398f07db44e5202524c3474438c6c4d550f45c353917cb88cea"
+
+[[sources]]
+id = "sermon-inicio"
+binding_index = 28
+source_id = "artifact.augustine.sermo-63.1845-migne-pl38.ia-leaf-n218-1044fdf5"
+source_fingerprint = "sha256:705ff17b38880c9b49dcd03a8ef7ea9bff8ca6774a31378f1785356e0f6da898"
+locus = "Sermo LXIII, 1–3, PL 38, col. 424"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El final de la tercera sección queda fuera de esta columna."
+missing_criteria = ["Delimitar el sermón completo en las dos columnas y cotejarlo con la selección."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+binding_sha256 = "1b2f8603d649cdeb4ecf25e5f209d7f56874b9b15d129e247dae944764fc7130"
+
+[[sources]]
+id = "sermon-fin"
+binding_index = 29
+source_id = "artifact.augustine.sermo-63.1845-migne-pl38.ia-leaf-n219-4186f5f7"
+source_fingerprint = "sha256:556dfe61f58020471a6d35e044a2fd2d3aeb014277dcdd04b3f892578440bb1a"
+locus = "Sermo LXIII, 3, PL 38, col. 425"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "La columna empieza a mitad de una palabra."
+missing_criteria = ["Reunir la tercera sección con el comienzo en la columna 424 y verificar su límite."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+binding_sha256 = "a451b1b2c0689229eb2d2e9d36520e3fcbc0da20c2a77a97d632ed75a5e7422d"
+
+[[sources]]
+id = "agustin-barca"
+binding_index = 30
+source_id = "artifact.augustine.sermo-63.1845-migne-pl38.63.1-3-checked-excerpts-503a0779"
+source_fingerprint = "sha256:3ebe3b47412c51d736476bdad70c474816d3757c19209940326333320fb278a4"
+locus = "Sermo LXIII, 1–3, PL 38, cols. 424–425"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "Los extractos omiten partes del razonamiento y conservan la lectura cedens."
+missing_criteria = ["Establecer el texto continuo de las tres secciones y documentar la fecha de composición o su incertidumbre."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+binding_sha256 = "f137f9f307b70a09766a2bc392b886dbffadab5332143b1258049b394950d08a"
+
+[[sources]]
+id = "crisostomo-prueba"
+binding_index = 31
+source_id = "passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-28"
+source_fingerprint = "sha256:a33e72659d44a89155b14c05264a0405b1cc7a22176f9d4df8c4ef57b4467b92"
+locus = "Homilia in Matthaeum XXVIII, 1–2"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El comentario ya figura en el corpus con su pasaje verificado y su referencia bíblica."
+passage_ids = ["passage.john-chrysostom.homiliae-in-matthaeum.2026-sophia-scriptura-field-greek.homily-28"]
+binding_sha256 = "3d6fc95c1f06e06ad6c83a49b7f89b59dd662e9400e0c64294b92000e8333246"
+
+[[sources]]
+id = "crisostomo-deuda"
+binding_index = 32
+source_id = "passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-23"
+source_fingerprint = "sha256:e8c527aa27b5bed8c7e1cafbbeb30152addbe5802c02376a146d9f88ac529f5f"
+locus = "Homilia in epistulam ad Romanos XXIII, sobre Rom 13,7–10"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El comentario ya figura en el corpus con su pasaje verificado y su referencia bíblica."
+passage_ids = ["passage.john-chrysostom.homilies-on-romans.2026-sophia-scriptura-pg60-greek.homily-23"]
+binding_sha256 = "2be97666fe1d2883e5fcfb9d2fd5b36a2401e162ac6ff2e03d689eff468111e4"
+
+[[sources]]
+id = "lapide-testimonio"
+binding_index = 33
+source_id = "passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-4-verse-22"
+source_fingerprint = "sha256:5e3adee334a064ac124d962eedd91b20451d16e22f88646040a78dd48e592da9"
+locus = "Commentarius in Evangelium secundum Lucam, 4,22"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "El comentario ya figura en el corpus con su pasaje verificado y su referencia bíblica."
+passage_ids = ["passage.cornelius-a-lapide.commentarius-in-evangelium-secundum-lucam.lapide-org-latin.chapter-4-verse-22"]
+binding_sha256 = "05d3136ff17268cea7381df0ce5b5807726d8a6f5eaf34f417b3538566a38c4c"
+
+[[sources]]
+id = "belarmino-temor"
+binding_index = 34
+source_id = "artifact.robert-bellarmine.commentary-on-the-book-of-psalms.1874-paris-vives.vol-2-pdf-91c7c184"
+source_fingerprint = "sha256:5a994c96f15611c53782c7ee53e64e4ca37864b7d96b9e7d35339c8817f6889b"
+locus = "Explanatio in Psalmos, Sal 101,16–17, II, p. 182"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "El impreso latino reúne la explicación del temor y la de la gloria."
+missing_criteria = ["Delimitar y cotejar los párrafos latinos completos en la columna izquierda del impreso."]
+scripture_extents = [{ token = "Ps", first_chapter = 101, first_verse = 16, last_chapter = 101, last_verse = 17 }]
+binding_sha256 = "05bf0567b38dcbd431d93e5b5f54c76ac1a7984c9cb0b910fec2b85c7863497b"
+
+[[sources]]
+id = "gueranger-ley"
+binding_index = 35
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Fourth Sunday after the Epiphany, Mass, 580"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "El comentario sigue a la Epístola del formulario histórico."
+missing_criteria = ["Verificar la transcripción continua del comentario y su ubicación en la Misa de la edición de Duffy."]
+scripture_extents = [{ token = "Rom", first_chapter = 13, first_verse = 8, last_chapter = 13, last_verse = 10 }]
+binding_sha256 = "b9eb0671d8703c0381478bab41bcbad7b703b7a3ab5ee5c4e333a3d9f8cf0c1f"
+
+[[sources]]
+id = "gueranger-sueno"
+binding_index = 35
+source_id = "artifact.prosper-gueranger.the-liturgical-year.english-duffy-1868-volume-3.ia-pdf-0468366b"
+source_fingerprint = "sha256:f04ee9da2355125a1b41ca06cf1c77bfdcb142c1170d1056185126ab0ca3cd2e"
+locus = "Christmas II, Fourth Sunday after the Epiphany, Mass, 581–582"
+relationship = "liturgical-commentary"
+disposition = "deferred"
+reason = "El comentario después del Evangelio pasa de la Iglesia al tentado."
+missing_criteria = ["Verificar la transcripción continua del comentario y su ubicación en la Misa de la edición de Duffy."]
+scripture_extents = [{ token = "Matt", first_chapter = 8, first_verse = 23, last_chapter = 8, last_verse = 27 }]
+binding_sha256 = "b9eb0671d8703c0381478bab41bcbad7b703b7a3ab5ee5c4e333a3d9f8cf0c1f"
