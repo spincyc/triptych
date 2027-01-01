@@ -50,39 +50,35 @@ run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
-standing = 2
+standing = 1
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "research-review"
-iteration = 0
+iteration = 1
 disposition = "CHANGES_REQUIRED"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 1
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[findings]]
 stage = "research-review"
 id = "RES-001"
 severity = "blocking"
-location = "research/source-pack.toml:73"
-problem = "The account of chrys-report, repeated in research/source-bindings.toml:185, says the distant hearers recount the deeds before the eyewitnesses arrive. In Homily II on 1 Thess 1:8–9, NPNF I.13, lines 29547–29561, Chrysostom says that people who never witnessed the deeds speak first. They anticipate the missionaries’ account. He gives no arrival time or itinerary."
-required_result = "Keep the distinction between those who saw the deeds and those who heard of them. Say that the latter tell the story before the eyewitnesses can speak, as in research/interpretations.md:13. Carry this correction into the corresponding binding context when registration runs again."
-repair_target = "research"
+location = "research/source-bindings.toml:185"
+problem = "Binding 23 still says that distant hearers can recount the deeds ‘before the eyewitnesses arrive’. In Homily II on 1 Thess 1:8–9, NPNF I.13, lines 29547–29561, Chrysostom says the people who never saw the deeds speak before those who saw them can tell the story. He gives no arrival time. The corrected account in research/source-pack.toml:73 has yet to reach this direct witness record."
+required_result = "Use the corrected chrys-report summary from research/source-pack.toml:73 for the first sentence of binding 23. Keep the second sentence about judgment and refresh the binding digest in research/source-dispositions.toml."
+repair_target = "registration"
 
-[[findings]]
+[[observations]]
 stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/interpretations.md:5"
-problem = "The assertion that Schuster expressly reads the lessons together, echoed as his comparison in research/production-review.md:9, overstates The Sacramentary I, pp. 416–417. He describes a hundredfold crop in the Epistle and then explains God's choice of apparently unsuitable means in the Gospel. His explicit reference to a continuation concerns the previous Sunday’s parable. He does not explicitly compare these lessons."
-required_result = "Credit Schuster with each observation at its own place and identify their connection as the study’s synthesis. Retain the distinction already made at line 13 between the sower's hundredfold yield and the study's application of the leaven. Keep the production record consistent."
-repair_target = "research"
+location = "research/source-bindings.toml:265"
+note = "Binding 33 summarizes the two lessons together. The research author’s note gives a more precise account. Schuster sees the hundredfold crop in the Epistle on p. 416 and God’s use of apparently unsuitable instruments in the Gospel on p. 417. The study makes the connection."

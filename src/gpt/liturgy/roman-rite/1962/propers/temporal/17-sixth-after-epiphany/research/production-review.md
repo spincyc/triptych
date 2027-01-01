@@ -27,3 +27,9 @@ GPT-6, Codex, high effort per packet. Other settings unexposed.
 Checked Chrysostom’s Homily II on 1 Thess 1:8–9 against NPNF I.13, lines 29547–29561. Those who heard the report speak before the eyewitnesses can tell the story. Corrected the passage summary accordingly. Checked Schuster’s comments on the Epistle and the Gospel on the page images of *The Sacramentary* I, pp. 416–417. The plan and production record now credit the comparison to the study. Registration should update the two binding contexts.
 
 Both chronology commands found the records current. The 17 rows still cover the seven scriptural units. The revised plan has 1,148 words.
+
+## Source registration, iteration 1 · 2027-01-01
+
+GPT-6, Codex, high effort per packet. Other settings unexposed.
+
+Checked Homily II in NPNF I.13, lines 29509–29600. Binding 23 now describes who tells the story first and retains the sentence on judgment. Rechecked the hash and page count of Schuster’s 1924 volume and read the images of pp. 416–417. Binding 33 distinguishes his remarks on the two lessons from the study’s comparison. Refreshed both binding digests. The sources and the limits recorded in iteration 0 are unchanged.
