@@ -387,6 +387,20 @@ class CatalogueNavigationTest(unittest.TestCase):
                         self.run_js("document.documentElement.style.fontSize='200%'")
                         self.assertLessEqual(self.run_js("return document.documentElement.scrollWidth"), width)
 
+    def test_tablet_catalogues_clear_the_viewport_and_leave_room_for_the_site_name(self):
+        self.viewport(761, 1024)
+        for route in self.catalogues:
+            with self.subTest(route=route):
+                self.visit(route)
+                self.assertLessEqual(self.run_js("return document.documentElement.scrollWidth"), 761)
+                self.run_js("document.documentElement.style.fontSize='200%'")
+                self.assertTrue(self.run_js("""
+                    const name = document.querySelector('.brand a');
+                    const nav = document.querySelector('.site-header nav');
+                    return name.clientWidth >= name.scrollWidth && name.clientWidth > 0
+                        && nav.getBoundingClientRect().right <= innerWidth;
+                """))
+
     def test_static_landing_tables_share_component(self):
         report = []
         for route in self.catalogues:

@@ -37,7 +37,7 @@ state = "in_progress"
   [[deliverables.requirements]]
   id = "tablet"
   criterion = "Just above the mobile breakpoint, catalog tables fit the viewport and doubled text leaves room for the site name."
-  status = "open"
+  status = "pass"
   check = "path_exists"
   evidence = ["release/public-alpha/assets/site.css", "tools/tests/test_catalogue_navigation.py", "PROJECT-WORK.md"]
 

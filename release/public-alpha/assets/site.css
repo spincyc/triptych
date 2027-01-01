@@ -545,6 +545,15 @@ a:focus-visible { outline: 3px solid var(--focus-ring); outline-offset: 3px; }
 .site-header nav a:hover { color: var(--rubric-dark); text-decoration: underline; text-underline-offset: 0.25rem; }
 .site-header nav a[aria-current="page"] { text-decoration: underline; text-decoration-thickness: 0.16rem; text-underline-offset: 0.35rem; }
 
+/* Enlarged text can fill a tablet's header even above the mobile breakpoint. */
+body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header { container-type: inline-size; }
+@container (width < 42rem) {
+  body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header nav {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+  }
+}
+
 /* The language switch: the last item of the primary navigation, so it sits at
    the header's upper right on every page and wraps with the navigation on a
    narrow screen. A `<details>` opens without script; each entry names its
@@ -1273,6 +1282,11 @@ html:has(.page-catalog, .page-home) { scroll-behavior: auto; }
 @media (min-width: 47.5625rem) {
   .catalogue-table:not(.catalogue-propers) td:has(> a) { min-width: 10.5rem; }
 }
+/* Leave room for all five columns before switching to the wide page margins. */
+@media (47.5rem < width < 56.25rem) {
+  .page-catalog .catalogue-table :is(th, td) { padding-inline: 0.4rem; }
+  .page-catalog .catalogue-table:not(.catalogue-propers) td:has(> a) { min-width: 7.5rem; }
+}
 @media (min-width: 64rem) {
   .catalogue-propers td:has(> a) { min-width: 9.5rem; }
 }
@@ -1921,7 +1935,6 @@ a.footnote-backref { text-decoration: none; }
   }
   /* With enlarged text the brand and the switch may no longer fit side
      by side. Measure the available space in the reader's own type size. */
-  body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header { container-type: inline-size; }
   @container (width < 16rem) {
     body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header .triptych-mark { display: none; }
     body:has(> .page-home, > .page-utility, > .page-catalog) > .site-header:has(.language-switch) > .brand {

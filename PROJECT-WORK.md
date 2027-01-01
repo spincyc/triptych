@@ -24,9 +24,12 @@ Liturgy page retains all 13 destinations. Across 17 Spanish landing pages,
 English destinations now say “en inglés” once. The two links to Misal de
 hoy still describe its menus. The mirror check and 106 focused tests passed.
 
-A further check reproduced horizontal scrolling just above the mobile
-breakpoint with the earlier stylesheet. Check the wide catalog tables and
-the header at doubled text separately, then review the paired recent changes.
+Just above the mobile breakpoint, the earlier stylesheet let wide tables
+run off the page and left the site name no space at doubled text. Smaller
+cell margins and a separate navigation row when needed fixed this locally.
+Chromium checked all 34 landing pages at twelve widths from 320 to 1440
+pixels without horizontal scrolling and the header at 761 pixels with
+doubled text. Review the paired recent changes after committing the work.
 
 ## Recent changes for readers, 1 January 2027
 
