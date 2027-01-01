@@ -455,3 +455,26 @@ joy in the propers comes in the Introit. A Low Mass has already
 mentioned joy in the prayers at the foot of the altar.
 
 The homily passed on first reading.
+
+## Resumed Fourth Sunday after the Epiphany, U.S. Spanish
+
+1962, 65 · [Research](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/evaluations/proper-study-results/16c464b829d2fcb9/record.md) · accepted
+
+The first research review found the condition in Augustine’s Sermon
+63 reversed and two applications attributed to the sources. It asked
+for the condition as Augustine puts it and a clearer boundary between
+the explanations of Augustine and Guéranger and those of the study.
+The revision clarified the Postcommunion and added the chronology
+dependency. The second review found all four points resolved.
+
+The first study review asked for the four senses to appear under
+their own headings and suggested two changes of wording.
+The next reviewer found all three points resolved.
+
+The first concise review found a pronoun that carried the address
+to Jesus into a prayer addressed to the Father. It also asked for
+paragraph numbers in Augustine to be distinguished from verses.
+The second review accepted both corrections.
+
+The homily passed on first reading.

@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 16c464b829d2fcb9
+COMMIT: 79fc16d56adda5ea0e0e6ba34119d0144e35c092
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t65es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-003","location":"research/scope.md:38","problem":"\u00abAtribuye a los dones recibidos su liberaci\u00f3n\u00bb identifica el sujeto de la acci\u00f3n, pero puede leerse como un efecto ya cumplido. En el n.\u00ba 1748, expediant e instaurent expresan lo que se pide.","required_result":"Explicitar la petici\u00f3n. Por ejemplo, \u00abDespu\u00e9s de comulgar, la Iglesia pide a Dios que los dones recibidos la liberen del apego a los placeres terrenos y la renueven continuamente con el alimento del cielo\u00bb.","severity":"advisory"},{"id":"RES-004","location":"research/review-dependencies.toml:1","problem":"La lista deja fuera src/sources/chronology/orientation.yaml. All\u00ed se justifican las estimaciones de 740\u2013536 y 598\u2013597 a. C. que aparecen impresas. El registro cronol\u00f3gico local conserva las formulaciones relativas de los testimonios.","required_result":"Incluir src/sources/chronology/orientation.yaml entre las dependencias para que queden identificadas las filas que justifican esas estimaciones.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

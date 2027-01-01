@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/04-temas.tex:27",
+      "problem": "Despu\u00e9s de \u00abEn la Comuni\u00f3n Jes\u00fas nos asegura\u00bb, el pronombre de \u00abLa Iglesia tiene todav\u00eda una petici\u00f3n que hacerle\u00bb presenta a Jes\u00fas como destinatario de la Poscomuni\u00f3n. El Misal, p. 420, n.\u00ba 1748, concluye \u00abPer Dominum\u00bb. Las R\u00fabricas generales, n.\u00ba 115 a y d, distinguen esta conclusi\u00f3n, propia de la oraci\u00f3n dirigida al Padre, de la correspondiente a una oraci\u00f3n dirigida al Hijo. El estudio amplio no hace esa atribuci\u00f3n.",
+      "repair_target": "synthesis",
+      "required_result": "Distinguir a quien habla en la ant\u00edfona de aquel a quien se dirige la oraci\u00f3n. Puede decirse \u00abA la Iglesia le queda todav\u00eda una petici\u00f3n que hacer al Padre\u00bb o suprimir la frase y pasar directamente a \u00abHemos recibido alimento del cielo y en la Poscomuni\u00f3n pedimos\u2026\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/90-fuentes.tex:16",
+      "problem": "En las referencias, los n\u00fameros de los apartados de los Comentarios de Agust\u00edn parecen n\u00fameros de vers\u00edculo. En particular, \u00abSal 84 (85), 5\u00bb puede llevar al v. 5 en vez del apartado 5 sobre el cautiverio y el perd\u00f3n, y \u00abSal 129 (130), 1\u20133\u00bb parece excluir el v. 4 que explica la propiciaci\u00f3n. Las notas al pie s\u00ed distinguen los apartados.",
+      "required_result": "Usar tambi\u00e9n en los tres enlaces \u00abSal 43 (44), nn. 8\u20139\u00bb, \u00abSal 84 (85), n.\u00ba 5\u00bb y \u00abSal 129 (130), nn. 1\u20133\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 20,
+    "path": "build/tpt-runs/16c464b829d2fcb9/seals/synthesis-review-0000.json",
+    "sha256": "9bfeff387bd5044de3f41ab3cd656dfaa5f0020aeaf294063d2606963d039d8f"
+  },
+  "stage": "synthesis-review",
+  "summary": "Le\u00edda por s\u00ed sola, la s\u00edntesis permite explicar por qu\u00e9 puede seguir pidiendo una madre la salud de su hijo. Para Cris\u00f3stomo, la obediencia del mar descubre que el Creador ya pod\u00eda salvar a los disc\u00edpulos dormido. Seg\u00fan Belarmino, pedir que Dios escuche es pedir que conceda lo solicitado. El desenlace no mide la fe del suplicante. En cambio, al pensar en el vecino que la ofendi\u00f3, la madre quiz\u00e1 deba cambiar lo que pide. Despertar a Cristo en el coraz\u00f3n, seg\u00fan Agust\u00edn, es recordar su perd\u00f3n en la cruz. Cris\u00f3stomo explica qu\u00e9 bien le debe a\u00fan al ofensor y Beda por qu\u00e9 ha de perdonarlo al pedir perd\u00f3n. La distinci\u00f3n entre desconocer el poder del Se\u00f1or y olvidar su mandato se sostiene sin los t\u00edtulos. El ensayo permite seguir la s\u00faplica del Aleluya al Ofertorio, con la tempestad entre ambos. Est\u00e1n los once propios en orden, sin opciones, y los cuatro sentidos. La tabla sit\u00faa la ense\u00f1anza de Jes\u00fas sobre la fe y la oraci\u00f3n de Mc 11, 24 en el camino de Betania a Jerusal\u00e9n antes de la Pasi\u00f3n, en el a\u00f1o 29 d. C. seg\u00fan un c\u00e1lculo basado en Maas. Compar\u00e9 la p\u00e1gina convertida con el estudio espa\u00f1ol, las 28 entradas de la hoja de cotejo, los textos de la Misa, las r\u00fabricas, Torres Amat y los pasajes griegos, latinos, franceses y espa\u00f1oles citados. Revis\u00e9 los avisos y los tres bloques de citas. No comprob\u00e9 en vivo cada enlace externo ni recalcul\u00e9 la cronolog\u00eda. Es preciso corregir a qui\u00e9n se dirige la Poscomuni\u00f3n."
+}

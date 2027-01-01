@@ -1,0 +1,35 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-sueno.tex:78; sections/40-agravio.tex:99",
+      "problem": "En la p\u00e1gina convertida, los cuatro sentidos de cada interpretaci\u00f3n quedan subordinados a su \u00faltima subsecci\u00f3n, \u00abCuando el enfermo muere\u00bb y \u00abLo que puede pedir el que a\u00fan no mueve montes\u00bb. Por ejemplo, la letra de la primera lista trata de los disc\u00edpulos que se salvan y la de la segunda vuelve al mar y a la Ep\u00edstola. El encabezamiento atribuye cada lista a un asunto m\u00e1s estrecho.",
+      "repair_target": "study",
+      "required_result": "Dar a cada lista una subsecci\u00f3n del mismo nivel que la precedente. Por ejemplo, \u00abLos cuatro sentidos del sue\u00f1o de Cristo\u00bb y \u00abLos cuatro sentidos de la tempestad y el perd\u00f3n\u00bb. Conservar las cuatro etiquetas y comprobar su ubicaci\u00f3n en la p\u00e1gina convertida.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/20-comentario.tex:89",
+      "problem": "En \u00abQuien ha pedido\u2026\u00bb no se ha nombrado a ninguna mujer ni se ha dicho \u00abla persona\u00bb. Al llegar a \u00abel gusto decide por ella\u00bb, el antecedente femenino inmediato es \u00abla comida\u00bb.",
+      "required_result": "Mantener clara la persona de quien se habla. Por ejemplo, \u00abLa persona que ha pedido en la Colecta la salud del cuerpo sabe dar gracias a Dios por la comida con que recobra las fuerzas. La dificultad empieza cuando deja que el gusto decida por ella\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/40-agravio.tex:4",
+      "problem": "El ejemplo pasa de \u00abLa ocasi\u00f3n llega\u00bb al naufragio sin contar qu\u00e9 hizo el hombre con esa ocasi\u00f3n. El p\u00e1rrafo siguiente y el desarrollo posterior aclaran que se veng\u00f3, pero al principio parece bastar que se le presente la ocasi\u00f3n.",
+      "required_result": "Mostrar el acto que Agust\u00edn distingue del peligro de la ira. Por ejemplo, \u00abEn cuanto se le presenta la ocasi\u00f3n, le devuelve el insulto delante de todos. Ha conseguido lo que deseaba y ha hecho naufragar su barca\u00bb.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 23,
+    "path": "build/tpt-runs/16c464b829d2fcb9/seals/study-review-0000.json",
+    "sha256": "9287a8163bf3c52b053e71d076934fbb1b6913e57eb9031428059fc1679a6719"
+  },
+  "stage": "study-review",
+  "summary": "Le\u00ed la p\u00e1gina convertida completa y cotej\u00e9 las 41 entradas de la hoja con los 19 pasajes y sus fuentes. Revis\u00e9 las once piezas en las pp. 419\u2013420 y 293 del Misal de 1962, las r\u00fabricas 18 y 298, los vers\u00edculos y las cursivas de Torres Amat en la transcripci\u00f3n y las im\u00e1genes, la versi\u00f3n de Belarmino frente al lat\u00edn y la cita de Beda en Sabbatismus. No repet\u00ed la investigaci\u00f3n de los antecedentes del siglo XIX del Misal ni la de las fechas del ap\u00e9ndice autom\u00e1tico. \u00bfHace falta despertar a Cristo para que pueda socorrernos? Podemos insistir en pedirle auxilio porque aun dormido conserva su poder y pedir que nos escuche es pedir que nos conceda lo que necesitamos. En la Homil\u00eda XXVIII sobre Mateo, 1, PG 57, col. 351, Cris\u00f3stomo da a un objetor la defensa de los disc\u00edpulos y responde que todav\u00eda ignoraban el poder de Jes\u00fas dormido. El estudio conserva esa distinci\u00f3n y explica con Belarmino, Sal 129 (130), 2, por qu\u00e9 todav\u00eda se puede clamar a quien siempre oye. \u00bfA qui\u00e9n debe despertar el que consigue vengarse y naufraga? Debe despertar en su coraz\u00f3n el recuerdo del perd\u00f3n de Cristo y hacer el bien que a\u00fan debe al ofensor. En el Serm\u00f3n 63, 1\u20133, PL 38, cols. 424\u2013425, Agust\u00edn pasa de la ira que pone en peligro al coraz\u00f3n a la venganza en que el hombre cede al mal ajeno y naufraga. El desarrollo lo explica bien y da a Cris\u00f3stomo en Rom 13, 8-10 y a Beda en Mc 11, 25 tareas distintas, explicar la deuda que perdura y la condici\u00f3n para pedir perd\u00f3n. Las dos interpretaciones se sostienen. Hay que corregir la ubicaci\u00f3n de sus cuatro sentidos."
+}

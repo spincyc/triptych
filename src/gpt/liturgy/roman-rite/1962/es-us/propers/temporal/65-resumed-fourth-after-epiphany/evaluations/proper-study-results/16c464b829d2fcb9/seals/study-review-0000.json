@@ -1,0 +1,347 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "opening",
+        "kind": "front-matter",
+        "path": "sections/00-inicio.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "appointed-texts",
+        "kind": "appointed-text",
+        "path": "sections/10-textos.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml",
+          "propers/verified.md"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "commentary",
+        "kind": "proper-treatment",
+        "path": "sections/20-comentario.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "commentary"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeping",
+        "kind": "interpretive-lane",
+        "path": "sections/30-sueno.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "commentary"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "revenge",
+        "kind": "interpretive-lane",
+        "path": "sections/40-agravio.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [
+          "sleeping",
+          "revenge"
+        ],
+        "element_keys": [
+          "gospel",
+          "epistle",
+          "offertory",
+          "communion"
+        ],
+        "key": "comparison",
+        "kind": "front-matter",
+        "path": "sections/50-comparacion.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [
+          "introit",
+          "collect",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "secret",
+          "preface",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "historical-appendix",
+        "kind": "front-matter",
+        "path": "generated/scriptural-date-location.tex",
+        "references": [
+          "research/scope.md",
+          "research/interpretations.md",
+          "research/source-pack.toml",
+          "research/source-bindings.toml",
+          "research/renderings.toml",
+          "research/chronology.toml",
+          "research/chronology-annotations.tex",
+          "research/chronology-table.tex"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "study-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/90-fuentes.tex",
+        "references": []
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "John Chrysostom",
+          "Robert Bellarmine",
+          "Augustine of Hippo",
+          "Prosper Gu\u00e9ranger"
+        ],
+        "carrying_authors": [
+          "John Chrysostom",
+          "Robert Bellarmine"
+        ],
+        "component_keys": [
+          "sleeping"
+        ],
+        "element_keys": [
+          "introit",
+          "collect",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "sleeping",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Bede",
+          "Prosper Gu\u00e9ranger",
+          "Robert Bellarmine"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Bede"
+        ],
+        "component_keys": [
+          "revenge"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gospel",
+          "offertory",
+          "secret",
+          "communion",
+          "postcommunion"
+        ],
+        "key": "revenge",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/language-es-us.tex": "bcdd25726eb881a3e500306b38b5d6add99ebf0156a252f8c1a485d36585a488",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-language-es-us.tex": "6dc8963c9e5cebcd27ee5e28a268d22377b67ae841389a0faf875630f26bb2d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/generated/scriptural-date-location.tex": "907126efaae3e2039bfa1c2754c772b18c3b9659ef68a223f4997be9dd23894b",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/main.tex": "35526bce54f2f2ce6609880b4e736d7dd009f0ea47b6a066a310deaf3aab41d3",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/propers/verified.md": "9e10b2bd8ccd2f99425e8b8598756b2cbedd34a8cbfa2e30ff07054fe995732c",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/chronology-annotations.tex": "8434aa1630202f187a199652d10e669e228d841042e6d07755304e7378c87811",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/chronology-table.tex": "6e8af8ccaa0cfe7338259f688a7cc5695c0da230094fd1a0cbdfeb62c8d126f1",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/chronology.toml": "d4ab857b402e89286ddccd2311c607f82d22e415e6e7377bf6c7986a3362cb99",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/interpretations.md": "9fd3684d7076e4e187880944dac05376941c276a9c89a02d708f971eb5d4cc63",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/renderings.toml": "8d6cc8f74edaaf0cb82c0fd57abcd35b513dc1f3fce5f9f3a2bfa651cb5fca41",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/scope.md": "50a49942ebff91d7e2e32c5e0f6258d4407b4e6e36fa4b2d6b9601b57c30caa5",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/source-bindings.toml": "527cdb8eee083a27c9b284f23e79b06e235c855fc49dd54cbed008d10017633d",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/research/source-pack.toml": "91c3313c3b14a1713bbafac4e09ebfe071231727529ed740606390d79656c22b",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/00-inicio.tex": "752eb1d1da0ae778e398cbbbd5ebaf4d0bf0c71c9f9d8f446853e7b0e4793bd4",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/10-textos.tex": "a649ba815ead1812e8aca60b497f059f860676d4e333c92bb9e294f438dd3cdb",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/20-comentario.tex": "2524533234ef0f6d01ddde82057fa3994395b03240d69b676fc0030524a507f5",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/30-sueno.tex": "8a7abb68e79feab706819cc985b1cbfe1fdbd1ae6a3c2a281a86cd2a0fa20a30",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/40-agravio.tex": "c6a4ba3d424f275bc7d1a66616ba15e49e1f978ee0d11b1eae23f2125deec8f2",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/50-comparacion.tex": "7c452a5370931bb931f62f8a1f7479b3f91151a6e8386c6bb8af48adbc96f689",
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/sections/90-fuentes.tex": "4305cb17a9bed01c914dcf9366feccfbd637a43a993eb0b7e803a6c00acac557"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "16c464b829d2fcb9",
+          "79fc16d56adda5ea0e0e6ba34119d0144e35c092",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "language": {
+    "decided": {
+      "counterpart": "liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany",
+      "edition_locale": "es-us",
+      "prefix": "es/"
+    },
+    "tag": "es-US"
+  },
+  "pages": {
+    "build/tpt-runs/16c464b829d2fcb9/web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany.md": "c3c7780a67360dd00c9a0e11c581342779d37cabae7f39a4ff1cd6bed2dd916a"
+  },
+  "provider": "gpt",
+  "review": "study",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

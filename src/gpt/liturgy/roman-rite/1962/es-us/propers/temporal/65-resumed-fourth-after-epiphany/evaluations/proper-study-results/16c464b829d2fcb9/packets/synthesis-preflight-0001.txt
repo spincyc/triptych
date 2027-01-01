@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 16c464b829d2fcb9
+COMMIT: 79fc16d56adda5ea0e0e6ba34119d0144e35c092
+STAGE: synthesis-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"es-US","proper":"liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany","provider":"gpt","research_handoff":"workflows/handoffs/gpt-epiphany-formularies-2027/t65es.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"SYN-002","location":"sections/concise/90-fuentes.tex:16","problem":"En las referencias, los n\u00fameros de los apartados de los Comentarios de Agust\u00edn parecen n\u00fameros de vers\u00edculo. En particular, \u00abSal 84 (85), 5\u00bb puede llevar al v. 5 en vez del apartado 5 sobre el cautiverio y el perd\u00f3n, y \u00abSal 129 (130), 1\u20133\u00bb parece excluir el v. 4 que explica la propiciaci\u00f3n. Las notas al pie s\u00ed distinguen los apartados.","required_result":"Usar tambi\u00e9n en los tres enlaces \u00abSal 43 (44), nn. 8\u20139\u00bb, \u00abSal 84 (85), n.\u00ba 5\u00bb y \u00abSal 129 (130), nn. 1\u20133\u00bb.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

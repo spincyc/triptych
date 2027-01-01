@@ -1,0 +1,43 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-pack.toml:183 y research/interpretations.md:27",
+      "problem": "El resumen de \u00abnave\u00bb y el plan invierten la condici\u00f3n de Agust\u00edn. En el Serm\u00f3n 63, \u00a71, PL 38, col. 424, \u00absi autem in vobis vigilat Christus, vigilat fides vestra\u00bb parte de que Cristo vela en sus oyentes. La traducci\u00f3n de trabajo conserva ese orden. \u00abCuando la fe vela, Cristo vela en nosotros\u00bb atribuye al predicador la inferencia inversa.",
+      "repair_target": "research",
+      "required_result": "Conservar el sentido de la condici\u00f3n en ambos lugares. En \u00abnave\u00bb puede decirse \u00abSi Cristo vela en sus oyentes, vela tambi\u00e9n la fe de ellos. La nave representa a la Iglesia y cada uno navega en su coraz\u00f3n\u00bb. En el plan, \u00abCuando Cristo vela en nosotros, tambi\u00e9n vela nuestra fe\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/interpretations.md:35",
+      "problem": "Al resolver la dificultad se dan como datos de los autores dos precisiones que los pasajes no ofrecen. En el Serm\u00f3n 63, \u00a7\u00a71\u20132, Agust\u00edn habla a quien oye el Evangelio y ha olvidado a Cristo. El serm\u00f3n no precisa que ese oyente est\u00e9 bautizado. Gu\u00e9ranger, pp. 653\u2013654, describe una voluntad que sigue unida a Dios en la tentaci\u00f3n. La aplicaci\u00f3n al consentimiento en la venganza es del estudio.",
+      "repair_target": "research",
+      "required_result": "Ajustar el destinatario a las palabras del serm\u00f3n y dar la aplicaci\u00f3n concreta en voz del estudio. Por ejemplo, \u00abAgust\u00edn se dirige a quien, al o\u00edr un insulto, olvid\u00f3 las palabras de Cristo en la cruz\u00bb. Y \u00abGu\u00e9ranger observa que la voluntad puede seguir unida a Dios en plena tentaci\u00f3n. Aplicado al agravio, esto nos ayuda a distinguir entre sentir el impulso de vengarnos y consentir en \u00e9l\u00bb.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/scope.md:38",
+      "problem": "\u00abAtribuye a los dones recibidos su liberaci\u00f3n\u00bb identifica el sujeto de la acci\u00f3n, pero puede leerse como un efecto ya cumplido. En el n.\u00ba 1748, expediant e instaurent expresan lo que se pide.",
+      "required_result": "Explicitar la petici\u00f3n. Por ejemplo, \u00abDespu\u00e9s de comulgar, la Iglesia pide a Dios que los dones recibidos la liberen del apego a los placeres terrenos y la renueven continuamente con el alimento del cielo\u00bb.",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-004",
+      "location": "research/review-dependencies.toml:1",
+      "problem": "La lista deja fuera src/sources/chronology/orientation.yaml. All\u00ed se justifican las estimaciones de 740\u2013536 y 598\u2013597 a. C. que aparecen impresas. El registro cronol\u00f3gico local conserva las formulaciones relativas de los testimonios.",
+      "required_result": "Incluir src/sources/chronology/orientation.yaml entre las dependencias para que queden identificadas las filas que justifican esas estimaciones.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 168,
+    "path": "build/tpt-runs/16c464b829d2fcb9/seals/research-review-0000.json",
+    "sha256": "93eab1b9466b5860f5bfd3ac0cb79b01dac50a2132c10722d3e2ea587009863d"
+  },
+  "stage": "research-review",
+  "summary": "Cotej\u00e9 el t\u00edtulo, la clase, las r\u00fabricas 12, 14, 16\u201318 y 298 y las once piezas en las im\u00e1genes del Misal de 1962, pp. 419\u2013420 y 293. Vi sus antecedentes en Pustet y Cummiskey. Los 17 vers\u00edculos coinciden con Emendatio, los suplementos con las siete hojas de Torres Amat y las tablas de cotejo y correcciones no exigen enmiendas. Comprob\u00e9 los nueve testimonios de las citas, los 19 pasajes en contexto, las traducciones, la condici\u00f3n de los cinco autores, las diferencias del formulario de Gu\u00e9ranger y la correspondencia de los 66 v\u00ednculos con sus decisiones. Revis\u00e9 las 15 filas cronol\u00f3gicas con los vers\u00edculos, las fuentes y las estimaciones comunes. Para Haydock, Lapide y las respuestas de 1912 consult\u00e9 las fichas de los pasajes sin volver a cotejar sus facs\u00edmiles. Para De Trinitate I, 4, 7 comprob\u00e9 la unidad digital con las erratas declaradas. No repet\u00ed la indexaci\u00f3n de comentarios. En la primera interpretaci\u00f3n, ante una petici\u00f3n de salud que queda sin respuesta, Belarmino, Sal 129 (130), explicaci\u00f3n 2, distingue la escucha constante de la concesi\u00f3n de lo pedido. Agust\u00edn, Sal 43 (44), \u00a7\u00a78\u20139, lee en el pasado la certeza de una liberaci\u00f3n futura. Ninguno garantiza una curaci\u00f3n inmediata. En la segunda, Cris\u00f3stomo, Homil\u00eda XXVIII, 1, PG 57, col. 351, observa que los disc\u00edpulos desconoc\u00edan el poder de Jes\u00fas dormido. Agust\u00edn, Serm\u00f3n 63, \u00a72, PL 38, col. 424, pide al ofendido que recuerde a Cristo. El contraste se sostiene. La edici\u00f3n lee cedens. Beda comenta el perd\u00f3n de Mc 11, 25, fuera de la Comuni\u00f3n. Hay que precisar qu\u00e9 dicen Agust\u00edn y Gu\u00e9ranger antes de redactar."
+}

@@ -88,6 +88,7 @@ Cada fila reúne las ediciones disponibles por proveedor; *Estudio* enlaza con c
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/25-first-sunday-of-the-passion -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/26-second-sunday-of-the-passion -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany -->
+<!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany -->
 <!-- triptych-publication-id: liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany -->
 
@@ -178,7 +179,7 @@ para los domingos de Adviento.
 | ID | Domingo | ChatGPT | Claude | Gemini |
 | ---: | --- | --- | --- | --- |
 | 64 | **Tercer Domingo después de Epifanía, reanudado** ‡ | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/64-resumed-third-after-epiphany-homily.html) | Previsto | Previsto |
-| 65 | **Cuarto Domingo después de Epifanía, reanudado** ‡ | Previsto · [en inglés](../../web/gpt/liturgy/roman-rite/1962/propers/temporal/65-resumed-fourth-after-epiphany.html) | Previsto | Previsto |
+| 65 | **Cuarto Domingo después de Epifanía, reanudado** ‡ | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/65-resumed-fourth-after-epiphany-homily.html) | Previsto | Previsto |
 | 66 | **Quinto Domingo después de Epifanía, reanudado** ‡ | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/66-resumed-fifth-after-epiphany-homily.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/66-resumed-fifth-after-epiphany.html) | Previsto |
 | 67 | **Sexto Domingo después de Epifanía, reanudado** ‡ | [Estudio](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany.html) · [Síntesis](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany-synthesis.html) · [Homilía](../../web/gpt/liturgy/roman-rite/1962/es-us/propers/temporal/67-resumed-sixth-after-epiphany-homily.html) | Previsto · [en inglés](../../web/claude/liturgy/roman-rite/1962/propers/temporal/67-resumed-sixth-after-epiphany.html) | Previsto |
 
