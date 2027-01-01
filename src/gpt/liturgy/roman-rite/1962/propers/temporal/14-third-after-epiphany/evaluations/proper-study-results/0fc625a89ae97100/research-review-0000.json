@@ -1,0 +1,35 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "research/source-pack.toml:34",
+      "problem": "The warning for aug-walls says Augustine \u2018reads a future building of Sion.\u2019 His biblical wording has a future verb, but in Psalm CII \u00a717 he twice says the building is in progress now. He places Christ\u2019s glorious appearance as judge after its completion. The warning as written could make the study contrast him with Bellarmine on when the building takes place.",
+      "repair_target": "research",
+      "required_result": "Preserve the difference between the lemma\u2019s tense and Augustine\u2019s explanation. For instance, \u2018His verses 15\u201316 correspond to the Gradual\u2019s 16\u201317. He quotes \u201cshall build up Sion\u201d where the chant has aedificavit. For Augustine the building is under way now and the glorious appearing lies ahead.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/interpretations.md:14",
+      "problem": "\u2018Before he can ask\u2019 leaves the object of the request unclear. Matthew 8:5 already calls the officer a petitioner. Chrysostom says Christ offers to visit without an invitation and explains in XXVI \u00a74 that the officer did not seek his bodily presence.",
+      "required_result": "Make the distinction explicit, for instance \u2018The centurion pleads for his servant. Christ offers to come to the house uninvited.\u2019",
+      "severity": "advisory"
+    },
+    {
+      "id": "RES-003",
+      "location": "research/review-dependencies.toml:1",
+      "problem": "The generated table is correct, but the dependency list omits the shared chronology records that supply the dates and places. For example, the Achaia qualification comes from the setting for Luke in orientation.yaml and is absent from chronology.toml.",
+      "required_result": "Include the relevant chronology registries in the dependency list, especially src/sources/chronology/orientation.yaml, bindings.yaml, events.yaml and composition.yaml, so changes to the rows in use are tracked.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 166,
+    "path": "build/tpt-runs/0fc625a89ae97100/seals/research-review-0000.json",
+    "sha256": "ae033ccfa17df014779a8be54482c76003521e9b0e66708fa7e894ced70f12d1"
+  },
+  "stage": "research-review",
+  "summary": "The Mass and both arguments are supported. One reading of Augustine needs correction before drafting. I compared the 1962 rubrics and nos. 306\u2013315 and 1082 with the page images, the inherited words with Pustet, the English with Lasance and Challoner, and the adaptations with the Clementine text. The Alleluia is on p. 45 and the missing Lasance page is accounted for. I checked the rights inventories, the bindings and dispositions, the authors\u2019 standing, all 28 passages in context and Gu\u00e9ranger\u2019s Mass on pp. 569\u2013578, including the extra prayers and variant Secret. On admission to the feast, Augustine, Sermon 62 \u00a7\u00a73\u20137, distinguishes receiving Christ in the house from receiving him in the heart. Chrysostom, Matthew XXVI \u00a75, infers the officer\u2019s kingdom from a cure sought for another. On vengeance, Chrysostom, Romans XXII on 12:20\u201321, treats the threat as a first step and a surviving grudge as defeat. Augustine, Christian Doctrine III.16.24 and Psalm LXXIX \u00a714, excludes malicious giving and admits the enemy\u2019s repentance. I checked the 17 date rows against their verses, the chronology records, the encyclopedia articles and the USCCB Psalms introduction. For Haydock, a Lapide and the 1912 response I used the registered page checks without reopening the facsimiles. I did not repeat the library fingerprint or discovery runs."
+}

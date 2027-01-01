@@ -1,0 +1,52 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/20-each-element.tex:5",
+      "problem": "The opening explanation says that the people who glory in idols \u2018have just been put to shame.\u2019 Psalm 96 (97):7 in the Douay\u2013Rheims says \u2018Let them be all confounded,\u2019 corresponding to the Vulgate\u2019s Confundantur. The psalmist calls for their shame. He does not report that it has already happened. Bellarmine\u2019s explanation 7 likewise treats the words as a prayer in his second interpretation.",
+      "repair_target": "study",
+      "required_result": "Keep the distinction between the first half of verse 7 and the command sung at Mass. For example, \u2018Just before he calls on the angels to worship, the psalmist asks that those who boast of their idols be put to shame.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-under-my-roof.tex:66 and sections/40-a-hungry-enemy.tex:66",
+      "problem": "Both sets of four senses remain inside the last subsection on the converted page. \u2018After receiving him\u2019 now appears to govern the literal account of the cure, and \u2018The hand that won the victory\u2019 governs the literal instruction about feeding an enemy. The fourSenses environment creates a list without a heading.",
+      "repair_target": "study",
+      "required_result": "Give each list a sibling subsection heading that takes the reader back to the entire interpretation. \u2018The four senses of the centurion\u2019s welcome\u2019 and \u2018The four senses of feeding an enemy\u2019 would distinguish their subjects. Retain the specific applications already in the lists.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-each-element.tex:78",
+      "problem": "Note 14 directs the reader to \u2018the Order of Mass, rubrics 480\u2013481.\u2019 These paragraphs are on printed p. xxxiv under Rubricae generales Missalis romani. The preceding paragraph on p. xxxiii itself refers the reader elsewhere to the Ordo Missae. The concluding words are accurately explained, but the note points to the wrong part of the book.",
+      "repair_target": "study",
+      "required_result": "Identify the Mass rubrics as in the terminal references. A precise citation is \u2018Missale Romanum, nos. 313 and 1082, and General Rubrics of the Roman Missal, p. xxxiv, nos. 480\u2013481.\u2019",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/10-appointed-texts.tex:3, 10\u201314, 26\u201330, 50\u201354, 66\u201370 and the Preface and Postcommunion",
+      "problem": "The converted page repeatedly prints V. and R. without ever explaining the signs. A reader encounters them first in the Introit and Collect and must then distinguish the two parts of the Preface dialogue. The change from Lasance and Walsh\u2019s P. at the Preface to the Missal\u2019s V. also goes unexplained.",
+      "repair_target": "study",
+      "required_result": "Give the signs once before the first quotation, outside the received texts. For example, \u2018Ps. marks the psalm verse. V. marks a versicle and R. the response. In the Preface dialogue V. marks the priest\u2019s words.\u2019 This can also identify the Missal as the source of the signs in both languages.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-005",
+      "location": "sections/20-each-element.tex:69 and sections/40-a-hungry-enemy.tex:61",
+      "problem": "The explanation notices the three reports of encirclement in Psalm 117 (118):10\u201312. Each also ends with a claim of vengeance in the Lord\u2019s name, a striking difficulty for the Christian told to renounce revenge. Those words are outside the Offertory, but a reader who follows the citation will find them three times.",
+      "required_result": "Consider acknowledging the second repetition in the Offertory explanation and distinguishing what the chant actually sings. For example, \u2018Each time he also speaks of being avenged in the Lord\u2019s name. At Mass we hear what the Lord\u2019s hand did for the singer himself.\u2019 The later argument about the giver\u2019s desire for justice can then refer back to that difference.",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 19,
+    "path": "build/tpt-runs/0fc625a89ae97100/seals/study-review-0000.json",
+    "sha256": "6442b56c90dc8b53513f28086a5233d22070bb9ec35c9863e1953c51ec421265"
+  },
+  "stage": "study-review",
+  "summary": "I read the entire converted page, including notes and the chronology appendix. I compared all 44 worksheet entries with their evidence, checked the unlisted biblical context and the eleven appointed texts against scope and collation, and consulted the Missal, Lasance and Walsh, the biblical chapters, the held commentaries and Gu\u00e9ranger\u2019s pages 572, 574 and 576. I did not independently reconstruct the chronology or repeat the rights investigation. Each appointed text has its own explanation and the English witnesses are distinguished. The two arguments are distinct, and neither needs wholesale cuts. Why does a man who declines Christ\u2019s visit receive such praise? His confidence in Christ\u2019s bare word discloses that he already welcomes Christ in his heart, as distant peoples will also do. Chrysostom, Homilies on Matthew 26.1 and 26.4\u20135, makes the unsolicited offer reveal what an immediate cure would have hidden, and Augustine, Sermon 62 \u00a7\u00a71, 3\u20134, distinguishes receiving Christ at home from bearing him in the heart. The study teaches both steps accurately. Has a Christian who feeds his enemy in hope of vengeance overcome evil? Victory comes when the giver can welcome the enemy\u2019s correction even if it spares him punishment. In Homilies on Romans 22 on 12:19\u201321 Chrysostom moves from the attraction of revenge to the loss of the grudge through feeding. Augustine, On Christian Doctrine III.16.24 and Expositions on Psalm 78 (79) \u00a714, reads the coals as penitence and tests the giver\u2019s pleasure at a just judgment. The study preserves this difference and their shared rejection of malice. Correct the report of Psalm 96, the rubric citation and the presentation of the four senses and liturgical signs before the study passes."
+}

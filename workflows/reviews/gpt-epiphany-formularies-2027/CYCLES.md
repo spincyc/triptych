@@ -86,3 +86,28 @@ Name the Matthew commentary again when next revising the short reference.
 
 The homily passed on first reading. The reviewer assessed the
 written speech without timing a live delivery.
+
+## Third Sunday after the Epiphany, English
+
+1962, 14 · [Research](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany/evaluations/proper-study-results/0fc625a89ae97100/record.md) · accepted
+
+The first research review distinguished the future tense in
+Augustine’s quotation from his account of Sion being built now. The
+revision also clarifies the centurion’s request. The first study
+review corrected the sense of the psalm in the Introit and the
+location of the rubrics for the Secret. The revision explains the
+Missal signs and gives the four senses their own headings. Both
+revisions passed on rereading.
+
+The concise study first said that the command to feed an enemy was
+plain enough to settle the meaning of the coals. The revision gives
+Augustine’s reason for taking them figuratively. A literal reading
+would command harm. It also allows for more Sundays before Septuagesima.
+The second review found the distinction clear in both studies and
+noted that the short research label can be ambiguous on its own.
+
+The first homily review distinguished the centurion’s reply in
+Matthew 8 from the fear that Augustine ascribes to him. The revision
+gives his answer directly.
+The second review accepted the speech and source note.

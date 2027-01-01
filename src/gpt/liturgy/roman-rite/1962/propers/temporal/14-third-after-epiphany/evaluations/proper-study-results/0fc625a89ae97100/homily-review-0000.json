@@ -1,0 +1,21 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "HOM-001",
+      "location": "sections/homily/10-body.tex:19",
+      "problem": "\u201cThe centurion stops to explain why he is afraid to have Jesus come\u201d narrates fear as part of the Gospel scene. Matthew 8:8 gives the man's words about unworthiness and trust in a command. It is Augustine who describes him as afraid of the visit in Sermon 62 \u00a71. The listener hears no attribution here, and the later account of Augustine's three hosts never identifies this as his inference.",
+      "repair_target": "homily",
+      "required_result": "Keep the Gospel reply distinct from Augustine's account of the man's feelings. A direct transition such as \u201cThe centurion answers, \u2018Lord, I am not worthy that thou shouldst enter under my roof\u2019\u201d suffices. If retaining the fear, name Augustine when introducing it.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 9,
+    "path": "build/tpt-runs/0fc625a89ae97100/seals/homily-review-0000.json",
+    "sha256": "38aafcca74d4f6b39a25c266d2242cb2e1d368cf88257860e09892b8c821b506"
+  },
+  "stage": "homily-review",
+  "summary": "What would we have missed if Jesus had sent the centurion home after hearing only that his servant was sick? The offer \u201cI will come and heal him\u201d draws out both \u201cI am not worthy\u201d and \u201cbut only say the word.\u201d The listener sees how someone declining a visit can already welcome Christ in his heart, and how a stranger asking for prayers can teach a longtime parishioner what to ask of him. The single closing request is to stay and hear what the petitioner hopes Jesus will do. I read the converted speech before its note, checked the 18 worksheet entries and the connecting prose against the study, Matthew 8, Romans 12, the Missal and Lasance, the cited sermons of Chrysostom and Augustine, and Gu\u00e9ranger p. 576. The note and references fit the speech. I did not time a live delivery or retest the external links. One inference needs attribution in the speech."
+}

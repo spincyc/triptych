@@ -1,0 +1,16 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 0fc625a89ae97100
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: research-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany
+REPAIR_TARGETS: ["registration","research"]
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"RES-002","location":"research/interpretations.md:14","problem":"\u2018Before he can ask\u2019 leaves the object of the request unclear. Matthew 8:5 already calls the officer a petitioner. Chrysostom says Christ offers to visit without an invitation and explains in XXVI \u00a74 that the officer did not seek his bodily presence.","required_result":"Make the distinction explicit, for instance \u2018The centurion pleads for his servant. Christ offers to come to the house uninvited.\u2019","severity":"advisory"},{"id":"RES-003","location":"research/review-dependencies.toml:1","problem":"The generated table is correct, but the dependency list omits the shared chronology records that supply the dates and places. For example, the Achaia qualification comes from the setting for Luke in orientation.yaml and is absent from chronology.toml.","required_result":"Include the relevant chronology registries in the dependency list, especially src/sources/chronology/orientation.yaml, bindings.yaml, events.yaml and composition.yaml, so changes to the rows in use are tracked.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

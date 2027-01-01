@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "SYN-001",
+      "location": "sections/concise/10-commentary.tex:41",
+      "problem": "The last sentence makes the clarity of the command to feed the enemy Augustine\u2019s reason for taking the coals figuratively. In On Christian Doctrine III.16.24, the rule immediately before the examples is that a command which seems to enjoin wrongdoing is figurative. Augustine applies it when the coals seem to enjoin malevolence. The expansive study preserves that reason. Charity then guides the choice of meaning.",
+      "repair_target": "synthesis",
+      "required_result": "Keep the distinction between recognizing a figure and interpreting it. For example, replace the final two sentences with \u201cTaken literally, the words about the coals seem to command an injury. That apparent command to do evil tells Augustine that the words are figurative.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "SYN-002",
+      "location": "sections/concise/90-apparatus.tex:3",
+      "problem": "\u201cThe Sunday Mass before Septuagesima\u201d can suggest the immediately preceding Sunday. Later Sundays after the Epiphany may intervene.",
+      "required_result": "Make the condition unambiguous, for example, \u201cThis Mass is celebrated when the Third Sunday after the Epiphany falls before Septuagesima and takes precedence under the general Roman calendar of 1962.\u201d",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 15,
+    "path": "build/tpt-runs/0fc625a89ae97100/seals/synthesis-review-0000.json",
+    "sha256": "3a14100feb307b21f556ab1e74453731e85a52fca5ad2a11121085fdca0e0976"
+  },
+  "stage": "synthesis-review",
+  "summary": "The centurion declines a visit yet trusts a word to heal his servant. His humility reveals that Christ already dwells in him, and the cure at a distance gives hope to peoples who never saw Jesus. A man can feed an enemy while hoping God will hurt him. Victory comes when he welcomes news that repentance has spared his enemy punishment. Paul\u2019s warning against conceit thus exposes two opposite mistakes, overlooking faith in a stranger and presuming charity in oneself. I read the converted concise page first, then compared the arguments with the expansive study, the eleven appointments with the collation and scope, and the 32 worksheet entries with the cited passages. I read the commentators in the held texts and Gu\u00e9ranger on pp. 572, 574 and 576. The map is complete, there are no options, and each overview row speaks to both interpretations. The Communion row for Luke 4:22 places Jesus reading Isaiah and the hearers marveling in the synagogue at Nazareth after the baptism and temptation in Luke. I did not independently date the events or check print layout. One attribution changes Augustine\u2019s reasoning and needs correction."
+}

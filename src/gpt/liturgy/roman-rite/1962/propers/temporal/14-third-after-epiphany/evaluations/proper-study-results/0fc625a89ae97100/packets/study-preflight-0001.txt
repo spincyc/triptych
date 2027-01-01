@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 0fc625a89ae97100
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/14-third-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-005","location":"sections/20-each-element.tex:69 and sections/40-a-hungry-enemy.tex:61","problem":"The explanation notices the three reports of encirclement in Psalm 117 (118):10\u201312. Each also ends with a claim of vengeance in the Lord\u2019s name, a striking difficulty for the Christian told to renounce revenge. Those words are outside the Offertory, but a reader who follows the citation will find them three times.","required_result":"Consider acknowledging the second repetition in the Offertory explanation and distinguishing what the chant actually sings. For example, \u2018Each time he also speaks of being avenged in the Lord\u2019s name. At Mass we hear what the Lord\u2019s hand did for the singer himself.\u2019 The later argument about the giver\u2019s desire for justice can then refer back to that difference.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

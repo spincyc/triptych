@@ -50,21 +50,21 @@ run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 1
 
 [[stages]]
 stage = "homily-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
@@ -104,15 +104,6 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 1
-
-[[findings]]
-stage = "homily-review"
-id = "HOM-001"
-severity = "blocking"
-location = "sections/homily/10-body.tex:19"
-problem = "“The centurion stops to explain why he is afraid to have Jesus come” narrates fear as part of the Gospel scene. Matthew 8:8 gives the man's words about unworthiness and trust in a command. It is Augustine who describes him as afraid of the visit in Sermon 62 §1. The listener hears no attribution here, and the later account of Augustine's three hosts never identifies this as his inference."
-required_result = "Keep the Gospel reply distinct from Augustine's account of the man's feelings. A direct transition such as “The centurion answers, ‘Lord, I am not worthy that thou shouldst enter under my roof’” suffices. If retaining the fear, name Augustine when introducing it."
-repair_target = "homily"
 
 [[observations]]
 stage = "synthesis-review"
