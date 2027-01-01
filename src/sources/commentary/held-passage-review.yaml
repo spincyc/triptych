@@ -1,5 +1,5 @@
 schema: triptych-catena-held-passage-review/v1
-reviewed_on: '2026-12-30'
+reviewed_on: '2027-01-01'
 scope: 'Bounded record-level review of every pre-change unmapped passage with explicit text: 114 verified
   records and 202 inspected records, plus ten Luther passages removed from the active mapping. The controlling
   metadata, text, context and notes determine these dispositions. This is not new image collation, work-wide
@@ -36,7 +36,11 @@ scope: 'Bounded record-level review of every pre-change unmapped passage with ex
   A 2026-12-30 review adds Bernard, In Dedicatione ecclesiae II.4, in Latin and English,
   twelve passages of Schuster on the Holy Family, five divisions of the Summa Theologiae III (q. 7, 9, 12 and 15),
   the sed contra of its q. 36 a. 1, a sentence of Leo the Great, Letter 120, and three meditations of
-  Alphonsus Liguori on Luke 2:41-52, and two extracts of Cyril of Alexandria on the fourth anathema.'
+  Alphonsus Liguori on Luke 2:41-52, and two extracts of Cyril of Alexandria on the fourth anathema.
+  The 2027-01-01 review of Christmas and Epiphany sources adds five Latin passages on the Psalms
+  and four passages on John in Gibb’s English. The Psalm references use Clementine numbering.
+  Existing English Psalm entries and whole-tractate records for John represent other witnesses.
+  The four Gibb passage records specify the limits of their collation individually.'
 reviews:
 - passage_id: passage.rabanus-maurus.commentaria-in-exodum.1532-cologne-prael.3-preface
   passage_sha256: bec8514bad137f0a65a427a65109d79f143cb5f502451964434d75dc13593578
@@ -47932,3 +47936,58 @@ reviews:
     the Jerusalem catechetical tradition as responsible, because it also holds the mystagogical lectures, whose author
     is disputed, and the author register knows Cyril alone, so the Catena refuses the edge. A record that parts the
     eighteen lectures from the five would admit it.
+- passage_id: passage.augustine.enarrationes-in-psalmos.2026-10-23-latin-migne-wikisource.43.10
+  passage_sha256: e197e0a8e3d4939bf0140f11cccc677b031cc61021c4abae74e5f3bb99adeca5
+  disposition: needs-admission
+  basis: 'On Psalm 43:10 Augustine distinguishes the shame of public defeat from a guilty conscience. Compare the
+    English psalm-43-coxe-8. Collate the Latin with the printed column and review the date of the exposition before
+    admitting this text.'
+- passage_id: passage.augustine.enarrationes-in-psalmos.2026-12-03-latin-migne-wikisource.78.14
+  passage_sha256: e16e98fdc31aa11b1b38ca73340f5e69625ed4267af6ccab401d94d8be51b765
+  disposition: needs-admission
+  basis: 'On Psalm 78:10 Augustine distinguishes prophecy from a wish for vengeance. The treatment of Romans 12:17,
+    19–21 includes the burning pain of repentance in the image of the coals. The English psalm-78-coxe-14 abridges the
+    argument. Check the Latin against print, the boundary with §13 and the extent of the Pauline exposition.'
+- passage_id: passage.augustine.enarrationes-in-psalmos.2026-12-30-latin-migne-wikisource.129.1-3
+  passage_sha256: 3763014daf8e34623c3ba582c122d1708789e323bab91941d1d616868b8c14dc
+  disposition: needs-admission
+  basis: 'On Psalm 129:1–4 the sinner cries from the depths and finds propitiation in the sacrifice of Christ. The
+    extract reaches propter legem tuam in verse 4. The heading that extends to verse 6 cannot establish the end of the
+    text. Compare the English psalm-129.1-3 and check the Latin text and its limits against print.'
+- passage_id: passage.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource-part-15.147.22
+  passage_sha256: a08aa9235b41c526a78e9f1d05aa90d185447743d1604e6aff8585129c70153a
+  disposition: needs-admission
+  basis: 'Augustine reads the swiftness of the word as the presence of Wisdom everywhere. His verse 15 in the
+    continuous numbering corresponds to Psalm 147:4 in the Clementine. Check the printed lemma and paragraph boundary
+    in PL 37 before linking the Latin. The numbering of the English psalm-147-coxe-23 differs.'
+- passage_id: passage.augustine.enarrationes-in-psalmos.2027-01-01-latin-migne-wikisource-part-15.147.28
+  passage_sha256: c0692e6a7b68aa29f18af935f5fb2d05b8400a17ea8bca1879c5bae97b5f1557
+  disposition: needs-admission
+  basis: 'Augustine explains how the nations share in the gifts of Israel through the olive tree of Romans 11:17 and
+    the seed of Abraham in Galatians 3:16. Continuous verse 20 corresponds to Psalm 147:9 in the Clementine. Compare
+    the English psalm-147-coxe-29. Check the printed lemma and paragraph boundary in PL 37 and review the related
+    Pauline loci.'
+- passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.1.12
+  passage_sha256: aff83833119faebdb10f70fec99ccf809691c71aa14782c1aef807e2417b9fa9
+  disposition: needs-admission
+  basis: 'Tractate I.12 distinguishes the Word who already was in John 1:1 from the things made through him in John
+    1:3. Check Gibb’s English at CCEL lines 462–481 against the printed NPNF I.7 and review these verse assignments
+    separately from the whole tractate.'
+- passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.3.17
+  passage_sha256: ba4eca18d77ab8a11f5d1cc31920287492b1c4e469f061a998bc29ac8b692994
+  disposition: needs-admission
+  basis: 'Tractate III.17 reads John 1:17–18 alongside Moses speaking with God and asking to see him in Exodus 33:11,
+    13, 20. Compare Gibb’s English at CCEL lines 1487–1515 with the printed NPNF I.7 and check the extent of the
+    Exodus exposition.'
+- passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.3.2
+  passage_sha256: e2f5317c5b2f3afb4a717a67a0ed853ca8884a99ba82ccfbee911bbe9d461f0a
+  disposition: needs-admission
+  basis: 'Tractate III.2 expounds John 1:17 by asking who gave the Law and who brought grace, with Romans 6:14 and
+    Galatians 4:4–5. Compare Gibb’s English at CCEL lines 1154–1187 with the printed NPNF I.7 and review the secondary
+    loci.'
+- passage_id: passage.augustine.in-iohannis-evangelium-tractatus.1888-gibb-npnf-tractates-1-37.3.20
+  passage_sha256: 1e5d08eb6fc5b092adfe3562f5c829d775b5064069a627f3fc808ea94601665d
+  disposition: needs-admission
+  basis: 'Tractate III.20 explains grace for grace in John 1:16 by the passage from faith to sight, with John 17:3 and
+    Psalm 26:4. Compare Gibb’s English at CCEL lines 1580–1598 with the printed NPNF I.7 and check the boundaries of
+    the secondary loci.'
