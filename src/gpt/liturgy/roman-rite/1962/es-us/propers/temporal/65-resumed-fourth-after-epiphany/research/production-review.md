@@ -53,3 +53,11 @@ gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y
 Escribí la síntesis en español a partir del estudio extenso. Conservé las claves y el orden del expediente paralelo, sin abrir la prosa ni los documentos de entrada en inglés. La comparación sigue a la madre del hijo enfermo y distingue lo que pide para él de lo que desea al vecino. Mantuve el contraste entre las explicaciones de san Agustín y san Roberto Belarmino sobre el v. 4 del Sal 129 (130), fuera de los cantos. La cita breve de Belarmino procede de la traducción propia del latín y la de Beda conserva el texto de Sabbatismus con los cortes indicados.
 
 El recuento da 3685 palabras, 117 en la introducción, 835 en el ensayo y 2733 en la comparación. La coincidencia con el estudio es del 2,0 %. Leí las 28 entradas de la hoja de cotejo frente a sus 18 pasajes y revisé los cambios. Las 18 notas tienen clave. Pasaron la actualización del documento, los controles de contenido, estructura y fuentes y la conversión para la web. Comprobé en ella los cuadros iniciales, las citas, los créditos y las notas. No se hizo edición impresa. Queda la revisión independiente.
+
+## derive-synthesis · iteración 1 · 1 de enero de 2027
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. Revisión del servidor y demás ajustes sin exponer.
+
+Cotejé la Comunión y la Poscomunión con el Misal, p. 420, nn. 1747–1748, según el texto de la investigación. Suprimí la frase que hacía entender que la Poscomunión se dirige a Jesús, quien habla en la antífona. En los tres enlaces a los Comentarios a los salmos de san Agustín distinguí los números de los apartados de los versículos bíblicos.
+
+El recuento da 3677 palabras, 117 en la introducción, 827 en el ensayo y 2733 en la comparación. Leí las 28 entradas de la hoja de cotejo frente a los 18 pasajes citados. Pasaron los controles de estructura, contenido y fuentes y la conversión para la web. Comprobé en ella el párrafo y las referencias corregidas. Queda pendiente la revisión independiente.

@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "16c464b829d2fcb9"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 1
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,32 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "16c464b829d2fcb9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 1
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "blocking"
+location = "sections/concise/04-temas.tex:27"
+problem = "Después de «En la Comunión Jesús nos asegura», el pronombre de «La Iglesia tiene todavía una petición que hacerle» presenta a Jesús como destinatario de la Poscomunión. El Misal, p. 420, n.º 1748, concluye «Per Dominum». Las Rúbricas generales, n.º 115 a y d, distinguen esta conclusión, propia de la oración dirigida al Padre, de la correspondiente a una oración dirigida al Hijo. El estudio amplio no hace esa atribución."
+required_result = "Distinguir a quien habla en la antífona de aquel a quien se dirige la oración. Puede decirse «A la Iglesia le queda todavía una petición que hacer al Padre» o suprimir la frase y pasar directamente a «Hemos recibido alimento del cielo y en la Poscomunión pedimos…»."
+repair_target = "synthesis"
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/90-fuentes.tex:16"
+problem = "En las referencias, los números de los apartados de los Comentarios de Agustín parecen números de versículo. En particular, «Sal 84 (85), 5» puede llevar al v. 5 en vez del apartado 5 sobre el cautiverio y el perdón, y «Sal 129 (130), 1–3» parece excluir el v. 4 que explica la propiciación. Las notas al pie sí distinguen los apartados."
+required_result = "Usar también en los tres enlaces «Sal 43 (44), nn. 8–9», «Sal 84 (85), n.º 5» y «Sal 129 (130), nn. 1–3»."
