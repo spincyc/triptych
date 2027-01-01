@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Third Sunday after the Epiphany"
+
+[document.main]
+pdftitle = "Third Sunday after the Epiphany in the 1962 Roman Missal · Expansive study"
+pdfsubject = "The centurion's welcome for Christ and the Christian's gift to a hungry enemy in the Mass of the Third Sunday after the Epiphany."
+title = "Third Sunday after the Epiphany"
+subtitle = "Dominica tertia post Epiphaniam"
+source-line = "1962 Roman Missal · Second-class Sunday"
+occasion-line = "A place at the feast and bread for an enemy"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "under-my-roof" },
+  { component = "a-hungry-enemy" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]

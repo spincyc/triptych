@@ -50,38 +50,21 @@ run_id = "105526b88e6fc85c"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "105526b88e6fc85c"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "propers/verified.md:36"
-problem = "The transcription of no. 328 inserts a comma after ‘vosmetipsos’ in Colossians 3:16, despite the stated retention of the Missal’s punctuation. The 1962 facsimile ends p. 47 right with ‘et commonentes vosmetipsos’ and starts p. 48 left with ‘psalmis, hymnis’ without an intervening comma. Pustet p. 43 agrees. The comma appears in the Clementine comparison text. This is the precise join between mutual admonition and the psalms on which the second interpretation turns."
-required_result = "Restore ‘et commonentes vosmetipsos psalmis, hymnis, et canticis spiritualibus’ in the appointed Latin after checking the page break at PDF 128–129. Leave the biblical witnesses unchanged."
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-002"
-severity = "advisory"
-location = "research/interpretations.md:25"
-problem = "‘Paul moves from an unresolved complaint’ makes a conditional example sound like a reported dispute. Colossians 3:13 says ‘if any have a complaint’ and immediately calls for forgiveness."
-required_result = "Keep the condition visible, for example ‘Paul asks what to do if someone has a complaint, then tells the same people to teach each other in song.’"

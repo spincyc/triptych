@@ -25,3 +25,13 @@ Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
 I matched both Missal scans to their registered hashes and checked no. 328 across pp. 47–48 of the 1962 Missal (PDF 128–129) at 200 and 400 dpi. Pustet p. 43 agrees. I removed the comma after *vosmetipsos* from the appointed Latin. The Clementine has the comma. I left both biblical witnesses unchanged.
 
 I revised the second interpretation to keep the condition in Colossians 3:13 and the call to forgive before the instruction in song in 3:16. The plan now has 1,368 words. Both chronology commands reported current files. I checked the seventeen rows against the verses and shared chronology records. The source pack check compared all seventeen passages with the held texts. No new sources were needed.
+
+## Author-study, iteration 0, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
+
+I assembled the appointed texts from the reviewed collation, wrote the expansive study and declared its sections and those of the later documents. Preflight counted 6,780 words of exposition. I read the worksheet against all seventeen passages and checked the revised reports again. There are thirty-nine marks and twenty-five notes. The parable ends at the barn in the appointed Gospel. The interpretations distinguish the later explanation in the house, the Fathers' applications and the study's own examples.
+
+The text comparison used the recorded collation and biblical chapters. I did not repeat the facsimile inspection or make a new collation of the Fathers. This stage concerns the source and web edition. It includes no print review.
+
+The source checks, content preflight and web conversion passed. I inspected the converted opening, headings, anchors and notes, revised the opening against Matthew 13 and Psalm 96 (97) and checked the revised source, count and web output.

@@ -50,46 +50,21 @@ run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 1
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "0fc625a89ae97100"
 workflow = "proper-study"
 workflow_version = 27
-standing = 1
+standing = 0
 accepted_count = 0
-advisory_count = 2
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-pack.toml:34"
-problem = "The warning for aug-walls says Augustine ‘reads a future building of Sion.’ His biblical wording has a future verb, but in Psalm CII §17 he twice says the building is in progress now. He places Christ’s glorious appearance as judge after its completion. The warning as written could make the study contrast him with Bellarmine on when the building takes place."
-required_result = "Preserve the difference between the lemma’s tense and Augustine’s explanation. For instance, ‘His verses 15–16 correspond to the Gradual’s 16–17. He quotes “shall build up Sion” where the chant has aedificavit. For Augustine the building is under way now and the glorious appearing lies ahead.’"
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-002"
-severity = "advisory"
-location = "research/interpretations.md:14"
-problem = "‘Before he can ask’ leaves the object of the request unclear. Matthew 8:5 already calls the officer a petitioner. Chrysostom says Christ offers to visit without an invitation and explains in XXVI §4 that the officer did not seek his bodily presence."
-required_result = "Make the distinction explicit, for instance ‘The centurion pleads for his servant. Christ offers to come to the house uninvited.’"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-003"
-severity = "advisory"
-location = "research/review-dependencies.toml:1"
-problem = "The generated table is correct, but the dependency list omits the shared chronology records that supply the dates and places. For example, the Achaia qualification comes from the setting for Luke in orientation.yaml and is absent from chronology.toml."
-required_result = "Include the relevant chronology registries in the dependency list, especially src/sources/chronology/orientation.yaml, bindings.yaml, events.yaml and composition.yaml, so changes to the rows in use are tracked."

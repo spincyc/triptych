@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Fifth Sunday after the Epiphany"
+
+[document.main]
+pdftitle = "Fifth Sunday after the Epiphany in the 1962 Roman Missal, Expansive Study"
+pdfsubject = "The parable of the wheat and the cockle and the call to teach one another in song."
+title = "Fifth Sunday after the Epiphany"
+subtitle = "Dominica quinta post Epiphaniam"
+source-line = "1962 Roman Missal · Expansive study"
+occasion-line = "The work of charity before the harvest"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "spare-the-wheat" },
+  { component = "teach-in-song" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
