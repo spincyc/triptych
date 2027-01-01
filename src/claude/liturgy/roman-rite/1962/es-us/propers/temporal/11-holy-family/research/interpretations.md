@@ -1,6 +1,7 @@
 # Interpretations: La Sagrada Familia (1962, es-US)
 
-Written on 1 January 2027 by the research stage of `proper-study` v27. Names in
+Written on 1 January 2027 by the research stage of `proper-study` v27, and corrected the same
+day after its first review. Names in
 backticks are keys of `research/source-pack.toml`. In the documents each interpretation
 goes by its own title and never by a number. What no author says is marked
 **Editorial**: the authors write it in their own voice and cite nobody for it.
@@ -67,30 +68,32 @@ in the Latin.
 **Question.** Mary says "your father and I", and the boy answers "my Father". Who is his
 father?
 
-**Claim.** God alone begot Christ; and because the marriage of Mary and Joseph was a true
-one, made by the union of their souls, and he is its child, both are rightly called his
-parents.
+**Claim.** God alone begot Christ; and the marriage of Mary and Joseph was a true one, made
+by the union of their souls, with him for its child.
 
 **Texts that carry it.** Gospel (Lk 2:48-49), Introit (*Pater tuus et Mater tua*),
 Offertory (*parentes eius*), with the Secret's *cum beato Ioseph*.
 
-- **Augustine** (Father). He notices that Mary puts her husband first, and that the boy's
-  answer does not deny Joseph: these are parents in time, that one is Father for ever
-  (`augustine-s51-19-20`). Fatherhood lies in charity more than in begetting: as she was
-  chastely wife and mother, he was chastely husband and father (`augustine-s51-26`). The
-  Spirit, resting on the justice of both, gave the son to both; so he is father the more
-  firmly the more chastely (`augustine-s51-30`). By that faithful marriage both are parents
-  of his lowliness, not of his divinity (`augustine-marriage-1-12`). A man is rightly father
-  of a child he adopts; much more of his own wife's (`augustine-harmony-2`).
+- **Augustine** (Father). He notices that Mary puts her husband first (`augustine-s51-30`),
+  and that the boy's answer does not deny Joseph: these are parents in time, that one is
+  Father for ever (`augustine-s51-19-20`). Fatherhood lies in charity more than in
+  begetting: as she was chastely wife and mother, he was chastely husband and father
+  (`augustine-s51-26`). The Spirit, resting on the justice of both, gave the son to both; so he is father the more
+  firmly the more chastely (`augustine-s51-30`). Spouses who abstain by consent are joined by
+  the affections of their souls, and by such a marriage both are parents of his lowliness,
+  not of his divinity (`augustine-marriage-1-12`). A man is rightly father of a child he
+  adopts; much more of his own wife's (`augustine-harmony-2`).
 - **Aquinas** (Doctor). He begins from God: the Son by nature could not fittingly have
   another father, lest the Father's dignity pass to another (`aquinas-st3-28-1`). Then he
   asks what makes a marriage, and answers: an indivisible union of souls. Both consented, so
-  this one was true, and it had its child to bring up (`aquinas-st3-29-2`). For the name
-  "father" he gives two answers without choosing: people thought so, or, with Augustine, by
-  the bond of the marriage (`aquinas-st3-28-1-ad-1`).
+  this one was true, and it had its child, the Lord Jesus, to bring up (`aquinas-st3-29-2`).
+  For the name "father" he gives two answers without choosing: Bede's, that people thought
+  so, or Augustine's, by the bond of the marriage (`aquinas-st3-28-1-ad-1`).
 
-**How they differ.** They agree on the claim. *Truly father, by charity* is Augustine's and
-the Church's, and is never to be given to Aquinas.
+**How they differ.** They agree on the claim. That both are therefore rightly called his
+parents is Augustine's. Aquinas reports it as the second of two answers, after Bede's that
+Joseph was only thought to be father, and does not choose. *Truly father, by charity* is
+Augustine's and the Church's, and is never to be given to Aquinas.
 
 **Support.** `bede-luke-2-48` (the answer lifts their eyes, and blames nobody),
 `cyril-jerusalem-7-9` (father by his care), `leo-letter-16` (Son of him whose temple it is),
@@ -104,8 +107,8 @@ husband (`jerome-helvidius-19`). Bernard says that he earned the name and not th
 (`bernard-missus-2-15`). Albert explains the name by care, kindness and opinion
 (`albert-luke-2-41`). Print the disagreement. Jerome is writing against a man who denied
 that Mary remained a virgin, and what he denies is a begetting, which Augustine denies too.
-Bede sets both answers side by side (`bede-luke-2-33`). The Church has since spoken for a
-real fatherhood that is not by generation.
+Bede sets both answers side by side (`bede-luke-2-33`), and Aquinas repeats them.
+The Church has since spoken for a real fatherhood that is not by generation.
 
 **Four senses.** *Literal:* Joseph is called father by Mary and the evangelist; Jesus names
 God as his Father. *Allegorical:* the two parents who bring him to the temple give back what
@@ -194,10 +197,12 @@ him there; and one goes towards it here in the Church on earth.
   sacrifice of praise (`augustine-psalm-26-12`). The psalm's beloved tents are heaven's
   (`augustine-psalm-83-5`); here we long, there we have, and hope is glad already
   (`augustine-psalm-83-6`). There each brother has the whole house (`augustine-psalm-83-8`).
-- **Bede** (Father). He is preaching on this Gospel, and the psalm comes to him from the boy
-  in the temple. If we want to live in his eternal house all our days, let us follow his human
-  way and frequent the house of the present Church. The Father and the Son have one majesty and
-  so one house, in time and for ever (`bede-homily-1-12-house`).
+- **Bede** (Father). He is preaching on this Gospel. The Lord went up every year with his
+  parents to the Passover, and so kept the law he had given; from that Bede takes the psalm. If
+  we want to live in his eternal house all our days, let us follow his human way and frequent
+  the house of the present Church. Later, on *in his quæ Patris mei sunt*, he adds that the
+  Father and the Son have one majesty and so one house, in time and for ever
+  (`bede-homily-1-12-house`).
 
 **How they differ.** Augustine goes from the psalm to heaven, by longing. Bede goes from the
 Gospel to the parish church, by imitation.
@@ -207,13 +212,18 @@ Gospel to the parish church, by imitation.
 `psalm-83-homily` (which goes to Lk 16:9, the source of the Postcommunion's words),
 `schuster-postcommunion`, `schuster-feast`, `lumen-gentium-6`.
 
-**Difficulty.** The words do not stay still: *tabernacula* are in heaven in the Introit and
-the Postcommunion, yet a tent is what one leaves. Jerome takes the psalm's tents as this
-life's (`jerome-isaiah-54`; so `psalm-83-homily-5` of the tent), against Augustine, and both
-end at the house that does not move. Augustine himself says that each word sometimes takes the
-other's place (`augustine-psalm-26-6`). Second: must one despise the home? "If you have your
-own house, you are poor" (`augustine-psalm-83-8`) is said of trust, not of walls: the nest is
-made for a time, and good works are done in it (`augustine-psalm-83-7`).
+**Difficulty.** The words do not stay still: the Postcommunion's *tabernacula* are eternal,
+and Augustine puts the Introit's in heaven too, yet a tent is what one leaves. Jerome, on
+Isaiah 54, takes the psalm's tents as this life's (`jerome-isaiah-54`), and Bernard hears in
+them the groan of penance (`bernard-dedication-4-4`), against Augustine; all three end at the
+house. The homily on Psalm 83 puts tents, courts and house all in heaven, and says that only
+in the house does one dwell (`psalm-83-homily-5`). Augustine himself says that each word
+sometimes takes the other's place (`augustine-psalm-26-6`). Second: must one despise the home?
+Augustine says "If you have your own house, you are poor" of a house where thieves are feared,
+beside God's house, which each has whole (`augustine-psalm-83-8`). The heart flies to God while
+the flesh does good works here, within the faith of the Church (`augustine-psalm-83-7`). That
+this leaves the Christian home its worth is **Editorial**; his nest is the Church, not a
+household.
 
 **Four senses.** *Literal:* the psalmist longs for the temple; the boy is found there.
 *Allegorical:* the temple is the Church, God's house and tent (`lumen-gentium-6`). *Moral:*

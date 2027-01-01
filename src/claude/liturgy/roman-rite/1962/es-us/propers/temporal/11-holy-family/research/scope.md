@@ -1,7 +1,7 @@
 # Scope: La Sagrada Familia (1962, es-US)
 
-Written on 1 January 2027 by the research stage of `proper-study` v27. Names in backticks
-are keys of `research/source-pack.toml`. It replaces the longer record of run
+Written on 1 January 2027 by the research stage of `proper-study` v27, and
+corrected the same day after its first review. Names in backticks are keys of `research/source-pack.toml`. It replaces the longer record of run
 `3cb161bc0882970d` (31 December 2026), which no review accepted. "Read on 31 December" means
 by that run. Every passage in the source pack was read again on 1 January 2027 in the text of
 its bound source, except `missal-1962-place`.
@@ -12,7 +12,7 @@ its bound source, except `missal-1962-place`.
 | --- | --- | --- | --- |
 | Introit | Pr 23:24a, 25; Ps 83:2-3a | The parents' joy; longing for God's house | `lapide-proverbs-23`, `bede-proverbs-23`, `schuster-introit`; `augustine-psalm-83-5`, `-6` |
 | Collect | to Christ | He was subject and hallowed home life; asks to be taught by that family and to share its company for ever | `schuster-collect`; Lk 2:51 authors |
-| Epistle | Col 3:12-17 | The clothing of the elect; charity the bond, peace, the word at home | `chrysostom-colossians-8`, `-9`, `aquinas-colossians-3`, `schuster-epistle` |
+| Epistle | Col 3:12-17 | The clothing of the elect; charity the bond, peace, the word of Christ dwelling in them | `chrysostom-colossians-8`, `-9`, `aquinas-colossians-3`, `schuster-epistle` |
 | Gradual | Ps 26:4a; 83:5 | One thing asked; to dwell is to praise | `augustine-psalm-26-6`, `-7`, `-12`, `augustine-psalm-83-8`, `aquinas-psalm-26`, `schuster-gradual` |
 | Alleluia | Is 45:15, with *Rex* | The hidden Saviour | `jerome-isaiah-45`, `aquinas-john-1-31`, `aquinas-psalm-9`, `schuster-alleluia` |
 | Gospel | Lk 2:42-52 | Lost and found; two fathers named; obedience; growth | All four interpretations |
@@ -95,11 +95,11 @@ each passage.
 | --- | --- | --- |
 | Lk 2:42-52 (Gospel, Communion, Collect) | 16 | Direct exegesis in quantity, Greek and Latin |
 | Lk 2:22 (Offertory) | 16 | Direct exegesis; nobody on the chant's added words |
-| Is 45:15 (Alleluia) | 11 | Jerome direct; others while explaining other texts. **No Father with Nazareth, and none with *King*** |
-| Col 3:12-17 (Epistle) | 11 | Chrysostom and Aquinas direct. **No Father or Doctor with the family of Nazareth** |
+| Is 45:15 (Alleluia) | 11 | Jerome, Cyril of Alexandria, Eusebius, Aquinas and Cornelius direct; Cyril and Eusebius read the Greek, which has no "hidden". Hilary and others while explaining other texts. **No Father with Nazareth, and none with *King*** |
+| Col 3:12-17 (Epistle) | 11 | Chrysostom, Ambrosiaster, Aquinas and Cornelius direct; also Theodoret. **No Father or Doctor with the family of Nazareth** |
 | Pr 23:24-25 (Introit) | 7 | Bede and Cornelius on the verse. **No Father of Mary and Joseph** |
-| Ps 26:4 (Gradual) | 13 | Augustine, Cassiodorus, Aquinas. **Nobody of the Christian home** |
-| Ps 83:2-5 (Introit, Gradual) | 12 | Augustine, the homily Morin gives to Jerome. **Nobody of the Christian home** |
+| Ps 26:4 (Gradual) | 13 | Augustine, Cassiodorus, Aquinas, Bellarmine; Jerome's note on *unam*; Theodoret. **Nobody of the Christian home** |
+| Ps 83:2-5 (Introit, Gradual) | 12 | Augustine, Cassiodorus, Bellarmine, the homily Morin gives to Jerome, the *Expositiones* under Athanasius's name; Theodoret. **Nobody of the Christian home in the verses sung**; on verse 4 Theodoret has the faithful bring up their children beside the altars |
 | *æterna tabernacula*, Lk 16:9 (Postcommunion) | — | The homily joins it with Ps 83, and knows nothing of this prayer |
 
 On 31 December word searches were also made through the library's texts, in Latin and Greek, for
@@ -145,13 +145,16 @@ second hand. It supports and does not carry.
   Athanasius, Cyril, Jerome, Hilary, Leo, Gregory, Aquinas, Cassiodorus, Cornelius, Rupert,
   Schuster.
 - **Changed.** In `two-fathers`, Aquinas carries with Augustine; the counterpart's Ambrose,
-  Cyril and Leo do not join the two halves of the claim, and Bede gives both answers about the
-  name, so they do not carry. Bernard, Jerome and Albert stand as the contrary voices. In `hidden-king` only those carry who say that what lay hidden
-  came to be known without increase of the divine wisdom; the growth of what is human is given
-  only to Athanasius and the Church. In `one-thing-asked` Augustine and Bede carry, and the rest
-  support.
+  Cyril and Leo do not join the two halves of the claim, and Bede does not argue what made the
+  marriage true, so they do not carry. He gives two answers about the name "father"; Aquinas
+  repeats them, so that step is Augustine's alone and is not in the claim. Bernard, Jerome and
+  Albert stand as the contrary voices. In `hidden-king` Bernard and Aquinas carry the whole
+  claim; Jerome carries the hiding, and Athanasius the showing without increase. The growth of
+  what is human is given only to Athanasius and the Church. In `one-thing-asked` Augustine and
+  Bede carry, and the rest support.
 - **Dropped:** Alphonsus Liguori, held in English only; Gregory of Nazianzus, who adds nothing to
-  Athanasius here; Bellarmine on the psalms, whose thought is Augustine's.
+  Athanasius here; Bellarmine on the psalms, whose thought is Augustine's; Cyril on Isaiah 45,
+  whose Greek has no "hidden".
 
 ## Read but not used
 
@@ -164,10 +167,16 @@ Read on 31 December unless marked; left out because another passage says it bett
 - *On the hidden King:* Ambrose *De incarnatione* 7 and *De fide* I.3; Augustine *In Io.* 37 and
   *De civitate* XVIII.46; Bernard *In Cantica* 56; Cyril on Lk 2:40; Gregory of Nazianzus;
   Hilary IV.38 and V.38; Jerome on Is 49; Leo's letter 120 (not held in Latin); Rupert III.22;
-  Aquinas on Is 9 and 45.
+  Aquinas on Is 9 and 45. Read on 1 January in the library's Greek: Cyril, *In Isaiam* IV.2, on
+  45:14-16 (PG 70), who gives "you are God, and we did not know" to the repentant nations, and
+  says that they call the incarnate one Saviour of Israel; Eusebius, *In Isaiam* on 45:12-16
+  (PG 24) and *Eclogæ* IV.22, who gives the words to those who have known Christ made man.
 - *On the house:* Augustine *En.* 41.9; Bellarmine on Ps 26 and 83; Cassiodorus on Ps 83; Hilary
   on Ps 121; Jerome on Zechariah 14; Hesychius; Hugh of Saint-Cher (restricted, known by
-  data only); the Roman Catechism.
+  data only); the Roman Catechism. Read on 1 January in the library's texts: Jerome,
+  *Commentarioli* on Ps 26 and 83; the *Expositiones* on Ps 83 under Athanasius's name (PG 27),
+  which takes the tents as the local churches and the house as the one in heaven; Theodoret on
+  Ps 26:4 and 83:2-4.
 - *On single texts:* Cornelius and Ambrosiaster on Colossians; Bede, Ambrose and Cyril on Lk
   2:22; the English *Catena aurea*; the English Breviary of 1908, whose Office of this feast sets
   Ambrose, Bernard's *Missus* I.7-8 and a responsory with "hidden King".

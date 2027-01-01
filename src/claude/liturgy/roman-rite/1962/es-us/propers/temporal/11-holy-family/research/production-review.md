@@ -72,3 +72,36 @@ quoted from them was found in them by script. The other contexts rest on the rea
 **Limits.** `research/renderings.toml` still names the whole text of *Summa* III, 27-39 as the
 original of `aquinas-st3-28-1`, so that text stays bound beside the passage. The older bytes of
 the *Catecismo* page are not kept, so what changed in it is not known. No page image was opened.
+
+## Research, iteration 1
+
+1 January 2027. The same run. Worker: Claude Opus 5.6 (`claude-opus-5-6`), a Claude Code harness
+subagent; the packet asked for high effort. One worker did the stage, without sub-agents. It
+answers the first research review: RES-001 to RES-006, and the advisories RES-007 to RES-009.
+
+**What was changed.**
+
+| Finding | Repair |
+| --- | --- |
+| RES-001 | Bede's psalm is tied to the yearly journey to the Passover, and his comment on Lk 2:49 is set apart. The excerpt now begins with the sentence on the journey |
+| RES-002 | The homily on Psalm 83 has tents, courts and house in heaven; its excerpt now includes that sentence. Jerome on Isaiah 54 is the contrary voice, and with him Bernard on the Dedication, 4.4, whose tents are also this life's |
+| RES-003 | What Augustine says of the house and the nest is separated from the study's inference; the excerpt of 83, 7 now shows that the nest is the faith of the Church |
+| RES-004 | The claim of `two-fathers` ends at the true marriage and its child. That both are rightly called parents is left to Augustine. Bede is named in the excerpt of III, 28, 1 ad 1. The excerpts of *De nuptiis* I.12 and III, 29, 2 were lengthened to show the two halves |
+| RES-005 | «como sus padres no asentían a ello» |
+| RES-006 | The row of Isaiah 45:15 names Jerome, Cyril, Eusebius, Aquinas and Cornelius. The rows of Colossians 3 and of Psalms 26 and 83 had the same fault and were corrected |
+| RES-007 to RES-009 | Short statements trimmed, two excerpts lengthened, the Gloss named, `scope.md` and two rows of `renderings.toml` brought into line |
+
+**What was read.** In the held texts, with what stands around them: every passage changed here;
+Cyril, Eusebius (two works) and Aquinas on Isaiah 45; the *Expositiones* under Athanasius's name
+and Jerome's *Commentarioli* on the two psalms; Theodoret on Ps 26:4 and 83:2-4. The search
+`discover` was run again for five passages.
+
+**Length.** `interpretations.md` 2,467 words; `scope.md` 2,410.
+
+**Checks.** `_source_pack.py check --phase research` (99 passages, 82 compared with held texts),
+`_proper_study.py check --phase research`, `source-dispositions` and `bindings-valid` (148) ended
+with exit 0. Both `proper-chronology` commands ended with exit 0 and changed nothing.
+
+**Limits.** No page image was opened. `research/source-bindings.toml` belongs to the next stage and
+was not changed. It still binds the whole text of *Summa* III, 27-39, which no rendering names
+now, and its note on Bede's homily says that he goes to the eternal house "from the temple".
