@@ -25,3 +25,11 @@ GPT-6 en Codex, esfuerzo alto asignado. Los demás ajustes no son visibles. Reda
 Leí la hoja de cotejo y revisé las afirmaciones frente a los pasajes. El resultado final tiene 33 marcas sobre los quince pasajes y 30 notas. La objeción que propone Crisóstomo y su respuesta figuran en una traducción del griego. Traduje del latín el pasaje de Agustín sobre el alcance de la palabra de Dios. Seguí la forma *cedens* de Migne en el sermón 63, 2. La historia del recibo y la complacencia en el fracaso del ofensor son aplicaciones del estudio. La interpretación de Beda procede de Lapide y las dos observaciones de Guéranger se dan en estilo indirecto.
 
 Pasaron la comprobación de estructura, las pruebas de contenido, el cotejo de marcas, la validación de los metadatos y la conversión web. Inspeccioné en la página las once secciones de textos, las dos traducciones y las referencias. La síntesis y la homilía solo tienen declarados sus componentes. No preparé una edición impresa.
+
+## Author-study, iteration 1 — 2027-01-01
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto asignado. Los demás ajustes y la revisión del servidor no son visibles. El estudio revisado tiene 6600 palabras de exposición según el recuento de preflight.
+
+Leí en el griego de la homilía 28, 1–2, de Crisóstomo la distinción entre las multitudes y los discípulos. Conservé la comparación del mar en calma con el grito de los demonios sin atribuir a los discípulos un recorrido que Mateo no narra. Separé la explicación de Belarmino sobre la gloria que temerán los reyes en el versículo 16 de la variante del Gradual en el 17. Corregí las invitaciones del Introito y del Aleluya y mantuve los dones de Dios como sujeto de la petición de la Poscomunión. Restituí las cursivas de tres suplementos de Torres Amat. Di a cada grupo de cuatro sentidos un apartado propio y a la comparación el título de la pregunta que aborda.
+
+Pasaron las comprobaciones de estructura, contenido, metadatos y pasajes, así como la conversión. Leí las 33 entradas de la hoja de cotejo frente a los quince pasajes. En la página convertida comprobé la tabla, las tres cursivas, los apartados del mismo nivel con sus cuatro etiquetas y el título de la comparación. No preparé una edición impresa.

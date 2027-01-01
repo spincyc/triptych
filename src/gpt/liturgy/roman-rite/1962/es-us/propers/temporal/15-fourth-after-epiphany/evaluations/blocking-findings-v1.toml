@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "a471bd9dfc51dcd9"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
+stage = "study-review"
 iteration = 0
-disposition = "PASS"
-standing = 0
+disposition = "CHANGES_REQUIRED"
+standing = 5
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -68,3 +68,68 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "a471bd9dfc51dcd9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 5
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/30-sleeper.tex:38–41"
+problem = "El único antecedente para «ven», «se les revela» y «los acompaña» son los discípulos de la frase anterior. Al final de la Homilía sobre Mateo 28, 1, Crisóstomo distingue a los discípulos de las multitudes (οἱ ὄχλοι), a las que atribuye la pregunta sobre ese hombre. En 28, 2 vuelve a nombrar a las multitudes y contrapone su juicio al grito de los demonios. El pasaje abreviado deja fuera esa precisión. Mateo tampoco narra que el grupo de testigos desembarcara y oyera a los demonios."
+required_result = "Conservar el contraste del predicador sin atribuir ese recorrido a los discípulos. Por ejemplo, «Para Crisóstomo, el sueño de Jesús mostraba al hombre y la calma del mar revelaba a Dios. El predicador sigue el relato hasta la otra orilla. Allí los demonios gritan lo que el mar había proclamado al quedarse en calma. Llaman a Jesús Hijo de Dios»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/20-each-element.tex:37"
+problem = "Después de señalar el cambio de gloria a majestad en el v. 17, «al comentar la gloria» hace recaer sobre esa segunda mención la explicación de Belarmino. En la columna izquierda de Vivès II, p. 182, «gloriam tuam, id est, majestatem tuam» explica lo que temerán los reyes en el v. 16. Al comentar el v. 17 distingue la humildad al edificar Sión de la gloria al juzgar."
+required_result = "Identificar el versículo de cada afirmación. Por ejemplo, «Al explicar la gloria que temerán los reyes en el versículo 16, san Roberto Belarmino habla de la majestad de Cristo. En el versículo siguiente la Vulgata clementina vuelve a decir gloria, donde el Gradual dice majestad»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/00-opening.tex:17,21,27; sections/40-obedience.tex:60"
+problem = "La columna «Lo que dice» convierte en hechos las exhortaciones del Introito y del Aleluya y la petición de la Poscomunión. Adorate se dirige a los ángeles, exsultet y laetentur invitan al júbilo. En el n.º 325, munera tua es el sujeto de expediant e instaurent, y caelestibus alimentis indica el medio. También al final de la segunda interpretación «hemos pedido ... que el alimento del cielo nos renueve» cambia el sujeto que el propio estudio ha explicado con precisión."
+required_result = "Mantener en la tabla y en la aplicación el modo y el sujeto de cada texto. Por ejemplo, «Se invita a los ángeles a adorar a Dios y Sión se alegra», «Se invita a la tierra y a las islas a celebrar el reinado del Señor» y «Pedimos que los dones de Dios nos renueven con el alimento del cielo». En la aplicación, «Hemos pedido también que esos dones nos renueven siempre con el alimento del cielo»."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/20-each-element.tex:24,35,56"
+problem = "Las citas breves de Torres Amat «siempre», «respetarán» y «que se apaciguaran» pierden en la exposición las cursivas de los suplementos. Las tres figuran en cursiva en las columnas IV, 233, III, 73 y IV, 12 y se conservan bien en los bloques iniciales. Dos frases incluso anuncian unas cursivas que no se ven en la cita que sigue."
+required_result = "Mantener la cursiva dentro de las comillas en las tres citas, «\\textit{siempre}», «\\textit{respetarán}» y «\\textit{que se apaciguaran}». El «siempre» que explica el latín semper en la Secreta es otro caso."
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-005"
+severity = "blocking"
+location = "sections/30-sleeper.tex:74; sections/40-obedience.tex:62"
+problem = "En la página convertida los cuatro sentidos de cada interpretación quedan dentro del último apartado, «El temor de los reyes» y «De qué victoria damos gracias». Los dos bloques resumen toda la interpretación y el lector los encuentra subordinados a un solo paso."
+required_result = "Dar a cada bloque un encabezado del mismo nivel que los otros apartados de su interpretación, por ejemplo «Los cuatro sentidos de la adoración del Señor del mar» y «Los cuatro sentidos de la obediencia al Señor». Conservar las cuatro etiquetas y comprobar la jerarquía en la página convertida."
+repair_target = "study"
+
+[[advisories]]
+stage = "study-review"
+id = "STU-006"
+severity = "advisory"
+location = "sections/50-comparison.tex:1–2"
+problem = "«Dos motivos para despertar a Jesús» promete dos razones para despertarlo. La primera conclusión es precisamente que no hacía falta despertarlo para que pudiera salvarlos. La segunda trata de lo que significa dejarlo dormir en el corazón."
+required_result = "Ajustar el título y la cabecera a la comparación que sigue, por ejemplo «¿Qué pasaría si lo dejáramos dormir?»."
