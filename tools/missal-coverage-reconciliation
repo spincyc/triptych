@@ -39,9 +39,9 @@ EXAMPLES = {
             "tools/missal-coverage-reconciliation",
             (
                 "Missal coverage reconciliation: ok",
-                "eastern: 455 candidates, 446 sources, 23 coverage rows",
-                "western: 1517 candidates, 1448 sources, 151 coverage rows",
-                "Stages: 39 dossiers, 259 traditions, 483 stages, 116 transitions, 283 declared research gaps",
+                "eastern: 459 candidates, 478 sources, 23 coverage rows",
+                "western: 1551 candidates, 1562 sources, 151 coverage rows",
+                "Stages: 70 dossiers, 375 traditions, 2042 stages, 1733 transitions, 519 declared research gaps",
                 "Mechanical reconciliation only; unresolved research is not an invalid reference, and agreement is not historical completeness.",
             ),
             "read-only reconciliation; incomplete research is reported without becoming a validation failure",
@@ -49,7 +49,7 @@ EXAMPLES = {
         Example(
             "tools/missal-coverage-reconciliation --json",
             (
-                "{\"actual\":{\"count_semantics\":{\"eastern_candidates\":455,\"eastern_census_slots\":23,\"eastern_empty_candidate_slots_at_input\":[\"albanian\",\"macedonian\"],\"presentation_groups\":233,\"western_candidates\":1517,\"western_coverage_trajectories\":151,\"western_empty_candidate_slots_at_input\":1},\"coverage_status_cou... [+68078 chars]",
+                "{\"actual\":{\"count_semantics\":{\"eastern_candidates\":459,\"eastern_census_slots\":23,\"eastern_empty_candidate_slots_at_input\":[\"albanian\"],\"presentation_groups\":233,\"western_candidates\":1551,\"western_coverage_trajectories\":151,\"western_empty_candidate_slots_at_input\":1},\"coverage_status_counts\":{\"no-new... [+79267 chars]",
             ),
             "the same audit as one deterministic JSON object; no caches or research records are written",
         ),

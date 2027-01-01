@@ -72,9 +72,9 @@ EXAMPLES = {
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "Roman Missal, 1962 typical edition: 461 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
-                "Roman Missal, 1920 typical edition: 501 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
-                "solved cases: 90 of 90 verified against the browser's model",
+                "Roman Missal, 1962 typical edition: 462 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 504 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
+                "solved cases: 97 of 97 verified against the browser's model",
                 "  asserting 6 of 22 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, week, winnerRule",
             ),
             "check compares --out's already-written browser files against the sources, so it reports a stale --out as a failure; this one was pointed at a freshly written untracked copy. A missing node or model is a failure here, never a skip",
@@ -90,12 +90,12 @@ EXAMPLES = {
         Example(
             "tools/calendar-rubrics assign --calendar roman-1962",
             (
-                "Roman Missal, 1962 typical edition: 461 masses",
+                "Roman Missal, 1962 typical edition: 462 masses",
                 "  advent-1: row 6 — row-6-sunday",
                 "  advent-2: row 6 — row-6-sunday",
                 "  advent-3: row 6 — row-6-sunday",
                 "  advent-4: row 6 — row-6-sunday",
-                "... 457 more lines",
+                "... 458 more lines",
             ),
         ),
         Example(
@@ -128,9 +128,9 @@ EXAMPLES = {
             "tools/calendar-rubrics check --out .scratch/example-web",
             (
                 "Roman Missal, 2002 third typical edition, 2008 emended reprint: 612 masses classified over 13 bases and 13 rows, 11 implied-day rules, 4 question... [+11 chars]",
-                "Roman Missal, 1962 typical edition: 461 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
-                "Roman Missal, 1920 typical edition: 501 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
-                "solved cases: 90 of 90 verified against the browser's model",
+                "Roman Missal, 1962 typical edition: 462 masses classified over 30 bases and 28 rows, 9 implied-day rules, 3 questions le... [+7 chars]",
+                "Roman Missal, 1920 typical edition: 504 masses classified over 48 bases and 33 rows, 8 implied-day rules, 3 questions left open",
+                "solved cases: 97 of 97 verified against the browser's model",
                 "  asserting 6 of 22 fields the model returns; no case asserts absent, candidates, ceilings, choice, choiceRequired, conditions, extras, folded, option, oration_execution, remarks, season, sungDiffers, unsettled, week, winnerRule",
             ),
             "read-only first: `check` validates the sources and reports whether --out is already current",

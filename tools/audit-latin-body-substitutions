@@ -39,18 +39,22 @@ EXAMPLES = {
         Example(
             "tools/audit-latin-body-substitutions",
             (
-                "friday-after-ash-wednesday/Lesson\tanimas\treads as\tanimae",
-                "1108 bodies, 4818 distinct tokens, 1455 known forms, 1 to read on a page image",
+                "3243 bodies, 8910 distinct tokens, 3397 known forms, 32 to read on a page image",
+                "absolution-body-present/Prayer at the Grave\tchoris\treads as\tchorus",
+                "comm-s-thomae-episcopi-martyris/Collect\tthomas\treads as\tthomae",
+                "... 30 more lines",
             ),
         ),
         Example(
             "tools/audit-latin-body-substitutions --calendar postconciliar",
             (
-                "0 bodies, 0 distinct tokens, 0 known forms, "
-                "0 to read on a page image",
+                "534 bodies, 2900 distinct tokens, 767 known forms, 7 to read on a page image",
+                "chrism-mass/Communion Antiphon\tmisericordias\treads as\tmisericordiae",
+                "lent-1-friday/Entrance Antiphon\tmeis\treads as\tmeus",
+                "... 5 more lines",
             ),
-            "the second calendar, and the answer a calendar that records no "
-            "Latin body gives: nothing to read rather than nothing to say",
+            "the second calendar; each line is a place to read on the page image, "
+            "not a finding that the text is wrong",
         ),
     ),
 }

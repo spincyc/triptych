@@ -74,6 +74,14 @@ EXAMPLES = {
                 "  main       -> main.tex       regions: front?  options: form, terminal-sheet",
                 "server-flash-cards-v1",
                 "  main       -> main.tex       regions: sheets",
+                "server-postconciliar-booklet-v1",
+                "  main       -> main.tex       regions:   options: audience",
+                "server-postconciliar-cue-cards-v1",
+                "  main       -> main.tex       regions: front?  options: form",
+                "server-postconciliar-flash-cards-v1",
+                "  main       -> main.tex       regions: sheets",
+                "server-postconciliar-sung-guide-v1",
+                "  main       -> main.tex       regions: opening, before-apparatus?, preamble?, title-overlay?  options: form",
                 "server-sung-guide-v1",
                 "  main       -> main.tex       regions: opening, before-apparatus?, preamble?, title-overlay?  options: form",
                 "theology-reference-v1",
@@ -85,7 +93,7 @@ EXAMPLES = {
         Example(
             "tools/document-types types --json",
             (
-                "{\"status\":\"ok\",\"types\":[{\"description\":\"A discursive article (guidance/ar... [+21336 chars]",
+                "{\"status\":\"ok\",\"types\":[{\"description\":\"A discursive article (guidance/ar... [+24891 chars]",
             ),
             "the same, as the machine contract",
         ),

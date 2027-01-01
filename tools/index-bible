@@ -71,7 +71,7 @@ EXAMPLES = {
             "tools/index-bible septuagint --canonical Jer --chapter 31 --verse 31",
             (
                 "edition.catholic-church.vulgata-clementina.ebible-latvuc  Jer",
-                "... 9 more lines",
+                "... 46 more lines",
             ),
             "Compare the new covenant at its local Clementine and Greek addresses.",
         ),
@@ -79,7 +79,7 @@ EXAMPLES = {
             "tools/index-bible septuagint --native 'Letter of Jeremiah' --chapter '' --verse 1",
             (
                 "edition.swete.old-testament-in-greek.first1kgreek-tei-ed91552c  tlg0527.tlg052.1st1K-grc1",
-                "... 11 more lines",
+                "... 22 more lines",
             ),
             "The Greek member is chapterless. The English edition numbers its introduction.",
         ),
@@ -105,12 +105,12 @@ EXAMPLES = {
         Example(
             "tools/index-bible check --bible douay-rheims --bible-root .scratch/example-bibles",
             (
-                "douay-rheims: 3669 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
-                "  postconciliar: 2575/2581 references resolved (99.8%)",
-                "  roman-1962: 1466/1469 references resolved (99.8%)",
-                "  roman-pre-1955: 1412/1415 references resolved (99.8%)",
-                "  projection: 39 rules (renumber 12, merge 7, displaced 16, unrecorded 4)",
-                "  unresolved: 12",
+                "douay-rheims: 3868 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
+                "  postconciliar: 2581/2586 references resolved (99.8%)",
+                "  roman-1962: 1622/1626 references resolved (99.8%)",
+                "  roman-pre-1955: 1612/1616 references resolved (99.8%)",
+                "  projection: 43 rules (whole-range 1, renumber 14, merge 7, displaced 16, unrecorded 5)",
+                "  unresolved: 15",
             ),
             "exit 0 and no output written. `projection` counts this edition's departures from "
             "the canonical numbering, one rule a departure and nothing where it agrees, so a "
@@ -119,7 +119,7 @@ EXAMPLES = {
         Example(
             "tools/index-bible check --bible clementine-vulgate --bible-root .scratch/example-bibles --json",
             (
-                "{\"bible\":\"clementine-vulgate\",\"calendars\":{\"postconciliar\":{\"cited\":2581,\"resolved\":2576},\"roman... [+303 chars]",
+                "{\"bible\":\"clementine-vulgate\",\"calendars\":{\"postconciliar\":{\"cited\":2586,\"resolved\":2582},\"roman... [+319 chars]",
             ),
             "one key-sorted object; the elided part carries `projection` with a count per "
             "override kind and `total`, which is the diffable form of the same summary",
@@ -127,15 +127,15 @@ EXAMPLES = {
         Example(
             "tools/index-bible check --bible king-james-version --bible-root .scratch/example-bibles --verbose",
             (
-                "king-james-version: 3498 passages -> .scratch/example-bibles/king-james-version/index.yaml",
-                "  postconciliar: 2486/2581 references resolved (96.3%)",
-                "  roman-1962: 1375/1469 references resolved (93.6%)",
-                "  roman-pre-1955: 1322/1415 references resolved (93.4%)",
-                "  projection: 4330 rules (renumber 2710, merge 2, absent 4, displaced 16, unrecorded 1598)",
+                "king-james-version: 3707 passages -> .scratch/example-bibles/king-james-version/index.yaml",
+                "  postconciliar: 2507/2586 references resolved (96.9%)",
+                "  roman-1962: 1530/1626 references resolved (94.1%)",
+                "  roman-pre-1955: 1519/1616 references resolved (94.0%)",
+                "  projection: 4330 rules (whole-range 1, renumber 2711, merge 2, absent 4, displaced 16, unrecorded 1596)",
                 "  rule renumber Bar.3.38 -> Bar.3.37",
                 "  rule renumber Dan.13.1 -> Sus.1.1",
                 "  rule renumber Dan.13.10 -> Sus.1.10",
-                "... 4609 more lines",
+                "... 4599 more lines",
             ),
             "--verbose prints every rule and every unresolved citation. A rule whose target "
             "reads `(refused)` says where the text is not: this edition does not carry it, or "
@@ -146,8 +146,8 @@ EXAMPLES = {
         Example(
             "tools/index-bible projection",
             (
-                "catholic-public-domain-version: 546 recorded, 16 derived from the concordance -> src/sources/bibles/catholic-public-domain-version/projection.tsv (current)",
-                "  recorded: renumber 33, merge 2, split 3, absent 504, unrecorded 4; concordance: displaced 16",
+                "catholic-public-domain-version: 625 recorded, 16 derived from the concordance -> src/sources/bibles/catholic-public-domain-version/projection.tsv (current)",
+                "  recorded: whole-range 11, renumber 88, merge 2, split 3, absent 504, unrecorded 17; concordance: displaced 16",
                 "... 14 more lines",
             ),
             "exit 0 and nothing written: every tracked projection.tsv is byte for byte what a "
@@ -158,7 +158,7 @@ EXAMPLES = {
         Example(
             "tools/index-bible projection --bible clementine-vulgate --json",
             (
-                "{\"bible\":\"projection\",\"editions\":[{\"bible\":\"clementine-vulgate\",\"concordance\":{\"absent\":0,\"displaced... [+276 chars]",
+                "{\"bible\":\"projection\",\"editions\":[{\"bible\":\"clementine-vulgate\",\"concordance\":{\"absent\":0,\"displaced... [+308 chars]",
             ),
             "one key-sorted object, a count per override kind on each side of the split, so a "
             "rising refusal count is a diff and not a console line",
@@ -166,8 +166,8 @@ EXAMPLES = {
         Example(
             "tools/index-bible projection --bible douay-rheims --bible-root .scratch/example-bibles --write",
             (
-                "douay-rheims: 23 recorded, 16 derived from the concordance -> .scratch/example-bibles/douay-rheims/projection.tsv (written)",
-                "  recorded: renumber 12, merge 7, unrecorded 4; concordance: displaced 16",
+                "douay-rheims: 27 recorded, 16 derived from the concordance -> .scratch/example-bibles/douay-rheims/projection.tsv (written)",
+                "  recorded: whole-range 1, renumber 14, merge 7, unrecorded 5; concordance: displaced 16",
             ),
             "WRITES projection.tsv. --bible-root here is untracked; the default writes tracked "
             "src/sources/bibles, and without --write the same invocation refuses on any drift "
@@ -178,24 +178,24 @@ EXAMPLES = {
         Example(
             "tools/index-bible check --bible douay-rheims --bible-root .scratch/example-bibles",
             (
-                "douay-rheims: 3669 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
-                "  postconciliar: 2575/2581 references resolved (99.8%)",
-                "  roman-1962: 1466/1469 references resolved (99.8%)",
-                "  roman-pre-1955: 1412/1415 references resolved (99.8%)",
-                "  projection: 39 rules (renumber 12, merge 7, displaced 16, unrecorded 4)",
-                "  unresolved: 12",
+                "douay-rheims: 3868 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
+                "  postconciliar: 2581/2586 references resolved (99.8%)",
+                "  roman-1962: 1622/1626 references resolved (99.8%)",
+                "  roman-pre-1955: 1612/1616 references resolved (99.8%)",
+                "  projection: 43 rules (whole-range 1, renumber 14, merge 7, displaced 16, unrecorded 5)",
+                "  unresolved: 15",
             ),
             "read-only first: `check` rebuilds in memory and reports the same drift, writing nothing",
         ),
         Example(
             "tools/index-bible build --bible douay-rheims --bible-root .scratch/example-bibles",
             (
-                "douay-rheims: 3669 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
-                "  postconciliar: 2575/2581 references resolved (99.8%)",
-                "  roman-1962: 1466/1469 references resolved (99.8%)",
-                "  roman-pre-1955: 1412/1415 references resolved (99.8%)",
-                "  projection: 39 rules (renumber 12, merge 7, displaced 16, unrecorded 4)",
-                "  unresolved: 12",
+                "douay-rheims: 3868 passages -> .scratch/example-bibles/douay-rheims/index.yaml",
+                "  postconciliar: 2581/2586 references resolved (99.8%)",
+                "  roman-1962: 1622/1626 references resolved (99.8%)",
+                "  roman-pre-1955: 1612/1616 references resolved (99.8%)",
+                "  projection: 43 rules (whole-range 1, renumber 14, merge 7, displaced 16, unrecorded 5)",
+                "  unresolved: 15",
             ),
             "WRITES an index and one JSON fragment a chapter, and refuses with exit 2 if this "
             "edition's projection cannot be derived. --bible-root here is untracked; the "

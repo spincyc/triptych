@@ -36,13 +36,13 @@ EXAMPLES = {
         Example(
             "tools/source-inventory check",
             (
-                "source-inventory valid: publications=152 source_surface_files=2885 owners=12",
+                "source-inventory valid: publications=347 source_surface_files=13647 owners=21",
             ),
         ),
         Example(
             "tools/source-inventory --root . check",
             (
-                "source-inventory valid: publications=152 source_surface_files=2885 owners=12",
+                "source-inventory valid: publications=347 source_surface_files=13647 owners=21",
             ),
             "--root belongs before the verb: it selects the repository the inventory describes",
         ),
@@ -79,7 +79,7 @@ EXAMPLES = {
         Example(
             "tools/source-inventory check",
             (
-                "source-inventory valid: publications=152 source_surface_files=2885 owners=12",
+                "source-inventory valid: publications=347 source_surface_files=13647 owners=21",
             ),
             "read-only first: `check` reports the inventory `classify` reads",
         ),
@@ -94,7 +94,7 @@ EXAMPLES = {
         Example(
             "tools/source-inventory check",
             (
-                "source-inventory valid: publications=152 source_surface_files=2885 owners=12",
+                "source-inventory valid: publications=347 source_surface_files=13647 owners=21",
             ),
             "read-only first: `check` says whether a refresh would change anything",
         ),

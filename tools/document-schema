@@ -73,7 +73,7 @@ EXAMPLES = {
                 "profile = \"guidance/articles.md\"",
                 "source_format = \"latex\"",
                 "entrypoint = \"main.tex\"",
-                "... 86 more lines",
+                "... 81 more lines",
             ),
             "the canonical manifest in TOML",
         ),
@@ -88,14 +88,14 @@ EXAMPLES = {
                 "biography  guidance/biographies.md",
                 "history-parish  guidance/history/historical-accounts.md",
                 "history-translation  guidance/history/historical-accounts.md",
-                "... 31 more lines",
+                "... 38 more lines",
             ),
             "every registered genre and its owning profile",
         ),
         Example(
             "tools/document-schema types --json",
             (
-                "{\"status\":\"ok\",\"types\":[{\"catalog\":\"library/faith.md\",\"kind\":\"article-faith\",\"patterns\":[\"articles/faith/*\"],\"profile\":\"guidance/articles.md\",\"required_roles\":[... [+16447 chars]",
+                "{\"status\":\"ok\",\"types\":[{\"catalog\":\"library/faith.md\",\"kind\":\"article-faith\",\"patterns\":[\"articles/faith/*\"],\"profile\":\"guidance/articles.md\",\"required_roles\":[... [+20846 chars]",
             ),
             "the machine-readable genre registry",
         ),
@@ -122,14 +122,14 @@ EXAMPLES = {
         Example(
             "tools/document-schema identities --provider gpt --document articles/faith/ontological-vertigo --json",
             (
-                "{\"content\":{\"inputs\":[\"src/common/preamble.tex\",\"src/gpt/articles/faith/ontological-vertigo/generation-metadata.tex\",\"src/gpt/articles/faith/ontological-vertigo... [+12049 chars]",
+                "{\"content\":{\"inputs\":[\"src/common/preamble.tex\",\"src/gpt/articles/faith/ontological-vertigo/generation-metadata.tex\",\"src/gpt/articles/faith/ontological-vertigo... [+18745 chars]",
             ),
             "source, evidence-metadata and render identities for one owner",
         ),
         Example(
             "tools/document-schema identities --provider claude --document articles/faith/ontological-vertigo --json",
             (
-                "{\"content\":{\"inputs\":[\"src/claude/articles/faith/ontological-vertigo/generation-metadata.tex\",\"src/claude/articles/faith/ontological-vertigo/main.tex\",\"src/clau... [+13155 chars]",
+                "{\"content\":{\"inputs\":[\"src/claude/articles/faith/ontological-vertigo/generation-metadata.tex\",\"src/claude/articles/faith/ontological-vertigo/main.tex\",\"src/clau... [+39173 chars]",
             ),
             "source, evidence-metadata and render identities for one owner",
         ),

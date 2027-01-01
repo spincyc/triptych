@@ -73,8 +73,10 @@ EXAMPLES = {
             "liturgy/roman-rite/1962/propers/temporal/"
             "05-vigil-of-the-nativity --count",
             (
-                "concise study: 4,144 words (overview 129, themes 907, commentary 3,108); takes 3,200 to 5,000",
+                "expansive study: 8,918 words of exposition; planned for 6,000 to 10,000",
+                "concise study: 5,144 words (overview 229, themes 1,207, commentary 3,708); takes 3,200 to 5,000",
                 "overlap with the study: 4.4%; limit 15%",
+                "homily: 1,476 spoken words; planned for 1,300 to 1,700",
                 "homily note: 528 words; takes at most 250",
             ),
             "what companion-length and companion-overlap measure, for a leaf "
@@ -145,7 +147,7 @@ EXAMPLES = {
             "liturgy/roman-rite/1962/propers/temporal/"
             "50-tenth-after-pentecost --check chronology-claims-supported",
             (
-                "chronology-claims-supported: 13 generated orientation rows with exact passage reach and complete candidates",
+                "chronology-claims-supported: 14 generated orientation rows with exact passage reach and complete candidates",
             ),
             "a leaf on a document type carries the chronology record its "
             "generated date page is built from, so the check holds every "
@@ -183,9 +185,13 @@ EXAMPLES = {
                 "chronology-claims-supported",
                 "chronology-record-current",
                 "citation-format",
+                "companion-length",
+                "companion-overlap",
                 "english-leakage",
                 "house-voice",
                 "identifiers-resolve",
+                "interpretation-names",
+                "production-vocabulary",
                 "proposal-fields",
                 "provenance-matches-run",
                 "quotation-sources",

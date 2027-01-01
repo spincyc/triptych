@@ -24,16 +24,16 @@ EXAMPLES = {
         Example(
             "tools/check-proper-components",
             (
-                "Proper component manifests valid: 20.",
+                "Proper component manifests valid: 118.",
             ),
         ),
         Example(
             "tools/check-proper-components --list-synthesis",
             (
-                "liturgy/roman-rite/1962/propers/temporal/49-ninth-after-pentecost-synthesis",
-                "liturgy/roman-rite/1962/propers/temporal/50-tenth-after-pentecost-synthesis",
-                "liturgy/roman-rite/1962/propers/temporal/51-eleventh-after-pentecost-synthesis",
-                "... 17 more lines",
+                "liturgy/roman-rite/1962/es-us/propers/temporal/01-first-sunday-of-advent-synthesis",
+                "liturgy/roman-rite/1962/es-us/propers/temporal/02-second-sunday-of-advent-synthesis",
+                "liturgy/roman-rite/1962/es-us/propers/temporal/03-third-sunday-of-advent-synthesis",
+                "... 115 more lines",
             ),
             "prints the synthesis leaf ids instead of the count",
         ),

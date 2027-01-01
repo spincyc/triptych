@@ -39,15 +39,15 @@ EXAMPLES = {
             (
                 "calendar-ics ok: 385 subjects, 406 verified public-domain meditations, 28 groups (2027-2027)",
                 "  roman-1962: 1y, 365 primary, 129 secondary (494 total)",
-                "  postconciliar-universal: 1y, 365 primary, 97 secondary (462 total)",
-                "  postconciliar-sunday-transfers: 1y, 365 primary, 98 secondary (463 total)",
+                "  postconciliar-universal: 1y, 365 primary, 108 secondary (473 total)",
+                "  postconciliar-sunday-transfers: 1y, 365 primary, 109 secondary (474 total)",
             ),
             "verifies all saint biographical blurbs, verbatim public-domain meditations, and rubrical derivation",
         ),
         Example(
             "tools/calendar-ics check --language en-US --first 2027 --last 2027 --json",
             (
-                "{\"counts\":{\"groups_covered\":28,\"meditations\":406,\"postconciliar_links\":242,\"roman_1962_links\":366,\"subjects\":385},\"first\":2027,\"last\":2027,\"profiles\":[{\"calendar\":\"roman-1962\",\"edition\":\"Roman Missal, 1962 typical edition\",\"primary_events\":365,\"profile\":\"roman-1962\",\"secondary_events\":129,\"total_events\":494,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-universal\",\"secondary_events\":97,\"total_events\":462,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-sunday-transfers\",\"secondary_events\":98,\"total_events\":463,\"years\":1}],\"status\":\"ok\",\"v\":1}",
+                "{\"counts\":{\"groups_covered\":28,\"meditations\":406,\"postconciliar_links\":242,\"roman_1962_links\":367,\"subjects\":385},\"first\":2027,\"last\":2027,\"profiles\":[{\"calendar\":\"roman-1962\",\"edition\":\"Roman Missal, 1962 typical edition\",\"primary_events\":365,\"profile\":\"roman-1962\",\"secondary_events\":129,\"total_events\":494,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-universal\",\"secondary_events\":108,\"total_events\":473,\"years\":1},{\"calendar\":\"postconciliar\",\"edition\":\"Roman Missal, 2002 third typical edition, 2008 emended reprint\",\"primary_events\":365,\"profile\":\"postconciliar-sunday-transfers\",\"secondary_events\":109,\"total_events\":474,\"years\":1}],\"status\":\"ok\",\"v\":1}",
             ),
         ),
     ),
@@ -79,7 +79,7 @@ EXAMPLES = {
         Example(
             "tools/calendar-ics generate --profile postconciliar-universal --first 2027 --last 2027 --out .scratch/example-ics --json",
             (
-                "{\"files\":[{\"bytes\":845388,\"events\":462,\"file\":\"postconciliar-universal-2027.ics\",\"profile\":\"postconciliar-universal\",\"span\":\"2027\"}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
+                "{\"files\":[{\"bytes\":870377,\"events\":473,\"file\":\"postconciliar-universal-2027.ics\",\"profile\":\"postconciliar-universal\",\"span\":\"2027\"}],\"files_written\":1,\"first\":2027,\"last\":2027,\"status\":\"ok\",\"v\":1}",
             ),
         ),
     ),
