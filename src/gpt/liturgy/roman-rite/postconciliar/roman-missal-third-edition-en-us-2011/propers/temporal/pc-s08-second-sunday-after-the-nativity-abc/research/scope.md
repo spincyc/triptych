@@ -157,3 +157,8 @@ is a secondary cross-check on the verse list only.
 - Augustine, *Tractates on John* I and III, registered Sophia
   Scriptura PL 35 Latin transcription, on John 1:1, 16–18. Gibb's
   English is used for these passages.
+- Augustine, [*De Trinitate* VII.3.4](https://la.wikisource.org/wiki/De_Trinitate_(Augustinus)_(Migne))
+  and [*De vera religione* 16.30](https://la.wikisource.org/wiki/De_Vera_Religione),
+  Latin Wikisource transcriptions. Close verbal parallels to Rabanus
+  on Ecclesiasticus 24:12 and 24:16 respectively. The study draws
+  on his application to Sirach. No line of transmission is assumed.

@@ -17,13 +17,15 @@ he insists on preserving.
 his fellow heirs, whose common possession of him leaves each with
 the whole gift.
 
-**Augustine.** At “as many as received him” he pictures the owner
-of an estate. Adoption can supply an heir to the childless. An only
-child, on the other hand, might welcome the prospect of having no
-one with whom to divide the goods. That expectation fails with the
-Son through whom all things were made. He loosens the sins that
-impede adoption and gives the freed a share in his inheritance.
-What prevents the shares from shrinking? Augustine sets the nations
+**Augustine.** At “as many as received him” he asks what the Son
+gave those who received him. A childless man may adopt an heir.
+A father with one son may rejoice that his son will inherit the
+whole estate undivided. God sends his only Son, through whom he
+made all things, so that the Son may have adopted brothers. The
+Son himself frees them from the sins that hinder their adoption
+and makes them his fellow heirs. He has no fear of sharing his
+inheritance. However many possess it, it never shrinks.
+How can that be? Augustine sets the nations
 promised to the Son in Psalm 2 beside the Lord taken as one's portion
 in Psalm 15. The heirs are the Son's possession and he is theirs.
 Grace gives them what belongs to him by birth (`aug-heirs`).
@@ -101,11 +103,15 @@ turned and enlightened by her. He also brings forward John 1:14.
 Christ became man. At the phrase about creation before the ages he
 refers the priority to God's foreknowledge and purpose concerning
 the Incarnation (`rabanus-created`, `rabanus-before`). Finally,
-under Wisdom taking root, he insists that the coeternal Son took
-the whole man. The nature assumed had to be the one needing release
-(`rabanus-root`). For him visibility by itself cannot account for the
-gift. His theological reading presupposes the Latin words of
-Sirach. Keep it distinct from translation.
+under Wisdom taking root, he explains what the coeternal Son showed
+people so bound to their senses that their minds could not see
+the truth. Even an ethereal body could have made him visible.
+By appearing as a true man he showed how high human nature stands
+among creatures. He took the whole man because the very nature he
+assumed was the one he came to free (`rabanus-root`). Credit
+Rabanus with applying these arguments to the Latin text of Sirach.
+Keep that application distinct from translation and from any claim
+that the arguments originated with him.
 
 **Augustine.** The world changes sense within John 1:10, as “house”
 can mean walls or inhabitants. By love people make a home for the

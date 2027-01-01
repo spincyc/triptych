@@ -48,3 +48,22 @@ Sunday. The full emended Latin Missal remains uncollated.
 Of 53 bindings, 17 refer to existing shared commentary passages.
 The four new sections await print comparison and review for admission.
 Thirty sources serve other purposes and two chant books remain leads.
+
+## Research, iteration 1
+
+GPT-6 via Codex, high effort per packet, other settings unexposed.
+On January 1, 2027 I checked Augustine's household example against
+Gibb, Tractate II.13. The revised plan gives the father the joy of
+leaving his son the whole estate, then distinguishes God's sending
+the Son from the Son's willingness to share his inheritance. I also
+restored the argument about visibility in Rabanus on Ecclesiasticus
+24:16 from the registered Latin, translated the restored lines and
+checked the Augustinian parallels listed in the scope. The study uses
+Rabanus's application to Sirach. The parallels alone cannot establish
+how the wording reached him.
+
+The source pack passed with 28 entries and 22 comparisons against
+held texts. I checked the 28 chronology rows against the appointed
+verses and the date labels in the annotations. The previous limits
+on print collation remain. Context has 512 words, scope 1,457 and
+the plan 1,671.
