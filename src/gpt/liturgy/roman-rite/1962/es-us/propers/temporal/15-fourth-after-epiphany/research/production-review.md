@@ -41,3 +41,11 @@ gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto asignado. Los demás aj
 Comparé las dos interpretaciones a partir de lo que significa despertar a Jesús en la barca y en el corazón del ofendido. Conservé las dos traducciones propias del estudio y la atribución indirecta a Beda por medio de Lapide. Los once textos que intervienen en la comparación ya figuraban en su lista de componentes.
 
 Pasaron las comprobaciones de estructura, contenido y pasajes y la conversión web. Cotejé las 26 entradas de la hoja con los quince pasajes. Las veinte notas tienen marca. Inspeccioné en la página convertida las tablas iniciales, las dos citas, los títulos y las referencias. No preparé una edición impresa.
+
+## Derive-homily, iteration 0 — 2027-01-01
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto asignado. Los demás ajustes y la revisión del servidor no son visibles. Redacté la homilía para una asamblea parroquial de adultos y la nota con sus referencias. El recuento de preflight dio 1398 palabras para la predicación y 187 para la nota. La duración estimada es de 10 a 11 minutos a un ritmo de 130 a 140 palabras por minuto. Leí la homilía como para proclamarla, sin cronometrar la lectura.
+
+Mateo refiere que Jesús mandó a los vientos y al mar y que le obedecieron, sin transcribir la orden. En la Epístola sí conocemos el mandato que nos toca obedecer. El caso del trabajador a quien le quitan dos días de trabajo es un ejemplo del predicador. La petición por la casa del ofensor durante el Ofertorio relaciona la medida del amor al prójimo con la oración de Cristo por quienes lo crucificaban.
+
+Pasaron las comprobaciones de estructura, contenido y pasajes y la conversión web. Los cuatro textos empleados ya figuraban en el componente de la homilía. Cotejé las 21 entradas de la hoja con los textos de la Misa y los seis pasajes de Agustín y Crisóstomo. Leí la página convertida, con la nota y las referencias. No preparé una edición impresa.

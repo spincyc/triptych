@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "a471bd9dfc51dcd9"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 2
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,31 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "a471bd9dfc51dcd9"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:48"
+problem = "«Belarmino entiende que los pueblos y sus reyes se convertirán» recoge el futuro del salmo, pero puede dar a entender que para el comentarista esa conversión estaba aún pendiente. En Vivès II, p. 182, al comentar el v. 16, dice que ve cumplida la profecía antes de explicarla en futuro. En el v. 17 sitúa en el porvenir la manifestación gloriosa del Juez."
+required_result = "Distinguir el anuncio del salmo de lo que Belarmino espera aún. Por ejemplo, «En el temor que anuncia el salmo del Gradual, san Roberto Belarmino reconoce la veneración de los pueblos y los reyes convertidos a Jesucristo». En la línea 51 podría decirse «podemos honrar desde ahora en el Hijo esa majestad de la que habla el Gradual»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:101"
+problem = "Se pasa de la pregunta de los vecinos de Nazaret al «testimonio» que explican Beda y Lapide sin aclarar de dónde viene ese término. El lector que consulte la única Biblia citada en las Referencias encontrará «todos le daban elogios» en Torres Amat. El estudio extenso sí identifica la diferencia que motiva la pregunta."
+required_result = "Se puede aclarar el origen de la palabra al resumir Lc 4, 22. Por ejemplo, «Los vecinos de Nazaret se preguntan si Jesús es el hijo de José. Donde Torres Amat dice que “todos le daban elogios”, la Vulgata dice que todos daban testimonio de él». Si se cita la expresión, usar comillas españolas en el texto y añadir a las Referencias la Vulgata clementina que identifica el estudio."
