@@ -17,3 +17,11 @@ GPT-6, Codex, esfuerzo alto. Los demás ajustes no están expuestos. Comprobé l
 Registré tres imágenes del sermón 62 de Agustín y once extractos latinos cotejados en las columnas 415–417. Conservé el latín de *De doctrina Christiana* sin las plantillas de Wikisource. Distinguí las líneas del texto conservado y las de la fuente en ese tratado y en el Sal 117. El cotejo automático alcanza 21 pasajes. Para los otros tres leí las imágenes de Guéranger, pp. 643, 645 y 647. Su copia digital de 2020 se identifica por la suma del PDF. Sigue sin comprobarse el año de impresión.
 
 Cinco pasajes tienen ya entrada en el comentario común. Para los doce casos aplazados anoté los límites bíblicos y las comprobaciones pendientes. Los otros 32 registros corresponden a los textos y su cotejo. No había observaciones anteriores.
+
+## research, iteración 1
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0. La revisión del servidor y los demás ajustes no están expuestos. Cotejé en el griego de las *Homilías sobre Mateo* XXV y XXVI el paso del asombro de la multitud a la súplica del leproso, la negación en la oferta de Jesús y el comparativo sobre los gentiles. Comprobé también la división de los apartados en *NPNF* I.10. Conservo las grafías del testigo electrónico, incluido *τούτοι*. El comparativo es de Crisóstomo.
+
+Distinguí las peticiones de la Colecta y la Poscomunión de los vínculos que propone el estudio con Mt 8. Volví a los nn. 307, 311 y 315 del Misal y corregí la puntuación del Prefacio según la p. 293, n.º 1082. En Agustín precisé las escenas de Lucas en el *Sermón* 62 y amplié el extracto del Sal 78 (79), §14, con su explicación de las ascuas y la referencia a Ap 6,9–10.
+
+El plan tiene 1774 palabras. El control de los 24 pasajes cotejó 21 con los textos registrados. Para las tres imágenes de Guéranger sigue vigente el cotejo de la etapa anterior. Volví a ejecutar los dos comandos de cronología y repasé las 17 filas, sin cambios. No hubo descargas nuevas.
