@@ -17,3 +17,11 @@ Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
 I matched the three Missal scans to their recorded hashes and the Pustet extract to the uncorrected OCR. I compared all seventeen excerpts in order with the registered transcriptions or the lines of the two English volumes, allowing for white space and marked omissions. I narrowed the line references for Augustine’s Sermon XXIII to the numbered sections and linked the Matthew homily to Chrysostom’s constituent work in NPNF I.10.
 
 The thirty-eight bindings include the books, the witnesses to the publication limits and the sources of the chronology table. For the chronology I used the shared evidence records, with a direct reading of the article text for Corbett and Maas. I did not retrieve the restricted sources anew. Ten commentary passages already have shared Scripture links. The two Gospel homilies await separate English passage records. No new external source was needed.
+
+## Research, iteration 1, 1 January 2027
+
+Codex, GPT-6, high effort as assigned. Other runtime settings were unexposed.
+
+I matched both Missal scans to their registered hashes and checked no. 328 across pp. 47–48 of the 1962 Missal (PDF 128–129) at 200 and 400 dpi. Pustet p. 43 agrees. I removed the comma after *vosmetipsos* from the appointed Latin. The Clementine has the comma. I left both biblical witnesses unchanged.
+
+I revised the second interpretation to keep the condition in Colossians 3:13 and the call to forgive before the instruction in song in 3:16. The plan now has 1,368 words. Both chronology commands reported current files. I checked the seventeen rows against the verses and shared chronology records. The source pack check compared all seventeen passages with the held texts. No new sources were needed.

@@ -33,7 +33,7 @@ T p. 47 prints through *in unitate.* P p. 42 cues *Per Dominum.*
 
 T pp. 47–48, P p. 43. Lectio Epistolae beati Pauli Apostoli ad Colossenses. Colossians 3:12–17.
 
-**Latin.** Fratres: Induite vos sicut electi Dei, sancti, et dilecti, viscera misericordiae, benignitatem, humilitatem, modestiam, patientiam: supportantes invicem, et donantes vobismetipsis, si quis adversus aliquem habet querelam: sicut et Dominus donavit vobis, ita et vos. Super omnia autem haec, caritatem habete, quod est vinculum perfectionis: et pax Christi exsultet in cordibus vestris, in qua et vocati estis in uno corpore: et grati estote. Verbum Christi habitet in vobis abundanter, in omni sapientia, docentes, et commonentes vosmetipsos, psalmis, hymnis, et canticis spiritualibus, in gratia cantantes in cordibus vestris Deo. Omne, quodcumque facitis in verbo aut in opere, omnia in nomine Domini Iesu Christi, gratias agentes Deo et Patri per Iesum Christum Dominum nostrum.
+**Latin.** Fratres: Induite vos sicut electi Dei, sancti, et dilecti, viscera misericordiae, benignitatem, humilitatem, modestiam, patientiam: supportantes invicem, et donantes vobismetipsis, si quis adversus aliquem habet querelam: sicut et Dominus donavit vobis, ita et vos. Super omnia autem haec, caritatem habete, quod est vinculum perfectionis: et pax Christi exsultet in cordibus vestris, in qua et vocati estis in uno corpore: et grati estote. Verbum Christi habitet in vobis abundanter, in omni sapientia, docentes, et commonentes vosmetipsos psalmis, hymnis, et canticis spiritualibus, in gratia cantantes in cordibus vestris Deo. Omne, quodcumque facitis in verbo aut in opere, omnia in nomine Domini Iesu Christi, gratias agentes Deo et Patri per Iesum Christum Dominum nostrum.
 
 **D.**
 
