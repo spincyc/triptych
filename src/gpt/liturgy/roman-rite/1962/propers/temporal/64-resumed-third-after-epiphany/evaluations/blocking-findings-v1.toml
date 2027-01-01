@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "f01fc1e85581ddd7"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 0
+advisory_count = 1
 observation_count = 0
 
 [[stages]]
@@ -80,3 +80,23 @@ standing = 0
 accepted_count = 0
 advisory_count = 0
 observation_count = 0
+
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "f01fc1e85581ddd7"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 1
+observation_count = 0
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/90-apparatus.tex:18"
+problem = "The last sentence of Jerome’s combined reference can be read as applying the Matthew transcription’s license to the Jeremiah excerpts too. The source records distinguish the public-domain Reiter text from the licensed Matthew transcription."
+required_result = "Name the Matthew commentary in the license sentence, as the expansive references do. For example, “The Latin excerpts from the Commentary on Matthew and their English renderings share the transcription’s Creative Commons Attribution-ShareAlike 4.0 International license.”"
