@@ -116,3 +116,21 @@ Psalm 129 to the existing Latin passage and recorded its place in the
 shared commentary at verse 4. Checked the hash of the registered text
 and compared the excerpt with line 6. The Vivès page references follow
 the passage record. I did not reopen the scan.
+
+## Author-study, iteration 1
+
+1 January 2027. GPT-6, Codex, high effort as specified in the packet.
+Other settings unexposed. Checked Jeremiah 29:4–7, Romans 13:6–8 and
+Psalm 129 in the registered Challoner text. Restored the commands to
+the exiles and corrected the direction of the payments in Romans.
+Set Bellarmine’s reason for reading verse 4 as an assurance of pardon
+beside Augustine’s account of the sacrifice. Updated the references
+and the second interpretation’s authors. In the converted study each
+list of four senses now has its own subsection at the close of the
+interpretation.
+
+The source check, content preflight, passage check and web conversion
+passed. Preflight counted 7,133 words of exposition. Read all 32
+worksheet entries against the sixteen passages and the recorded Missal
+rule. There were no unmarked notes. The collation and registration
+above stand. No print or independent review at this stage.
