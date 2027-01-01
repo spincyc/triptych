@@ -276,3 +276,33 @@ Code harness subagent, dispatched effort high. It repairs the first research rev
   `research/source-bindings.toml` do not name their keys yet, and the one for Lapide on
   Lk 2:2 still speaks of answers that he reports. They belong to source registration.
 - Guéranger's English of 1868 was read only in its machine text, and is not bound.
+
+## Author-study, run `7a02d1df8763eba4`, iteration 0 (1 January 2027)
+
+Workflow `proper-study` v27. Model Claude Opus 5.6 (`claude-opus-5-6`), a Claude
+Code harness subagent, dispatched effort high.
+
+**Written.** The expansive study anew from `research/interpretations.md` and
+`research/source-pack.toml`. Exposition: 9,956 words by
+`tools/tpt check-content-preflight --count`, where the v26 study had 13,938.
+
+- `sections/00-apertura.tex`, `10-cada-texto.tex`, the four interpretations `20` to `50`,
+  `60-comparacion.tex` and `90-alcance-y-referencias.tex`. Every report of a source carries
+  its key of the pack; 116 marks.
+- `sections/05-textos.tex` keeps the Latin, the loci, the labels and the quotations of the
+  v26 study. Its notes of interpretation were cut, because each text is now explained once,
+  in `10-cada-texto.tex`.
+- `proper-components.toml` pins `argued-elements-v1`. Each interpretation lists only the
+  texts its argument uses, and the authors it names. The lists of the concise commentary and
+  of the homily are provisional, for their authors to correct.
+- `publication.toml`, `web-edition.toml` and `generation-metadata.tex`.
+
+**Compared.** The source worksheet was read through, each sentence beside its passage.
+
+**Limits for a later worker.**
+
+- Left out for room, though in the pack: Ambrose on the clothing of Ps 92, Augustine's sermon
+  193, Augustine on Ps 88:12, Schuster's date for the Preface and *Communicantes*, Guéranger
+  on the prayers, and Schuster on the day Postcommunion.
+- The study was converted to its web text. No PDF was made, so its pages are not counted.
+- No page of a printed source was opened at this stage; the passages are those of the pack.

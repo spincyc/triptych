@@ -4,6 +4,7 @@ authority_contract = "authority-standing-v1"
 appointed_text_completeness = "complete"
 presentation_contract = "interpretive-pagination-v1"
 chronology_presentation = "orientation-v4"
+coverage_contract = "argued-elements-v1"
 # The thirty-five keys of propers/verified.md in liturgical order: the Mass of
 # the night, the Preface and Communicantes common to the three, the Mass of the
 # dawn with the commemoration of St Anastasia, and the Mass of the day.
@@ -23,7 +24,7 @@ path = "sections/00-apertura.tex"
 modes = ["research"]
 depends_on = []
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/source-pack.toml"]
 
 [[components]]
 key = "appointed-texts"
@@ -41,7 +42,7 @@ path = "sections/10-cada-texto.tex"
 modes = ["research"]
 depends_on = ["appointed-texts"]
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "two-births"
@@ -49,8 +50,8 @@ kind = "interpretive-lane"
 path = "sections/20-dos-nacimientos.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["night-introit", "night-gradual", "night-gospel", "night-communion", "dawn-gospel", "day-introit", "day-gospel"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "light-seen"
@@ -58,8 +59,8 @@ kind = "interpretive-lane"
 path = "sections/30-la-luz-que-se-deja-ver.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["night-epistle", "night-gospel", "preface", "dawn-introit", "dawn-collect", "dawn-epistle", "day-gospel"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "exchange"
@@ -67,8 +68,8 @@ kind = "interpretive-lane"
 path = "sections/40-el-intercambio.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["night-gradual", "night-gospel", "night-secret", "dawn-epistle", "day-gospel", "day-postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "king-comes"
@@ -76,8 +77,8 @@ kind = "interpretive-lane"
 path = "sections/50-el-rey-viene.tex"
 modes = ["research"]
 depends_on = ["each-element"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["night-gospel", "night-offertory", "dawn-introit", "dawn-gradual", "day-introit", "day-offertory"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "comparison"
@@ -86,7 +87,7 @@ path = "sections/60-comparacion.tex"
 modes = ["research"]
 depends_on = ["two-births", "light-seen", "exchange", "king-comes"]
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md"]
+references = ["format.tex", "research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "scriptural-date-location"
@@ -104,7 +105,7 @@ path = "sections/90-alcance-y-referencias.tex"
 modes = ["research"]
 depends_on = []
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml"]
+references = ["format.tex", "propers/verified.md", "research/context.md", "research/scope.md", "research/interpretations.md", "research/renderings.toml", "research/source-bindings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-inventory"
@@ -122,7 +123,7 @@ path = "sections/sintesis/02-panorama.tex"
 modes = ["synthesis"]
 depends_on = ["concise-inventory"]
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md"]
+references = ["format.tex", "research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-date-location"
@@ -140,7 +141,7 @@ path = "sections/sintesis/04-temas.tex"
 modes = ["synthesis"]
 depends_on = ["concise-overview"]
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md"]
+references = ["format.tex", "research/interpretations.md", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-commentary"
@@ -148,8 +149,8 @@ kind = "integrated-commentary"
 path = "sections/sintesis/10-comentario.tex"
 modes = ["synthesis"]
 depends_on = ["concise-themes"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml"]
+element_keys = ["night-introit", "night-epistle", "night-gradual", "night-gospel", "night-offertory", "night-secret", "preface", "night-communion", "dawn-introit", "dawn-collect", "dawn-epistle", "dawn-gradual", "dawn-gospel", "day-introit", "day-gospel", "day-offertory", "day-postcommunion"]
+references = ["format.tex", "research/interpretations.md", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "concise-apparatus"
@@ -158,7 +159,7 @@ path = "sections/sintesis/90-aparato.tex"
 modes = ["synthesis"]
 depends_on = []
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+references = ["format.tex", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "homily-body"
@@ -166,8 +167,8 @@ kind = "homily"
 path = "sections/homilia/10-homilia.tex"
 modes = ["homily"]
 depends_on = []
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml"]
+element_keys = ["night-gospel", "night-offertory", "day-gospel"]
+references = ["format.tex", "propers/verified.md", "research/interpretations.md", "research/renderings.toml", "research/source-pack.toml"]
 
 [[components]]
 key = "homily-note"
@@ -176,47 +177,43 @@ path = "sections/homilia/90-nota.tex"
 modes = ["homily"]
 depends_on = ["homily-body"]
 element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
-references = ["format.tex", "research/scope.md", "research/renderings.toml"]
+references = ["format.tex", "research/scope.md", "research/renderings.toml", "research/source-pack.toml"]
 
-# element_keys: each interpretation uses all thirty-five texts, and each lane
-# lists them all. A text stands in the study where the argument of the
-# interpretation needs it: some are explained at length, some serve an argument
-# in a sentence or a clause, and texts that say the same stand together. The
-# three prayers of St Anastasia are met together and briefly in each. The
-# treatment of each text by itself is in sections/10-cada-texto.tex, where short
-# prayers and chants of one Mass share a heading that names them.
+# Each interpretation lists the appointed texts its argument uses. Every text is
+# explained by itself in sections/10-cada-texto.tex. The concise commentary and the
+# homily are not written yet; their authors correct these lists to what they use.
 [[lanes]]
 key = "two-births"
-authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "Bernard of Clairvaux", "Thomas Aquinas", "Robert Bellarmine", "John Chrysostom", "Bede", "Hilary of Poitiers", "Justin Martyr", "Leo the Great", "Cyril of Alexandria", "John Beleth", "Prosper Guéranger", "Gregory of Nazianzus", "Rupert of Deutz", "Honorius Augustodunensis"]
-carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "Bernard of Clairvaux", "Thomas Aquinas", "Robert Bellarmine", "John Chrysostom"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "Bernard of Clairvaux", "John Chrysostom", "Hilary of Poitiers", "Justin Martyr", "Robert Bellarmine", "Thomas Aquinas", "Prosper Guéranger"]
+carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "Bernard of Clairvaux"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/source-bindings.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
+element_keys = ["night-introit", "night-gradual", "night-gospel", "night-communion", "dawn-gospel", "day-introit", "day-gospel"]
 component_keys = ["two-births"]
 
 [[lanes]]
 key = "light-seen"
-authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "John Chrysostom", "Leo the Great", "Gregory of Nazianzus", "Bede", "Thomas Aquinas", "Bernard of Clairvaux", "Robert Bellarmine", "Theodoret of Cyrus", "Honorius Augustodunensis"]
-carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Jerome", "John Chrysostom", "Leo the Great", "Gregory of Nazianzus", "Bede", "Thomas Aquinas"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["John Chrysostom", "Augustine of Hippo", "Bede", "Thomas Aquinas", "Bernard of Clairvaux", "Ambrose of Milan", "Gregory of Nazianzus", "Leo the Great", "Honorius Augustodunensis"]
+carrying_authors = ["John Chrysostom", "Augustine of Hippo", "Bede", "Thomas Aquinas"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/source-bindings.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
+element_keys = ["night-epistle", "night-gospel", "preface", "dawn-introit", "dawn-collect", "dawn-epistle", "day-gospel"]
 component_keys = ["light-seen"]
 
 [[lanes]]
 key = "exchange"
-authors = ["Augustine of Hippo", "Irenaeus of Lyons", "Leo the Great", "Ambrose of Milan", "Gregory the Great", "Cyril of Alexandria", "Bernard of Clairvaux", "Thomas Aquinas", "John of the Cross", "Jerome"]
-carrying_authors = ["Augustine of Hippo", "Irenaeus of Lyons", "Leo the Great", "Ambrose of Milan", "Gregory the Great", "Cyril of Alexandria"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Irenaeus of Lyons", "Augustine of Hippo", "Ambrose of Milan", "Gregory the Great", "Leo the Great", "Bernard of Clairvaux", "Bede", "John of the Cross"]
+carrying_authors = ["Irenaeus of Lyons", "Augustine of Hippo", "Ambrose of Milan", "Leo the Great"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/source-bindings.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
+element_keys = ["night-gradual", "night-gospel", "night-secret", "dawn-epistle", "day-gospel", "day-postcommunion"]
 component_keys = ["exchange"]
 
 [[lanes]]
 key = "king-comes"
-authors = ["Augustine of Hippo", "Ambrose of Milan", "Robert Bellarmine", "Gregory of Nazianzus", "Bede", "Irenaeus of Lyons", "Gregory the Great", "Bernard of Clairvaux", "Jerome", "Cyril of Alexandria", "Cyril of Jerusalem", "John Chrysostom", "Thomas Aquinas", "Leo the Great", "Cassiodorus", "Rupert of Deutz", "Sicard of Cremona", "Luis de León"]
-carrying_authors = ["Augustine of Hippo", "Ambrose of Milan", "Robert Bellarmine", "John Chrysostom", "Gregory of Nazianzus", "Irenaeus of Lyons", "Gregory the Great", "Bernard of Clairvaux", "Jerome"]
-sources = ["research/interpretations.md", "research/scope.md", "research/source-bindings.toml", "research/renderings.toml"]
+authors = ["Ambrose of Milan", "Bede", "Irenaeus of Lyons", "Bernard of Clairvaux", "Augustine of Hippo", "Gregory of Nazianzus", "Jerome", "Cyril of Jerusalem", "Gregory the Great", "Cassiodorus", "Robert Bellarmine"]
+carrying_authors = ["Ambrose of Milan", "Bernard of Clairvaux", "Augustine of Hippo", "Robert Bellarmine"]
+sources = ["research/interpretations.md", "research/scope.md", "research/source-pack.toml", "research/source-bindings.toml", "research/renderings.toml"]
 senses = ["literal", "allegorical", "moral", "anagogical"]
-element_keys = ["night-introit", "night-collect", "night-epistle", "night-gradual", "night-alleluia", "night-gospel", "night-offertory", "night-secret", "preface", "communicantes", "night-communion", "night-postcommunion", "dawn-introit", "dawn-collect", "dawn-collect-st-anastasia", "dawn-epistle", "dawn-gradual", "dawn-alleluia", "dawn-gospel", "dawn-offertory", "dawn-secret", "dawn-secret-st-anastasia", "dawn-communion", "dawn-postcommunion", "dawn-postcommunion-st-anastasia", "day-introit", "day-collect", "day-epistle", "day-gradual", "day-alleluia", "day-gospel", "day-offertory", "day-secret", "day-communion", "day-postcommunion"]
+element_keys = ["night-gospel", "night-offertory", "dawn-introit", "dawn-gradual", "day-introit", "day-offertory"]
 component_keys = ["king-comes"]
