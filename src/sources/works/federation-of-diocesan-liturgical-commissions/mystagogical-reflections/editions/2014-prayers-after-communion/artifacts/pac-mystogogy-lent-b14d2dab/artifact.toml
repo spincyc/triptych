@@ -2,15 +2,24 @@ schema = 2
 record_type = "artifact"
 id = "artifact.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2014-prayers-after-communion.pac-mystogogy-lent-b14d2dab"
 edition_id = "edition.federation-of-diocesan-liturgical-commissions.mystagogical-reflections.2014-prayers-after-communion"
-artifact_type = "reflection-pdf"
+artifact_type = "rehosted-pdf"
 media_type = "application/pdf"
 storage = "restricted"
 rights_status = "restricted"
-rights_basis = "ICEL 2010 excerpts in a composite FDLC leaflet. The permission for that publication does not authorize distribution here."
+rights_basis = """
+The rehosted file is a composite of an FDLC compilation, contributor-authored
+reflections and prayers, artwork or images, and embedded Prayers after Communion
+credited to ICEL's 2010 Roman Missal English. It reports approval of the reprint by
+the USCCB Committee on Divine Worship but grants Triptych no right to redistribute
+the composite PDF. The Diocese of Evansville is a delivery host, not an established
+publisher or rightsholder for these exact bytes. No redistribution basis covers every
+layer or the rehosted-byte provenance, so only text-free metadata is tracked.
+"""
 rights_jurisdiction = "United States"
 source_url = "https://www.evdio.org/uploads/2/6/3/0/26308718/pac_mystogogy.lent.pdf"
-provenance = "Compared the FDLC work and existing series by title and prayer. The complete PDF includes Lent II–V and Palm Sunday on PDF pp. 3–7."
+provenance = "Compared the FDLC work and existing series by title and prayer. The complete PDF includes Lent II–V and Palm Sunday on PDF pp. 3–7. On 2026-12-31 the file was fetched again from the recorded URL and its hash matched. The seven rendered page images were read for the title, the Sunday on each page and the credits: cover on PDF p. 1, Lent I on p. 2, the rest as stated. The embedded text layer was used only as a locator."
 retrieved = "2026-12-27"
 sha256 = "b14d2dab5e094379ba0ba6405af1b1435ef3cbfe5b9fa0c0d811c2871b6af809"
 byte_size = 330082
+page_count = 7
 indexable = false
