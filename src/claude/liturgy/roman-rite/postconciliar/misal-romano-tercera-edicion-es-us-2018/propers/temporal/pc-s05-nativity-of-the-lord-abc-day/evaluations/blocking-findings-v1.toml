@@ -49,13 +49,13 @@ provider = "claude"
 run_id = "b354b6f6c72a0887"
 workflow = "proper-study"
 workflow_version = 27
-stage = "research-review"
-iteration = 1
-disposition = "PASS"
-standing = 0
+stage = "study-review"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+standing = 7
 accepted_count = 0
 advisory_count = 18
-observation_count = 5
+observation_count = 6
 
 [[stages]]
 stage = "homily-review"
@@ -83,15 +83,15 @@ observation_count = 5
 
 [[stages]]
 stage = "study-review"
-iteration = 2
-disposition = "PASS"
-run_id = "cff531388314c3e3"
+iteration = 0
+disposition = "CHANGES_REQUIRED"
+run_id = "b354b6f6c72a0887"
 workflow = "proper-study"
-workflow_version = 26
-standing = 0
+workflow_version = 27
+standing = 7
 accepted_count = 0
 advisory_count = 5
-observation_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
@@ -104,6 +104,69 @@ standing = 0
 accepted_count = 0
 advisory_count = 5
 observation_count = 0
+
+[[findings]]
+stage = "study-review"
+id = "STU-001"
+severity = "blocking"
+location = "sections/30-el-nino-rey.tex:23"
+problem = "The Catechism is misreported. The sentence says that n. 441 teaches, of the title given to Israel's past kings («aplicado a esos reyes»), that it does not necessarily mean more than a man. N. 441 (read on the Holy See's page) says two things about two subjects. Of the angels, the people and its kings it says that the title means an adoptive sonship. Only of the promised Messiah-King (1 Cro 17, 13; Sal 2, 7) does it say that the literal sense does not necessarily make him more than human. The source pack has it right (cec-441-445, says). The next sentence (line 26) then claims an agreement that is not there: «Santo Tomás de Aquino ya había notado lo mismo». Aquinas does not speak of what the title means; he says that the words are not wholly fulfilled in David. That is the point made by Benedict XVI just before, not the Catechism's."
+required_result = "Give each statement its own subject, and tie Aquinas to the point he shares. For example, lines 23-24: «El Catecismo enseña que a los reyes de Israel se les llamaba hijos de Dios por adopción. Cuando el salmo da ese título al Rey Mesías prometido, añade, el sentido literal no obliga a pensar que sea más que un hombre (n. 441).» Lines 26-27, placed straight after Benedict XVI: «Santo Tomás de Aquino lo había notado ya de David, el más grande de aquellos reyes: “Esto no se cumple del todo en David, y por eso se entiende de Cristo”.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-002"
+severity = "blocking"
+location = "sections/30-el-nino-rey.tex:89"
+problem = "«A la carne le deja solo el “hoy”» is false of the passage it cites. In the same lines of In Hebraeos 2, 3 (PG 63, read in place) Chrysostom gives the flesh a whole quotation of Hb 1, 5 as well: «τὸ γὰρ, Ἐγὼ ἔσομαι αὐτῷ εἰς Πατέρα, καὶ αὐτὸς ἔσται μοι εἰς Υἱὸν, τῆς ἐνανθρωπήσεώς ἐστι παραστατικόν». The source pack records it (crisostomo-hb-2-hoy, says). The study's answer to Bellarmine rests on this division («Con esa división la prueba de la carta se mantiene»), so a reader is given the hinge of the argument wrongly."
+required_result = "Limit the statement to the first quotation, say what he does with the second, and say on which words the proof then rests. For example: «De esa primera cita refiere a la carne solo el “hoy”. La segunda, “Yo seré Padre suyo”, la entiende de la Encarnación (In Hebraeos 2, 3; traducción propia del griego). Así la prueba de la carta descansa en las palabras “Tú eres mi Hijo”, y el “hoy” queda libre.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-003"
+severity = "blocking"
+location = "sections/30-el-nino-rey.tex:96"
+problem = "«Nadie de los que discuten la palabra pone en duda ninguno de los dos nacimientos» claims an agreement that the chapter itself denies. At lines 61-62 Arius argues from this very word, «hoy», against the eternal birth of the Son. The sentence is also wrong Spanish: before «de los que» the pronoun is «ninguno», not «nadie»."
+required_result = "Confine the agreement to those who share it. For example: «Ninguno de los santos citados aquí pone en duda que el Hijo nació del Padre antes de los siglos y de María en el tiempo.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-004"
+severity = "blocking"
+location = "sections/20-la-palabra-vista.tex:62"
+problem = "Scenes are given details that Scripture and the cited authors do not report. Line 62, «Simeón la vio con sus ojos de anciano»: Luke 2, 25-35 gives no age for Simeon, and neither does Augustine in the passage just quoted (Enarratio 97, 2, read whole). Lines 47-48, «Lo que los centinelas empiezan a ver en Belén»: the paragraph has just said, with Jerome, that the watchmen are the apostles, and no Gospel puts an apostle at Bethlehem."
+required_result = "Say only what the texts say. Line 62: «Simeón la vio con sus propios ojos.» Lines 47-48: «San Pablo lo dice de la visión que aún esperamos. Lo que los apóstoles empezaron a ver en Cristo no se ha acabado todavía.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-005"
+severity = "blocking"
+location = "sections/20-la-palabra-vista.tex:27"
+problem = "«La promesa miraba primero a la vuelta del destierro. Jerónimo ve que llega más lejos» makes Jerome accept a first meaning and extend it. In the passage cited (In Isaiam XIV, on Is 52, 9, read in place) he does the contrary: «de ningún modo estas cosas se dicen del pueblo de los judíos», but of all who would believe through the apostles. He names the captivity and the burnt city, and he does not explain the promise by the return. The source pack says so in its limits (jeronimo-is-52-9)."
+required_result = "Leave the first meaning in the study's own voice and report Jerome's as his own, without repeating his polemic. For example: «La promesa miraba primero a la vuelta del destierro. San Jerónimo no la explica por aquella vuelta. La entiende de la Iglesia, porque quien la hizo ha venido él mismo.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-006"
+severity = "blocking"
+location = "sections/20-la-palabra-vista.tex:5"
+problem = "The response of the psalm is given, not described. research/scope.md and propers/verified.md allow only a description of it, because the Leccionario is reserved. Three places put the whole response into one sentence: 20-la-palabra-vista.tex:4-5 («la asamblea canta que toda la tierra ha visto al Salvador»), 00-apertura.tex:16 («ha contestado con el salmo que toda la tierra ha visto ya al Salvador») and 05-textos.tex:118-119 («a quien ha visto toda la tierra es al “Salvador”»). By the study's own account the response names the «Salvador», has a past tense and speaks of the whole earth, so nothing of it is missing: it can be rebuilt from any of the three. The bishops' page refuses requests and no copy is held here, so the wording was not compared word for word in this review; as the reviewer remembers it, the response is the clause printed at line 5."
+required_result = "Name only the word and the tense that the argument needs, and do not put the clause together. 20:4-5: «Unos minutos después la asamblea canta que eso ya ha sucedido, y a la hora de la Comunión el canto lo repite.» 00:14-16: «Isaías ha prometido a una ciudad en ruinas que la tierra entera verá la salvación de Dios, y la asamblea ha contestado con un salmo que lo da por hecho.» 05:118-119: «La respuesta que canta la asamblea sale del versículo 3. Pone el verbo en pasado y nombra a una persona, el “Salvador”.»"
+repair_target = "study"
+
+[[findings]]
+stage = "study-review"
+id = "STU-007"
+severity = "blocking"
+location = "sections/20-la-palabra-vista.tex:22"
+problem = "A fault that guidance/editorial.md names, questions answered in the next breath, recurs in the three interpretations. In these places the question raises no difficulty and only hands the word to the next author: 20-la-palabra-vista.tex:22 («¿Qué podía levantarlas? Jerónimo contesta…») and :161 («¿Y los discípulos?»); 30-el-nino-rey.tex:116 («¿Por qué ha de pedir lo suyo el Hijo? Quiso pedir…») and :146 («¿Y qué hace el heredero con lo que recibe? San Agustín contesta…»); 40-nacidos-de-dios.tex:107 («¿Y quiénes pueden recibirlo?»). The questions that carry a real difficulty are good and should stay: 20:92, 20:135, 30:49, 40:50, 40:86, 40:128."
+required_result = "Turn these five into statements. 30:146: «San Agustín explica qué hace el heredero con lo que recibe cuando llega al versículo de san Juan sobre los que recibieron el poder de ser hijos de Dios (Jn 1, 12).» 40:107: «San Juan dice que ese poder se dio a cuantos recibieron a la Palabra, y Crisóstomo despliega ese “cuantos”:». 20:22: «Lo que las levantó, según Jerónimo, es lo que cuenta el Evangelio de hoy.»"
+repair_target = "study"
 
 [[advisories]]
 stage = "homily-review"
@@ -171,43 +234,43 @@ required_result = "Name the file, src/sources/calendars/roman-1962/propers.yaml,
 
 [[advisories]]
 stage = "study-review"
-id = "STU-301"
+id = "STU-008"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/40-nacidos-de-dios.tex, line 35 (and 20-la-palabra-vista.tex, line 61)"
-problem = "San Juan Crisóstomo is said to ask who those are that received the Word («se pregunta quiénes son esos que lo recibieron»). In In Ioannem 10, 2 he asks what they obtained (Τίνος δὲ ἔτυχον οὗτοι;) and then gives the list. The list is reported correctly; the question is not his. In section 20 san León likewise «contesta desde Isaías» a question that only the study has put."
-required_result = "Introduce the list without giving him that question, for example: «San Juan Crisóstomo no deja fuera a nadie de los que lo recibieron, y hace la lista:». In section 20, for example: «San León Magno encuentra en Isaías a esos otros.»"
+location = "sections/40-nacidos-de-dios.tex:30"
+problem = "The answer does not meet the question. «¿No será solo una manera de hablar?» asks whether being born of God is real or a figure. Leo's comparison (Sermo 24, 2) answers another doubt, whether it is too wonderful to be believed, and the paragraph ends on that one («ha creído ya lo más difícil»). The doubt about a mere figure is answered later, by Cyril (line 70)."
+required_result = "Ask the question that Leo answers. For example: «¿No será demasiado para creerlo? San León Magno, en un sermón de Navidad, compara los dos caminos…»"
 
 [[advisories]]
 stage = "study-review"
-id = "STU-302"
+id = "STU-009"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/40-nacidos-de-dios.tex, line 175 (Anagógico)"
-problem = "«San Agustín la llama gracia que corona la gracia» joins two statements into a phrase that he does not use. In In Ioannem 3, 10 eternal life is a second grace given for the first, and it is God who crowns his own gifts. The body of the section, lines 149-156, says this correctly."
-required_result = "Give the two statements as he makes them, for example: «San Agustín la llama gracia que se da por la gracia, y dice que en ella Dios corona sus propios dones.»"
+location = "sections/20-la-palabra-vista.tex:170"
+problem = "«La lectura y el último versículo del Evangelio dicen entonces lo mismo» gives the reading what is Chrysostom's. Hb 1, 1-2 says that God has spoken by his Son. It does not say that the Son has seen him; Chrysostom draws that from it (In Hebraeos 1, 1)."
+required_result = "Keep the inference with its author. For example: «Leída con Crisóstomo, la carta dice lo mismo que el último versículo del Evangelio: el que nos habla ahora de Dios es el único que lo ha visto.»"
 
 [[advisories]]
 stage = "study-review"
-id = "STU-303"
+id = "STU-010"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/30-el-nino-rey.tex, line 160 (heading)"
-problem = "The heading «Tu Dios es rey», in quotation marks, has the exact words of the Leccionario at Is 52, 7 and names no source. The study says that this Spanish is reserved and not reproduced, and Torres Amat, its quoted text, has «Reinará luego el Dios tuyo». It is only four words, and the restricted-text check passes."
-required_result = "Use a heading in the study's own words and without quotation marks, for example «Dios es rey» or «Hay rey en Sión»."
+location = "sections/05-textos.tex:133"
+problem = "«[…]» closes Hb 1, 1-2 (line 133) and Hb 1, 3 (line 140), though nothing is left out there. Both blocks agree to the end of the verse with the registered Torres Amat text, and the next block goes straight on. In a reading printed whole, the mark tells the reader that words are missing."
+required_result = "Remove both marks and let the blocks end with Torres Amat's own punctuation."
 
 [[advisories]]
 stage = "study-review"
-id = "STU-304"
+id = "STU-011"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/10-cada-texto.tex, lines 48-49 and 131"
-problem = "Two pronouns make the reader stop. In «el pueblo sabrá quién le hablaba, porque dirá \"aquí estoy\"» the subject of «dirá» could be the people. In «El tercero lo llama commercium» nothing before it is clearly what «lo» stands for."
-required_result = "Name the subject and the thing, for example: «porque Dios dirá \"aquí estoy\"»; «El tercero habla de un commercium, un intercambio en el que él recibe nuestra fragilidad y nosotros su eternidad.»"
+location = "sections/10-cada-texto.tex:236"
+problem = "«nacimiento de Dios» can mean our birth from God or the birth of God at Christmas, and on this feast the reader will first think of the second. It is ambiguous here («Ese nacimiento de Dios lo da por recibido») and in 50-comparacion.tex:37 («Las oraciones acompañan más de cerca al nacimiento de Dios»)."
+required_result = "Say whose birth it is. 10:236: «Da por hecho que hemos nacido de Dios, y pide la vida que no muere.» 50:37: «Las oraciones hablan sobre todo de nuestro nacer de Dios, cuando piden la vida divina en la colecta y la inmortalidad después de comulgar.»"
 
 [[advisories]]
 stage = "study-review"
-id = "STU-305"
+id = "STU-012"
 severity = "advisory"
-location = "src/claude/liturgy/roman-rite/postconciliar/misal-romano-tercera-edicion-es-us-2018/propers/temporal/pc-s05-nativity-of-the-lord-abc-day/sections/20-la-palabra-vista.tex, lines 18-19"
-problem = "«En la traducción de la Misa lo están viendo ya; la tierra entera lo verá.» The second «lo» makes the Lord what the earth will see. In the reading as proclaimed the watchmen see the Lord, and the whole earth will see the salvation that comes from God, as sections 00, 05 and 10 say."
-required_result = "Say what each one sees, for example: «En la traducción de la Misa lo están viendo ya, y la tierra entera verá la salvación.»"
+location = "sections/30-el-nino-rey.tex:101"
+problem = "The scope appendix says that Scripture is quoted from Torres Amat and that each translation of the study's own is marked as such. Three quotations do neither. 30:101, «Pídeme, y te daré las naciones como herencia tuya», is given as the psalm's words, but Torres Amat has «en herencia tuya». 40-nacidos-de-dios.tex:107, «a cuantos la recibieron», is given as what «San Juan dice», but he has «á todos los que le recibieron». 20-la-palabra-vista.tex:190, Augustine's «Preparen los ojos del corazón», has neither a place nor the words «traducción propia»."
+required_result = "Quote Torres Amat or mark the version. For example, 30:101: «El salmo 2 sigue: “Pídeme, y te daré las naciones en herencia tuya” (Sal 2, 8).» 20:189-190: «San Agustín pedía a quienes le oían explicar este salmo que prepararan los ojos del corazón (Enarratio in psalmum 97, 3).»"
 
 [[advisories]]
 stage = "synthesis-review"
@@ -273,3 +336,18 @@ note = "Leo 24, 2 answers 'is it too wonderful to be true?' more than 'is it onl
 stage = "research-review"
 location = "research/source-bindings.toml:575"
 note = "The context of the 1922 prayers says that only the last is today's. Its address differs (quaesumus, omnipotens Deus; today misericors Deus), as scope.md and verified.md now say. The author of the research stage has reported it too. No document depends on it."
+
+[[observations]]
+stage = "study-review"
+location = "sections/20-la-palabra-vista.tex:105"
+note = "«se come con él» is the study's addition to Chrysostom's «convivir» (In Ioannem 12, 1), in a paragraph that begins by reporting him. It misleads nobody, but the concise study and the homily should not credit the meal to him."
+
+[[escalations]]
+stage = "study-review"
+iteration = 0
+id = "STU-013"
+severity = "escalation"
+location = "generated/scriptural-date-location-page.tex"
+problem = "The appendix «Fecha y lugar de los textos bíblicos» is in English: the headings of the table, every row and all the notes, some 2,200 words of the page. Its introduction says so («Por ahora, tanto la tabla como las notas se presentan en inglés»), so no reader is misled, but a Spanish-speaking parish assembly cannot use it. The text comes from the shared generator, and no stage of this run may write it by hand."
+required_result = "Spanish output from the shared chronology generator for es-US leaves. Until then the Spanish notice stays."
+escalated_to = "the owner of the shared chronology generator (scripts/_proper_chronology_page.py and its annotation tables)"
