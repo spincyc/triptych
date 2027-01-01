@@ -182,13 +182,13 @@ reason = "La consulta del 12 de diciembre de 2026 documentada en el registro de 
 [[sources]]
 id = "derechos-bac"
 binding_index = 17
-binding_sha256 = "6a88344842c99c4cf4a9af720762f06885aa671e0ee142c0e4cb502aba826740"
+binding_sha256 = "6a644ec23e674c91ba005a86bd0847f9ea165225d98da8a289021aa0cdd7c60a"
 source_id = "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7"
 source_fingerprint = "sha256:81a92547b1394d4a02a8c40bd1a3860ac6f83c5cb1f95378f0f678cae6997cb3"
-locus = "Aviso de derechos, textos españoles"
+locus = "Aviso de derechos, textos del sitio y traducciones españolas"
 relationship = "not-commentary"
 disposition = "not-commentary"
-reason = "La reserva de la BAC y la Federación Agustiniana Española afecta a las traducciones de Agustín. Se traduce del latín."
+reason = "La BAC y la Federación Agustiniana Española se reservan los derechos de las traducciones españolas. La reserva de Città Nuova Editrice y la Nuova Biblioteca Agostiniana abarca los textos digitales del sitio, incluidos los latinos."
 
 [[sources]]
 id = "merino-efesios"
@@ -425,13 +425,13 @@ passage_ids = ["passage.rabanus-maurus.commentaria-in-librum-sapientiae.2026-12-
 [[sources]]
 id = "rab-creada"
 binding_index = 39
-binding_sha256 = "796febebde3ee855692bef48672f9321fbf72e4becef9118fc455a61e1eaad64"
+binding_sha256 = "1065d57ee6abd9a09391dabdf8da1bc472470307e0c9f42362bbd88bb51e3e26"
 source_id = "passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-12"
 source_fingerprint = "sha256:f422fbdcfbb9f4b4fc6298071449610fc69672b1fa78ad69f3f4586e487ecd88"
 locus = "Eclo 24:12 (PL 109, cols. 926D–927C)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "Rábano distingue a la Sabiduría engendrada, su efecto en los iluminados y la humanidad del Verbo."
+reason = "Rábano identifica la tienda con la humanidad del Hijo. Desde «Quaeritur ergo» recoge con variantes la distinción de Agustín entre la Sabiduría engendrada y la creada (De Trinitate VII, 3, 4)."
 passage_ids = ["passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-12"]
 
 [[sources]]
@@ -461,13 +461,13 @@ passage_ids = ["passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-
 [[sources]]
 id = "rab-raiz"
 binding_index = 42
-binding_sha256 = "123e2dff9b8dd1f9630116e378dda13b0140f245772e7ae7ac93e9cbaff88775"
+binding_sha256 = "9bb95cb7a7e02c95d954f096662786c029907ccc22ba1b3c963cf1889ce01664"
 source_id = "passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-16"
 source_fingerprint = "sha256:fe9928bd623f1e4676979d5ac366bb67db376eb3a7d174b980794a8eacd7227f"
 locus = "Eclo 24:16 (PL 109, cols. 928C–929A)"
 relationship = "direct-exegesis"
 disposition = "admitted"
-reason = "La visibilidad sola no explica la Encarnación, pues había que asumir la naturaleza que necesitaba liberación."
+reason = "Rábano ve en los santos a los miembros del cuerpo de Cristo. Desde «Nullo igitur modo» recoge con variantes el argumento de Agustín sobre la necesidad de asumir la naturaleza que había que liberar (De vera religione 16, 30)."
 passage_ids = ["passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-16"]
 
 [[sources]]
@@ -567,3 +567,29 @@ relationship = "direct-exegesis"
 disposition = "admitted"
 reason = "Crisóstomo expone el alcance de la predicación en la confesión de la manifestación del Creador."
 passage_ids = ["passage.john-chrysostom.homilies-on-first-timothy.1860-pg62-migne-reading-room.11"]
+
+[[sources]]
+id = "ag-sabiduria"
+binding_index = 51
+binding_sha256 = "29d29c81ca5e440d0dda963018a7e8f134a30279cd60a95c3b9eb460cec8eb20"
+source_id = "artifact.augustine.de-trinitate.2027-01-01-latin-augustinus-it.book-07-9897fe31"
+source_fingerprint = "sha256:3a0988b01903ec4c6a2642c1b765739cf45067616d289bcc9b1a4379f5b05ca7"
+locus = "De Trinitate VII, 3, 4, comienzo"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Agustín cita Jn 1, 14 para explicar en qué sentido Cristo fue hecho sabiduría. El texto digital permite atribuirle el argumento que recoge Rábano."
+missing_criteria = ["Cotejar el comienzo del apartado con una edición latina que se pueda reproducir y delimitar el pasaje sobre Jn 1, 14."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 14, last_chapter = 1, last_verse = 14 }]
+
+[[sources]]
+id = "ag-hombre"
+binding_index = 52
+binding_sha256 = "4b00152c145925619c2cc3962994d12ddb45fca9223d4633122ef54eb8e66de4"
+source_id = "artifact.augustine.de-vera-religione.2027-01-01-latin-augustinus-it.complete-html-c52fe905"
+source_fingerprint = "sha256:664ca5a52c846a0be9ac9772f4d8be2c52e7b6d155a9cd635f4019885f3ee0e6"
+locus = "De vera religione 16, 30"
+relationship = "doctrinal-illumination"
+disposition = "deferred"
+reason = "Agustín explica a la luz de Jn 1, 14 por qué el Hijo asumió al hombre entero. La reserva de la edición digital impide incorporar sus palabras a la colección común."
+missing_criteria = ["Cotejar el apartado con una edición latina que se pueda reproducir y precisar las variantes frente a la adaptación de Rábano."]
+scripture_extents = [{ token = "John", first_chapter = 1, first_verse = 14, last_chapter = 1, last_verse = 14 }]

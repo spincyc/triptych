@@ -134,9 +134,9 @@ loci = ["Publicación en internet y ayudas para el culto"]
 source_id = "artifact.augustinus-it.spanish-copyright-notice.2026-12-12-web-state.copyright-html-24f243b7"
 role = "rights-control"
 states = ["cataloged", "acquired", "inspected"]
-context = "La reserva de la BAC y la Federación Agustiniana Española afecta a las traducciones de Agustín. Se traduce del latín."
+context = "La BAC y la Federación Agustiniana Española se reservan los derechos de las traducciones españolas. La reserva de Città Nuova Editrice y la Nuova Biblioteca Agostiniana abarca los textos digitales del sitio, incluidos los latinos."
 source_fingerprint = "sha256:81a92547b1394d4a02a8c40bd1a3860ac6f83c5cb1f95378f0f678cae6997cb3"
-loci = ["Aviso de derechos, textos españoles"]
+loci = ["Aviso de derechos, textos del sitio y traducciones españolas"]
 
 [[bindings]]
 source_id = "artifact.john-chrysostom.homilies-on-ephesians.2021-merino-ciudad-nueva.bpa-120-preview-ce8348cc"
@@ -310,7 +310,7 @@ loci = ["On Wisdom 18:14–16 (PL 109, cols. 756C–757A)"]
 source_id = "passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-12"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
-context = "Eclo 24:12 (PL 109, cols. 926D–927C). Rábano distingue a la Sabiduría engendrada, su efecto en los iluminados y la humanidad del Verbo."
+context = "Eclo 24:12 (PL 109, cols. 926D–927C). Rábano identifica la tienda con la humanidad del Hijo. Desde «Quaeritur ergo» recoge con variantes la distinción de Agustín entre la Sabiduría engendrada y la creada (De Trinitate VII, 3, 4)."
 source_fingerprint = "sha256:f422fbdcfbb9f4b4fc6298071449610fc69672b1fa78ad69f3f4586e487ecd88"
 loci = ["On Ecclesiasticus 24:12 (PL 109, cols. 926D–927C)"]
 
@@ -334,7 +334,7 @@ loci = ["On Ecclesiasticus 24:14 (PL 109, col. 927D)"]
 source_id = "passage.rabanus-maurus.commentaria-in-ecclesiasticum.2026-12-23-migne-pl109-wikisource.24-16"
 role = "direct-witness"
 states = ["cataloged", "acquired", "inspected"]
-context = "Eclo 24:16 (PL 109, cols. 928C–929A). La visibilidad sola no explica la Encarnación, pues había que asumir la naturaleza que necesitaba liberación."
+context = "Eclo 24:16 (PL 109, cols. 928C–929A). Rábano ve en los santos a los miembros del cuerpo de Cristo. Desde «Nullo igitur modo» recoge con variantes el argumento de Agustín sobre la necesidad de asumir la naturaleza que había que liberar (De vera religione 16, 30)."
 source_fingerprint = "sha256:fe9928bd623f1e4676979d5ac366bb67db376eb3a7d174b980794a8eacd7227f"
 loci = ["On Ecclesiasticus 24:16 (PL 109, cols. 928C–929A)"]
 
@@ -401,3 +401,19 @@ states = ["cataloged", "acquired", "inspected"]
 context = "Homilía 11, sobre 1 Tim 3, 16. Crisóstomo expone el alcance de la predicación en la confesión de la manifestación del Creador."
 source_fingerprint = "sha256:3f520be2013f71769dceb8b07c7ef51b6079181851db103e06ff1b597a68c450"
 loci = ["11"]
+
+[[bindings]]
+source_id = "artifact.augustine.de-trinitate.2027-01-01-latin-augustinus-it.book-07-9897fe31"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "Al comienzo de VII, 3, 4 (T_007_003_004), Agustín distingue la Sabiduría engendrada, la sabiduría que nace en los iluminados y el hacerse hombre del Verbo (Jn 1, 14). Rábano recoge este razonamiento tras explicar la tienda de Eclo 24, 12."
+source_fingerprint = "sha256:3a0988b01903ec4c6a2642c1b765739cf45067616d289bcc9b1a4379f5b05ca7"
+loci = ["VII.3.4"]
+
+[[bindings]]
+source_id = "artifact.augustine.de-vera-religione.2027-01-01-latin-augustinus-it.complete-html-c52fe905"
+role = "direct-witness"
+states = ["cataloged", "acquired", "inspected"]
+context = "En 16, 30 (VR_001_016_030), Agustín cita Jn 1, 14 y explica por qué no bastaba que el Hijo se hiciera visible. Asumió al hombre entero porque había que liberar esa misma naturaleza. Rábano recoge el argumento al comentar Eclo 24, 16."
+source_fingerprint = "sha256:664ca5a52c846a0be9ac9772f4d8be2c52e7b6d155a9cd635f4019885f3ee0e6"
+loci = ["16.30"]

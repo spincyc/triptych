@@ -78,3 +78,16 @@ en las fichas de uso de Rábano. Las traducciones del comentario
 siguen PL 109. Revisé las filas de la cronología y comprobé que
 el registro y las anotaciones seguían al día. Se mantienen los
 límites del cotejo de los libros litúrgicos en español.
+
+## Registro de fuentes, iteración 1
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. Comprobé el tamaño,
+la huella y los apartados de las dos páginas latinas de Augustinus.it.
+Registré el libro VII de *De Trinitate* y *De vera religione* con
+acceso restringido. Vinculé las dos fichas nuevas y precisé en las de
+Rábano dónde recoge los argumentos de Agustín. Cotejé ambos pasajes
+con PL 109, líneas 1229 y 1235. Para la colección común queda por
+cotejarlos con una edición latina que se pueda reproducir. Comprobé
+que en el Salmo 147, 22 ya figura el paso del Verbo a la movilidad
+de la Sabiduría.
