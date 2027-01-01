@@ -1,0 +1,51 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "STU-001",
+      "location": "sections/30-spare-the-wheat.tex:6\u20138",
+      "problem": "The study tells readers that Chrysostom finds much to admire in the servants\u2019 haste and leaves his criticism out. In Homilies on Matthew XLVI.1 he draws attention to their affection and calls their rush to uproot the tares indiscreet. That distinction matters to the question of how loving servants could be wrong. The qualification is already in chrys-spare.",
+      "repair_target": "study",
+      "required_result": "Keep both judgments in the difficulty that opens the argument. For example, \u201cSt John Chrysostom sees how much the servants care for the crop in their very haste to pull up the weeds. He thinks their proposal rash.\u201d Their concern for the seed and their decision to ask first can then show what he admires.",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-002",
+      "location": "sections/30-spare-the-wheat.tex:32",
+      "problem": "The opening of the excerpt aug-field has been taken for the opening of the sermon. Augustine begins Sermon XXIII (73), \u00a71, by recalling the preceding day\u2019s parable of the sower and the different soils. He then recounts the tares and the refusal before turning to Christ\u2019s explanation. The sequence is visible in NPNF I.6, lines 32071\u201332089.",
+      "repair_target": "study",
+      "required_result": "Remove the claim about how the sermon begins. The existing passage supports \u201cSt Augustine recalls the explanation Jesus gave in the house. The field is the whole world.\u201d",
+      "severity": "blocking"
+    },
+    {
+      "id": "STU-003",
+      "location": "sections/20-each-element.tex:67\u201370",
+      "problem": "The Offertory paragraph\u2019s only printed note gives Augustine \u00a710. The last sentence about the Church speaking as the martyrs die comes from \u00a711, correctly cited later in the second interpretation.",
+      "required_result": "Let the note in the first discussion cover \u00a7\u00a710\u201311, where a reader can find both parts of the argument.",
+      "severity": "advisory"
+    },
+    {
+      "id": "STU-004",
+      "location": "sections/90-apparatus.tex:16,20",
+      "problem": "The references give access dates for the other online editions, but the Institute\u2019s web commentary has only the publication year and the eBible witness has neither a link nor an access date.",
+      "required_result": "The registered access dates are 3 December 2026 for the Institute commentary and 30 July 2026 for eBible\u2019s Clementine Vulgate of 1598, latVUC. The registered eBible source is https://eBible.org/Scriptures/latVUC_usfm.zip.",
+      "severity": "advisory"
+    },
+    {
+      "escalated_to": "Shared Scriptural Date and Location generator",
+      "id": "STU-005",
+      "location": "generated/scriptural-date-location.tex:45",
+      "problem": "The generated Gospel evidence uses \u201cA.U.C. 780\u201d without explaining the Roman year count anywhere on the converted page. The adjoining A.D. date is clear. The shared chronology supplies the entire passage.",
+      "required_result": "Explain A.U.C. as years counted from the founding of Rome where the shared chronology first uses the abbreviation, keeping the cited wording intact.",
+      "severity": "escalation"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 21,
+    "path": "build/tpt-runs/105526b88e6fc85c/seals/study-review-0000.json",
+    "sha256": "8c03d259f524d8ee79e726726aea5a19793b327666d9c3dc1b6c555504430276"
+  },
+  "stage": "study-review",
+  "summary": "I read the sealed converted study through its notes, checked the 39 worksheet entries and opened the 17 passages in their registered texts or full passage records. I compared all eleven appointments with scope, the collation, the Vatican and Lasance page images, Challoner and the Clementine readings. The texts, their English credits, and the join between the Secret and Preface hold. I compared the generated chronology with the leaf records without redoing its research, the rights determinations or a print review. Both interpretations earn their place, their four senses are distinct, and the comparison tests them on the same injured man. Two source reports in the first need correction.\nWhy does the master refuse a proposal intended to save his wheat? Zeal can harm the good and cut short a wrongdoer\u2019s repentance, so a Christian may correct a lie while leaving final judgment to Christ. At Chrysostom, Homilies on Matthew XLVI.1, the study distinguishes injury to the saints from loss of possible converts and preserves his qualified prohibition of killing, but drops his judgment of the servants\u2019 proposal. Augustine, Sermon XXIII (73), \u00a7\u00a73\u20134, adds the risk of misjudgment even in the preacher\u2019s seat.\nHow can the servants teach one another to rejoice in the Lord\u2019s reign while the enemy\u2019s sowing still grows? The word already joins people of different origins in one body, and in singing it they teach one another to recognize God\u2019s work even under persecution. At Chrysostom, Homilies on Colossians IX on 3:16\u201317, the study shows how song eases the work of teaching and how attention can survive even in a silent singer in the market. It draws the further application to his next conversation in its own voice. Augustine on Psalm 96 (97), \u00a7\u00a73 and 11, supplies the joy in another people\u2019s reception of the word and the survival of the churches under assault."
+}

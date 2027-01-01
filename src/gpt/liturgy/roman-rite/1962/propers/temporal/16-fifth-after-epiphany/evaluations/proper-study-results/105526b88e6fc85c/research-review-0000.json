@@ -1,0 +1,28 @@
+{
+  "disposition": "CHANGES_REQUIRED",
+  "findings": [
+    {
+      "id": "RES-001",
+      "location": "propers/verified.md:36",
+      "problem": "The transcription of no. 328 inserts a comma after \u2018vosmetipsos\u2019 in Colossians 3:16, despite the stated retention of the Missal\u2019s punctuation. The 1962 facsimile ends p. 47 right with \u2018et commonentes vosmetipsos\u2019 and starts p. 48 left with \u2018psalmis, hymnis\u2019 without an intervening comma. Pustet p. 43 agrees. The comma appears in the Clementine comparison text. This is the precise join between mutual admonition and the psalms on which the second interpretation turns.",
+      "repair_target": "research",
+      "required_result": "Restore \u2018et commonentes vosmetipsos psalmis, hymnis, et canticis spiritualibus\u2019 in the appointed Latin after checking the page break at PDF 128\u2013129. Leave the biblical witnesses unchanged.",
+      "severity": "blocking"
+    },
+    {
+      "id": "RES-002",
+      "location": "research/interpretations.md:25",
+      "problem": "\u2018Paul moves from an unresolved complaint\u2019 makes a conditional example sound like a reported dispute. Colossians 3:13 says \u2018if any have a complaint\u2019 and immediately calls for forgiveness.",
+      "required_result": "Keep the condition visible, for example \u2018Paul asks what to do if someone has a complaint, then tells the same people to teach each other in song.\u2019",
+      "severity": "advisory"
+    }
+  ],
+  "iteration": 0,
+  "review_inputs": {
+    "files": 142,
+    "path": "build/tpt-runs/105526b88e6fc85c/seals/research-review-0000.json",
+    "sha256": "001fbf45f230fe4a5cf80497b2a196197f9e58977877aef06f109b65a79ce42b"
+  },
+  "stage": "research-review",
+  "summary": "The undated Fifth Sunday, rank, occurrence, ten propers, Trinity Preface, ordinary cues and limits on publication agree with the 1962 books and the registered witnesses. I checked the three Missal scan hashes, compared their pages and the Douay and Clementine passages, and found one discrepancy in the appointed Epistle. I read all 17 excerpts in their registered contexts, checked Bede\u2019s English against his Latin, and reviewed the authors\u2019 standing, bindings, dispositions and dependencies. No liturgical commentator supplies a different Mass. On sparing the wheat, Chrysostom, Matthew XLVI.1, allows both collateral harm to the saints and the loss of future converts. Augustine, Sermon 73 \u00a7\u00a73\u20134, allows repentance and warns that the servants can err. Neither removes the final separation. On teaching in praise, Chrysostom, Colossians IX on 3:16, expressly joins instruction and song. Bede II on Luke 4:22, PL 92, 375A\u2013C, shows why mere wonder can fall short. The hearers also despise the speaker, a response absent from the chant. I checked all 17 chronology rows against their verses, the shared records, the historical articles, the USCCB Psalms introduction and the 1912 Commission\u2019s reply VII. The dates distinguish the telling, the composition and the Christian referent. I did not recollate the Greek or independently reconstruct the repository\u2019s rights determinations."
+}

@@ -1,0 +1,234 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 105526b88e6fc85c
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: research
+ITERATION: 0
+EXECUTION: single
+EFFORT: high
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: []
+
+
+--- FRAGMENT: proper-study/brief.md ---
+# Your task
+
+You are one worker in the making of a guide to one Mass. The guide is three
+documents: an expansive study, a concise study and a homily. This packet is
+your whole instruction. The header above states the facts of this run. The
+sections below give the form of your result, what every stage shares, and your
+own stage's work.
+
+Where the packet writes a header's name in angle brackets, such as `<RUN_ID>`
+or `<STAGE>`, use its value; `<version>` is the number in `WORKFLOW`.
+`DOCUMENT_ROOT` is the leaf, the directory that holds everything about this
+Mass. Names such as `research/scope.md` and `sections/` are inside it. Paths
+that begin with `guidance/`, `scripts/`, `src/`, `tools/`, `workflows/`,
+`library/`, `es/` or `build/` start at the repository root, where every command
+runs. `ARGS` gives the requested date, the homily's audience, the language, and
+an earlier research dossier if there is one.
+
+- Read in full the guidance files this packet tells you to read. They were
+  chosen for this task and are the whole of its reading list.
+- Keep downloads, drafts and tool output in
+  `build/tpt-runs/<RUN_ID>/artifacts/<STAGE>-<ITERATION>/`.
+- Change only the files your stage owns. Others may be working in the same
+  checkout, and the driver makes the commits.
+- Do the whole stage yourself, without sub-agents: the run records one worker
+  for each packet.
+- Write that something was read, checked or verified only when you did it, or
+  when the record you cite says who did.
+- Leave machine paths, user names and session identifiers out of the leaf.
+
+--- FRAGMENT: proper-study/result-author.md ---
+# Your result
+
+Write one JSON object to the path the driver gives you.
+
+```json
+{
+  "stage": "<STAGE>",
+  "iteration": 0,
+  "disposition": "PASS",
+  "summary": "One or two sentences: what you did, and what you did with each carried finding.",
+  "notes": "Optional: what a later worker needs to know and the leaf does not say.",
+  "finding_dispositions": [
+    {"id": "STU-003", "outcome": "repaired"},
+    {"id": "STU-007", "outcome": "not-repaired", "note": "What stopped you."}
+  ]
+}
+```
+
+- `stage` and `iteration` repeat the header exactly; `iteration` is a number.
+- `PASS` means the stage's work is done. `BLOCKED` means it cannot be done:
+  `summary` says what is missing, and the run stops.
+
+## Findings you were given
+
+| Header | Repair it | List it in `finding_dispositions` |
+| --- | --- | --- |
+| `PRIOR_FINDINGS` | yes | every id, exactly once, copied exactly |
+| `CARRIED_FINDINGS` | yes | never; report it in `summary` |
+| `ADVISORY_FINDINGS` | where you are already editing | never |
+
+When `PRIOR_FINDINGS` is empty, leave `finding_dispositions` out. `outcome` is
+`repaired` or `not-repaired`. If you are unsure that a repair worked, report
+`not-repaired` with a note: it costs you nothing, and only you can tell the run
+that a repair is failing.
+
+Repair the cause wherever it occurs, not only at the line cited, and leave sound
+work as it stands. Compare each sentence you change with its source again.
+
+## When the evidence does not support the plan
+
+Write what it does support: narrow the claim, rest it on another passage, or
+leave the point out. Files that an earlier stage owns stay as they are. If one
+of them is wrong, say which and why in `notes`: the next reviewer reads it and
+can send the file back.
+
+## Record of the work
+
+Add an entry for this stage and iteration to `research/production-review.md`:
+the model and effort you run at, what you wrote or changed, any word count your
+stage asks for, and limits a later worker should know. If
+`generation-metadata.tex` exists, add one line to it as well:
+
+```tex
+\AIModelContribution{<model id>}{<settings you can see; unexposed: the rest>}{<harness; stage and iteration; what you wrote>}
+```
+
+The engine refuses a result that breaks these rules and changes nothing.
+Correct it and submit it again.
+
+--- FRAGMENT: proper-study/contract.md ---
+# The guide
+
+Triptych publishes this guide for adult Catholics who want to understand the Mass
+they are going to hear. The expansive study (`main.tex`) explains every text of the
+Mass and argues two to five interpretations of the whole from the Fathers and saints.
+The concise study (`synthesis.tex`) compares those interpretations for a reader with
+half an hour. The homily (`homily.tex`) works out one argument for the audience named
+in `ARGS`.
+
+A good guide lets its reader see what the texts say, what the Fathers and saints found
+puzzling in them, and how they answered. Every claim in it can be followed back to words
+that someone read.
+
+## What the leaf holds
+
+| File | What it is |
+| --- | --- |
+| `research/context.md` | which Mass this is: edition, date and options |
+| `research/scope.md` | its texts in order, what was searched, and what may be printed |
+| `propers/verified.md` | the appointed texts, collated |
+| `research/source-pack.toml` | the passages the documents rely on, in their own words |
+| `research/interpretations.md` | the plan of the interpretations |
+| `research/source-bindings.toml`, `research/source-dispositions.toml` | the registered sources this leaf uses |
+| `publication.toml`, `proper-components.toml` | what the documents are made of |
+| `sections/` | their prose |
+| the three entrypoints, `generated/` | written by `tools/tpt document-types refresh`, never by hand |
+
+Print an appointed text only in a wording `research/scope.md` allows. Describe one it
+withholds, without translating or closely paraphrasing it.
+
+--- FRAGMENT: proper-study/research.md ---
+# Research the Mass
+
+Give the authors what they need to write truthfully: which Mass this is, what its
+texts are, the passages worth building on in their authors' own words, and two to five
+interpretations those passages support. A short record of well-chosen passages, each
+read in its setting, serves them better than a survey.
+
+Read `guidance/liturgy/propers-three-documents.md`,
+`guidance/liturgy/propers/research.md`, `guidance/editorial/research-records.md`, and the
+profile of this leaf's rite: `guidance/liturgy/roman-1962-propers.md` or
+`guidance/liturgy/postconciliar-propers.md`. The second of these says what each record
+holds, how long it may be, and the order of the work. This packet adds what the run needs.
+
+## The Mass
+
+Settle a requested date by this edition's own calendar and an official source for that
+year. For `undated`, study the formulary without a civil date. If the cycle requested
+is not the one appointed on that date, say so in `research/context.md` and give both.
+Where the books leave a local choice open, leave it open. In `research/scope.md`, give
+for each text the wording the documents may print and the notice it needs.
+
+If `ARGS.research_handoff` names a file, it holds leads from earlier work. Check at its
+source whatever you keep.
+
+A new leaf needs a `main.tex` holding only this line, which author-study replaces:
+
+```tex
+% Proper-study source owner reserved; author-study supplies the document.
+```
+
+## Finding the passages
+
+```sh
+tools/commentary-work-index discover --passage '<Book chapter:verses>' --numbering <vulgate or hebrew> --max-results 0
+tools/commentary-work-index formulary --calendar <directory under src/sources/calendars> --mass <mass key>
+tools/source-library search <source_id> '<words>'
+```
+
+Keep each file you download in your working directory, with a `retrievals.md` giving its
+name, URL, date, edition and SHA-256. The next stage registers sources from it.
+
+## The source pack
+
+One entry for each passage a document may rest on. The authors write from this file and
+the reviewers check against it, so copy the words exactly and include enough of them to
+show the author's reasoning.
+
+```toml
+schema = 1
+contract = "source-pack-v1"
+
+[[passages]]
+key = "aug-ps24-3"                 # kebab-case, unique
+author = "Augustine"
+work = "Enarrationes in Psalmos"
+locus = "In Ps. 24, 3"
+source_id = "passage...."          # the registered source; leave out until it has one
+language = "la"
+original = """the exact words read, with ... where cut"""
+english = """a translation; leave out when language is en"""
+translation = "own"                # or the translator and edition
+says = "One sentence: what the passage claims."
+limits = "Optional: what it does not say that a reader might assume."
+```
+
+For a text whose rights forbid quotation, leave out `original` and `english` and give
+`withheld = "<reason>"`.
+
+## The plan
+
+In `research/interpretations.md`, give for each carrying author the words he noticed and
+what he concluded from them, in his order. Say which connections between texts are the
+study's own. If fewer than two interpretations hold, read further; if there are still
+fewer, return `BLOCKED`.
+
+## What else decided something
+
+`research/review-dependencies.toml` holds `paths = [...]`: the files under `src/` that
+settled a date, a choice or a right here and are not registered sources, such as a
+rights inventory or a calendar registry. A postconciliar leaf always names its
+edition's shared Missal owner. The list may be empty.
+
+## The dates
+
+A postconciliar leaf first writes `research/chronology-inputs.toml`, in the form given
+in section 14.1 of `guidance/scripture-chronology.md`. Then, for either rite:
+
+```sh
+tools/tpt proper-chronology record --provider gpt --document liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany --write
+tools/tpt proper-chronology annotations --provider gpt --document liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany --presentation orientation-v4 --write
+```
+
+Both studies print the resulting `research/chronology-table.tex` as it stands. Read each
+row against its verses: is this the event they narrate or recall, the right place, and a
+date the cited source gives for that event and not for the author or the whole book? An
+open question may stay open. Correct a wrong row in `src/sources/chronology/`, and run
+both commands again.

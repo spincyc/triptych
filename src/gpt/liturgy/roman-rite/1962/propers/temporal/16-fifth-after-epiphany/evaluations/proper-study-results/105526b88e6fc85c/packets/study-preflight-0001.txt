@@ -1,0 +1,15 @@
+WORKFLOW: proper-study v27
+WORKFLOW_DIGEST: de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21
+RUN_ID: 105526b88e6fc85c
+COMMIT: 7283c92667591d92d540b14714fe1b92b324aba0
+STAGE: study-preflight
+ITERATION: 1
+EXECUTION: program
+ARGS: {"audience":"adult parish assembly","date":"undated","language":"en-US","proper":"liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany","provider":"gpt","research_handoff":".scratch/epiphany/witnesses.md"}
+DOCUMENT_ROOT: src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany
+PRIOR_FINDINGS: []
+CARRIED_FINDINGS: []
+ADVISORY_FINDINGS: [{"id":"STU-003","location":"sections/20-each-element.tex:67\u201370","problem":"The Offertory paragraph\u2019s only printed note gives Augustine \u00a710. The last sentence about the Church speaking as the martyrs die comes from \u00a711, correctly cited later in the second interpretation.","required_result":"Let the note in the first discussion cover \u00a7\u00a710\u201311, where a reader can find both parts of the argument.","severity":"advisory"},{"id":"STU-004","location":"sections/90-apparatus.tex:16,20","problem":"The references give access dates for the other online editions, but the Institute\u2019s web commentary has only the publication year and the eBible witness has neither a link nor an access date.","required_result":"The registered access dates are 3 December 2026 for the Institute commentary and 30 July 2026 for eBible\u2019s Clementine Vulgate of 1598, latVUC. The registered eBible source is https://eBible.org/Scriptures/latVUC_usfm.zip.","severity":"advisory"}]
+
+
+(gate stage: run by tpt with --run-gate; no AI worker)

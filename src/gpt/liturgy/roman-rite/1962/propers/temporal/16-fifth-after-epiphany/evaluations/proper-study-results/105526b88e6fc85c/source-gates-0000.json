@@ -1,0 +1,15 @@
+{
+  "disposition": "FAIL",
+  "findings": [
+    {
+      "check": "source-output-contract",
+      "id": "GATE-SOURCE-OUTPUT-CONTRACT",
+      "problem": "command exited 1: proper-study: publication source contract failed: owning gate did not pass: generation",
+      "repair_target": "study",
+      "required_result": "The typed publication manifest, the study's source output, metadata, content and evidence contracts must validate, with whatever no companion alone can repair.",
+      "severity": "blocking"
+    }
+  ],
+  "iteration": 0,
+  "stage": "source-gates"
+}

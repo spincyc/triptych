@@ -1,0 +1,160 @@
+{
+  "component_contract": {
+    "appointed_text_completeness": "complete",
+    "authority_contract": "authority-standing-v1",
+    "calendar": "roman-1962",
+    "chronology_presentation": "orientation-v4",
+    "components": [
+      {
+        "depends_on": [],
+        "element_keys": [
+          "epistle",
+          "gospel",
+          "secret"
+        ],
+        "key": "homily-body",
+        "kind": "homily",
+        "path": "sections/homily/10-body.tex",
+        "references": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "depends_on": [],
+        "element_keys": [],
+        "key": "homily-apparatus",
+        "kind": "terminal-apparatus",
+        "path": "sections/homily/90-apparatus.tex",
+        "references": [
+          "research/scope.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "coverage_contract": "argued-elements-v1",
+    "document": "liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany",
+    "element_keys": [
+      "introit",
+      "collect",
+      "epistle",
+      "gradual",
+      "alleluia",
+      "gospel",
+      "offertory",
+      "secret",
+      "preface",
+      "communion",
+      "postcommunion"
+    ],
+    "format_contract": "propers-format-v1",
+    "lanes": [
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "spare-the-wheat"
+        ],
+        "element_keys": [
+          "collect",
+          "epistle",
+          "gospel",
+          "secret",
+          "postcommunion"
+        ],
+        "key": "spare-the-wheat",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      },
+      {
+        "authors": [
+          "Augustine of Hippo",
+          "John Chrysostom",
+          "Thomas Aquinas",
+          "Robert Bellarmine",
+          "Bede"
+        ],
+        "carrying_authors": [
+          "Augustine of Hippo",
+          "John Chrysostom"
+        ],
+        "component_keys": [
+          "teach-in-song"
+        ],
+        "element_keys": [
+          "introit",
+          "epistle",
+          "gradual",
+          "alleluia",
+          "gospel",
+          "offertory",
+          "preface",
+          "communion"
+        ],
+        "key": "teach-in-song",
+        "senses": [
+          "literal",
+          "allegorical",
+          "moral",
+          "anagogical"
+        ],
+        "sources": [
+          "research/interpretations.md",
+          "research/source-pack.toml"
+        ]
+      }
+    ],
+    "presentation_contract": "interpretive-pagination-v1",
+    "record_type": "proper-components",
+    "schema": 2
+  },
+  "document": "liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany",
+  "files": {
+    "src/common/chronology-table.tex": "0f0cc49a1d51e03a12335c935bfbfa3dc1632ace8b02e0dc96910a960b777e68",
+    "src/common/preamble.tex": "bd253037d6f7c5e8085a922ac5d6ec1d35a8da67a8c87c7f8699c1ac8bbbdb67",
+    "src/common/propers-format.tex": "753321713b83e8605c3c5abba87573d9d098509b33bd8c6ccc60dc432d5d7bf9",
+    "src/common/propers-homily.tex": "e1c8ab96f65322800ab762693ff92b9e7d4052570f2989b5350d0d202b0d40df",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/homily.tex": "71408240bc1cebec331567e982ffcdb70a5ef5a93e241617e140d82eff7acea7",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/research/interpretations.md": "fbc5de2f338d96a0add52c5e6b26500227968771e35aa660c50c242831c1bc69",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/research/scope.md": "6e2fca21854ed05d8c63d451f5c8483cac46c9b1e25ccb9289f04e37a6e2c82d",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/research/source-pack.toml": "6b3302ca178192d2d73850fcd2441d4eaf535e38c4833341077291b51df5a7d3",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/sections/homily/10-body.tex": "b918f33088dc2c9bf12b06a0000408532334faa18522a1d3d4b4748608405aac",
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/sections/homily/90-apparatus.tex": "7d75dd230936d97d0af4c64196d8164b83ce3d80683592f43bc4927c79c42eb0"
+  },
+  "generation_provenance": {
+    "src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/generation-metadata.tex": {
+      "inheritance": [],
+      "production": [
+        [
+          "proper-study",
+          "27",
+          "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+          "105526b88e6fc85c",
+          "7283c92667591d92d540b14714fe1b92b324aba0",
+          "unknown"
+        ]
+      ]
+    }
+  },
+  "pages": {
+    "build/tpt-runs/105526b88e6fc85c/web/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany-homily.md": "071e813643553fc64e18dc48bcc775d3760550dbd4260ac97a1afcdbdf2ef4bb"
+  },
+  "provider": "gpt",
+  "review": "homily",
+  "review_contract": "proper-study-v7",
+  "schema": 1
+}

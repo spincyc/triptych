@@ -1,0 +1,272 @@
+{
+  "awaiting_result_for": null,
+  "current_stage": "ACCEPTED",
+  "disposition": "ACCEPTED",
+  "escalations": [
+    {
+      "escalated_to": "Shared Scriptural Date and Location generator",
+      "finding": {
+        "escalated_to": "Shared Scriptural Date and Location generator",
+        "id": "STU-005",
+        "location": "generated/scriptural-date-location.tex:45",
+        "problem": "The generated Gospel evidence uses \u201cA.U.C. 780\u201d without explaining the Roman year count anywhere on the converted page. The adjoining A.D. date is clear. The shared chronology supplies the entire passage.",
+        "required_result": "Explain A.U.C. as years counted from the founding of Rome where the shared chronology first uses the abbreviation, keeping the cited wording intact.",
+        "severity": "escalation"
+      },
+      "iteration": 0,
+      "stage": "study-review"
+    }
+  ],
+  "iteration": 28,
+  "packet_hash": "70ac4d42bf27f47c788cbf94ebae38898710bbe67e4b4ce52d098abb222564dd",
+  "packet_path": "build/tpt-runs/105526b88e6fc85c/packets/publication-gates-0000.txt",
+  "packets_emitted": 28,
+  "repo_commit": "7283c92667591d92d540b14714fe1b92b324aba0",
+  "results_received": 28,
+  "run_id": "105526b88e6fc85c",
+  "stage_failures": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "stage_iterations": {
+    "author-study": 3,
+    "derive-homily": 1,
+    "derive-synthesis": 1,
+    "homily-preflight": 2,
+    "homily-review": 1,
+    "publication-gates": 1,
+    "publish": 1,
+    "research": 2,
+    "research-preflight": 2,
+    "research-review": 2,
+    "scope-gate": 1,
+    "source-gates": 2,
+    "source-registration": 1,
+    "study-preflight": 3,
+    "study-review": 2,
+    "synthesis-preflight": 2,
+    "synthesis-review": 1
+  },
+  "stage_novel": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "stage_repeats": {
+    "homily-preflight": 0,
+    "homily-review": 0,
+    "publication-gates": 0,
+    "publish": 0,
+    "research-preflight": 0,
+    "research-review": 0,
+    "scope-gate": 0,
+    "source-gates": 0,
+    "study-preflight": 0,
+    "study-review": 0,
+    "synthesis-preflight": 0,
+    "synthesis-review": 0
+  },
+  "standing_findings": [],
+  "transitions": [
+    {
+      "disposition": "PASS",
+      "from": "scope-gate",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "source-registration"
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-registration",
+      "to": "research-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "research-review",
+      "to": "research"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research",
+      "to": "research-preflight",
+      "via": [
+        {
+          "action": "skipped",
+          "stage": "source-registration"
+        }
+      ]
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-preflight",
+      "to": "research-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "research-review",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-preflight",
+      "to": "study-review"
+    },
+    {
+      "disposition": "CHANGES_REQUIRED",
+      "from": "study-review",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-preflight",
+      "to": "study-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-review",
+      "to": "derive-synthesis"
+    },
+    {
+      "disposition": "PASS",
+      "from": "derive-synthesis",
+      "to": "synthesis-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "synthesis-preflight",
+      "to": "synthesis-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "synthesis-review",
+      "to": "derive-homily"
+    },
+    {
+      "disposition": "PASS",
+      "from": "derive-homily",
+      "to": "homily-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-preflight",
+      "to": "homily-review"
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-review",
+      "to": "source-gates"
+    },
+    {
+      "disposition": "FAIL",
+      "from": "source-gates",
+      "to": "author-study"
+    },
+    {
+      "disposition": "PASS",
+      "from": "author-study",
+      "to": "study-preflight"
+    },
+    {
+      "disposition": "PASS",
+      "from": "study-preflight",
+      "to": "synthesis-preflight",
+      "via": [
+        {
+          "action": "reused",
+          "iteration": 1,
+          "sha256": "e323e3f6a382b73368686e9e3e9be66f74cfacc9b5c6b952859b271f2dfeffc2",
+          "stage": "study-review"
+        },
+        {
+          "action": "skipped",
+          "stage": "derive-synthesis"
+        }
+      ]
+    },
+    {
+      "disposition": "PASS",
+      "from": "synthesis-preflight",
+      "to": "homily-preflight",
+      "via": [
+        {
+          "action": "reused",
+          "iteration": 0,
+          "sha256": "7a363cafb379af0e4ac2dcf351c3814958a34cec372dfcaac48361b34c4ed208",
+          "stage": "synthesis-review"
+        },
+        {
+          "action": "skipped",
+          "stage": "derive-homily"
+        }
+      ]
+    },
+    {
+      "disposition": "PASS",
+      "from": "homily-preflight",
+      "to": "source-gates",
+      "via": [
+        {
+          "action": "reused",
+          "iteration": 0,
+          "sha256": "25e3800dec8bcbb2f07bcd162f6f4b65a6b26fe1db2c0159b15da5c33fde6297",
+          "stage": "homily-review"
+        }
+      ]
+    },
+    {
+      "disposition": "PASS",
+      "from": "source-gates",
+      "to": "publish"
+    },
+    {
+      "disposition": "PASS",
+      "from": "publish",
+      "to": "publication-gates"
+    },
+    {
+      "disposition": "PASS",
+      "from": "publication-gates",
+      "to": "ACCEPTED"
+    }
+  ],
+  "workflow_digest": "de06969ff11724c4fd1a881524a35a3c644dee65093deda9420741be76cccb21",
+  "workflow_id": "proper-study",
+  "workflow_version": 27
+}

@@ -41,3 +41,26 @@ by connecting the words without fixing that sequence. It passed
 the second review.
 
 The homily passed on first reading.
+
+## Fifth Sunday after the Epiphany, English
+
+1962, 16 · [Research](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/research/context.md) ·
+[Review record](../../../src/gpt/liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany/evaluations/proper-study-results/105526b88e6fc85c/record.md) · accepted
+
+The first research review found an added comma in the Epistle. In
+no. 328 the line ends at the foot of the page with *vosmetipsos*.
+The next page begins *psalmis*. The resumed Mass prints a comma at
+the same place in no. 1751. The winter study follows its own page.
+
+The first study review restored both sides of Chrysostom’s judgment
+on the servants. Their haste shows concern for the crop and exposes
+it to danger. The revision also distinguishes the beginning of the
+extract from the beginning of Augustine’s sermon. The second reviews
+accepted both corrections. The concise study and homily passed on
+first reading. The [work register](../../../PROJECT-WORK.md) records
+the request to explain the Roman era in the shared chronology.
+
+The first source check found no client version or revision status
+in the contribution records. The study author corrected the declarations.
+I supplied the model and client details visible to the driver and
+left the duplicate source check to the program. The pages are unchanged.
