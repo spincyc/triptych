@@ -47,7 +47,7 @@ EXAMPLES = {
         Example(
             "tools/source-library validate",
             (
-                "source-library valid: artifact=19428 corpus=5 edition=16451 passage=149133 segment=14053 work=11... [+55 chars]",
+                "source-library valid: artifact=19955 corpus=5 edition=16588 passage=149524 segment=14098 work=11... [+55 chars]",
             ),
         ),
         Example(
@@ -103,14 +103,14 @@ EXAMPLES = {
                 "articles/es-us/faith/that-great-and-terrible-commerce\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467... [+145 chars]",
                 "articles/es-us/scripture/john-6-bread-from-heaven\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467\t45-... [+137 chars]",
                 "articles/es-us/scripture/john-6-bread-from-heaven\tartifact.ambrose.de-mysteriis.latin-library.sections-1-59-ba77d467\t47-54\tdirect-witness\tcataloged,acquired,inspected,verified\tsrc/gpt/articles/es-us/scripture/john-6-bread-from-heaven/research/source-bindings.toml",
-                "... 43 more lines",
+                "... 50 more lines",
             ),
         ),
         Example(
             "tools/source-library uses work.ambrose.de-mysteriis --format json",
             (
                 "[",
-                "... 703 more lines",
+                "... 801 more lines",
             ),
         ),
     ),
@@ -121,14 +121,14 @@ EXAMPLES = {
                 "document\tarticles/es-us/faith/that-great-and-terrible-commerce\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-librar... [+154 chars]",
                 "document\tarticles/es-us/scripture/john-6-bread-from-heaven\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-library.se... [+146 chars]",
                 "document\tarticles/es-us/scripture/john-6-bread-from-heaven\tdirect-witness\tartifact.ambrose.de-mysteriis.latin-library.se... [+152 chars]",
-                "... 204 more lines",
+                "... 211 more lines",
             ),
         ),
         Example(
             "tools/source-library impact work.ambrose.de-mysteriis --format json",
             (
                 "[",
-                "... 1715 more lines",
+                "... 1820 more lines",
             ),
         ),
     ),
