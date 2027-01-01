@@ -37,3 +37,9 @@ Cada interpretación termina con un subtítulo propio para los cuatro sentidos. 
 gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto, sin más parámetros expuestos. Se escribieron las cinco secciones de la síntesis y se declaró la edición en el manifiesto. El comentario utiliza las once piezas ya declaradas. El recuento dio 3631 palabras, 116 de panorama, 899 de temas y 2616 de comparación. La coincidencia verbal con el estudio fue del 0,5 %.
 
 Se cotejaron las 37 entradas de la hoja con los 20 pasajes y los propios. Las 33 notas llevan marca. Se precisaron el trigo en que podría convertirse el culpable, el deber de perdonar un agravio grave y la fe perfecta de que habla Beda. Los comentarios de los santos se exponen en estilo indirecto, pues las únicas citas españolas registradas son las de Torres Amat. Pasaron los controles de estructura, contenido, atribución, fuentes y conversión para la web. No se preparó una edición impresa.
+
+## derive-homily · iteración 0 · 1 de enero de 2027
+
+gpt-6.3-astra en OpenAI Codex CLI 0.180.0, esfuerzo alto, sin más parámetros expuestos. Se redactaron la homilía, la nota y las referencias y se declaró la edición. La Epístola, el Evangelio y la Secreta ya estaban declarados en el componente. El recuento dio 1461 palabras de predicación y 166 de nota. A 130-140 palabras por minuto se estiman entre 10 minutos y 26 segundos y 11 minutos y 14 segundos. Se leyó como para proclamarla, sin cronometrar.
+
+En Mt 13, 28-30 los criados proponen recoger la cizaña. El dueño teme por el trigo que podrían arrancar al hacerlo. La homilía propone el caso imaginario de dos hermanos que cuidan a su madre y distingue la ayuda que necesita la hija del deseo de desquitarse. Se cotejaron las 18 entradas de la hoja con los seis pasajes y los propios. Se revisó la versión para la web y pasaron los controles de estructura, procedencia, fuentes y contenido. No se preparó una edición impresa.

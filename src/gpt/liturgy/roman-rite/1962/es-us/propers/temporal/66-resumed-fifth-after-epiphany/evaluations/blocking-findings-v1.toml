@@ -49,12 +49,12 @@ provider = "gpt"
 run_id = "0746c1e3d022851f"
 workflow = "proper-study"
 workflow_version = 27
-stage = "study-review"
-iteration = 1
+stage = "synthesis-review"
+iteration = 0
 disposition = "PASS"
 standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 3
 observation_count = 0
 
 [[stages]]
@@ -81,6 +81,18 @@ accepted_count = 0
 advisory_count = 0
 observation_count = 0
 
+[[stages]]
+stage = "synthesis-review"
+iteration = 0
+disposition = "PASS"
+run_id = "0746c1e3d022851f"
+workflow = "proper-study"
+workflow_version = 27
+standing = 0
+accepted_count = 0
+advisory_count = 2
+observation_count = 0
+
 [[advisories]]
 stage = "research-review"
 id = "RES-004"
@@ -88,3 +100,29 @@ severity = "advisory"
 location = "research/source-pack.toml:12"
 problem = "La versión de trabajo propia de «Quæritis me» en «jeronimo-cautivos» usa las formas de vosotros («buscáis», «encontraréis», «busquéis»). El registro de esta edición pide ustedes. El sentido se conserva y el pasaje solo se prevé para exposición indirecta."
 required_result = "En esa versión propia cabe escribir «Me buscan y me encontrarán cuando me busquen de todo corazón». Conservar intactas las formas de Torres Amat en sus citas."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-001"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:11"
+problem = "En «Si ya se sabe que fue obra de un enemigo y la cizaña a la vista» falta el verbo de la segunda oración."
+required_result = "Se puede decir «Si ya se sabe que fue obra de un enemigo y la cizaña está a la vista, parece que lo único que se ganaría con esperar es que la mala hierba siguiera creciendo». Otra posibilidad es «Los criados ya ven la cizaña y saben quién la sembró. ¿Qué ganarían con dejar que siguiera creciendo?»."
+
+[[advisories]]
+stage = "synthesis-review"
+id = "SYN-002"
+severity = "advisory"
+location = "sections/concise/10-commentary.tex:90,95 y sections/concise/90-apparatus.tex:21"
+problem = "La primera nota que cita la Suma teológica da «II-II» sin explicar a qué parte remite. Las referencias repiten la abreviatura y el lector de la síntesis queda sin la aclaración que sí ofrece el estudio completo."
+required_result = "En la nota 25 puede leerse «Suma teológica, segunda parte de la segunda parte (II-II), cuestión 83, artículo 15, respuesta a la tercera objeción». En las referencias basta «Suma teológica, segunda parte de la segunda parte, cuestión 83, artículo 15, respuestas segunda y tercera, y artículo 16, cuerpo»."
+
+[[escalations]]
+stage = "synthesis-review"
+iteration = 0
+id = "SYN-003"
+severity = "escalation"
+location = "generated/scriptural-date-location-page.tex:10"
+problem = "Además de las filas en inglés previstas por el perfil, aparecen en inglés los encabezados fijos «Passage», «Context», «Date» y la leyenda «Psalm numbering». La plantilla compartida y el generador fijan esas palabras fuera del texto que controla el autor."
+required_result = "En la edición española, usar «Pasaje», «Contexto» y «Fecha» y la leyenda «Numeración de los salmos. Vg. = Vulgata, Heb. = hebreo». Conservar las filas del corpus."
+escalated_to = "src/common/chronology-table.tex y scripts/_proper_chronology.py, render_orientation_table"
