@@ -113,3 +113,26 @@ No se imprimió un PDF. Se conservan los límites del cotejo de la
 p. 46 del Misal en español y del Leccionario mexicano. El n.º 19
 procede de la serie latina. El 3 de enero de 2027 corresponde a la
 Epifanía.
+
+## Estudio extenso (author-study), iteración 1
+
+gpt-6.3-astra, esfuerzo alto, OpenAI Codex CLI 0.180.0, revisión
+del servidor no expuesta. 1 de enero de 2027. El estudio revisado
+tiene 8145 palabras de exposición. Cotejé en el Misal latino la
+colecta, la oración sobre las ofrendas, las peticiones de Navidad,
+los prefacios y la bendición. Restituí los dos dones del nacimiento
+del Hijo y distinguí la súplica por las familias de la propuesta de
+invitar al pobre a la mesa.
+
+Distinguí la voz del Bautista de la de los testigos en Jn 1, 14.
+Comprobé las cursivas de Torres Amat en el tomo IV, hoja 0110.
+Precisé la procedencia de la imagen de la copa y los apartados del
+comentario al salmo. Revisé los ejemplos de Agustín y distinguí la
+humildad que cura la mirada de la gloria que esta llega a ver.
+
+Pasaron los controles de contenido y de fuentes. Leí las frases de
+la hoja de cotejo con sus pasajes y comprobé los cambios en la hoja
+regenerada (157 marcas, 40 pasajes y 17 notas). En la edición web
+comprobé los dos subtítulos de los cuatro sentidos, las cursivas y
+las referencias. No se imprimió un PDF. Siguen pendientes el cotejo
+de la p. 46 del Misal en español y el del Leccionario mexicano.
