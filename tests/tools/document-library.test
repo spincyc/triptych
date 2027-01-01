@@ -39,7 +39,7 @@ issues="$3"
 
 # One document a leaf, at least one issue a document, and a work is never more
 # than its editions: a summary that collapsed would be caught by all three.
-leaves="$(find "$repo/src/claude" "$repo/src/gpt" -name main.tex | wc -l | tr -d ' ')"
+leaves="$(find "$repo/src" -name main.tex | wc -l | tr -d ' ')"
 if [ "$docs" -ne "$leaves" ]; then
 	echo "counted $docs documents against $leaves leaves with a main.tex" >&2
 	exit 1
@@ -77,7 +77,8 @@ if [ ! -f "$catalogue" ]; then
 fi
 
 python3 - "$catalogue" "$works" "$docs" <<'PY'
-import json, sys
+import gzip, json, sys
+from pathlib import Path
 
 document = json.load(open(sys.argv[1], encoding="utf-8"))
 assert document["schema"] == "triptych-document-catalogue/v1", document["schema"]
@@ -96,6 +97,20 @@ for kind, field in (("providers", "documents"), ("models", "documents"),
     for row in document[kind]:
         assert row[field] > 0, (kind, row)
 
+# Authorship ledgers are served beside the catalogue, in the file it names;
+# the catalogue keeps how many entries each one has.
+ledger_path = Path(sys.argv[1]).parents[2] / document["contributions_path"]
+read = gzip.open if ledger_path.suffix == ".gz" else open
+with read(ledger_path, "rt", encoding="utf-8") as handle:
+    ledgers = json.load(handle)
+assert ledgers["schema"] == "triptych-document-contributions/v1", ledgers["schema"]
+ledgers = ledgers["contributions"]
+assert set(ledgers) == {
+    f"{edition['provider']}/{work['leaf']}"
+    for work in works for edition in work["editions"]
+    if "contributions_count" in edition
+}, "a ledger without its edition, or an edition without its ledger"
+
 offered = {row["id"] for row in document["models"]}
 sections = {row["id"] for row in document["sections"]}
 for work in works:
@@ -107,7 +122,10 @@ for work in works:
             assert edition["title_source"], edition["leaf"] if "leaf" in edition else work
         # Authorship is either a ledger or a pointer at one, never both and
         # never neither, and every model it names is offered by the control.
-        assert ("contributions" in edition) != ("inherits" in edition), work["leaf"]
+        assert ("contributions_count" in edition) != ("inherits" in edition), work["leaf"]
+        if "contributions_count" in edition:
+            entries = ledgers[f"{edition['provider']}/{work['leaf']}"]
+            assert len(entries) == edition["contributions_count"] > 0, work["leaf"]
         for model in edition["models"]:
             assert model in offered, (work["leaf"], model)
         for issue in [edition, *edition.get("also", [])]:
