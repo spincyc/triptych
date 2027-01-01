@@ -1,0 +1,436 @@
+schema = 1
+contract = "proper-study-source-dispositions-v1"
+document = "liturgy/roman-rite/1962/propers/temporal/16-fifth-after-epiphany"
+numbering = "vulgate"
+
+[[sources]]
+id = "vatican-missal"
+binding_index = 1
+binding_sha256 = "b278b42d0ed79260024855951fc3832c28d523ae536cb88229009d8eb69e720d"
+source_id = "artifact.catholic-church.missale-romanum.vatican-typica-1962.cmaa-facsimile-pdf"
+source_fingerprint = "sha256:489586789f24da05ee18ba23686f134dd71e18c7a91bd4b22190fa922d10dd76"
+locus = "Rubricae generales 12, 14, 16–18 (PDF 10) / Rubricae generales Missalis romani 427–428, 434b, 469–475, 480–482, 485b, 494b, 500–501 (PDF 29, 31–32) / Proprium de tempore, pp. 1–2, nos. 1 and 8, and p. 44 (PDF 82–83, 125) / Dominica quinta post Epiphaniam, pp. 47–48, nos. 326–335 (PDF 128–129) / Praefatio de sanctissima Trinitate, p. 293, no. 1082 (PDF 374)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Missal establishes the order and Latin text of the Mass."
+
+[[sources]]
+id = "pustet-missal"
+binding_index = 2
+binding_sha256 = "158684cae757247f75fb30e037316fa664e20d46bf767a15ebd19c486adca828"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.ia-facsimile-pdf-363d6fc3"
+source_fingerprint = "sha256:53cf8c027d0647a872a62d51ef6884807380f4b5050ae98f65506b3578ce4fd8"
+locus = "Doxology and prayer conclusion, pp. 1–2 (PDF 87–88) / Fifth Sunday after Epiphany, pp. 42–44 (PDF 128–130) / Trinity Preface, pp. 251–252 (PDF 337–338)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The earlier Missal supplies a textual and publication control."
+
+[[sources]]
+id = "pustet-ocr"
+binding_index = 3
+binding_sha256 = "a4a75a752fc2011d7aba889dce398e568b5dc7e8c1c21fa4fb6caa1fdab6a7ce"
+source_id = "artifact.catholic-church.missale-romanum.pustet-ratisbon-1862.missale-romanum-1862-text-f34bc7cf"
+source_fingerprint = "sha256:efd4426beabe5385be4e5df4542255c488fe460dee069ab999231255702d5b0f"
+locus = "Fifth Sunday after Epiphany, OCR lines 17994–18207"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This is the text layer of the 1862 Missal."
+
+[[sources]]
+id = "benziger-ocr"
+binding_index = 4
+binding_sha256 = "6164e87755b167f77826d59fe0aa04dc961775da7936f4b1acf998324d1cd6c8"
+source_id = "artifact.catholic-church.missale-romanum.benziger-iuxta-typicam-1962.ia-djvu-ocr-7ae97416"
+source_fingerprint = "sha256:af35a71dcd3090754e6846d2921bb409ce2e99831452fe09d9a9a6be867f10ea"
+locus = "Dominica quinta post Epiphaniam, OCR lines 21270–21414"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The OCR serves as a locator for comparison."
+
+[[sources]]
+id = "lasance-walsh"
+binding_index = 5
+binding_sha256 = "28a1fdde1b6bf8b9072717c53597b7b3fe74121f385d71aea7a72996659685fe"
+source_id = "artifact.francis-xavier-lasance.the-new-roman-missal.benziger-revised-1945.internet-archive-facsimile-pdf-6cf3c3d0"
+source_fingerprint = "sha256:376ca4e5db5bd3291c6c11b085c73dafdd1a09a8a7af523652257183cc25d645"
+locus = "Introit and conclusion directions, p. 103 (PDF 104) / Fifth Sunday After the Epiphany, pp. 195–198, with the reference on p. 197 to p. 194 (PDF 194–198) / Preface for Sundays, pp. 772–774 (PDF 770, 772–773) / Prayer conclusion, p. 819 (PDF 818)"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Historical English study text for the liturgical forms."
+
+[[sources]]
+id = "douay-psalms"
+binding_index = 6
+binding_sha256 = "8d7b7f52a6fe2df2c9fdafe5ea30a731ff24843c826c017fe4c39de4e0eb218e"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-21-psalms-578f023d"
+source_fingerprint = "sha256:04b581584ed78f861cef34251b2da71ddc94429cd7228ea8cc6585a2aa4a5a41"
+locus = "Ps.96.1-12 / Ps.101.1-29 / Ps.117.1-29"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner’s revision supplies English Scripture and its context."
+
+[[sources]]
+id = "clementine-psalms"
+binding_index = 7
+binding_sha256 = "776c2b3b3f2288429646a869a14fe082c720ba273c4344b25239008e7814290f"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-21-psalms-d20e21f8"
+source_fingerprint = "sha256:1481d71b5253d2bf9644408f82c40a7cd90fce2191d6586d9fa24b0f62d49130"
+locus = "Ps.96.7-8 / Ps.96.1 / Ps.101.16-17 / Ps.117.16-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine Vulgate supplies the biblical comparison with the Latin Missal."
+
+[[sources]]
+id = "douay-colossians"
+binding_index = 8
+binding_sha256 = "a5d3dacaca9f00c185891d91eb0b166883ab5ed553257215c01b815ff62a1971"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-58-colossians-d17592ce"
+source_fingerprint = "sha256:5cf6c513d39ffc83a9faab86e624dd181f93dfa845f96437b40365ff711ed0ca"
+locus = "Col.3.1-25 / Col.1.2"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner’s revision supplies English Scripture and its context."
+
+[[sources]]
+id = "clementine-colossians"
+binding_index = 9
+binding_sha256 = "7c0533c42c5e4cbdfd359ff6bc970e6f3738878f3be14ea9e02dcc074bb073a6"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-58-colossians-f1d99c90"
+source_fingerprint = "sha256:06c3c5e04fba34cae98e1467242b5e3fc63bbef88a55a37845bf7527b33da821"
+locus = "Col.3.12-17"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine Vulgate supplies the biblical comparison with the Latin Missal."
+
+[[sources]]
+id = "douay-matthew"
+binding_index = 10
+binding_sha256 = "b12b960b8fe193310723d91dec33e258cfc6885c50148eb5a462ecfcfab429f1"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-47-matthew-dd0ba183"
+source_fingerprint = "sha256:ed47ecb092ecb6256fb84450e8ad39d0debf2efe6c65442199a76a7fb1a8b98b"
+locus = "Matt.13.1-58"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner’s revision supplies English Scripture and its context."
+
+[[sources]]
+id = "clementine-matthew"
+binding_index = 11
+binding_sha256 = "765ea4110929cf223ce735e8803de42b0c7b90991616c31129b2e3367f4a8dc1"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-47-matthew-2d02758d"
+source_fingerprint = "sha256:da1db83ff564af32d9e8dab7773456aa467a354ded799029638be74368323843"
+locus = "Matt.13.24-30"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine Vulgate supplies the biblical comparison with the Latin Missal."
+
+[[sources]]
+id = "douay-luke"
+binding_index = 12
+binding_sha256 = "17ab39a50f434ed7c3376abe8f93b17aa678dc0e9fc403ebca5f9d0bfe22c260"
+source_id = "artifact.english-college-of-douay.douay-rheims-bible.challoner-gutenberg-1581.verse-text-49-luke-d8269c33"
+source_fingerprint = "sha256:b6acab91674d3bbe04726da30c835175a133104d3db53fcf3f8e45b1d5b4ba6e"
+locus = "Luke.4.1-44"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "Challoner’s revision supplies English Scripture and its context."
+
+[[sources]]
+id = "clementine-luke"
+binding_index = 13
+binding_sha256 = "aa119fcbc79326669c0e92b3e6d7b5dca1f98f3958a77baa2c117ad402aee85a"
+source_id = "artifact.catholic-church.vulgata-clementina.ebible-latvuc.verse-text-49-luke-28ae5d9a"
+source_fingerprint = "sha256:c5eb7131bf4e265eeb034ea4bcbceb09f8cddff2c696746f2b4545321b823993"
+locus = "Luke.4.22"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "The Clementine Vulgate supplies the biblical comparison with the Latin Missal."
+
+[[sources]]
+id = "augustine-sermon-73"
+binding_index = 14
+binding_sha256 = "95344904af392eb2121b79630d7c248b62b53dd7c5ba8f86bbeb56b4e2d5bc35"
+source_id = "artifact.nicene-and-post-nicene-fathers.series-1-volume-6.ccel-web-2026-09-17.ccel-text-ce371798"
+source_fingerprint = "sha256:7f21e16b88aa6eba6556891bfa99280fd5662bf42ef391de140ad6d2960b329a"
+locus = "Sermon XXIII (Benedictine 73), §1, lines 32071–32097 / Sermon XXIII (Benedictine 73), §§3–4, lines 32130–32179"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The English sermon is available in the anthology. Its treatment of the parable and Christ’s explanation still needs a bounded English passage record."
+missing_criteria = ["Define and verify the passage boundaries in the CCEL text for the shared commentary."]
+scripture_extents = [{ token = "Matt", first_chapter = 13, first_verse = 24, last_chapter = 13, last_verse = 30 }, { token = "Matt", first_chapter = 13, first_verse = 36, last_chapter = 13, last_verse = 43 }]
+
+[[sources]]
+id = "chrysostom-matthew-46"
+binding_index = 15
+binding_sha256 = "a67714cc55525b7596f71d103b9fd9763ee0a40865adc1826796f6eab3fc0950"
+source_id = "segment.john-chrysostom.homiliae-in-matthaeum.ccel-web-2026-09-17.complete-homilies"
+source_fingerprint = "sha256:3256f7ab4e49f1dc14e2a0ccbd11d96e3081e94da59d9301d628ce87055c3e88"
+locus = "Homily XLVI §1 on Matthew 13:24–30, NPNF I.10, lines 27081–27132 and 27150–27201"
+relationship = "direct-exegesis"
+disposition = "deferred"
+reason = "The series has a registered segment. The selected section still needs its own verified passage for joint use."
+missing_criteria = ["Define and verify the passage boundaries in the CCEL text for the shared commentary."]
+scripture_extents = [{ token = "Matt", first_chapter = 13, first_verse = 24, last_chapter = 13, last_verse = 30 }]
+
+[[sources]]
+id = "chrysostom-colossians-8"
+binding_index = 16
+binding_sha256 = "3c8e0b1ce31fbffbb44846bd9c65dce6a30c3823fec4459ec84f522e29d194e5"
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.8.col-3.12-15"
+source_fingerprint = "sha256:cc54cec0d66481e123d651c77c6d5543d1d1fa3b9ce2b72fafe04b02eb7901f5"
+locus = "Homily VIII on Colossians 3:12–15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary maps Homily VIII to Colossians 3:12–15."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.8.col-3.12-15"]
+
+[[sources]]
+id = "chrysostom-colossians-9"
+binding_index = 17
+binding_sha256 = "2788ca27866396a79d18c6adca0bbb63ac439e4f2049e15454e626559fd8d48b"
+source_id = "passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.9.col-3.16-17"
+source_fingerprint = "sha256:ad0c39ca37e685c1408f9de18603ae2624a099e2d5c3d4c8ca838c8925221486"
+locus = "Homily IX on Colossians 3:16–17"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary maps Homily IX to Colossians 3:16–17."
+passage_ids = ["passage.john-chrysostom.homilies-on-colossians.ccel-web-2026-09-05.9.col-3.16-17"]
+
+[[sources]]
+id = "augustine-isles"
+binding_index = 18
+binding_sha256 = "d66006fd72f8d6ad377fed5addf3b7809a96bf112cbdb2e88620a2edf133d4d2"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"
+source_fingerprint = "sha256:077f8c696b5bcf6d2f9bced3ce0f9e116f7e8515541faf7391adb2246ea506dd"
+locus = "Psalm XCVII §3, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered exposition covers the islands of Psalm 96:1."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-3"]
+
+[[sources]]
+id = "augustine-angels"
+binding_index = 19
+binding_sha256 = "00331026f08faf71ccf4c1500521486dd4dce87a5045a05330ddd486d348c8ae"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-10"
+source_fingerprint = "sha256:87d349ad8268ab5d4194cedd577ef76ffc3de3eb84cd7406ea35247028736c48"
+locus = "Psalm XCVII §10, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered exposition covers the summons of Psalm 96:7."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-10"]
+
+[[sources]]
+id = "augustine-sion"
+binding_index = 20
+binding_sha256 = "61d4f6d22eeef08a24263cc16e805943c59fcbf956ea831cad8540d799cb6f7b"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"
+source_fingerprint = "sha256:58fa8c0fde4cb03b68490c740a655feb9a19ebe1b2148188a176c02c9ce818ff"
+locus = "Psalm XCVII §11, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered exposition treats Sion’s hearing in Psalm 96:8."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-oxford-coxe.psalm-96-coxe-11"]
+
+[[sources]]
+id = "augustine-building"
+binding_index = 21
+binding_sha256 = "f26065e7bd697bcf7e4693f2fb1e669d152e3a114a8cbda2538c2b8e30444ec5"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-101-coxe-16-17"
+source_fingerprint = "sha256:01bde64d9fce52f54bde86da638f56a907f119fb7359e6433ffa2ac477ae072d"
+locus = "Psalm CII §§16–17, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered passage includes Psalm 101:16–17 in Vulgate numbering."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-101-coxe-16-17"]
+
+[[sources]]
+id = "augustine-life"
+binding_index = 22
+binding_sha256 = "5ccbd1228fe86b8537c75b258b91203f9f05d106fb6d72707e5a817d8b8f13fd"
+source_id = "passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"
+source_fingerprint = "sha256:2dbb5c01f279cd4bf9e6451a7bebb960564a619a198d1b8c2f9d5fa86948e37a"
+locus = "Psalm CXVIII §§10–11, NPNF I.8"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The registered passage includes the right hand and the declaration of life in Psalm 117:16–17."
+passage_ids = ["passage.augustine.enarrationes-in-psalmos.1888-wilkins-coxe.psalm-117-coxe-10-11"]
+
+[[sources]]
+id = "bede-nazareth"
+binding_index = 23
+binding_sha256 = "d3c23ec6b8a5eb6417bb51d55c2f28341ddd40cd01059ce288a439767ffdc43e"
+source_id = "passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"
+source_fingerprint = "sha256:77ef2191f1e8001a08ab919059a4e2f685451968d860a5e4598cdbb0a13e79f2"
+locus = "Book II on Luke 4:22, PL 92, 375A–C"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The shared commentary holds the Latin exposition of the entire verse."
+passage_ids = ["passage.bede.in-lucae-evangelium-expositio.latin-migne-pl92-1862.ii-lk-4.22"]
+
+[[sources]]
+id = "bellarmine-sion"
+binding_index = 24
+binding_sha256 = "d475d23990de69ac93a6b6145623dfc4c759069521b3424c305cfcbe5a8d4479"
+source_id = "passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"
+source_fingerprint = "sha256:36f5f0dd4890f1b4911e750cad736970b6b91710ce7ea5bb4a261d32536ae248"
+locus = "Psalm 101, explanation 16, O’Sullivan’s abridgment"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The existing passage links explanation 16 to Vulgate Psalm 101:16–17."
+passage_ids = ["passage.robert-bellarmine.commentary-on-the-book-of-psalms.2026-09-05-osullivan-ecatholic2000.psalm-101-explanation-16"]
+
+[[sources]]
+id = "thomas-peace"
+binding_index = 25
+binding_sha256 = "f8eccc123d605fd75917ec6bbb269ad13cc7f14e225579d51d4e655ef145a21d"
+source_id = "passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.3"
+source_fingerprint = "sha256:2d984f2bacfca8fddf4b00124434a27faf436bbc46ed9481cf7902e49f47e4a4"
+locus = "Chapter 3, lecture 3, on Colossians 3:15"
+relationship = "direct-exegesis"
+disposition = "admitted"
+reason = "The English lecture already belongs to the shared commentary on Colossians 3."
+passage_ids = ["passage.thomas-aquinas.super-colossenses.2026-institute-colossians-studies-thompson-english.3.3"]
+
+[[sources]]
+id = "jacquier-matthew"
+binding_index = 26
+binding_sha256 = "7848e60fe0f6b8750010dadfa9701a08675df5853048833a25492bac3198cc5c"
+source_id = "artifact.catholic-encyclopedia.volume-10.new-york-1911.newadvent-10057a-e7b6ccef"
+source_fingerprint = "sha256:a480e2a9f2c43852006e36dbc35e9f5002542e4c25ec662cbfb854e10e8f34ed"
+locus = "Gospel of St. Matthew, discussion of the date of composition"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "prat-captivity"
+binding_index = 27
+binding_sha256 = "706b8d7aa1b69eb616867776ee005eff523e8fc83cb5b0c07ed15b5e67fff35e"
+source_id = "artifact.catholic-encyclopedia.volume-11.new-york-1911.newadvent-11567b-bff0dda8"
+source_fingerprint = "sha256:8cfc6ed92e4e3a2b5adfde15bf732276a529799b74311cdd8aaef65ea407f469"
+locus = "St. Paul, chronology of the Roman captivity"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "durand-gospels"
+binding_index = 28
+binding_sha256 = "120d45a144332d6f4d9e35c3e1bac6f3791851e8b8263676e9752ea90c623607"
+source_id = "artifact.catholic-encyclopedia.volume-14.new-york-1912.newadvent-14530a-0a19aa2c"
+source_fingerprint = "sha256:72ff1c7fff77b396328a616ee182353295403d927a4943dea9aae7de2863a792"
+locus = "The New Testament, accounts of Matthew and Luke"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "howlett-nativity"
+binding_index = 29
+binding_sha256 = "516cf24620e504a7f9e3c9beb8950a3af94a5bbbdf4f8c9402d71c3876c8e65c"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03731a-f5f96f04"
+source_fingerprint = "sha256:4d444ac7564a34d005acd9b706860ed17ac52132276c595aa3d17702102f1774"
+locus = "Biblical Chronology, date of the Nativity"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "gerard-nativity"
+binding_index = 30
+binding_sha256 = "742e41120b44340b932c93f29be3421e6fd3270130fc55627f0dffc1ea67fc5b"
+source_id = "artifact.catholic-encyclopedia.volume-3.new-york-1908.newadvent-03738a-5eb03e5b"
+source_fingerprint = "sha256:6c8cf0125e7d429f61dfd59c957c5435e5e2239d6bfbb314c1f9964f139288a7"
+locus = "General Chronology, Christian era"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "aherne-colossians"
+binding_index = 31
+binding_sha256 = "7eeea0bdbcd2c8383e671c3cd7630384b46a525d91ee87900c01e35dc744ab2a"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04131b-08367306"
+source_fingerprint = "sha256:502714477da0758d87440ec7c18cb55f9e7ce2bcebdf64df3131f8dba269ccec"
+locus = "Epistle to the Colossians, opening discussion of the circumstances of writing"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "corbett-article"
+binding_index = 32
+binding_sha256 = "d70d36d15dbf6b1976c455c1a938f85d6656ec111e6a667d0bff87736017a4cc"
+source_id = "artifact.catholic-encyclopedia.volume-4.new-york-1908.newadvent-04642b-f1c0bed3-article-text"
+source_fingerprint = "sha256:f6d97140146a6cb3adcbb583db08c82f18a5f42f59b85e884f8feabb8380640d"
+locus = "King David, article text, line 3"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "maas-lake-sermon"
+binding_index = 33
+binding_sha256 = "c66297fd01295905c07d2283c1a872f398a31b4ac4e4625cc74eb2aba12dd327"
+source_id = "artifact.catholic-encyclopedia.volume-8.new-york-1910.newadvent-08377a-f81e2c23-article-text"
+source_fingerprint = "sha256:fe5c1682bc9df4a6ffe2e0a61f7ac28267f049a6ffef975b9a78bc795774f656"
+locus = "Chronology of the Life of Jesus Christ, Third Journey, article text, lines 101–102"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "psalms-reader"
+binding_index = 34
+binding_sha256 = "d145ba098f45fa2fedece6ac5577251cdfc77f6a4e7ad0bc24c159fa805ed7ae"
+source_id = "artifact.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.2026-12-11-usccb-web.psalms-reader-fb2773a2"
+source_fingerprint = "sha256:f92233b90fb29a8491cfedba9471d7b5aab023b29220ff71d323f942a71aaa58"
+locus = "Psalms introduction, bounded reader extracts"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "corbett-david"
+binding_index = 35
+binding_sha256 = "193e7cad3a90382eaad3d3c3ca2cf0f98d23f45b57e66be5ddefeb606e3a36a4"
+source_id = "passage.catholic-encyclopedia.volume-4.new-york-1908.corbett-david-usual-chronology"
+source_fingerprint = "sha256:30d1a361aacee847739689e156a7295bac16a72c00c0840ff4991950cd2a5af0"
+locus = "article 'David, King,' printed p. 642, opening paragraph"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "maas-chronology"
+binding_index = 36
+binding_sha256 = "b6be6d0506b3b49fd63ceff5c246d2b1e984133724e88b77beb97a412a6ced6a"
+source_id = "passage.catholic-encyclopedia.volume-8.new-york-1910.maas-journeys-three-five"
+source_fingerprint = "sha256:8e714d5f9db2e08f54da02b78a55723bf92afcbc30370a1d564e5a055158c41b"
+locus = "article 'Jesus Christ,' III.B.3, printed pp. 378 and 380: chronological calibration and Third and Fifth Journeys"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "commission-luke"
+binding_index = 37
+binding_sha256 = "ff2ea2d6fd6dfb9b57e3069084655005e73d20ee0913bb4a10d03b18aa1a8685"
+source_id = "passage.pontifical-biblical-commission.de-auctore-tempore-et-veritate-evangeliorum-marci-et-lucae.latin-aas-4-1912.responsa-i-ix"
+source_fingerprint = "sha256:bfd0d8ccb0b19b093c81145ef7a767e5ceca93476dff495d146e0d8c0672631f"
+locus = "responsa-i-ix"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
+
+[[sources]]
+id = "psalms-introduction"
+binding_index = 38
+binding_sha256 = "bab527b4793e2584310f893ceaa9f8118bd59782e393f4b3646b49c12bee3680"
+source_id = "passage.united-states-conference-of-catholic-bishops.new-american-bible-revised-edition.english-usccb-web-2026-07-28.psalms-introduction"
+source_fingerprint = "sha256:9d846d7a068a2f4ff21fbe83aa4460c0a7c96864afb26ad6692af23b96ab63df"
+locus = "Psalms introduction"
+relationship = "not-commentary"
+disposition = "not-commentary"
+reason = "This source supplies historical context for the chronology table."
