@@ -89,3 +89,11 @@ gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings 
 Compared 1 Thessalonians 1:8–10 with Chrysostom’s Homily II on verses 8–9. People who knew the story by report told it before the eyewitnesses could. The opening, commentary, comparison with the martyrs and imagined visit leave the audience of that first report open. The example following Jason’s arrest is now explicitly a supposition about our own hospitality. Neither Acts 17:5–10 nor Chrysostom’s Homily I on 1:3 says what Paul could see.
 
 Preflight counted 6,899 words of exposition. Read all 26 worksheet entries against the 18 passages. The document refresh, source check, content preflight, passage check and web conversion passed. Inspected the revised paragraphs in the conversion. Independent review and print layout remain separate.
+
+## Research, iteration 2 · 2027-01-01
+
+gpt-6.3-astra, OpenAI Codex CLI 0.180.0, high effort per packet. Other settings and server revision unexposed.
+
+Compared 1 Thessalonians 1:8–9 with Chrysostom’s Homily II, NPNF I.13, lines 29547–29561. The plan now says who speaks first and leaves the listeners unnamed. The study connects the two lessons by showing how those who know the story by report become witnesses to others in turn.
+
+The plan has 1,159 words and uses all 18 passage keys. Both chronology commands found the records current. Checked the 17 rows against the seven scriptural units and the corpus records. No date or location changed. The concise study still names the eyewitnesses as listeners and needs a separate revision.

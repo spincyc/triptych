@@ -49,13 +49,13 @@ provider = "gpt"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-stage = "homily-review"
-iteration = 1
+stage = "study-review"
+iteration = 2
 disposition = "CHANGES_REQUIRED"
-standing = 1
+standing = 2
 accepted_count = 0
 advisory_count = 0
-observation_count = 1
+observation_count = 2
 
 [[stages]]
 stage = "homily-review"
@@ -83,15 +83,15 @@ observation_count = 0
 
 [[stages]]
 stage = "study-review"
-iteration = 1
-disposition = "PASS"
+iteration = 2
+disposition = "CHANGES_REQUIRED"
 run_id = "17ab850ff475766b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 0
+standing = 1
 accepted_count = 0
 advisory_count = 0
-observation_count = 0
+observation_count = 1
 
 [[stages]]
 stage = "synthesis-review"
@@ -114,7 +114,21 @@ problem = "The study opens by crediting Chrysostom with saying that people who n
 required_result = "Keep the order of speakers clear throughout the study. At the opening, ‘As St John Chrysostom observes, people who never saw what the Thessalonians did tell the story before the eyewitnesses can.’ In the commentary, ‘We get both facts from the people already telling the story of the missionaries’ visit.’ At the martyr comparison refer to those spreading the news, and in the closing supposition imagine one of those who heard about the Thessalonians. A conversation with Paul may be explicitly imagined, as the repaired homily now does."
 repair_target = "study"
 
+[[findings]]
+stage = "study-review"
+id = "STU-007"
+severity = "blocking"
+location = "research/interpretations.md:13,15"
+problem = "The plan says that people who never saw the deeds ‘tell the eyewitnesses about them first’ and that they tell the missionaries ‘their own news.’ Chrysostom, Homilies on First Thessalonians II on 1:8–9, NPNF I.13, lines 29547–29561, says that those who know the deeds by report speak before the eyewitnesses can. He leaves their listeners unnamed. In 1 Thessalonians 1:9 they ‘relate of us.’ Both passages in the plan still treat an imagined audience as a fact."
+required_result = "Bring both sentences into agreement with chrys-report and the revised study. At line 13 say that those who never saw the deeds tell the story before the eyewitnesses can. At line 15 explain that the people who know the news only by report become witnesses to others in turn. Leave the audience open or expressly mark a conversation with the missionaries as imagined."
+repair_target = "research"
+
 [[observations]]
 stage = "homily-review"
 location = "sections/concise/10-commentary.tex:6,40"
 note = "The concise study repeats the opening’s attribution in the account of Chrysostom (‘They tell it to the eyewitnesses’) and presupposes it in the visitor’s description. The concise reviewer should check these places when the study changes. The present stage has no concise repair target."
+
+[[observations]]
+stage = "study-review"
+location = "sections/concise/04-themes.tex:17, sections/concise/10-commentary.tex:6,40"
+note = "The concise reviewer should check all three places against the corrected account. The first two name Paul as the listener and the third says ‘They tell it to the eyewitnesses’ in the account of Chrysostom. The concise study belongs to a later stage."

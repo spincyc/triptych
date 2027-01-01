@@ -10,9 +10,9 @@ The study proposes the following four senses and the connections across the form
 
 **Chrysostom on Matthew** (`chrys-seed`, `chrys-leaven`). Count first the losses on three soils, then the damage even in the surviving crop in the story of the weeds. He imagines the fear of having scarcely any faithful left. The smallest seed answers by growing large enough to lodge birds. The weakest disciples will see the Gospel spread. But how can twelve face so many? Three stands for a multitude. “Hid” requires intimate mixing. Leaven buried in the meal survives and communicates its quality little by little. Christ gives it power, placing believers even among enemies. Those already leavened become leaven for the rest.
 
-**Chrysostom on Paul** (`chrys-report`). Good deeds benefit neighbors as ointment gives out its fragrance. The sound going out from Thessalonica suggests a trumpet. The proof of its reach is that people who never saw these deeds tell the eyewitnesses about them first.
+**Chrysostom on Paul** (`chrys-report`). Good deeds benefit neighbors as ointment gives out its fragrance. The sound going out from Thessalonica suggests a trumpet. How far has the sound carried? People who never saw the deeds tell the story before the eyewitnesses can.
 
-**Schuster** (`schuster-instruments`). In the Epistle he sees a hundredfold crop as faith spreads from Thessalonica through Macedonia and Achaia despite persecution. The hundredfold belongs to the sower. In the Gospel parables he sees God choosing apparently unsuitable instruments so that no one can claim the credit. We connect the two observations. The people telling the missionaries their own news show how the leaven multiplies.
+**Schuster** (`schuster-instruments`). In the Epistle he sees a hundredfold crop as faith spreads from Thessalonica through Macedonia and Achaia despite persecution. The hundredfold belongs to the sower. In the Gospel parables he sees God choosing apparently unsuitable instruments so that no one can claim the credit. We connect the two observations by asking how the leaven multiplies. Those who know the story only by report become witnesses in turn when they tell it to others.
 
 **Four senses and difficulty**
 
