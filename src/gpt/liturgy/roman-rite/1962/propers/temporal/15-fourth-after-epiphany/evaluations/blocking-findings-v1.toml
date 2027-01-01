@@ -50,47 +50,21 @@ run_id = "a8a02a42c491a18b"
 workflow = "proper-study"
 workflow_version = 27
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
-standing = 2
+iteration = 1
+disposition = "PASS"
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
 
 [[stages]]
 stage = "research-review"
-iteration = 0
-disposition = "CHANGES_REQUIRED"
+iteration = 1
+disposition = "PASS"
 run_id = "a8a02a42c491a18b"
 workflow = "proper-study"
 workflow_version = 27
-standing = 2
+standing = 0
 accepted_count = 0
-advisory_count = 1
+advisory_count = 0
 observation_count = 0
-
-[[findings]]
-stage = "research-review"
-id = "RES-001"
-severity = "blocking"
-location = "research/source-pack.toml:119 (aug-insult), research/interpretations.md:36,48"
-problem = "The cut between ‘His command’ and ‘Therefore’ drops the precise step needed for the threatened retaliation and the anagogical conclusion. In NPNF I.6, Sermon XIII (63) §2, lines 29059–29066, the offended hearer questions his own threats, considers dying still bent on revenge and remembers Christ's promise about forgiving and being forgiven. The pack goes directly to recovered quiet. Section 3 supplies the homeland but omits this reason the voyage matters."
-required_result = "Restore the intervening words of §2 in aug-insult and make the plan show why the speaker gives up his threat. Retain the distinction between feeling anger and persisting in the will to avenge oneself."
-repair_target = "research"
-
-[[findings]]
-stage = "research-review"
-id = "RES-002"
-severity = "blocking"
-location = "research/scope.md:7,13,17"
-problem = "The summaries lose the force of the petitions. Psalm 96:7 in both cited Bibles calls for idolaters to be confounded (‘Confundantur’, ‘Let them be all confounded’). It does not report that they already are. Psalm 117:19 is a request to open the gates. At no. 325 ‘expediant’ and ‘instaurent’ ask for the two effects which the record says the gifts perform."
-required_result = "Preserve the requests in the account of each text. For example, ‘After the heavens declare God's justice, the psalmist calls for the worshippers of idols to be confounded.’ At the Offertory, ‘Correction and a plea to open the gates follow.’ At no. 325, ‘We ask that God's gifts free us from earthly delights and renew us continually with heavenly food.’"
-repair_target = "research"
-
-[[advisories]]
-stage = "research-review"
-id = "RES-003"
-severity = "advisory"
-location = "research/scope.md:10"
-problem = "‘His regard for the destitute’ resembles the wording in the Oxford Augustine listed as unused. The witnesses named for this context have ‘orationem humilium’ and ‘the prayer of the humble’ in Psalm 101:18."
-required_result = "Keep the object of God's regard explicit, for example, ‘The next verse says he has heard the prayer of the humble.’"

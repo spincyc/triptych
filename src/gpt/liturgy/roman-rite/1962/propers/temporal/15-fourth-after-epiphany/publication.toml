@@ -1,0 +1,28 @@
+[[structure]]
+role = "source-bindings"
+source = "research/source-bindings.toml"
+
+[[structure]]
+role = "review-dependencies"
+source = "research/review-dependencies.toml"
+
+[document]
+type = "proper-study-v1"
+running-head = "Fourth Sunday after the Epiphany"
+
+[document.main]
+pdftitle = "Fourth Sunday after the Epiphany in the 1962 Roman Missal, an expansive study"
+pdfsubject = "Two interpretations of the storm at sea show what it means to trust and obey the sleeping Christ."
+title = "Fourth Sunday after the Epiphany"
+subtitle = "Dominica quarta post Epiphaniam"
+source-line = "1962 Roman Missal · Sunday of the second class"
+occasion-line = "The sleeping Lord and the obedient sea"
+body = [
+  { component = "opening" },
+  { component = "appointed-texts" },
+  { component = "each-element" },
+  { component = "sleeper" },
+  { component = "obedience" },
+  { component = "comparison" },
+]
+apparatus = [{ component = "study-apparatus" }]
