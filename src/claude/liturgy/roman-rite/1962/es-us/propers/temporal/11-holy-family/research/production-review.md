@@ -105,3 +105,34 @@ with exit 0. Both `proper-chronology` commands ended with exit 0 and changed not
 **Limits.** No page image was opened. `research/source-bindings.toml` belongs to the next stage and
 was not changed. It still binds the whole text of *Summa* III, 27-39, which no rendering names
 now, and its note on Bede's homily says that he goes to the eternal house "from the temple".
+
+## Research, iteration 2
+
+1 January 2027. The same run. Worker: Claude Opus 5.6 (`claude-opus-5-6`), a Claude Code harness
+subagent; the packet asked for high effort. One worker did the stage, without sub-agents. It
+answers the second research review: RES-010, and the advisories RES-011 and RES-012.
+
+**What was changed.**
+
+| Finding | Repair |
+| --- | --- |
+| RES-010 | The difficulty of `two-fathers` now has two parts: the marriage itself, denied by Bernard and put in doubt by Jerome's words, and the name of father. New passage: Aquinas III, 29, 2 ad 1, who answers Jerome and not Bernard. The excerpts of Bernard II.15 and Jerome 19 were lengthened, and their `says` and `limits` rewritten. The same cause stood in `bernard-easter-1-11`, where *desponsatio* was called a marriage; it is now a betrothal |
+| RES-011 | Two new passages from Bede's homily I.12: on Lk 2:52 in `hidden-king`, and on Lk 2:51 in `one-thing-asked` |
+| RES-012 | What is Athanasius's in the answer about growth is separated from what is the Church's. Lk 2:41 is marked as not read in this Mass |
+| RES-013 | Not done here: both notes are in `research/source-bindings.toml`, which source registration owns |
+
+**What was read.** *Summa* III, 29, 2 whole; Bernard, *Missus* II.12-16;
+Jerome against Helvidius 4 and 19; Bede's homily I.12 whole, all in the held Latin; Bernard II.12,
+13 and 15 in the published Spanish.
+
+**Length.** `interpretations.md` 2,500 words, which is the limit; some repeated statements were cut
+to make room. `scope.md` 2,431.
+
+**Checks.** `_source_pack.py check --phase research --only passages` ended with exit 0: 102 passages,
+84 compared with held texts. Without `--only` it ends with exit 1 for one reason: the new passage of
+Aquinas has no binding yet. `_proper_study.py check --phase research` ended with exit 0, and the
+renderings record (120 rows) has no problem. Both `proper-chronology` commands ended with exit 0
+and changed nothing.
+
+**Limits.** No page image was opened. The new Spanish of Aquinas, Bede and Jerome has been compared
+with the Latin only by its maker.

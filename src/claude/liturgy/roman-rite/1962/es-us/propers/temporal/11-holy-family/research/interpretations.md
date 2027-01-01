@@ -1,10 +1,8 @@
 # Interpretations: La Sagrada Familia (1962, es-US)
 
-Written on 1 January 2027 by the research stage of `proper-study` v27, and corrected the same
-day after its first review. Names in
-backticks are keys of `research/source-pack.toml`. In the documents each interpretation
-goes by its own title and never by a number. What no author says is marked
-**Editorial**: the authors write it in their own voice and cite nobody for it.
+Written on 1 January 2027 and corrected the same day after two reviews. Names in backticks are
+keys of `research/source-pack.toml`. What no author says is marked **Editorial**: the authors
+write it in their own voice and cite nobody for it.
 
 ## subject-at-nazareth
 
@@ -43,13 +41,12 @@ parents), `gregory-homily-25-6`, `bonaventure-luke-2-51`, `schuster-communion`,
 `schuster-epistle`, `ccc-532`, `ccc-533`, `redemptoris-custos-22`.
 
 **Difficulty.** Three days earlier he had stayed behind without telling them. Is that
-obedience, and must a child always obey? Chrysostom gives the rule: to yield to parents is
-a debt wherever they do not stand in God's way, and not beyond it (`chrysostom-john-21`).
+obedience, and must a child always obey? Chrysostom gives the rule: to yield to parents is a
+debt wherever they do not stand in God's way, and not beyond it (`chrysostom-john-21`).
 Ambrose sets the same limit (`ambrose-luke-8-74`). The Catechism adds conscience, and says
-that obedience ends with coming of age and respect does not (`ccc-2217`). The obedience of
-Nazareth is no shelter for a parent's or a husband's abuse: **Editorial**, resting on that
-limit. The boy's words are not disobedience, for he answers to the Father first
-(`ccc-534`), and then he goes down.
+that obedience ends with coming of age and respect does not (`ccc-2217`). Nazareth is no
+shelter for a parent's or a husband's abuse (**Editorial**, from that limit). The boy's words
+are not disobedience, for he answers to the Father first (`ccc-534`), and then he goes down.
 
 **Four senses.** *Literal:* at twelve he went back to Nazareth and obeyed the two.
 *Allegorical:* his home obedience images his obedience to the Father, foretells Gethsemane
@@ -60,8 +57,7 @@ reigns (`ambrose-faith-5-173`), and the Collect asks for lasting fellowship with
 
 **Editorial joins.** The Epistle's *humilitatem* and *supportantes invicem* with the home
 at Nazareth: of the writers read, only Schuster takes the lesson of home peace, and he does
-not name *subditus* there. That the Collect takes up the Gospel's word *subditus* is plain
-in the Latin.
+not name *subditus* there. The Collect plainly takes up the Gospel's *subditus*.
 
 ## two-fathers
 
@@ -76,13 +72,13 @@ Offertory (*parentes eius*), with the Secret's *cum beato Ioseph*.
 
 - **Augustine** (Father). He notices that Mary puts her husband first (`augustine-s51-30`),
   and that the boy's answer does not deny Joseph: these are parents in time, that one is
-  Father for ever (`augustine-s51-19-20`). Fatherhood lies in charity more than in
-  begetting: as she was chastely wife and mother, he was chastely husband and father
-  (`augustine-s51-26`). The Spirit, resting on the justice of both, gave the son to both; so he is father the more
-  firmly the more chastely (`augustine-s51-30`). Spouses who abstain by consent are joined by
-  the affections of their souls, and by such a marriage both are parents of his lowliness,
-  not of his divinity (`augustine-marriage-1-12`). A man is rightly father of a child he
-  adopts; much more of his own wife's (`augustine-harmony-2`).
+  Father for ever (`augustine-s51-19-20`). Fatherhood lies in charity more than in begetting:
+  as she was chastely wife and mother, he was chastely husband and father
+  (`augustine-s51-26`). The Spirit, resting on the justice of both, gave the son to both; so
+  he is father the more firmly the more chastely (`augustine-s51-30`). Spouses who abstain by
+  consent are joined by the affections of their souls, and by such a marriage both are parents
+  of his lowliness, not of his divinity (`augustine-marriage-1-12`). A man is rightly father
+  of a child he adopts; much more of his own wife's (`augustine-harmony-2`).
 - **Aquinas** (Doctor). He begins from God: the Son by nature could not fittingly have
   another father, lest the Father's dignity pass to another (`aquinas-st3-28-1`). Then he
   asks what makes a marriage, and answers: an indivisible union of souls. Both consented, so
@@ -91,9 +87,8 @@ Offertory (*parentes eius*), with the Secret's *cum beato Ioseph*.
   so, or Augustine's, by the bond of the marriage (`aquinas-st3-28-1-ad-1`).
 
 **How they differ.** They agree on the claim. That both are therefore rightly called his
-parents is Augustine's. Aquinas reports it as the second of two answers, after Bede's that
-Joseph was only thought to be father, and does not choose. *Truly father, by charity* is
-Augustine's and the Church's, and is never to be given to Aquinas.
+parents is Augustine's; Aquinas reports it and does not choose. *Truly father, by charity* is
+Augustine's and the Church's, never Aquinas's.
 
 **Support.** `bede-luke-2-48` (the answer lifts their eyes, and blames nobody),
 `cyril-jerusalem-7-9` (father by his care), `leo-letter-16` (Son of him whose temple it is),
@@ -101,14 +96,21 @@ Augustine's and the Church's, and is never to be given to Aquinas.
 `redemptoris-custos-21`: not "apparent", not "a substitute", and Mary's words are no polite
 phrase.
 
-**Difficulty.** Saints deny it. Jerome says that Joseph was not truly father and was called
-so to guard Mary's good name (`jerome-helvidius-4`), and calls him guardian more than
-husband (`jerome-helvidius-19`). Bernard says that he earned the name and not the reality
-(`bernard-missus-2-15`). Albert explains the name by care, kindness and opinion
-(`albert-luke-2-41`). Print the disagreement. Jerome is writing against a man who denied
-that Mary remained a virgin, and what he denies is a begetting, which Augustine denies too.
-Bede sets both answers side by side (`bede-luke-2-33`), and Aquinas repeats them.
-The Church has since spoken for a real fatherhood that is not by generation.
+**Difficulty.** Two things are denied; print both.
+
+*The marriage itself*, on which the claim rests. Bernard says that Joseph was neither the
+mother's husband nor the child's father, though for a time he was called and thought both
+(`bernard-missus-2-15`). Jerome calls him her guardian more than her husband
+(`jerome-helvidius-19`). Aquinas takes this as an objection, and answers that "husband" there
+means one whose marriage is consummated (`aquinas-st3-29-2-ad-1`); Jerome himself speaks there
+of a *virginal marriage*. Bernard stays a contrary voice.
+
+*The name of father.* Jerome says that Joseph was not truly father and was called so to guard
+Mary's good name (`jerome-helvidius-4`); what he denies is a begetting, which Augustine denies
+too. Bernard says that he earned the name and not the reality. Albert explains it by care,
+kindness and opinion (`albert-luke-2-41`). Bede sets both answers side by side
+(`bede-luke-2-33`). The Church has since spoken for a real fatherhood, by the
+marriage and not by generation (`redemptoris-custos-7`, `redemptoris-custos-21`).
 
 **Four senses.** *Literal:* Joseph is called father by Mary and the evangelist; Jesus names
 God as his Father. *Allegorical:* the two parents who bring him to the temple give back what
@@ -136,7 +138,7 @@ Communion (*subditus*). The Preface of the Epiphany (*in substantia nostræ mort
 apparuit*) is the other side of it (**Editorial**).
 
 - **Bernard** (Doctor). He looks for what sealed the book that is Christ, and finds seven
-  things that hid the majesty in the flesh. The first is his Mother's marriage: the Maker of
+  things that hid the majesty in the flesh. The first is his Mother's betrothal: the Maker of
   man passed for a craftsman's son (`bernard-easter-1-11`). All were willed, none was forced
   (`bernard-easter-1-12`). On *proficiebat* he says that Jesus showed his wisdom when and to
   whom he chose, and in himself was always most wise (`bernard-missus-2-10`). He asks the
@@ -156,20 +158,22 @@ apparuit*) is the other side of it (**Editorial**).
 **How they differ.** Athanasius also says that *what is human* grew in Wisdom. Bernard denies
 that anything was added. Aquinas takes the showing first, and allows that acquired knowledge
 grew (`aquinas-st3-12-2`). Jerome says nothing of growth in the passages here, and Athanasius
-does not say "hidden". The documents must give each his own.
+does not say "hidden".
 
 **Support.** `rupert-offices-5-18` is the nearest: King of kings, temple, *subditus
 parentibus*, all in one sentence. Also `cyril-nestorius-3-4`, `bonaventure-luke-2-52`,
 `lapide-luke-2-51`, `lapide-isaiah-45`, `leo-xiii-neminem-fugit`, `schuster-alleluia`,
-`ccc-563`, `bernard-epiphany-3-2`. `hilary-trinity-4-41` has a *king* beside the verse, and
+`ccc-563`, `bernard-epiphany-3-2`. Bede, on this Gospel, has the claim's second half, without
+"hidden" (`bede-homily-1-12-growth`). `hilary-trinity-4-41` has a *king* beside the verse, and
 speaks to a heretic.
 
 **Difficulty.** Did he then only pretend to grow and to learn? No. The Church teaches a true
 human knowledge that grew in the conditions of a human life (`ccc-472`), and that had in full
 what he came to reveal (`ccc-474`); at twelve he knows himself the Son
-(`novo-millennio-ineunte-24`). That answer is Athanasius's and the Church's, and never
-Bernard's. Second: Isaiah wrote *God*, and the Missal sings *King*. No text of the Bible
-compared has *King* in this verse, and no Father was found who says it there.
+(`novo-millennio-ineunte-24`). That what is human grew is Athanasius's and the Church's; the
+rest is the Church's; give none to Bernard. Second: Isaiah wrote *God*, and the Missal sings
+*King*. No text of the Bible compared has *King* in this verse, and no Father was found who
+says it there.
 
 **Four senses.** *Literal:* Israel's Saviour works unseen, in Isaiah through Cyrus
 (`lapide-isaiah-45` reports that sense and prefers Christ). *Allegorical:* God hidden in
@@ -198,11 +202,12 @@ him there; and one goes towards it here in the Church on earth.
   (`augustine-psalm-83-5`); here we long, there we have, and hope is glad already
   (`augustine-psalm-83-6`). There each brother has the whole house (`augustine-psalm-83-8`).
 - **Bede** (Father). He is preaching on this Gospel. The Lord went up every year with his
-  parents to the Passover, and so kept the law he had given; from that Bede takes the psalm. If
-  we want to live in his eternal house all our days, let us follow his human way and frequent
-  the house of the present Church. Later, on *in his quæ Patris mei sunt*, he adds that the
-  Father and the Son have one majesty and so one house, in time and for ever
-  (`bede-homily-1-12-house`).
+  parents to the Passover (Lk 2:41, not read here), and so kept the law he had given; from
+  that Bede takes the psalm. If we want to live in his eternal house all our days, let us
+  follow his human way and frequent the house of the present Church. Later, on *in his quæ
+  Patris mei sunt*, he adds that the Father and the Son have one majesty and so one house, in
+  time and for ever (`bede-homily-1-12-house`). On Mary's keeping of the words he says the
+  whole claim, praise included (`bede-homily-1-12-praise`).
 
 **How they differ.** Augustine goes from the psalm to heaven, by longing. Bede goes from the
 Gospel to the parish church, by imitation.
@@ -240,7 +245,7 @@ Postcommunion's. The last cannot rest on Torres Amat, who has «moradas».
 
 They begin from one Gospel and take different words: *subditus*; *pater*; *absconditus* and
 *proficiebat*; *in his quæ Patris mei sunt*. The first asks how he lived at home, the second
-whose Son he is, the third what could not be seen, the fourth where the home is going. They
-do not compete. The sharpest disagreements lie inside them: Joseph's fatherhood, and growth
-in wisdom. Together they show one life that is ordinary to look at and directed to the Father
-(**Editorial**).
+whose Son he is, the third what could not be seen, the fourth where the home is going. They do
+not compete. The sharpest disagreements lie inside them: Joseph's marriage and fatherhood, and
+growth in wisdom. Together they show one life that is ordinary to look at and directed to the
+Father (**Editorial**).

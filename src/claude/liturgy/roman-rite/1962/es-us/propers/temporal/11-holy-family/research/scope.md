@@ -1,7 +1,8 @@
 # Scope: La Sagrada Familia (1962, es-US)
 
-Written on 1 January 2027 by the research stage of `proper-study` v27, and
-corrected the same day after its first review. Names in backticks are keys of `research/source-pack.toml`. It replaces the longer record of run
+Written on 1 January 2027 by the research stage of `proper-study` v27, and corrected the same
+day after two reviews. Names in backticks are keys of `research/source-pack.toml`. It replaces
+the longer record of run
 `3cb161bc0882970d` (31 December 2026), which no review accepted. "Read on 31 December" means
 by that run. Every passage in the source pack was read again on 1 January 2027 in the text of
 its bound source, except `missal-1962-place`.
@@ -148,10 +149,11 @@ second hand. It supports and does not carry.
   Cyril and Leo do not join the two halves of the claim, and Bede does not argue what made the
   marriage true, so they do not carry. He gives two answers about the name "father"; Aquinas
   repeats them, so that step is Augustine's alone and is not in the claim. Bernard, Jerome and
-  Albert stand as the contrary voices. In `hidden-king` Bernard and Aquinas carry the whole
-  claim; Jerome carries the hiding, and Athanasius the showing without increase. The growth of
-  what is human is given only to Athanasius and the Church. In `one-thing-asked` Augustine and
-  Bede carry, and the rest support.
+  Albert stand as the contrary voices on the name; on the marriage itself Bernard is against the
+  claim, and Jerome seems to be, whom Aquinas answers. In `hidden-king` Bernard and Aquinas carry
+  the whole claim; Jerome carries the hiding, and Athanasius the showing without increase. The
+  growth of what is human is given only to Athanasius and the Church. In `one-thing-asked`
+  Augustine and Bede carry, and the rest support.
 - **Dropped:** Alphonsus Liguori, held in English only; Gregory of Nazianzus, who adds nothing to
   Athanasius here; Bellarmine on the psalms, whose thought is Augustine's; Cyril on Isaiah 45,
   whose Greek has no "hidden".
@@ -163,7 +165,7 @@ Read on 31 December unless marked; left out because another passage says it bett
 - *On Nazareth:* Aelred; Basil; Bede I.5; Bonaventure on Lk 2:22-50; Albert on Lk 2:22-50 and
   3:15; Augustine *In Io.* 78; Origen.
 - *On the two fathers:* Ambrose on Lk 1:27 and 2:64; Aquinas III, 29, 1; Jerome on Mt 1;
-  Chrysostom on Matthew 3-4; Cornelius on Mt 1; Bernard *Missus* II.16.
+  Chrysostom on Matthew 3-4; Cornelius on Mt 1; Bernard *Missus* II.12-14 and 16.
 - *On the hidden King:* Ambrose *De incarnatione* 7 and *De fide* I.3; Augustine *In Io.* 37 and
   *De civitate* XVIII.46; Bernard *In Cantica* 56; Cyril on Lk 2:40; Gregory of Nazianzus;
   Hilary IV.38 and V.38; Jerome on Is 49; Leo's letter 120 (not held in Latin); Rupert III.22;
