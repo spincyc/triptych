@@ -653,6 +653,11 @@ class PublicAlphaTest(unittest.TestCase):
         self.assertEqual(self.tool.document_title("Triptych"), "Triptych")
         self.assertEqual(self.tool.document_title("Library"), "Library · Triptych")
 
+    def test_home_can_render_without_the_publication_print_inventory(self) -> None:
+        with mock.patch.object(self.tool, "native_print_pages", side_effect=AssertionError):
+            page = self.tool.render_source_page("README.md", "index.html", set(), False, {})
+        self.assertIn(">Test</h1>", page)
+
     def test_home_identity_moves_to_header_and_opening_section_becomes_h1(self) -> None:
         source = (
             "# Triptych\n\n"

@@ -7797,7 +7797,8 @@ def render_page(
     # Every document page with an admitted print edition carries one Generate
     # PDF action at its top: at the end of the reader's toolbar, or at the end
     # of the breadcrumb row where there is no reader shell (`page_bar`).
-    target = native_print_pages()["readers"].get(output_relative)
+    # Static site pages never own a native print edition.
+    target = None if source_relative in PAGE_MAP else native_print_pages()["readers"].get(output_relative)
     action = ""
     if target is not None:
         from _native_print import reader_action_link
