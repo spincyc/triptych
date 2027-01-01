@@ -693,3 +693,32 @@ limit 2,500. To make room, `scope.md` lost a summary of the chronology rows and 
 
 **Limits.** Nothing was fetched and nothing needs registering. What iteration 0 lists as not done again
 is still not done. The prose of the three documents is still that of the earlier run.
+
+## Author-study stage, iteration 0, of `proper-study` v27 run `b354b6f6c72a0887`, 1 January 2027
+
+`claude-opus-5-6`, dispatched reasoning effort high, in a Claude Code harness subagent.
+
+**Written.** The prose of the expansive study is new, from the reviewed `research/interpretations.md`
+and the source pack: the opening with its three questions, the texts one by one, the three
+interpretations (`word-seen`, `child-king`, `born-of-god`) and a comparison in prose. It replaces the
+earlier run's study.
+
+**Revised.** The descriptions of the prayers and antiphons among the appointed texts no longer follow
+the orations closely enough to pass for translations; the Torres Amat quotations are as they were. The
+scope appendix and the references name only what this study uses, and the appendix adds a note on
+Israel and the Church (Catechism 597, 839-840). `proper-components.toml` declares the
+`argued-elements-v1` contract, and each interpretation lists only the elements it argues from. The
+appendix on the celebration and its options is the earlier run's, unchanged.
+
+**Bellarmine.** His objection at Heb 1:5 is set out in full. That Chrysostom's division of the verse
+meets it is marked in the text as the judgement of this study.
+
+**Checked.** The worksheet of marked sentences was read through against the passages. Five sentences
+were changed because they put the study's own inference, or more than the author says, under a source
+mark; «la explicación judía» of Hezekiah became «una explicación judía».
+
+**Length.** 9,293 words of exposition, by the preflight's count (plan: 6,000 to 10,000).
+
+**Limits.** Nothing was fetched and no page image was read. The concise study and the homily are still
+the earlier run's: they belong to later stages, and they name keys of `research/renderings.toml` that
+no longer exist.
